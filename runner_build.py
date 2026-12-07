@@ -55,35 +55,11 @@ for f in sorted(os.listdir(picks)):
                       "source_url": r["url"], "source_page": r["page"], "rights": r["rights"], "mirrored": bool(left),
                       "score": r.get("score"), "ratio": r.get("ratio")})
             json.dump(m, open(os.path.join(out, tag + ".json"), "w"), ensure_ascii=False, indent=1)
-    # Aucune vraie vue de profil exploitable : redressement des meilleures vues de 3/4.
+    # Aucune vraie vue de profil exploitable : on note le modèle pour une génération IA
+    # ultérieure (le redressement géométrique des vues 3/4 est abandonné).
     if not any(x.startswith(slug + "--") and x.endswith(".webp") for x in os.listdir(out)):
-        from rectify import rectify
-        from PIL import Image
-        for r in [x for x in ranked if (x.get("ratio") or 1) < 0.9][:3]:
-            try:
-                im, info = rectify(Image.open(r["cut"]))
-            except Exception:
-                continue
-            if im is None:
-                continue
-            rp = r["cut"].replace(".png", "-rect.png")
-            im.save(rp)
-            tag = f"{slug}--r{r['n']}"
-            for left in ([0, 1] if r.get("front_right") is None else [0 if r.get("front_right") else 1]):
-                try:
-                    m = P.run(rp, out, tag, it["id"], it["category"], flip=bool(left), already_cut=True)
-                except Exception:
-                    continue
-                if not ok(m):
-                    for ext in (".webp", ".json"):
-                        try:
-                            os.remove(os.path.join(out, tag + ext))
-                        except OSError:
-                            pass
-                    continue
-                m.update({"slug": slug, "n": r["n"], "label": f"{it['brand']} {it['model']} ({it['year']}) — redressée depuis une vue 3/4",
-                          "source_url": r["url"], "source_page": r["page"], "rights": r["rights"], "mirrored": bool(left),
-                          "rectified_from_3q": True, "rectify": info, "score": r.get("score"), "ratio": r.get("ratio")})
-                json.dump(m, open(os.path.join(out, tag + ".json"), "w"), ensure_ascii=False, indent=1)
-                break
+        best = [{"n": x["n"], "url": x["url"], "page": x["page"], "ratio": x.get("ratio"), "score": x.get("score")}
+                for x in ranked[:3]]
+        json.dump({"id": it["id"], "slug": slug, "label": f"{it['brand']} {it['model']} ({it['year']})", "refs": best},
+                  open(os.path.join(out, slug + ".a-generer.json"), "w"), ensure_ascii=False, indent=1)
     open(os.path.join(done_mark, slug), "w").close()
