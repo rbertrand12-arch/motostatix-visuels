@@ -1,0 +1,57 @@
+{
+ "moto_id": "865b9c66-15bb-4214-a3be-8e526d1ab8a4",
+ "slug": "triumph-thruxton-r-2016-865b",
+ "file": "triumph-thruxton-r-2016-865b--n6.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb923d06db7e7426bb7cc3949525abf859d503c1b3f201c83e3d0bec2937291a",
+ "bytes": 177360,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 706.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 253.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 391.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 713.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 739.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 231.52463882063878,
+  "front_R": 203.17468304668301
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-thruxton-r-2016-865b-06.png",
+ "n": 6,
+ "label": "Triumph Thruxton R (2016)",
+ "source_url": "https://farm5.staticflickr.com/4272/34819312241_1e5594344a_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/5640/1200-THRUXTON-R-2016/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.047,
+ "ratio": 0.88
+}
