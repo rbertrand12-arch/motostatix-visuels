@@ -1,0 +1,57 @@
+{
+ "moto_id": "34e13194-b7a0-4f76-bb86-2974cc7ca7e7",
+ "slug": "suzuki-m1800r-intruder-2006-34e1",
+ "file": "suzuki-m1800r-intruder-2006-34e1--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bf7273720a1e36bece8820ef5e8fe60f83e2367e0ebf7293f847d509869ea7e6",
+ "bytes": 125838,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 749.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 317.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 510.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 757.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 761.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.35276274944565,
+  "front_R": 183.35276274944565
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-m1800r-intruder-2006-34e1-05.png",
+ "n": 5,
+ "label": "Suzuki M1800R Intruder (2006)",
+ "source_url": "https://farm5.staticflickr.com/4269/34989805090_a6bb763ac7_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/3178/VL-125-INTRUDER-2006/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.258,
+ "ratio": 1.0
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "439090e1-ddbf-4c88-b3cd-d1cedd54123a",
+ "slug": "suzuki-vz800-marauder-1997-4390",
+ "file": "suzuki-vz800-marauder-1997-4390--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "efb0d1d4605879262b78374c1f8003271d5851424a888d68720f52346cf39ea8",
+ "bytes": 134806,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 735.6
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 302.9
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 524.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 747.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.47927628361853,
+  "front_R": 202.18116381418088
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vz800-marauder-1997-4390-08.png",
+ "n": 8,
+ "label": "Suzuki VZ800 Marauder (1997)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/c/c9/Suzuki-vz800-marauder-2003-2003-0.jpg/240px-Suzuki-vz800-marauder-2003-2003-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_VZ800_Marauder",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.24,
+ "ratio": 0.98
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "b7054f9a-925c-4ea0-b5f5-e8a1109e3009",
+ "slug": "triumph-speed-triple-900-1994-b705",
+ "file": "triumph-speed-triple-900-1994-b705--n10.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5c350ea5d72775d61e54d7023b1b8659baf194ba4db5e1e565e47b4c4d5e77e6",
+ "bytes": 110486,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 732.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 279.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 409.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 745.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 759.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 199.53162075134165,
+  "front_R": 184.05071914132375
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-speed-triple-900-1994-b705-10.png",
+ "n": 10,
+ "label": "Triumph Speed Triple 900 (1994)",
+ "source_url": "https://www.motoplanete.com/triumph/galerie/Triumph-Speed-Triple-T301/2.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/11702/900-Speed-Triple-T301-1994/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.57,
+ "ratio": 0.92
+}

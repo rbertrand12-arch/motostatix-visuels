@@ -1,0 +1,57 @@
+{
+ "moto_id": "5ca9b8b2-b644-48d3-b04f-757aa3149c79",
+ "slug": "suzuki-vz400-marauder-1997-5ca9",
+ "file": "suzuki-vz400-marauder-1997-5ca9--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8fe9ba885c49d6cbffdc038f87ca6f7278fe10af59fd1311dd23259318c0f294",
+ "bytes": 124622,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 748.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 316.0
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 524.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 764.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 752.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 176.64962004175362,
+  "front_R": 192.70867640918578
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vz400-marauder-1997-5ca9-07.png",
+ "n": 7,
+ "label": "Suzuki VZ400 Marauder (1997)",
+ "source_url": "https://farm5.staticflickr.com/4249/34977336870_7e536d5744_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/4126/VZ-800-MARAUDER-1997/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.547,
+ "ratio": 0.92
+}
