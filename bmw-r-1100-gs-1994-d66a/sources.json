@@ -1,0 +1,44 @@
+{
+ "slug": "bmw-r-1100-gs-1994-d66a",
+ "id": "d66af8db-e3b3-40fc-bfba-e551d9f3bc48",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/BMW_R1100GS",
+  "https://bikez.com/motorcycles/bmw_r1100gs_1994.php",
+  "https://www.motorcyclespecs.co.za/model/BMW/bmw_r1100gs_94.html",
+  "https://www.motorcyclespecs.co.za/model/BMW/bmw_r1100gs%2094.htm",
+  "https://www.motorcyclespecs.co.za/model/BMW/bmw_r1100gs_93.html",
+  "https://www.motorcyclespecs.co.za/model/BMW/bmw_r1100gs%2093.htm",
+  "https://www.motorcyclespecs.co.za/model/BMW/bmw_r1100gs_95.html",
+  "https://www.motorcyclespecs.co.za/model/BMW/bmw_r1100gs%2095.htm",
+  "https://www.totalmotorcycle.com/motorcyclespecshandbook/bmw/1994-bmw-R1100GS/"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/c/ce/1994-BMW-R1100GS.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1100GS",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.cyclechaos.com/images/e/e4/Bmw-r1100gs-1995-1995-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1100GS",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 571
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.cyclechaos.com/images/f/fc/Bmw-r1100gs-1995-1995-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1100GS",
+   "rights": "site_tiers_a_verifier",
+   "w": 700,
+   "h": 456
+  }
+ ]
+}

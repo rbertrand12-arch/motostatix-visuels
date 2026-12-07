@@ -1,0 +1,28 @@
+{
+ "id": "776207fa-e91b-40ce-981f-b6c68a5a90eb",
+ "slug": "honda-xl700va-2007-7762",
+ "label": "Honda XL700VA (2007)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/3/36/Honda-XL700-V-08--1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL700V_Transalp",
+   "ratio": 0.98,
+   "score": 4.242
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/6/64/Honda-XL700-V-08.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL700V_Transalp",
+   "ratio": 0.88,
+   "score": 3.721
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/e/ea/Honda-XL700-V-08--3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL700V_Transalp",
+   "ratio": 0.77,
+   "score": 3.571
+  }
+ ]
+}

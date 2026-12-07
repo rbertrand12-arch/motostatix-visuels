@@ -1,0 +1,28 @@
+{
+ "id": "afb1d8f1-cead-466b-a457-b6604d5666fd",
+ "slug": "yamaha-tzr-250-1990-afb1",
+ "label": "Yamaha TZR 250 (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/thumb/e/e2/Yamaha-TZR250-90.jpg/120px-Yamaha-TZR250-90.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_TZR250",
+   "ratio": 0.89,
+   "score": 3.523
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/e/e2/Yamaha-TZR250-90.jpg/240px-Yamaha-TZR250-90.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_TZR250",
+   "ratio": 0.89,
+   "score": 3.523
+  },
+  {
+   "n": 4,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/yamaha/1990-yamaha-TZR250/",
+   "ratio": 1.0,
+   "score": 1.602
+  }
+ ]
+}
