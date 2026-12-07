@@ -1,0 +1,57 @@
+{
+ "moto_id": "28790697-c948-4846-b2dd-713b4f01498d",
+ "slug": "suzuki-vz-1600-2004-2879",
+ "file": "suzuki-vz-1600-2004-2879--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2696b20db27581fb2261ee91eaee4d5a86b18913428c0c39625bd42e6fef56e9",
+ "bytes": 118046,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 775.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 342.6
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 544.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 782.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 787.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 162.161747027027,
+  "front_R": 158.0037535135135
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vz-1600-2004-2879-02.png",
+ "n": 2,
+ "label": "Suzuki VZ 1600 (2004)",
+ "source_url": "https://farm5.staticflickr.com/4263/34567222703_2329973902_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/2682/VZ-1600-MARAUDER-2004/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.237,
+ "ratio": 0.97
+}

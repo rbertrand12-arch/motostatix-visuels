@@ -1,0 +1,28 @@
+{
+ "id": "7a174e2d-6674-4d69-8fe0-fe0a53befea0",
+ "slug": "bmw-r-1200-cl-2002-7a17",
+ "label": "BMW R 1200 CL (2002)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/thumb/9/97/Bmw-r1200cl-2006-2006-0.jpg/1200px-Bmw-r1200cl-2006-2006-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200CL",
+   "ratio": 0.97,
+   "score": 4.174
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/3/38/Bmw-r1200cl-2004-2004-4.jpg/1200px-Bmw-r1200cl-2004-2004-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200CL",
+   "ratio": 0.96,
+   "score": 4.142
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/a/ab/Bmw-r1200cl-2006-2006-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200CL",
+   "ratio": 0.72,
+   "score": 3.757
+  }
+ ]
+}

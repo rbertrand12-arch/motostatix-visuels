@@ -1,0 +1,57 @@
+{
+ "moto_id": "c4f9b4d0-ac3f-497d-aeb1-708c39cb63a4",
+ "slug": "suzuki-gsx1300r-1999-c4f9",
+ "file": "suzuki-gsx1300r-1999-c4f9--n2.webp",
+ "category": "Hypersport",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2e65d2e3536500e96b71872c85a6a0d30825baea21b30b2eb8e00465dd41f129",
+ "bytes": 130258,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 710.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 258.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 729.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 732.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 214.477954887218,
+  "front_R": 212.06809022556388
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx1300r-1999-c4f9-02.png",
+ "n": 2,
+ "label": "Suzuki GSX1300R (1999)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/0/0f/Suzuki-gsx-1300r-hayabusa-2003-2003-0.jpg/120px-Suzuki-gsx-1300r-hayabusa-2003-2003-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX1300R_Hayabusa",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.245,
+ "ratio": 0.99
+}
