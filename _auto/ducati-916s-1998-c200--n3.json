@@ -1,0 +1,57 @@
+{
+ "moto_id": "c200af0a-4ce0-4231-a840-ead3702f98fc",
+ "slug": "ducati-916s-1998-c200",
+ "file": "ducati-916s-1998-c200--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fa6e8ce8c4a2389b95a71420d202f19746ad5e1d7f844fa0b0cf4bc268bf1740",
+ "bytes": 145070,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 712.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 259.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 386.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 726.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 215.33621150855362,
+  "front_R": 206.36386936236389
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-916s-1998-c200-03.png",
+ "n": 3,
+ "label": "Ducati 916S (1998)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/5/53/Ducati-916-1996-1996-2_4KrYvTc.jpg/1200px-Ducati-916-1996-1996-2_4KrYvTc.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Ducati_916",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.17,
+ "ratio": 0.97
+}

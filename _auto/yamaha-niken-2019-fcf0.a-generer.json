@@ -1,0 +1,28 @@
+{
+ "id": "fcf06c84-3c2c-4917-95dc-7a6462a0db8f",
+ "slug": "yamaha-niken-2019-fcf0",
+ "label": "Yamaha Niken (2019)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/5/57/Yamaha-Niken-GT-02.jpg/120px-Yamaha-Niken-GT-02.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_Niken",
+   "ratio": 0.86,
+   "score": 3.909
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/3/3c/Yamaha-Niken-GT-08.jpg/120px-Yamaha-Niken-GT-08.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_Niken",
+   "ratio": 0.85,
+   "score": 3.887
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/e/ef/Yamaha-Niken-GT-01.jpg/120px-Yamaha-Niken-GT-01.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_Niken",
+   "ratio": 0.6,
+   "score": 3.238
+  }
+ ]
+}

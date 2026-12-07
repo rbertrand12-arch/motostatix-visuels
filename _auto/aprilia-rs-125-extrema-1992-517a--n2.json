@@ -1,0 +1,57 @@
+{
+ "moto_id": "517ab647-28ee-41cb-a633-a49c67a4b1d0",
+ "slug": "aprilia-rs-125-extrema-1992-517a",
+ "file": "aprilia-rs-125-extrema-1992-517a--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c025a81f9bebea087e9b806ff2d137b606e8df79b99e70e823e8b8c9a1a51600",
+ "bytes": 133870,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 725.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 272.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 370.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 752.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 935.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.5036322778345,
+  "front_R": 196.432277834525
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "aprilia-rs-125-extrema-1992-517a-02.png",
+ "n": 2,
+ "label": "Aprilia RS 125 Extrema (1992)",
+ "source_url": "https://www.cyclechaos.com/images/7/7f/Aprilia-rs125-2000-2000-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Aprilia_RS_125",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.153,
+ "ratio": 0.96
+}
