@@ -1,0 +1,57 @@
+{
+ "moto_id": "54d90e7f-e9f5-48aa-ba41-92e95fe6af09",
+ "slug": "yamaha-v-max-1200-1990-54d9",
+ "file": "yamaha-v-max-1200-1990-54d9--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+ "bytes": 167370,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 724.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 292.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 465.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 728.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 740.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 209.26487054409003,
+  "front_R": 204.45418386491554
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-v-max-1200-1990-54d9-05.png",
+ "n": 5,
+ "label": "Yamaha V-Max 1200 (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/480px-Vmx-v-max-1200_1993_3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.197,
+ "ratio": 0.97
+}

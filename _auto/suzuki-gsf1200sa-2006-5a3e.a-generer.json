@@ -1,0 +1,21 @@
+{
+ "id": "5a3e986c-e91f-4b10-b60b-1ec8d3e3605d",
+ "slug": "suzuki-gsf1200sa-2006-5a3e",
+ "label": "Suzuki GSF1200SA (2006)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/thumb/c/c7/Suzuki_gsf1200GT_06_02.jpg/120px-Suzuki_gsf1200GT_06_02.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSF1200S_Bandit",
+   "ratio": 1.0,
+   "score": 0.462
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/6/61/Suzuki_gsf1200GT_06_03.jpg/120px-Suzuki_gsf1200GT_06_03.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSF1200S_Bandit",
+   "ratio": 0.97,
+   "score": -3.55
+  }
+ ]
+}
