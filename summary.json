@@ -1,51 +1,51 @@
 [
  {
-  "slug": "kawasaki-kle500-1991-7cf8",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "aprilia-futura-2001-e4e8",
-  "pages": 10,
-  "images": 9
- },
- {
-  "slug": "bmw-k75rt-1990-f8f0",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "ducati-h3-748-biposto-2000-1ab5",
-  "pages": 21,
-  "images": 2
- },
- {
-  "slug": "kawasaki-zzr-1400-2006-0b8a",
-  "pages": 21,
-  "images": 10
- },
- {
-  "slug": "ducati-streetfighter-s-2009-0402",
-  "pages": 22,
-  "images": 4
- },
- {
-  "slug": "kawasaki-vulcan-1700-voyager-2015-a4d4",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "triumph-bonneville-865-2009-756f",
+  "slug": "bmw-f-800-gs-adventure-2013-c713",
   "pages": 20,
   "images": 10
  },
  {
-  "slug": "yamaha-xj-900-1991-8f6f",
-  "pages": 22,
+  "slug": "kawasaki-d-tracker-125-2013-f662",
+  "pages": 20,
   "images": 10
  },
  {
-  "slug": "aprilia-rs-250-1995-21ad",
+  "slug": "kawasaki-zx-9r-1999-5f93",
+  "pages": 16,
+  "images": 9
+ },
+ {
+  "slug": "honda-xbr-500-1990-bf4a",
+  "pages": 9,
+  "images": 1
+ },
+ {
+  "slug": "yamaha-xt-1200-ze-super-tenere-2014-2e1b",
+  "pages": 19,
+  "images": 0
+ },
+ {
+  "slug": "mv-agusta-stradale-800-2015-ccf9",
+  "pages": 19,
+  "images": 0
+ },
+ {
+  "slug": "honda-cb900f-2-hornet-2002-080c",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "kawasaki-gpz-500-1990-9d89",
+  "pages": 9,
+  "images": 0
+ },
+ {
+  "slug": "yamaha-srx-600-1990-7560",
+  "pages": 9,
+  "images": 1
+ },
+ {
+  "slug": "honda-cbr-600-f-pc35-1999-e743",
   "pages": 22,
   "images": 10
  }
