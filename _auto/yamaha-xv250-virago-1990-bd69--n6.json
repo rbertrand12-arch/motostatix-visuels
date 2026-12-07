@@ -1,0 +1,57 @@
+{
+ "moto_id": "bd69335e-169f-4724-bc67-90671c108478",
+ "slug": "yamaha-xv250-virago-1990-bd69",
+ "file": "yamaha-xv250-virago-1990-bd69--n6.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "20d71d9ffb50988312157a578bf775bbbec4b35a23d78d1828899db17ef46212",
+ "bytes": 160398,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 726.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 293.7
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 501.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 747.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 724.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.3373682092555,
+  "front_R": 220.55352917505024
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xv250-virago-1990-bd69-06.png",
+ "n": 6,
+ "label": "Yamaha XV250 Virago (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/6/6f/Yamaha-v-star-250-2-2012-2012-1.jpg/270px-Yamaha-v-star-250-2-2012-2012-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XV250_Virago",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.12,
+ "ratio": 0.9
+}

@@ -1,0 +1,28 @@
+{
+ "id": "ad7cf222-3a58-4d89-a47c-fb7a7ae8d609",
+ "slug": "yamaha-xv750-virago-1990-ad7c",
+ "label": "Yamaha XV750 Virago (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/0/06/1982-Yamaha-XV750J-Black-6705-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XV750_Virago",
+   "ratio": 0.95,
+   "score": 4.066
+  },
+  {
+   "n": 5,
+   "url": "https://www.motoplanete.com/yamaha/zoom-700px/yamaha-XV-535-virago-1990-700px.webp",
+   "page": "https://www.motoplanete.com/yamaha/3033/535-VIRAGO-1990/contact.html",
+   "ratio": 0.95,
+   "score": 3.81
+  },
+  {
+   "n": 9,
+   "url": "https://farm5.staticflickr.com/4285/35017226122_3cfc67946d_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/3033/535-VIRAGO-1990/contact.html",
+   "ratio": 0.97,
+   "score": 2.914
+  }
+ ]
+}
