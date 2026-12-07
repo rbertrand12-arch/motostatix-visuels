@@ -1,0 +1,57 @@
+{
+ "moto_id": "8e61aaec-1828-4c25-a8e4-84005703794a",
+ "slug": "husqvarna-te-511-2011-8e61",
+ "file": "husqvarna-te-511-2011-8e61--n4.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "980c241071b3cbe012a5fe8561c762db58dca019db75c07ab25d95f1901667d3",
+ "bytes": 124772,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 701.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 248.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 398.1
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 723.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 719.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7252747252747253,
+  "front_fit": 1.0,
+  "rear_R": 218.96732148588404,
+  "front_R": 225.73950668647842
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "husqvarna-te-511-2011-8e61-04.png",
+ "n": 4,
+ "label": "Husqvarna TE 511 (2011)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/f/f3/Husqvarna-te-511-2012-2012-0.jpg/1200px-Husqvarna-te-511-2012-2012-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Husqvarna_TE_511",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.772,
+ "ratio": 0.97
+}

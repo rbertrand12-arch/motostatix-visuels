@@ -1,0 +1,57 @@
+{
+ "moto_id": "cfa638d8-482a-40ab-b24a-4569548ac3cb",
+ "slug": "kawasaki-el250-eliminator-1991-cfa6",
+ "file": "kawasaki-el250-eliminator-1991-cfa6--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "68049c5d43fa047c2fe0f547fb8798cda1cc67bfc784dbfbde95af0280edebcd",
+ "bytes": 127938,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 714.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 282.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 491.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 738.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 710.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 938.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.91281012658223,
+  "front_R": 228.21265822784807
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-el250-eliminator-1991-cfa6-04.png",
+ "n": 4,
+ "label": "Kawasaki EL250 Eliminator (1991)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/6/6f/Kawasaki-Eliminator-250-87.jpg/120px-Kawasaki-Eliminator-250-87.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_EL250_Eliminator",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.108,
+ "ratio": 0.91
+}

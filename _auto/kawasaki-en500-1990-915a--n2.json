@@ -1,0 +1,57 @@
+{
+ "moto_id": "915ad70f-a697-4a99-b134-b1dc3779d024",
+ "slug": "kawasaki-en500-1990-915a",
+ "file": "kawasaki-en500-1990-915a--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a4daa744974bf025a28676811f7825eda400680c33f28daddb53ac76a949ede2",
+ "bytes": 164546,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 747.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 314.7
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 498.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 759.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 755.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.9038453276047,
+  "front_R": 190.03504189044037
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-en500-1990-915a-02.png",
+ "n": 2,
+ "label": "Kawasaki EN500 (1990)",
+ "source_url": "https://farm5.staticflickr.com/4269/35348145836_85c4120432_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/5234/EN-500-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.225,
+ "ratio": 0.96
+}
