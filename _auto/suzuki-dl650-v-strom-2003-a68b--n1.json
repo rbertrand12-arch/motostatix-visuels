@@ -1,0 +1,57 @@
+{
+ "moto_id": "a68b724c-05c5-4707-b221-c7874b61fcdf",
+ "slug": "suzuki-dl650-v-strom-2003-a68b",
+ "file": "suzuki-dl650-v-strom-2003-a68b--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5fcb62e751fa7db5a224d211b10fdc78863f34b6e2795fd8159179321034f8a3",
+ "bytes": 149284,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 728.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 275.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 405.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 740.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 756.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.22661072261067,
+  "front_R": 188.27278321678318
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-dl650-v-strom-2003-a68b-01.png",
+ "n": 1,
+ "label": "Suzuki DL650 V-Strom (2003)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/9/99/Suzuki-dl1000-v-strom-1000-2002-2002-0.jpg/120px-Suzuki-dl1000-v-strom-1000-2002-2002-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_DL650_V-Strom",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.161,
+ "ratio": 0.94
+}

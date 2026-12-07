@@ -1,0 +1,57 @@
+{
+ "moto_id": "217b65f0-8bbc-43a1-ae1a-4cec825adca7",
+ "slug": "suzuki-tu250x-1998-217b",
+ "file": "suzuki-tu250x-1998-217b--n9.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "aeb6ef279ce4327456c9b906fa855ce482e284ef9e4065273cf4ecd48d314b7a",
+ "bytes": 156034,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 687.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 235.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 697.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 718.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 245.9100689655172,
+  "front_R": 226.56882758620688
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-tu250x-1998-217b-09.png",
+ "n": 9,
+ "label": "Suzuki TU250X (1998)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/b/ba/Suzuki-tu250-2013-2013-1.jpg/1200px-Suzuki-tu250-2013-2013-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_TU250X",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.136,
+ "ratio": 0.92
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "c1601c9c-87c3-4357-ba4c-bd16c4decd83",
+ "slug": "suzuki-vl250-intruder-2000-c160",
+ "file": "suzuki-vl250-intruder-2000-c160--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bf7273720a1e36bece8820ef5e8fe60f83e2367e0ebf7293f847d509869ea7e6",
+ "bytes": 125838,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 749.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 317.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 510.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 757.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 761.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.35276274944565,
+  "front_R": 183.35276274944565
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vl250-intruder-2000-c160-05.png",
+ "n": 5,
+ "label": "Suzuki VL250 Intruder (2000)",
+ "source_url": "https://farm5.staticflickr.com/4269/34989805090_a6bb763ac7_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/3172/VL-125-INTRUDER-2000/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.258,
+ "ratio": 1.0
+}

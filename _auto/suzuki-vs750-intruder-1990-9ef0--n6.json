@@ -1,0 +1,57 @@
+{
+ "moto_id": "9ef09306-6159-4d9b-8c20-bfe9ab53d27f",
+ "slug": "suzuki-vs750-intruder-1990-9ef0",
+ "file": "suzuki-vs750-intruder-1990-9ef0--n6.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "201e58a0ebcb48f8c59e2012843f26cc348570356a06f8c3990efca0ec945578",
+ "bytes": 120418,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 735.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 302.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 513.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 749.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 936.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 195.77403181336157,
+  "front_R": 195.77403181336157
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vs750-intruder-1990-9ef0-06.png",
+ "n": 6,
+ "label": "Suzuki VS750 Intruder (1990)",
+ "source_url": "https://farm5.staticflickr.com/4230/35348195756_afd3ee9d27_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/2177/VS-1400-INTRUDER-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.241,
+ "ratio": 1.0
+}

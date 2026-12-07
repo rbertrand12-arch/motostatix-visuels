@@ -1,0 +1,57 @@
+{
+ "moto_id": "7711c262-eab5-43a1-ad7f-45ff6504a5db",
+ "slug": "suzuki-vs800-intruder-1995-7711",
+ "file": "suzuki-vs800-intruder-1995-7711--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ad47cfdc336af8ee21118827f047f57acf53069538879d76d514cd5be8c498b4",
+ "bytes": 103164,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 758.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 326.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 514.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.29806622516554,
+  "front_R": 174.659330179754
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vs800-intruder-1995-7711-04.png",
+ "n": 4,
+ "label": "Suzuki VS800 Intruder (1995)",
+ "source_url": "https://www.cyclechaos.com/images/4/42/Suzuki-vs800-1992-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_VS800_Intruder",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.657,
+ "ratio": 0.98
+}

@@ -1,52 +1,52 @@
 [
  {
-  "slug": "kawasaki-en500-1994-8d48",
-  "pages": 10,
+  "slug": "suzuki-tu250x-1998-217b",
+  "pages": 9,
   "images": 10
  },
  {
-  "slug": "kawasaki-er-5-1997-6387",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "suzuki-gsx-r750-1997-ee36",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "suzuki-gsx-r400r-1990-980f",
-  "pages": 16,
-  "images": 9
- },
- {
-  "slug": "suzuki-gz250-marauder-1999-506a",
+  "slug": "suzuki-dl650-v-strom-2003-a68b",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "suzuki-vl1500-intruder-lc-1998-29a5",
+  "slug": "suzuki-vl1500-intruder-lc-1998-8be2",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "suzuki-rmx450z-2010-79a4",
-  "pages": 9,
+  "slug": "suzuki-vl250-intruder-2000-c160",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "suzuki-sv1000s-2003-3fff",
+  "slug": "suzuki-c109rt-2008-8c9f",
   "pages": 9,
+  "images": 0
+ },
+ {
+  "slug": "suzuki-c1800r-intruder-2008-e577",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "suzuki-sv1000-2003-ce9e",
-  "pages": 9,
+  "slug": "suzuki-vs750-intruder-1990-9ef0",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "suzuki-tl1000s-1997-6c8e",
+  "slug": "suzuki-vs750-intruder-1990-5af4",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-vs800-intruder-1995-7711",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-vx800-1996-945c",
   "pages": 9,
-  "images": 7
+  "images": 6
  }
 ]

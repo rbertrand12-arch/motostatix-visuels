@@ -1,0 +1,57 @@
+{
+ "moto_id": "e5773b94-f4a3-483f-a8fd-b4025f742f45",
+ "slug": "suzuki-c1800r-intruder-2008-e577",
+ "file": "suzuki-c1800r-intruder-2008-e577--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d330f5a8cef8baac17cb2dc1d32b7e1b29ee138691feb5f0e8a6a82b48fa9c85",
+ "bytes": 102520,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 789.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 356.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 558.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 797.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 800.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 144.95517587939696,
+  "front_R": 144.95517587939696
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-c1800r-intruder-2008-e577-02.png",
+ "n": 2,
+ "label": "Suzuki C1800R Intruder (2008)",
+ "source_url": "https://farm5.staticflickr.com/4253/35321706285_402bc84a93_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/2930/INTRUDER-M-1800-R2-2008/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.176,
+ "ratio": 0.97
+}
