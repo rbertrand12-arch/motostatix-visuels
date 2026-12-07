@@ -1,0 +1,57 @@
+{
+ "moto_id": "012c9575-424d-4c6f-acfa-b8a79b51c55d",
+ "slug": "yamaha-yzf-r125-2014-012c",
+ "file": "yamaha-yzf-r125-2014-012c--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9f6ee9355517146a6600c1c967574d41918d68a4a95ee61dbf33ed62c42c40dd",
+ "bytes": 128638,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 734.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 281.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 378.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 755.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.08417430167594,
+  "front_R": 189.08417430167594
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-yzf-r125-2014-012c-07.png",
+ "n": 7,
+ "label": "Yamaha YZF-R125 (2014)",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2015-Yamaha-YZF-R1c-small.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2015/2015-yamaha-yzf-r125",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.266,
+ "ratio": 1.0
+}

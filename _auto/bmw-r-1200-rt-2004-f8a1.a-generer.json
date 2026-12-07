@@ -1,0 +1,28 @@
+{
+ "id": "f8a1b257-09dc-42b5-9d53-a0ed2d22cc73",
+ "slug": "bmw-r-1200-rt-2004-f8a1",
+ "label": "BMW R 1200 RT (2004)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/a/aa/Bmw-r1200rt-2006-2006-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200RT",
+   "ratio": 0.91,
+   "score": 4.089
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/8/8e/Bmw-r1200rt-2006-2006-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200RT",
+   "ratio": 0.87,
+   "score": 4.033
+  },
+  {
+   "n": 7,
+   "url": "https://www.cyclechaos.com/images/b/bc/Bmw-r1200rt-2007-2007-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200RT",
+   "ratio": 0.65,
+   "score": 2.04
+  }
+ ]
+}

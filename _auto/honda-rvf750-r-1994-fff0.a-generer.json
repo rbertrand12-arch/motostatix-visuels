@@ -1,0 +1,28 @@
+{
+ "id": "fff01677-cf31-4b62-b9e6-a1674f612992",
+ "slug": "honda-rvf750-r-1994-fff0",
+ "label": "Honda RVF750 R (1994)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/2/29/Honda-rc45--6.jpg/120px-Honda-rc45--6.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_RC45",
+   "ratio": 0.95,
+   "score": 4.123
+  },
+  {
+   "n": 10,
+   "url": "https://www.cyclechaos.com/images/thumb/2/29/Honda-rc45--6.jpg/240px-Honda-rc45--6.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_RC45",
+   "ratio": 0.95,
+   "score": 4.123
+  },
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/thumb/7/75/Honda-rvf-750-rc45-1995-1995-4.jpg/120px-Honda-rvf-750-rc45-1995-1995-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_RC45",
+   "ratio": 0.83,
+   "score": 3.576
+  }
+ ]
+}

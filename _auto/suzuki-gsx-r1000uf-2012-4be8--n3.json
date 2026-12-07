@@ -1,0 +1,57 @@
+{
+ "moto_id": "4be89d15-90d1-4a67-a554-1b0ae3d34dff",
+ "slug": "suzuki-gsx-r1000uf-2012-4be8",
+ "file": "suzuki-gsx-r1000uf-2012-4be8--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb636ed8692a30b49bc4b794ef8cc848474a483f75b3cba8968cc81e12beb6ca",
+ "bytes": 139542,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 729.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 276.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 422.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 741.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 758.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 203.99437790055248,
+  "front_R": 186.99484640883975
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-gsx-r1000uf-2012-4be8-03.png",
+ "n": 3,
+ "label": "Suzuki GSX-R1000UF (2012)",
+ "source_url": "https://farm5.staticflickr.com/4201/35132766476_16b795aed3_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/3872/GSX-F-650-2012/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.159,
+ "ratio": 0.92
+}
