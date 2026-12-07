@@ -1,0 +1,28 @@
+{
+ "id": "20782ddb-e71c-4fdc-ba6f-2ee5430fe46c",
+ "slug": "bmw-r-1200-gs-04-2005-2078",
+ "label": "BMW R 1200 GS 04 (2005)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/4/4e/Bmw-r1200gs-2006-2006-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200GS",
+   "ratio": 0.93,
+   "score": 4.122
+  },
+  {
+   "n": 10,
+   "url": "https://www.cyclechaos.com/images/4/49/Bmw-r1200gs-2008-2008-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200GS",
+   "ratio": 0.67,
+   "score": 2.493
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/e/eb/Bmw-r1200gs-2008-2008-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200GS",
+   "ratio": 0.97,
+   "score": 1.189
+  }
+ ]
+}

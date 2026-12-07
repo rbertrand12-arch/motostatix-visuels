@@ -1,0 +1,21 @@
+{
+ "id": "e06e74d0-4c2f-4abb-9d00-477dc396efa0",
+ "slug": "bmw-k1100lt-1992-e06e",
+ "label": "BMW K1100LT (1992)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/bmw/1992-bmw-K1100LT/",
+   "ratio": 1.0,
+   "score": 1.602
+  },
+  {
+   "n": 1,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/bmw/1992-bmw-K1100LT/",
+   "ratio": 1.0,
+   "score": -0.434
+  }
+ ]
+}

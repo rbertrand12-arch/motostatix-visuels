@@ -1,0 +1,28 @@
+{
+ "id": "0fefdd25-dc9a-40a2-ae52-0b087c6d1ae1",
+ "slug": "triumph-tiger-1050-2007-0fef",
+ "label": "Triumph Tiger 1050 (2007)",
+ "refs": [
+  {
+   "n": 9,
+   "url": "https://www.cyclechaos.com/images/a/a5/Triumph-tiger-1050-2008-2008-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_Tiger_1050",
+   "ratio": 0.65,
+   "score": 3.141
+  },
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/b/b6/Triumph-tiger-1050-2008-2008-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_Tiger_1050",
+   "ratio": 0.95,
+   "score": 2.762
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/c/cd/Triumph-tiger-1050-2007-2007-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_Tiger_1050",
+   "ratio": 0.77,
+   "score": 2.049
+  }
+ ]
+}

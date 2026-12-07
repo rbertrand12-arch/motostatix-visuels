@@ -1,0 +1,28 @@
+{
+ "id": "fcbd44fa-0f52-433c-b92c-8da5cee8e0d4",
+ "slug": "yamaha-tdm850-1991-fcbd",
+ "label": "Yamaha TDM850 (1991)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/7/78/Yamaha-tdm850-1996-1999-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_TDM850",
+   "ratio": 0.74,
+   "score": 2.777
+  },
+  {
+   "n": 4,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/yamaha/1991-yamaha-TDM850/",
+   "ratio": 1.0,
+   "score": 1.602
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/6/67/1993-Yamaha-TDM850-Blue-5359-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_TDM850",
+   "ratio": 0.97,
+   "score": 0.575
+  }
+ ]
+}

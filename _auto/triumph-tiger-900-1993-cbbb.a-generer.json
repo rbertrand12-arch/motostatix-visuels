@@ -1,0 +1,28 @@
+{
+ "id": "cbbb07e2-4b0d-4048-a2f5-9d715e9fd2d2",
+ "slug": "triumph-tiger-900-1993-cbbb",
+ "label": "Triumph Tiger 900 (1993)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/9/98/Triumph-tiger-900-1998-1998-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_Tiger_900",
+   "ratio": 0.89,
+   "score": 3.784
+  },
+  {
+   "n": 4,
+   "url": "https://farm5.staticflickr.com/4893/33533827278_a0b95107e9_b.jpg",
+   "page": "https://www.motoplanete.com/triumph/7717/900-TIGER-T430-1993/contact.html",
+   "ratio": 0.57,
+   "score": 2.824
+  },
+  {
+   "n": 3,
+   "url": "https://www.motoplanete.com/triumph/zoom-700px/Triumph-900-tiger-1993-700px.webp",
+   "page": "https://www.motoplanete.com/triumph/7717/900-TIGER-T430-1993/contact.html",
+   "ratio": 0.48,
+   "score": 2.678
+  }
+ ]
+}
