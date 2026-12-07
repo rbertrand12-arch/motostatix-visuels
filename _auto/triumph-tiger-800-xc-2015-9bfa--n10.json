@@ -1,0 +1,57 @@
+{
+ "moto_id": "9bfa98a3-e693-4fbc-80ef-43feacb7fd44",
+ "slug": "triumph-tiger-800-xc-2015-9bfa",
+ "file": "triumph-tiger-800-xc-2015-9bfa--n10.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "82bf652017ee45b18552c43f9c1a50517a640b4ee1b94448694c46775162f889",
+ "bytes": 130374,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 723.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 271.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 385.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 751.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 736.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.974817551963,
+  "front_R": 208.73991685912236
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-tiger-800-xc-2015-9bfa-10.png",
+ "n": 10,
+ "label": "Triumph Tiger 800 XC (2015)",
+ "source_url": "https://www.motoplanete.com/triumph/galerie/800-TIGER-XC-2015/9.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/5452/TIGER-800-XC-2015/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.102,
+ "ratio": 0.9
+}
