@@ -1,0 +1,28 @@
+{
+ "id": "3dc8a02c-3af7-4129-969b-e1265acafc5a",
+ "slug": "ktm-duke-ii-1999-3dc8",
+ "label": "KTM DUKE II (1999)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/ktm/2518/640-DUKE-II-1999/contact.html",
+   "ratio": 0.63,
+   "score": 2.408
+  },
+  {
+   "n": 3,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/ktm/2518/640-DUKE-II-1999/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  },
+  {
+   "n": 8,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/road-trip-moto-asie-sud-est-6b0d797d5ed96.webp",
+   "page": "https://www.motoplanete.com/ktm/2518/640-DUKE-II-1999/contact.html",
+   "ratio": 0.97,
+   "score": 1.525
+  }
+ ]
+}

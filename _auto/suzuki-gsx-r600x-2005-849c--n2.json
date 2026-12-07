@@ -1,0 +1,57 @@
+{
+ "moto_id": "849c2e79-9aec-4c28-80a5-28e23327dfcb",
+ "slug": "suzuki-gsx-r600x-2005-849c",
+ "file": "suzuki-gsx-r600x-2005-849c--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "77d41b06bce9cfe26adaa692724d0b038602d749d239275ad7e1a03bfcf3c35b",
+ "bytes": 162538,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 709.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 256.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 380.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 726.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 732.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 217.61077894736837,
+  "front_R": 212.55006315789467
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-r600x-2005-849c-02.png",
+ "n": 2,
+ "label": "Suzuki GSX-R600X (2005)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/c/c7/Suzuki-gsx-r600-se-2003-2003-0.jpg/120px-Suzuki-gsx-r600-se-2003-2003-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R600",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.217,
+ "ratio": 0.98
+}

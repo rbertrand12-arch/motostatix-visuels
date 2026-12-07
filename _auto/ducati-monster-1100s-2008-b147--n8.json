@@ -1,0 +1,57 @@
+{
+ "moto_id": "b1474ecf-b8c2-4b99-8a9d-0de8a0e71a6e",
+ "slug": "ducati-monster-1100s-2008-b147",
+ "file": "ducati-monster-1100s-2008-b147--n8.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7b931a521f2e833960325963b1c4a0cda1fb6bca6d1f4223b2e8757c78177229",
+ "bytes": 134344,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 740.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 287.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 419.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 758.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 762.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 936.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.58250937155455,
+  "front_R": 173.86097464167582
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-monster-1100s-2008-b147-08.png",
+ "n": 8,
+ "label": "Ducati Monster 1100S (2008)",
+ "source_url": "https://farm5.staticflickr.com/4203/34802963222_3b7fd91238_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/579/696-MONSTER-2008/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.118,
+ "ratio": 0.93
+}

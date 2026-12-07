@@ -1,0 +1,57 @@
+{
+ "moto_id": "a2eeef5d-61f7-4a6f-87f4-ad75919876e1",
+ "slug": "ducati-916-1994-a2ee",
+ "file": "ducati-916-1994-a2ee--n10.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "04f73f4cc1ca4ac1797c4af472f5856eab5ed7a93ec1265df8c03295ced2629e",
+ "bytes": 138482,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 757.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 304.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 454.3
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 781.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 773.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6818181818181818,
+  "front_fit": 1.0,
+  "rear_R": 163.28729332064697,
+  "front_R": 168.33741579448142
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-916-1994-a2ee-10.png",
+ "n": 10,
+ "label": "Ducati 916 (1994)",
+ "source_url": "https://farm5.staticflickr.com/4266/34745568560_6d88494b03_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/344/916-1994/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.748,
+ "ratio": 0.97
+}
