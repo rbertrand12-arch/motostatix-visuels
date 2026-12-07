@@ -1,0 +1,28 @@
+{
+ "id": "b7634998-0af7-49e0-a04b-3ddb2aeb9273",
+ "slug": "husqvarna-te-310-2009-b763",
+ "label": "Husqvarna TE 310 (2009)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/a/a4/Husqvarna-te-310-2011-2011-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Husqvarna_TE_310",
+   "ratio": 0.94,
+   "score": 3.884
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/2/21/Husqvarna-te-310-2010-2010-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Husqvarna_TE_310",
+   "ratio": 0.9,
+   "score": 3.808
+  },
+  {
+   "n": 7,
+   "url": "https://www.cyclechaos.com/images/thumb/6/6d/Husqvarna-te-310-2012-2012-0.jpg/1200px-Husqvarna-te-310-2012-2012-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Husqvarna_TE_310",
+   "ratio": 1.0,
+   "score": 3.737
+  }
+ ]
+}
