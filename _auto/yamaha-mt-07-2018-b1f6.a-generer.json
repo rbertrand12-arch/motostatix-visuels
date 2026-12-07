@@ -1,0 +1,28 @@
+{
+ "id": "b1f63249-d75e-45a2-8323-1f689056a22c",
+ "slug": "yamaha-mt-07-2018-b1f6",
+ "label": "Yamaha MT-07 (2018)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/yamaha/zoom-700px/Yamaha-700-MT-07-2018-700px.webp",
+   "page": "https://www.motoplanete.com/yamaha/6922/700-MT-07-2018/contact.html",
+   "ratio": 0.89,
+   "score": 2.497
+  },
+  {
+   "n": 4,
+   "url": "https://farm5.staticflickr.com/4535/38538509071_bc0e56c127_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/6922/700-MT-07-2018/contact.html",
+   "ratio": 0.65,
+   "score": 2.115
+  },
+  {
+   "n": 3,
+   "url": "https://farm5.staticflickr.com/4545/38507046432_a3bedeb910_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/6922/700-MT-07-2018/contact.html",
+   "ratio": 0.85,
+   "score": 1.687
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "aff24304-4c59-415e-a336-a86f7647aec6",
+ "slug": "bmw-r-100-rs-1990-aff2",
+ "label": "BMW R 100 RS (1990)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/3/32/Bmw-r100rs-1977-1977-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R100RS",
+   "ratio": 0.98,
+   "score": 4.227
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/0/00/Bmw-r100rs-1976-1976-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R100RS",
+   "ratio": 0.97,
+   "score": 2.502
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/a/ac/Bmw-r100rs-1979-1979-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R100RS",
+   "ratio": 0.68,
+   "score": 2.279
+  }
+ ]
+}
