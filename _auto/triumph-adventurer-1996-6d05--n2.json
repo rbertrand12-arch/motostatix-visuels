@@ -1,0 +1,57 @@
+{
+ "moto_id": "6d05d20c-7ea6-429b-b27f-c4525c60d093",
+ "slug": "triumph-adventurer-1996-6d05",
+ "file": "triumph-adventurer-1996-6d05--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e2284513f49fef9e5b103340381d65d549d1576a0434f05622f2ab99dc238bee",
+ "bytes": 111800,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 742.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 310.0
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 462.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 750.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 754.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.7939310344827,
+  "front_R": 190.64937931034478
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-adventurer-1996-6d05-02.png",
+ "n": 2,
+ "label": "Triumph Adventurer (1996)",
+ "source_url": "https://farm5.staticflickr.com/4213/35238321941_695c5e20a5_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/2798/900-ADVENTURER-1996/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.224,
+ "ratio": 0.96
+}

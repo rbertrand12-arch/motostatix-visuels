@@ -1,0 +1,28 @@
+{
+ "id": "dc652e04-1f05-42d6-ad6d-0fd4e0f61c26",
+ "slug": "bmw-r-1200-gs-adventure-2006-dc65",
+ "label": "BMW R 1200 GS Adventure (2006)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/a/a0/BMW-R1200GS-Adventure-06--9.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200GS_Adventure",
+   "ratio": 0.98,
+   "score": 4.232
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/e/e8/BMW-R1200GS-Adventure-06--1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1200GS_Adventure",
+   "ratio": 0.88,
+   "score": 4.043
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/bmw/544/R-1200-GS-ADVENTURE-2006/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  }
+ ]
+}

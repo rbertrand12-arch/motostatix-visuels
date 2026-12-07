@@ -1,0 +1,28 @@
+{
+ "id": "63c99d45-4548-4291-8e92-0a1dd4c2eac5",
+ "slug": "bmw-k100rs-1990-63c9",
+ "label": "BMW K100RS (1990)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/0/07/Bmw-k100rs-1992-1992-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_K100RS",
+   "ratio": 0.98,
+   "score": 4.243
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/8/83/1989-K100RS-Special-Edition.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_K100RS",
+   "ratio": 0.95,
+   "score": 4.192
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/2/29/Bmw-k100rs-1992-1992-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_K100RS",
+   "ratio": 0.98,
+   "score": 4.032
+  }
+ ]
+}
