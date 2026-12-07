@@ -1,0 +1,57 @@
+{
+ "moto_id": "2c6ffb58-1bd2-4471-93d8-115820ee0133",
+ "slug": "honda-cbr600f-1990-2c6f",
+ "file": "honda-cbr600f-1990-2c6f--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "639c1a4f7f2bd75da566b6ebb4a89afd4359305bcfdc416131dbf619ca9665a9",
+ "bytes": 114836,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 727.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 274.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 741.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 203.235924227318,
+  "front_R": 191.73200398803584
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr600f-1990-2c6f-04.png",
+ "n": 4,
+ "label": "Honda CBR600F (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/d/d0/HONDA-CBR600F4--99.jpg/120px-HONDA-CBR600F4--99.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR600F",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.197,
+ "ratio": 0.94
+}

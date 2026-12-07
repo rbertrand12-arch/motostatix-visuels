@@ -1,0 +1,57 @@
+{
+ "moto_id": "72bfa555-a435-4331-b191-790deb6a1f5e",
+ "slug": "honda-cbr250rr-1990-72bf",
+ "file": "honda-cbr250rr-1990-72bf--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bf7821d671d902640c0e14c057995aa391e162392fcaf03255b76a0ff6cc9025",
+ "bytes": 112132,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 749.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 296.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 446.4
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 764.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 774.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 940.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.65221818181817,
+  "front_R": 166.0834909090909
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr250rr-1990-72bf-04.png",
+ "n": 4,
+ "label": "Honda CBR250RR (1990)",
+ "source_url": "https://www.motoplanete.com/honda/galerie/Honda-CBR-250-RR-MC22-1990/9.webp",
+ "source_page": "https://www.motoplanete.com/honda/11342/CBR-250-RR-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.136,
+ "ratio": 0.92
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "40295df6-62c9-466a-83b0-85f20de11edf",
+ "slug": "honda-cbr900rr-fireblade-1998-4029",
+ "file": "honda-cbr900rr-fireblade-1998-4029--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "91f22092333bdce2bea27f162d4957e613ff84573b63c426de57ba1112ddf145",
+ "bytes": 135644,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 757.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 304.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 788.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.21558188153307,
+  "front_R": 156.3473170731707
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr900rr-fireblade-1998-4029-08.png",
+ "n": 8,
+ "label": "Honda CBR900RR Fireblade (1998)",
+ "source_url": "https://farm5.staticflickr.com/4237/34548630733_51e03b6da3_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/147/CBR-900-RR-FIREBLADE-1998/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.089,
+ "ratio": 0.9
+}

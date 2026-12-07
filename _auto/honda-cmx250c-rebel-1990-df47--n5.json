@@ -1,0 +1,57 @@
+{
+ "moto_id": "df474b18-ee9b-4fd8-900e-372b0b6205f6",
+ "slug": "honda-cmx250c-rebel-1990-df47",
+ "file": "honda-cmx250c-rebel-1990-df47--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2ede62842a21b8089b76ec0e9126df5729f6bbf0f493cef844b0f80b7eebe5f2",
+ "bytes": 132834,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 726.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 293.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 488.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 732.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 739.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 210.04427184466016,
+  "front_R": 205.37662135922326
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cmx250c-rebel-1990-df47-05.png",
+ "n": 5,
+ "label": "Honda CMX250C Rebel (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/32/Honda-cmx250c-rebel-2007-2007-0.jpg/347px-Honda-cmx250c-rebel-2007-2007-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CMX250C_Rebel",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.235,
+ "ratio": 0.98
+}

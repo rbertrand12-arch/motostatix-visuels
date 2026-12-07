@@ -1,0 +1,28 @@
+{
+ "id": "b351c5ee-04d8-4dfc-8a41-a8df1853a8e3",
+ "slug": "honda-cbx650e-1990-b351",
+ "label": "Honda CBX650E (1990)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/c/c1/Honda-CBX-650-Nighthawk--84.jpg/120px-Honda-CBX-650-Nighthawk--84.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_CBX650E",
+   "ratio": 0.62,
+   "score": 2.283
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/thumb/c/c1/Honda-CBX-650-Nighthawk--84.jpg/240px-Honda-CBX-650-Nighthawk--84.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_CBX650E",
+   "ratio": 0.62,
+   "score": 2.283
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/8/83/Honda-CBX-650-Nighthawk.jpg/120px-Honda-CBX-650-Nighthawk.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_CBX650E",
+   "ratio": 0.97,
+   "score": 1.759
+  }
+ ]
+}

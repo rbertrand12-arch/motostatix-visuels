@@ -1,0 +1,57 @@
+{
+ "moto_id": "0e794a3e-fd08-4fe8-abb5-348580587c33",
+ "slug": "honda-cbr900rr-fireblade-1999-0e79",
+ "file": "honda-cbr900rr-fireblade-1999-0e79--n5.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7b08277c3eaeb5f475ae140a89e3a91cba5c966407345771e62c0b6825eaac6f",
+ "bytes": 129378,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 722.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 269.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 389.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 742.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 743.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.93724623115574,
+  "front_R": 199.71602010050248
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr900rr-fireblade-1999-0e79-05.png",
+ "n": 5,
+ "label": "Honda CBR900RR Fireblade (1999)",
+ "source_url": "https://www.cyclechaos.com/images/e/eb/Honda-cbr-900-rr-fireblade-2-2003-2003-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR900RR_Fireblade",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.255,
+ "ratio": 0.98
+}
