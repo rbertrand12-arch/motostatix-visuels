@@ -1,0 +1,561 @@
+[
+ {
+  "id": "fe9c576c-f003-4e4f-8424-44a3c6a61833",
+  "slug": "aprilia-tuono-1000-2006",
+  "brand": "Aprilia",
+  "model": "Tuono 1000",
+  "year": 2006,
+  "category": "Roadster",
+  "search_model": "Tuono 1000 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Aprilia_Tuono_1000_R",
+   "https://bikez.com/motorcycles/aprilia_tuono_1000_r_2006.php"
+  ]
+ },
+ {
+  "id": "10d11804-0181-4b7f-a2b2-4bfa5ab76a8f",
+  "slug": "bmw-g650-xchallenge-2007",
+  "brand": "BMW",
+  "model": "G650 Xchallenge",
+  "year": 2007,
+  "category": "Enduro",
+  "search_model": "G650 Xchallenge",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_G650_Xchallenge",
+   "https://bikez.com/motorcycles/bmw_g650_xchallenge_2007.php"
+  ]
+ },
+ {
+  "id": "e3ae7290-92b4-4ef1-9400-fe3ab3b86c16",
+  "slug": "ducati-m695-2006",
+  "brand": "Ducati",
+  "model": "M695",
+  "year": 2006,
+  "category": "Roadster",
+  "search_model": "Monster 695",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Monster_695",
+   "https://bikez.com/motorcycles/ducati_monster_695_2006.php"
+  ]
+ },
+ {
+  "id": "eb15703c-e5eb-41db-addd-092785c4253b",
+  "slug": "ducati-monster-620-6-speed-2005",
+  "brand": "Ducati",
+  "model": "Monster 620 6 Speed",
+  "year": 2005,
+  "category": "Roadster",
+  "search_model": "Monster 620",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Monster_620",
+   "https://bikez.com/motorcycles/ducati_monster_620_2005.php"
+  ]
+ },
+ {
+  "id": "af12dfa5-a824-4da2-bd5c-a2b8845cbaeb",
+  "slug": "ducati-sport-1000-2005",
+  "brand": "Ducati",
+  "model": "Sport 1000",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "SportClassic Sport 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_SportClassic_Sport_1000",
+   "https://bikez.com/motorcycles/ducati_sportclassic_sport_1000_2005.php"
+  ]
+ },
+ {
+  "id": "f9a3de4c-431f-4543-a619-1784d0ef486a",
+  "slug": "ducati-sportclassic-1000-sport-2006",
+  "brand": "Ducati",
+  "model": "SportClassic 1000 Sport",
+  "year": 2006,
+  "category": "Roadster",
+  "search_model": "SportClassic Sport 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_SportClassic_Sport_1000",
+   "https://bikez.com/motorcycles/ducati_sportclassic_sport_1000_2006.php"
+  ]
+ },
+ {
+  "id": "2f5cd5bc-2107-4e04-ad4b-aa4f172aa0e5",
+  "slug": "ducati-1098-francia-2007",
+  "brand": "Ducati",
+  "model": "1098 Francia",
+  "year": 2007,
+  "category": "Sportive",
+  "search_model": "1098",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_1098",
+   "https://bikez.com/motorcycles/ducati_1098_2007.php"
+  ]
+ },
+ {
+  "id": "3c6ca091-92e1-4faa-afe1-1f029bb4aac4",
+  "slug": "ducati-1098s-francia-2007",
+  "brand": "Ducati",
+  "model": "1098S Francia",
+  "year": 2007,
+  "category": "Sportive",
+  "search_model": "1098S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_1098S",
+   "https://bikez.com/motorcycles/ducati_1098s_2007.php"
+  ]
+ },
+ {
+  "id": "d338e3cb-0a6c-4084-9234-d63b5eb3352b",
+  "slug": "ducati-1098r-monoposto-2008",
+  "brand": "Ducati",
+  "model": "1098R Monoposto",
+  "year": 2008,
+  "category": "Sportive",
+  "search_model": "1098R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_1098R",
+   "https://bikez.com/motorcycles/ducati_1098r_2008.php"
+  ]
+ },
+ {
+  "id": "0c961cfa-c70f-4d1d-af32-7f0c97ed5af1",
+  "slug": "honda-cb1300a-2005",
+  "brand": "Honda",
+  "model": "CB1300A",
+  "year": 2005,
+  "category": "Roadster",
+  "search_model": "CB1300",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB1300",
+   "https://bikez.com/motorcycles/honda_cb1300_2005.php"
+  ]
+ },
+ {
+  "id": "c71924df-06ce-415a-ab30-de127d1303e1",
+  "slug": "honda-cb-600-fa-7-2007",
+  "brand": "Honda",
+  "model": "CB 600 FA-7",
+  "year": 2007,
+  "category": "Roadster",
+  "search_model": "CB600F Hornet",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB600F_Hornet",
+   "https://bikez.com/motorcycles/honda_cb600f_hornet_2007.php"
+  ]
+ },
+ {
+  "id": "c07187a0-d4ac-49f9-8150-de5372cc17aa",
+  "slug": "honda-cbf-1000-a-6-2006",
+  "brand": "Honda",
+  "model": "CBF 1000 A-6",
+  "year": 2006,
+  "category": "Roadster",
+  "search_model": "CBF1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBF1000",
+   "https://bikez.com/motorcycles/honda_cbf1000_2006.php"
+  ]
+ },
+ {
+  "id": "efde2741-3849-4a58-b385-1300327aaf7b",
+  "slug": "honda-cbf250-2004",
+  "brand": "Honda",
+  "model": "CBF250",
+  "year": 2004,
+  "category": "Roadster",
+  "search_model": "CBF250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBF250",
+   "https://bikez.com/motorcycles/honda_cbf250_2004.php"
+  ]
+ },
+ {
+  "id": "fcd38c1e-0f55-4e0b-b515-1a2e5f3b0e6f",
+  "slug": "honda-cbf600n-2004",
+  "brand": "Honda",
+  "model": "CBF600N",
+  "year": 2004,
+  "category": "Roadster",
+  "search_model": "CBF600N",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBF600N",
+   "https://bikez.com/motorcycles/honda_cbf600n_2004.php"
+  ]
+ },
+ {
+  "id": "e2f5167b-c6d3-47b4-96ef-00c8fd9f3688",
+  "slug": "honda-cbf600s-2004",
+  "brand": "Honda",
+  "model": "CBF600S",
+  "year": 2004,
+  "category": "Roadster",
+  "search_model": "CBF600S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBF600S",
+   "https://bikez.com/motorcycles/honda_cbf600s_2004.php"
+  ]
+ },
+ {
+  "id": "210813c6-40d2-40bf-9b98-69922ec086c9",
+  "slug": "honda-cbr-1000-rr-5-2005",
+  "brand": "Honda",
+  "model": "CBR 1000 RR-5",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "CBR1000RR Fireblade",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR1000RR_Fireblade",
+   "https://bikez.com/motorcycles/honda_cbr1000rr_fireblade_2005.php"
+  ]
+ },
+ {
+  "id": "c1aa16ec-db3d-4c45-b313-8b0c3441bc90",
+  "slug": "honda-cbr-600-rr-2005",
+  "brand": "Honda",
+  "model": "CBR 600 RR",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "CBR600RR",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR600RR",
+   "https://bikez.com/motorcycles/honda_cbr600rr_2005.php"
+  ]
+ },
+ {
+  "id": "776207fa-e91b-40ce-981f-b6c68a5a90eb",
+  "slug": "honda-xl700va-2007",
+  "brand": "Honda",
+  "model": "XL700VA",
+  "year": 2007,
+  "category": "Trail",
+  "search_model": "XL700V Transalp",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL700V_Transalp",
+   "https://bikez.com/motorcycles/honda_xl700v_transalp_2007.php"
+  ]
+ },
+ {
+  "id": "2a96da40-666b-4a05-9d0c-8997bd3db372",
+  "slug": "honda-xr125l-2004",
+  "brand": "Honda",
+  "model": "XR125L",
+  "year": 2004,
+  "category": "Enduro",
+  "search_model": "XR125L",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XR125L",
+   "https://bikez.com/motorcycles/honda_xr125l_2004.php"
+  ]
+ },
+ {
+  "id": "34367147-44c2-4fef-a656-b6b07abe6bca",
+  "slug": "kawasaki-klv1000-2004",
+  "brand": "Kawasaki",
+  "model": "KLV1000",
+  "year": 2004,
+  "category": "Trail",
+  "search_model": "KLV1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KLV1000",
+   "https://bikez.com/motorcycles/kawasaki_klv1000_2004.php"
+  ]
+ },
+ {
+  "id": "dc3bf243-9617-4278-be73-9acce87974f3",
+  "slug": "kawasaki-vn2000-2004",
+  "brand": "Kawasaki",
+  "model": "VN2000",
+  "year": 2004,
+  "category": "Custom",
+  "search_model": "Vulcan 2000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Vulcan_2000",
+   "https://bikez.com/motorcycles/kawasaki_vulcan_2000_2004.php"
+  ]
+ },
+ {
+  "id": "f907122e-3edf-478b-851d-1db534e83fb5",
+  "slug": "kawasaki-zr750j-2004",
+  "brand": "Kawasaki",
+  "model": "ZR750J",
+  "year": 2004,
+  "category": "Roadster",
+  "search_model": "Z750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Z750",
+   "https://bikez.com/motorcycles/kawasaki_z750_2004.php"
+  ]
+ },
+ {
+  "id": "ad16af0b-6f0e-4e6d-a8e1-99b90c328198",
+  "slug": "ktm-640-lc4-sm-2005",
+  "brand": "KTM",
+  "model": "640 LC4 SM",
+  "year": 2005,
+  "category": "Supermotard",
+  "search_model": "640 LC4 Supermoto",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/KTM_640_LC4_Supermoto",
+   "https://bikez.com/motorcycles/ktm_640_lc4_supermoto_2005.php"
+  ]
+ },
+ {
+  "id": "97fafe90-627e-4376-b3db-3b1575e93efd",
+  "slug": "ktm-990-supermoto-85kw-2008",
+  "brand": "KTM",
+  "model": "990 SUPERMOTO (85KW)",
+  "year": 2008,
+  "category": "Supermotard",
+  "search_model": "990 Supermoto",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/KTM_990_Supermoto",
+   "https://bikez.com/motorcycles/ktm_990_supermoto_2008.php"
+  ]
+ },
+ {
+  "id": "333d3c35-3c42-4997-90e5-eb82e58c12f1",
+  "slug": "mv-agusta-f4-1000-s-2004",
+  "brand": "MV Agusta",
+  "model": "F4 1000 S",
+  "year": 2004,
+  "category": "Sportive",
+  "search_model": "F4 1000 S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F4_1000_S",
+   "https://bikez.com/motorcycles/mv_agusta_f4_1000_s_2004.php"
+  ]
+ },
+ {
+  "id": "d6d719bf-4898-48f1-9d1b-905c81ff0e51",
+  "slug": "suzuki-dl650aue-2007",
+  "brand": "Suzuki",
+  "model": "DL650AUE",
+  "year": 2007,
+  "category": "Trail",
+  "search_model": "DL650 V-Strom",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_DL650_V-Strom",
+   "https://bikez.com/motorcycles/suzuki_dl650_v_strom_2007.php"
+  ]
+ },
+ {
+  "id": "335b1b96-5e80-4338-aa88-f4d63520c26b",
+  "slug": "suzuki-gsf1250sa-2007",
+  "brand": "Suzuki",
+  "model": "GSF1250SA",
+  "year": 2007,
+  "category": "Roadster",
+  "search_model": "GSF1250S Bandit",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSF1250S_Bandit",
+   "https://bikez.com/motorcycles/suzuki_gsf1250s_bandit_2007.php"
+  ]
+ },
+ {
+  "id": "4866b1d1-bff9-4271-97f0-3ea5f48826ac",
+  "slug": "suzuki-gsf650s-2005",
+  "brand": "Suzuki",
+  "model": "GSF650S",
+  "year": 2005,
+  "category": "Roadster",
+  "search_model": "GSF650S Bandit",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSF650S_Bandit",
+   "https://bikez.com/motorcycles/suzuki_gsf650s_bandit_2005.php"
+  ]
+ },
+ {
+  "id": "849c2e79-9aec-4c28-80a5-28e23327dfcb",
+  "slug": "suzuki-gsx-r600x-2005",
+  "brand": "Suzuki",
+  "model": "GSX-R600X",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "GSX-R600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R600",
+   "https://bikez.com/motorcycles/suzuki_gsx_r600_2005.php"
+  ]
+ },
+ {
+  "id": "1663ebb1-8b87-4b9b-a94b-530594e050fd",
+  "slug": "suzuki-gsx-r750x-2005",
+  "brand": "Suzuki",
+  "model": "GSX-R750X",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "GSX-R750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "https://bikez.com/motorcycles/suzuki_gsx_r750_2005.php"
+  ]
+ },
+ {
+  "id": "bc567ac1-9082-4fd2-aac8-c31cae0cf1d4",
+  "slug": "suzuki-gsxr-750-k7-2007",
+  "brand": "Suzuki",
+  "model": "GSXR 750 K7",
+  "year": 2007,
+  "category": "Sportive",
+  "search_model": "GSX-R750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "https://bikez.com/motorcycles/suzuki_gsx_r750_2007.php"
+  ]
+ },
+ {
+  "id": "205580df-8dcd-479a-91d8-9b74046cb7bc",
+  "slug": "suzuki-m-1800-r-2006",
+  "brand": "Suzuki",
+  "model": "M 1800 R",
+  "year": 2006,
+  "category": "Custom",
+  "search_model": "Boulevard M109R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Boulevard_M109R",
+   "https://bikez.com/motorcycles/suzuki_boulevard_m109r_2006.php"
+  ]
+ },
+ {
+  "id": "e15be683-aa09-4d1f-9bf6-5ceb4dcc309d",
+  "slug": "suzuki-sv650sa-2007",
+  "brand": "Suzuki",
+  "model": "SV650SA",
+  "year": 2007,
+  "category": "Roadster",
+  "search_model": "SV650S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_SV650S",
+   "https://bikez.com/motorcycles/suzuki_sv650s_2007.php"
+  ]
+ },
+ {
+  "id": "1cdf2959-abb9-4a30-b281-308662ec9789",
+  "slug": "suzuki-vl800ue-2008",
+  "brand": "Suzuki",
+  "model": "VL800UE",
+  "year": 2008,
+  "category": "Custom",
+  "search_model": "Boulevard C50",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Boulevard_C50",
+   "https://bikez.com/motorcycles/suzuki_boulevard_c50_2008.php"
+  ]
+ },
+ {
+  "id": "28790697-c948-4846-b2dd-713b4f01498d",
+  "slug": "suzuki-vz-1600-2004",
+  "brand": "Suzuki",
+  "model": "VZ 1600",
+  "year": 2004,
+  "category": "Custom",
+  "search_model": "Marauder 1600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Marauder_1600",
+   "https://bikez.com/motorcycles/suzuki_marauder_1600_2004.php"
+  ]
+ },
+ {
+  "id": "69c15068-a484-4caa-bd08-29f95fd3a282",
+  "slug": "triumph-daytona-650-2005",
+  "brand": "Triumph",
+  "model": "Daytona 650",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "Daytona 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_650",
+   "https://bikez.com/motorcycles/triumph_daytona_650_2005.php"
+  ]
+ },
+ {
+  "id": "e5a3f534-cea7-4426-9a31-7a7377089750",
+  "slug": "triumph-daytona-955i-ss-2006",
+  "brand": "Triumph",
+  "model": "Daytona 955I SS",
+  "year": 2006,
+  "category": "Sportive",
+  "search_model": "Daytona 955i",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_955i",
+   "https://bikez.com/motorcycles/triumph_daytona_955i_2006.php"
+  ]
+ },
+ {
+  "id": "49b32c43-3e45-45ab-ba7e-27b6bc57f415",
+  "slug": "triumph-scrambler-900-2006",
+  "brand": "Triumph",
+  "model": "Scrambler 900",
+  "year": 2006,
+  "category": "Trail",
+  "search_model": "Scrambler",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Scrambler",
+   "https://bikez.com/motorcycles/triumph_scrambler_2006.php"
+  ]
+ },
+ {
+  "id": "dfedd92e-267a-4ed7-8249-1551fee4d8e8",
+  "slug": "yamaha-tmax-500-2008",
+  "brand": "Yamaha",
+  "model": "TMax 500",
+  "year": 2008,
+  "category": "Scooter",
+  "search_model": "TMAX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TMAX",
+   "https://bikez.com/motorcycles/yamaha_tmax_2008.php"
+  ]
+ },
+ {
+  "id": "508fbd52-a342-4d59-806e-cee62bad478c",
+  "slug": "yamaha-wr-450-2006",
+  "brand": "Yamaha",
+  "model": "WR 450",
+  "year": 2006,
+  "category": "Enduro",
+  "search_model": "WR450F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_WR450F",
+   "https://bikez.com/motorcycles/yamaha_wr450f_2006.php"
+  ]
+ },
+ {
+  "id": "3bc97a2d-fa7f-4d4f-a1f8-ee3c546bfdf5",
+  "slug": "yamaha-xvs1300a-2007",
+  "brand": "Yamaha",
+  "model": "XVS1300A",
+  "year": 2007,
+  "category": "Custom",
+  "search_model": "XVS1300A Midnight Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS1300A_Midnight_Star",
+   "https://bikez.com/motorcycles/yamaha_xvs1300a_midnight_star_2007.php"
+  ]
+ },
+ {
+  "id": "6a4e60a1-bbc8-477a-a33f-81e71b152f0f",
+  "slug": "yamaha-yzf-r1-07-2007",
+  "brand": "Yamaha",
+  "model": "YZF R1 07",
+  "year": 2007,
+  "category": "Sportive",
+  "search_model": "YZF-R1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R1",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_2007.php"
+  ]
+ },
+ {
+  "id": "260137c5-a7e0-4d1f-a194-4ea8d51a9046",
+  "slug": "yamaha-yzf-r6-r-2006",
+  "brand": "Yamaha",
+  "model": "YZF R6 R",
+  "year": 2006,
+  "category": "Sportive",
+  "search_model": "YZF-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2006.php"
+  ]
+ }
+]

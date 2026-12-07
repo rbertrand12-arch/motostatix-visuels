@@ -1,0 +1,1089 @@
+[
+ {
+  "id": "a3840073-1c1c-440b-914f-c8b1efe0815b",
+  "slug": "benelli-tornado-500-2024-a384",
+  "brand": "Benelli",
+  "model": "Tornado 500",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Tornado 500",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "115126ec-316c-4a75-b705-c2a01ec78e85",
+  "slug": "benelli-tornado-naked-twin-500-2023-1151",
+  "brand": "Benelli",
+  "model": "Tornado Naked Twin 500",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "Tornado Naked Twin 500",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "6ea1324e-8b1a-42ea-9807-920cd5f701bc",
+  "slug": "bimota-kb998-rimini-2025-6ea1",
+  "brand": "Bimota",
+  "model": "KB998 Rimini",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "KB998 Rimini",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "5182f467-4467-4084-bd34-8819f5788625",
+  "slug": "bimota-tesi-h2-2020-5182",
+  "brand": "Bimota",
+  "model": "Tesi H2",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Tesi H2",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "7df4a687-e02c-4980-88e3-186c5d09c088",
+  "slug": "bmw-f-900-gs-adventure-2024-7df4",
+  "brand": "BMW",
+  "model": "F 900 GS Adventure",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "F 900 GS Adventure",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "83d3a717-c139-4a2a-8d0f-6193c44cc03b",
+  "slug": "bmw-r-12-g-s-2025-83d3",
+  "brand": "BMW",
+  "model": "R 12 G/S",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "R 12 G/S",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "3957fd56-e14a-432d-a819-1e060518086f",
+  "slug": "bmw-r-12-s-2025-3957",
+  "brand": "BMW",
+  "model": "R 12 S",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "R 12 S",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "bfdaf327-bb4c-4439-a6b6-d0c25ebbd96d",
+  "slug": "bmw-r-1300-gs-2024-bfda",
+  "brand": "BMW",
+  "model": "R 1300 GS",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "R 1300 GS",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "4466ccbc-59bf-4b97-b1a5-b91183d8565d",
+  "slug": "bmw-r-18-roctane-2023-4466",
+  "brand": "BMW",
+  "model": "R 18 Roctane",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "R 18 Roctane",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "2ae791db-0b7a-4f4f-8b29-ad01f63ca7f1",
+  "slug": "bmw-r18-b-2022-2ae7",
+  "brand": "BMW",
+  "model": "R18 B",
+  "year": 2022,
+  "category": "Custom",
+  "search_model": "R18 B",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "53a51989-9721-4fbf-87d4-df0f6dfcb470",
+  "slug": "bmw-s1000xr-2020-53a5",
+  "brand": "BMW",
+  "model": "S1000XR",
+  "year": 2020,
+  "category": "Trail routier",
+  "search_model": "S1000XR",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "5ee369af-bfba-47c2-b89c-c77b2d1a3e5e",
+  "slug": "brixton-cromwell-1200-2022-5ee3",
+  "brand": "Brixton",
+  "model": "Cromwell 1200",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Cromwell 1200",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "edaf90ac-3f35-4bd5-b6ef-98a4b47c535f",
+  "slug": "brixton-crossfire-500-2020-edaf",
+  "brand": "Brixton",
+  "model": "Crossfire 500",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Crossfire 500",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "6fd8c2e6-5745-406c-9cee-35dec0c7e3f1",
+  "slug": "brough-superior-lawrence-2021-6fd8",
+  "brand": "Brough Superior",
+  "model": "Lawrence",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Lawrence",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "feb53354-279b-4f99-acf7-1168db4b7fbb",
+  "slug": "can-am-canyon-2025-feb5",
+  "brand": "Can-Am",
+  "model": "Canyon",
+  "year": 2025,
+  "category": "3-roues",
+  "search_model": "Canyon",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "f91b66b5-005a-4dec-9f32-92c6a32b58af",
+  "slug": "can-am-pulse-2025-f91b",
+  "brand": "Can-Am",
+  "model": "Pulse",
+  "year": 2025,
+  "category": "3-roues",
+  "search_model": "Pulse",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "05ec9a42-398b-4aca-8e12-db48495bfe71",
+  "slug": "can-am-spyder-f3-limited-2024-05ec",
+  "brand": "Can-Am",
+  "model": "Spyder F3 Limited",
+  "year": 2024,
+  "category": "3-roues",
+  "search_model": "Spyder F3 Limited",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "f6c79373-656c-48a4-9f6a-81c035f51d97",
+  "slug": "can-am-spyder-rt-limited-2024-f6c7",
+  "brand": "Can-Am",
+  "model": "Spyder RT Limited",
+  "year": 2024,
+  "category": "3-roues",
+  "search_model": "Spyder RT Limited",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "2cd0d691-1e08-459b-89fd-09cfdfa91271",
+  "slug": "cf-moto-650-mt-2020-2cd0",
+  "brand": "CF Moto",
+  "model": "650 MT",
+  "year": 2020,
+  "category": "Trail routier",
+  "search_model": "650 MT",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "18556d8e-a8e8-4194-bdd3-c66162b5d58a",
+  "slug": "cf-moto-800-mt-es-2026-1855",
+  "brand": "CF Moto",
+  "model": "800 MT-ES",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "800 MT-ES",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "039447bf-123a-4a6d-b568-45106539f3fc",
+  "slug": "curtiss-p40-warhawk-2020-0394",
+  "brand": "Curtiss",
+  "model": "P40 Warhawk",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "P40 Warhawk",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "fe1b94bd-e029-4f2f-bb49-53fed2f0990e",
+  "slug": "ducati-diavel-1260-lamborghini-2021-fe1b",
+  "brand": "Ducati",
+  "model": "Diavel 1260 Lamborghini",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Diavel 1260 Lamborghini",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "51c48d7d-5745-44f8-a54d-2ba8d7687dda",
+  "slug": "ducati-diavel-for-bentley-2024-51c4",
+  "brand": "Ducati",
+  "model": "Diavel For Bentley",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Diavel For Bentley",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "23e5e968-5beb-44d8-990f-6e150561a020",
+  "slug": "ducati-multistrada-1260-s-grand-tour-2020-23e5",
+  "brand": "Ducati",
+  "model": "Multistrada 1260 S Grand Tour",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Multistrada 1260 S Grand Tour",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "7ff11182-a743-456b-81d5-acc28e8e713b",
+  "slug": "ducati-multistrada-v2-890-2025-7ff1",
+  "brand": "Ducati",
+  "model": "Multistrada V2 (890)",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Multistrada V2",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "26c574df-12fb-4ccb-8167-53f50edc3cfd",
+  "slug": "ducati-multistrada-v4-s-grand-tour-2024-26c5",
+  "brand": "Ducati",
+  "model": "Multistrada V4 S Grand Tour",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "Multistrada V4 S Grand Tour",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "98a5f544-e600-4b93-82a0-43286e6f2b33",
+  "slug": "ducati-panigale-v4-sp2-2022-98a5",
+  "brand": "Ducati",
+  "model": "Panigale V4 SP2",
+  "year": 2022,
+  "category": "Sportive",
+  "search_model": "Panigale V4 SP2",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "fc83a3e9-0991-4b5f-a001-9ceadff433d3",
+  "slug": "ducati-scrambler-icon-2023-fc83",
+  "brand": "Ducati",
+  "model": "Scrambler Icon",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler Icon",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "796bcdbd-a2a6-4b6c-aa0f-e71100e93b6a",
+  "slug": "ducati-supersport-950-s-2021-796b",
+  "brand": "Ducati",
+  "model": "Supersport 950 S",
+  "year": 2021,
+  "category": "Sportive",
+  "search_model": "Supersport 950 S",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "7eddbf66-3cf8-4a4b-af13-adac42b14475",
+  "slug": "egli-vincent-godet-1330-cafe-racer-2024-7edd",
+  "brand": "Egli-Vincent",
+  "model": "Godet 1330 Cafe Racer",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Godet 1330 Cafe Racer",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "9b7e36a6-1046-4923-8795-88c27e47a13f",
+  "slug": "energica-ego-2020-9b7e",
+  "brand": "Energica",
+  "model": "Ego",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "Ego",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "e7871738-16c6-4fd9-a052-7536fd27313f",
+  "slug": "energica-eva-esseesse9-2020-e787",
+  "brand": "Energica",
+  "model": "Eva EsseEsse9",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Eva EsseEsse9",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "38132198-6f1a-4a14-83c7-033862920930",
+  "slug": "energica-eva-ribelle-2020-3813",
+  "brand": "Energica",
+  "model": "Eva Ribelle",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Eva Ribelle",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "817852e1-d481-4d4a-98f0-f5f08408650d",
+  "slug": "fantic-caballero-125-scrambler-2024-8178",
+  "brand": "Fantic",
+  "model": "Caballero 125 Scrambler",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 125 Scrambler",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "b206d79b-121b-47bd-97c6-a764fbb863f2",
+  "slug": "fantic-caballero-250-2024-b206",
+  "brand": "Fantic",
+  "model": "Caballero 250",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 250",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "99475f57-49f8-47e8-8fca-f27e2877b6f7",
+  "slug": "fantic-caballero-500-2024-9947",
+  "brand": "Fantic",
+  "model": "Caballero 500",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 500",
+  "pages": [
+   "https://fantic.com/be-en/moto/caballero/scrambler-500-_45ki4"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "26648d2d-0aef-471d-a2e2-b31f7d3f5d8a",
+  "slug": "fantic-caballero-500-rally-2025-2664",
+  "brand": "Fantic",
+  "model": "Caballero 500 Rally",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 500 Rally",
+  "pages": [
+   "https://fantic.com/be-en/moto/caballero/rally-500-_2j8x4"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "0d621d4a-2e0f-4fdb-9d10-b37c89e75b56",
+  "slug": "fantic-caballero-700-scrambler-2023-0d62",
+  "brand": "Fantic",
+  "model": "Caballero 700 Scrambler",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 700 Scrambler",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "c91ba2bd-e1f2-4b26-bb56-5ce8a668b45b",
+  "slug": "fantic-stealth-125-2025-c91b",
+  "brand": "Fantic",
+  "model": "Stealth 125",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Stealth 125",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "46fbd694-8308-4da9-84ee-d93b649ebdd8",
+  "slug": "fantic-stealth-500-2026-46fb",
+  "brand": "Fantic",
+  "model": "Stealth 500",
+  "year": 2026,
+  "category": "Néo-rétro",
+  "search_model": "Stealth 500",
+  "pages": [
+   "https://fantic.com/at-fr/moto/street/stealth-500_iac0r"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "9ff42c9e-0a76-41cb-aa8d-1d675eafdc6c",
+  "slug": "hero-hunk-440-2026-9ff4",
+  "brand": "Hero",
+  "model": "Hunk 440",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Hunk 440",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "3921aa89-38aa-493c-88b1-b6b6824a433e",
+  "slug": "hero-xpulse-200-pro-2026-3921",
+  "brand": "Hero",
+  "model": "Xpulse 200 PRO",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Xpulse 200 PRO",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "89f287a4-06a7-472f-af80-3b3cfd568b02",
+  "slug": "honda-cb500x-2022-89f2",
+  "brand": "Honda",
+  "model": "CB500X",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "CB500X",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "cf88dadd-27fa-4f80-bf28-c8cb40ad77fe",
+  "slug": "honda-cb1000-hornet-sp-2025-cf88",
+  "brand": "Honda",
+  "model": "CB1000 Hornet SP",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "CB1000 Hornet SP",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "305bc29c-5c5c-40bb-9bcd-cf4bea7f7add",
+  "slug": "honda-cb1000sp-2025-305b",
+  "brand": "Honda",
+  "model": "CB1000SP",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "CB1000SP",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "9f5d1539-0347-40fe-b111-85df9091d6d0",
+  "slug": "honda-rebel-1100t-2023-9f5d",
+  "brand": "Honda",
+  "model": "Rebel 1100T",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Rebel 1100T",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "95a3598c-eca4-419e-81f9-1b2eb53c8b1e",
+  "slug": "honda-cmx1100-rebel-dct-2021-95a3",
+  "brand": "Honda",
+  "model": "CMX1100 Rebel DCT",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel DCT",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "fa245a0d-712d-4cc6-8698-56d98ec4e935",
+  "slug": "honda-crf1100l-africa-twin-2024-fa24",
+  "brand": "Honda",
+  "model": "CRF1100L Africa Twin",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "CRF1100L Africa Twin",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "2a628761-9ab9-4c86-9c5a-d1eb02e34d25",
+  "slug": "honda-crf1100l-africa-twin-adventure-sports-2020-2a62",
+  "brand": "Honda",
+  "model": "CRF1100L Africa Twin Adventure Sports",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "CRF1100L Africa Twin Adventure Sports",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "7b450913-da55-4c03-908e-783235ed86fd",
+  "slug": "honda-crf300-rally-2021-7b45",
+  "brand": "Honda",
+  "model": "CRF300 Rally",
+  "year": 2021,
+  "category": "Enduro",
+  "search_model": "CRF300 Rally",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "5ba75cee-9158-4712-905a-1c027108b6ae",
+  "slug": "honda-gold-wing-tour-2020-5ba7",
+  "brand": "Honda",
+  "model": "Gold Wing Tour",
+  "year": 2020,
+  "category": "Touring",
+  "search_model": "Gold Wing Tour",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "db7ef220-1235-4841-a270-61843ab53268",
+  "slug": "honda-msx125-grom-2021-db7e",
+  "brand": "Honda",
+  "model": "MSX125 Grom",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Grom",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "3434cb3f-346a-4ff8-a979-36978e88e8c4",
+  "slug": "honda-xl750-transalp-2026-3434",
+  "brand": "Honda",
+  "model": "XL750 Transalp",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "XL750 Transalp",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "05498c58-5c1a-4509-b928-8f4d37bbec49",
+  "slug": "honda-xl750-transalp-2026-0549",
+  "brand": "Honda",
+  "model": "XL750 Transalp",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "XL750 Transalp",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "c76b954a-a987-4c3f-a6f7-7f1a12e68198",
+  "slug": "indian-challenger-2024-c76b",
+  "brand": "Indian",
+  "model": "Challenger",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Challenger",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "1b834302-67e3-44de-9beb-b9baeb491a57",
+  "slug": "indian-chief-vintage-2026-1b83",
+  "brand": "Indian",
+  "model": "Chief Vintage",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Chief Vintage",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "d58e07e8-9e0a-4e43-948b-4ae370a2cbe3",
+  "slug": "indian-pursuit-2022-d58e",
+  "brand": "Indian",
+  "model": "Pursuit",
+  "year": 2022,
+  "category": "Touring",
+  "search_model": "Pursuit",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "f2817605-6cea-454d-84d1-4c7214021eb1",
+  "slug": "kawasaki-ninja-zx-4r-2024-f281",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-4R",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-4R",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "6410eeda-24b3-40cf-b534-164afe9d1dee",
+  "slug": "ktm-890-adventure-2021-6410",
+  "brand": "KTM",
+  "model": "890 Adventure",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "cf01f58d-ed88-4099-bc14-5975b6b4529d",
+  "slug": "ktm-890-adventure-r-2021-cf01",
+  "brand": "KTM",
+  "model": "890 Adventure R",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure R",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "bbb773b2-dfab-4c07-a8ce-00efee09b9a9",
+  "slug": "ktm-brabus-1300-r-2022-bbb7",
+  "brand": "KTM",
+  "model": "Brabus 1300 R",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brabus 1300 R",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "8101ebc3-c3b9-4b1b-9344-533280e28768",
+  "slug": "livewire-one-2021-8101",
+  "brand": "LiveWire",
+  "model": "One",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "One",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "b2d15c06-2a77-4bda-a98c-133f652bc04f",
+  "slug": "livewire-s2-mulholland-2026-b2d1",
+  "brand": "LiveWire",
+  "model": "S2 Mulholland",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "S2 Mulholland",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "504bf189-e867-478a-ad91-877701a8b102",
+  "slug": "mash-six-hundred-650-2022-504b",
+  "brand": "Mash",
+  "model": "Six Hundred 650",
+  "year": 2022,
+  "category": "Néo-rétro",
+  "search_model": "Six Hundred 650",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "f8c97ac5-c359-43ea-9704-315cff950a54",
+  "slug": "morbidelli-t1002v-2025-f8c9",
+  "brand": "Morbidelli",
+  "model": "T1002V",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "T1002V",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "595d4538-51da-4823-9727-fe71de944599",
+  "slug": "morbidelli-t502x-2026-595d",
+  "brand": "Morbidelli",
+  "model": "T502X",
+  "year": 2026,
+  "category": "Trail routier",
+  "search_model": "T502X",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "4b86dfb3-659d-4f7a-af85-91654a7b6d81",
+  "slug": "moto-guzzi-v85-strada-2024-4b86",
+  "brand": "Moto Guzzi",
+  "model": "V85 Strada",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "V85 Strada",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "d4a52c3b-17f2-4903-a1ef-95d00b0d57b8",
+  "slug": "moto-morini-corsaro-2025-d4a5",
+  "brand": "Moto Morini",
+  "model": "Corsaro",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Corsaro",
+  "pages": [
+   "https://motomorini.eu/model/corsaro-zz/"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "d08997b2-6664-492f-9fd7-6fa35b285294",
+  "slug": "moto-morini-corsaro-sport-2025-d089",
+  "brand": "Moto Morini",
+  "model": "Corsaro Sport",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Corsaro Sport",
+  "pages": [
+   "https://motomorini.eu/model/corsaro-sport/"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "a2c3b6e9-e044-4042-9026-83ed4491c685",
+  "slug": "moto-morini-x-cape-1200-2025-a2c3",
+  "brand": "Moto Morini",
+  "model": "X-Cape 1200",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "X-Cape 1200",
+  "pages": [
+   "https://motomorini.eu/model/x-cape-1200/"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "c5c6c032-0157-4277-b1e8-ccaca7bc9eed",
+  "slug": "moto-morini-x-cape-700-2025-c5c6",
+  "brand": "Moto Morini",
+  "model": "X-Cape 700",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "X-Cape 700",
+  "pages": [
+   "https://motomorini.eu/model/x-cape-700/"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "fc5a9427-e55e-4fa8-baa9-378478e53cfb",
+  "slug": "mv-agusta-brutale-1000-2024-fc5a",
+  "brand": "MV Agusta",
+  "model": "Brutale 1000",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Brutale 1000",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/brutale"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "98d96513-8aaa-4bcd-a812-b17d84149e6f",
+  "slug": "mv-agusta-brutale-1000-rr-2020-98d9",
+  "brand": "MV Agusta",
+  "model": "Brutale 1000 RR",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Brutale 1000 RR",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/brutale"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "d453049a-85ff-4c8a-ab8e-d93c3785f96b",
+  "slug": "mv-agusta-brutale-1000-rs-2022-d453",
+  "brand": "MV Agusta",
+  "model": "Brutale 1000 RS",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brutale 1000 RS",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/brutale"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "216941f6-32f2-464a-959a-4a194bff3ff9",
+  "slug": "mv-agusta-brutale-800-rosso-2021-2169",
+  "brand": "MV Agusta",
+  "model": "Brutale 800 Rosso",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale 800 Rosso",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/brutale"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "77a0a3f6-536c-4a91-9054-0d476130328c",
+  "slug": "mv-agusta-brutale-800-rr-2021-77a0",
+  "brand": "MV Agusta",
+  "model": "Brutale 800 RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale 800 RR",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/brutale"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "173cedfb-13c6-41ad-8c53-3eda3316cffa",
+  "slug": "mv-agusta-dragster-800-rosso-2021-173c",
+  "brand": "MV Agusta",
+  "model": "Dragster 800 Rosso",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster 800 Rosso",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/dragster"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "85adc5ca-8d6b-428d-92c8-f4915b8ec984",
+  "slug": "mv-agusta-dragster-800-rr-2021-85ad",
+  "brand": "MV Agusta",
+  "model": "Dragster 800 RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster 800 RR",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/dragster"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "71f8bc82-93ba-4d2d-a147-3b6ae5f65b93",
+  "slug": "mv-agusta-enduro-veloce-2025-71f8",
+  "brand": "MV Agusta",
+  "model": "Enduro Veloce",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "Enduro Veloce",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/enduro-veloce"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "5c11baa7-a5fe-4552-b058-ef121ed50c49",
+  "slug": "mv-agusta-f3-rr-2024-5c11",
+  "brand": "MV Agusta",
+  "model": "F3 RR",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "F3 RR",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/f3"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "8f063c9d-7175-4754-939a-a49b5ba2b334",
+  "slug": "mv-agusta-lucky-explorer-5-5-2023-8f06",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 5.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 5.5",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/lucky-explorer"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+  "slug": "mv-agusta-lucky-explorer-9-5-2023-ae4f",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 9.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 9.5",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/lucky-explorer"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "376ab4f6-f474-4dad-88a3-6411ca77682a",
+  "slug": "mv-agusta-superveloce-800-2020-376a",
+  "brand": "MV Agusta",
+  "model": "Superveloce 800",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "Superveloce 800",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/superveloce"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "43b2aa3d-f73f-4bed-9fc5-8c9502dd6ecf",
+  "slug": "mv-agusta-turismo-veloce-r-2025-43b2",
+  "brand": "MV Agusta",
+  "model": "Turismo Veloce R",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Turismo Veloce R",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/turismo-veloce"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "24881833-a816-455c-8606-15103e80516e",
+  "slug": "mv-agusta-turismo-veloce-rosso-2022-2488",
+  "brand": "MV Agusta",
+  "model": "Turismo Veloce Rosso",
+  "year": 2022,
+  "category": "Trail routier",
+  "search_model": "Turismo Veloce Rosso",
+  "pages": [
+   "https://www.mvagusta.com/us/en/models/turismo-veloce"
+  ],
+  "no_mp": false
+ },
+ {
+  "id": "862e16e7-edaa-4bf5-885c-13d7f206ff65",
+  "slug": "norton-atlas-2026-862e",
+  "brand": "Norton",
+  "model": "Atlas",
+  "year": 2026,
+  "category": "Trail routier",
+  "search_model": "Atlas",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "f769747e-f92d-4f55-a518-d7632c06d184",
+  "slug": "norton-commando-961-2023-f769",
+  "brand": "Norton",
+  "model": "Commando 961",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Commando 961",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+  "slug": "norton-v4-sv-2023-6486",
+  "brand": "Norton",
+  "model": "V4 SV",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "V4 SV",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "a2a4fdce-154b-4f83-8904-eb5ce6ec42d9",
+  "slug": "peugeot-pm-01-125-2023-a2a4",
+  "brand": "Peugeot",
+  "model": "PM-01 125",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "PM-01 125",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "4b65ddeb-8ee0-45c5-ae72-524f9f70d665",
+  "slug": "qj-motor-srk-550-2024-4b65",
+  "brand": "QJ Motor",
+  "model": "SRK 550",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "SRK 550",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "e5aa8a72-524b-4b98-b888-285ccb7f8885",
+  "slug": "qj-motor-srk-600-rs-2025-e5aa",
+  "brand": "QJ Motor",
+  "model": "SRK 600 RS",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "SRK 600 RS",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "f3a475f4-bb7f-472e-bb52-36fbdbf2ce6b",
+  "slug": "qj-motor-srt-800-sx-2024-f3a4",
+  "brand": "QJ Motor",
+  "model": "SRT 800 SX",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "SRT 800 SX",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "99953a4a-8cd9-49b0-89d5-a03e608b0c3c",
+  "slug": "rieju-aventura-500-2023-9995",
+  "brand": "Rieju",
+  "model": "Aventura 500",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Aventura 500",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "dc11ca4e-74e5-43cf-a785-a7041ef9e31f",
+  "slug": "rieju-xplora-557-2025-dc11",
+  "brand": "Rieju",
+  "model": "Xplora 557",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Xplora 557",
+  "pages": [],
+  "no_mp": false
+ },
+ {
+  "id": "97f0d0b5-1906-44b4-93b0-37b5757d129d",
+  "slug": "rieju-xplora-707-2025-97f0",
+  "brand": "Rieju",
+  "model": "Xplora 707",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Xplora 707",
+  "pages": [],
+  "no_mp": false
+ }
+]

@@ -1,0 +1,626 @@
+[
+ {
+  "id": "6ec804c1-d6a6-4b2b-9bf6-a23dd888a8f4",
+  "slug": "aprilia-mana-850-2012",
+  "brand": "Aprilia",
+  "model": "Mana 850",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Mana 850",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Aprilia_Mana_850",
+   "https://bikez.com/motorcycles/aprilia_mana_850_2012.php"
+  ]
+ },
+ {
+  "id": "b7e42fd3-0740-4a60-a4d0-2c64c1ae5b15",
+  "slug": "aprilia-tuono-v4-2012",
+  "brand": "Aprilia",
+  "model": "Tuono V4",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Tuono V4 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Aprilia_Tuono_V4_R",
+   "https://bikez.com/motorcycles/aprilia_tuono_v4_r_2012.php"
+  ]
+ },
+ {
+  "id": "623067ea-6add-41ab-b23a-f14ba1bb174f",
+  "slug": "bmw-c-650-gt-2012",
+  "brand": "BMW",
+  "model": "C 650 GT",
+  "year": 2012,
+  "category": "Scooter",
+  "search_model": "C650GT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_C650GT",
+   "https://bikez.com/motorcycles/bmw_c650gt_2012.php"
+  ]
+ },
+ {
+  "id": "fb35aff7-75a5-4282-b023-bc5b47212d61",
+  "slug": "bmw-c600-sport-2012",
+  "brand": "BMW",
+  "model": "C600 Sport",
+  "year": 2012,
+  "category": "Scooter",
+  "search_model": "C600 Sport",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_C600_Sport",
+   "https://bikez.com/motorcycles/bmw_c600_sport_2012.php"
+  ]
+ },
+ {
+  "id": "32f16fab-293f-4661-84e1-c8831e813f6c",
+  "slug": "ducati-1198s-2009",
+  "brand": "Ducati",
+  "model": "1198S",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "1198S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_1198S",
+   "https://bikez.com/motorcycles/ducati_1198s_2009.php"
+  ]
+ },
+ {
+  "id": "cd30b1f1-2d79-4945-a92f-2fdbde90616e",
+  "slug": "ducati-1199-panigale-s-tricolore-2012",
+  "brand": "Ducati",
+  "model": "1199 Panigale S Tricolore",
+  "year": 2012,
+  "category": "Sportive",
+  "search_model": "1199 Panigale S Tricolore",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_1199_Panigale_S_Tricolore",
+   "https://bikez.com/motorcycles/ducati_1199_panigale_s_tricolore_2012.php"
+  ]
+ },
+ {
+  "id": "54848902-d0e7-40e2-af84-65f755e2a343",
+  "slug": "ducati-848-evo-corse-special-edition-2012",
+  "brand": "Ducati",
+  "model": "848 EVO Corse Special Edition",
+  "year": 2012,
+  "category": "Sportive",
+  "search_model": "848 EVO",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_848_EVO",
+   "https://bikez.com/motorcycles/ducati_848_evo_2012.php"
+  ]
+ },
+ {
+  "id": "519a9405-9ed9-4d4e-94cc-bd2bf2ac83ce",
+  "slug": "ducati-diavel-cromo-2012",
+  "brand": "Ducati",
+  "model": "Diavel Cromo",
+  "year": 2012,
+  "category": "Custom",
+  "search_model": "Diavel Cromo",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Diavel_Cromo",
+   "https://bikez.com/motorcycles/ducati_diavel_cromo_2012.php"
+  ]
+ },
+ {
+  "id": "97b8b133-e32e-4480-88d0-0dbfc35542cc",
+  "slug": "ducati-multistrada-1200-francia-2012",
+  "brand": "Ducati",
+  "model": "Multistrada 1200 Francia",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "Multistrada 1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Multistrada_1200",
+   "https://bikez.com/motorcycles/ducati_multistrada_1200_2012.php"
+  ]
+ },
+ {
+  "id": "327e9d72-c50f-4302-9aa6-58e316b024dd",
+  "slug": "ducati-multistrada-1200-s-touring-2010",
+  "brand": "Ducati",
+  "model": "Multistrada 1200 S Touring",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 S Touring",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Multistrada_1200_S_Touring",
+   "https://bikez.com/motorcycles/ducati_multistrada_1200_s_touring_2010.php"
+  ]
+ },
+ {
+  "id": "9d8fa6ba-a7ba-4087-abd3-c6305ffd43b8",
+  "slug": "ducati-multistrada-1200-s-pikes-peak-special-edition-2011",
+  "brand": "Ducati",
+  "model": "Multistrada 1200 S Pikes Peak Special Edition",
+  "year": 2011,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 S Pikes Peak",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Multistrada_1200_S_Pikes_Peak",
+   "https://bikez.com/motorcycles/ducati_multistrada_1200_s_pikes_peak_2011.php"
+  ]
+ },
+ {
+  "id": "563cb2f5-64cb-41bd-8142-9afbf260d9d5",
+  "slug": "ducati-panigale-r-2013",
+  "brand": "Ducati",
+  "model": "Panigale R",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "1199 Panigale R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_1199_Panigale_R",
+   "https://bikez.com/motorcycles/ducati_1199_panigale_r_2013.php"
+  ]
+ },
+ {
+  "id": "04023821-593f-4246-adeb-279533e2608f",
+  "slug": "ducati-streetfighter-s-2009",
+  "brand": "Ducati",
+  "model": "Streetfighter S",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Streetfighter S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Streetfighter_S",
+   "https://bikez.com/motorcycles/ducati_streetfighter_s_2009.php"
+  ]
+ },
+ {
+  "id": "4fd15c9d-1a51-4d4f-9d50-ff3a5abc7735",
+  "slug": "harley-davidson-caf-sportster-2011",
+  "brand": "Harley-Davidson",
+  "model": "Café Sportster",
+  "year": 2011,
+  "category": "Custom",
+  "search_model": "XR1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Harley-Davidson_XR1200",
+   "https://bikez.com/motorcycles/harley_davidson_xr1200_2011.php"
+  ]
+ },
+ {
+  "id": "dcbad224-f2d5-44ef-9f33-7a535349dee4",
+  "slug": "honda-cbf125m-2009",
+  "brand": "Honda",
+  "model": "CBF125M",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "CBF125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBF125",
+   "https://bikez.com/motorcycles/honda_cbf125_2009.php"
+  ]
+ },
+ {
+  "id": "1a85da3e-76ed-4fc5-8172-95bd7c31363e",
+  "slug": "honda-cbr1000ra-2009",
+  "brand": "Honda",
+  "model": "CBR1000RA",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "CBR1000RR Fireblade",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR1000RR_Fireblade",
+   "https://bikez.com/motorcycles/honda_cbr1000rr_fireblade_2009.php"
+  ]
+ },
+ {
+  "id": "ea2342b7-d4aa-4044-8615-918588a96c35",
+  "slug": "honda-cbr600ra-2009",
+  "brand": "Honda",
+  "model": "CBR600RA",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "CBR600RR",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR600RR",
+   "https://bikez.com/motorcycles/honda_cbr600rr_2009.php"
+  ]
+ },
+ {
+  "id": "31353eb9-fcf1-4a25-b2a3-bafb5e91ef9d",
+  "slug": "honda-nc-700-d-2012",
+  "brand": "Honda",
+  "model": "NC 700 D",
+  "year": 2012,
+  "category": "Scooter",
+  "search_model": "NC700D Integra",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NC700D_Integra",
+   "https://bikez.com/motorcycles/honda_nc700d_integra_2012.php"
+  ]
+ },
+ {
+  "id": "3ca42ee8-011c-44cc-b83a-dd19c63dacd0",
+  "slug": "honda-nc750xa-2013",
+  "brand": "Honda",
+  "model": "NC750XA",
+  "year": 2013,
+  "category": "Trail",
+  "search_model": "NC750X",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NC750X",
+   "https://bikez.com/motorcycles/honda_nc750x_2013.php"
+  ]
+ },
+ {
+  "id": "95387947-81b0-4984-8e44-6cb311b45e08",
+  "slug": "honda-pcx-125-2010",
+  "brand": "Honda",
+  "model": "PCX 125",
+  "year": 2010,
+  "category": "Scooter",
+  "search_model": "PCX125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_PCX125",
+   "https://bikez.com/motorcycles/honda_pcx125_2010.php"
+  ]
+ },
+ {
+  "id": "609e7726-d6da-49f5-9d51-2c9df3a2f3a6",
+  "slug": "honda-vfr1200x-2012",
+  "brand": "Honda",
+  "model": "VFR1200X",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "VFR1200X Crosstourer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VFR1200X_Crosstourer",
+   "https://bikez.com/motorcycles/honda_vfr1200x_crosstourer_2012.php"
+  ]
+ },
+ {
+  "id": "a7891f0a-354d-4bd4-8d72-6d68e70a79dd",
+  "slug": "honda-vfr800x-2011",
+  "brand": "Honda",
+  "model": "VFR800X",
+  "year": 2011,
+  "category": "Trail",
+  "search_model": "VFR800X Crossrunner",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VFR800X_Crossrunner",
+   "https://bikez.com/motorcycles/honda_vfr800x_crossrunner_2011.php"
+  ]
+ },
+ {
+  "id": "8bfca953-69a1-4e6f-b4d3-75507169d1f2",
+  "slug": "honda-vt750c2s-2010",
+  "brand": "Honda",
+  "model": "VT750C2S",
+  "year": 2010,
+  "category": "Custom",
+  "search_model": "VT750C2S Shadow Spirit",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT750C2S_Shadow_Spirit",
+   "https://bikez.com/motorcycles/honda_vt750c2s_shadow_spirit_2010.php"
+  ]
+ },
+ {
+  "id": "e7647c78-4967-4f36-93c5-90478309fdd2",
+  "slug": "honda-vt750cs-2010",
+  "brand": "Honda",
+  "model": "VT750CS",
+  "year": 2010,
+  "category": "Custom",
+  "search_model": "VT750CS Shadow",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT750CS_Shadow",
+   "https://bikez.com/motorcycles/honda_vt750cs_shadow_2010.php"
+  ]
+ },
+ {
+  "id": "a6d414b6-d273-4de4-99fc-b5c48d7ac1af",
+  "slug": "husqvarna-nuda-900r-2012",
+  "brand": "Husqvarna",
+  "model": "Nuda 900R",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Nuda 900R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_Nuda_900R",
+   "https://bikez.com/motorcycles/husqvarna_nuda_900r_2012.php"
+  ]
+ },
+ {
+  "id": "5459b61d-13cf-4a44-b172-cf1f201f75f7",
+  "slug": "husqvarna-tr-650-strada-2012",
+  "brand": "Husqvarna",
+  "model": "TR 650 Strada",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "TR650 Strada",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TR650_Strada",
+   "https://bikez.com/motorcycles/husqvarna_tr650_strada_2012.php"
+  ]
+ },
+ {
+  "id": "0768919a-adf1-4677-b21a-f56dc1167592",
+  "slug": "husqvarna-tr-650-terra-2013",
+  "brand": "Husqvarna",
+  "model": "TR 650 Terra",
+  "year": 2013,
+  "category": "Trail",
+  "search_model": "TR650 Terra",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TR650_Terra",
+   "https://bikez.com/motorcycles/husqvarna_tr650_terra_2013.php"
+  ]
+ },
+ {
+  "id": "440c30c7-7c3c-4a29-adff-9a21912e527a",
+  "slug": "kawasaki-klx250-2009",
+  "brand": "Kawasaki",
+  "model": "KLX250",
+  "year": 2009,
+  "category": "Trail",
+  "search_model": "KLX250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KLX250",
+   "https://bikez.com/motorcycles/kawasaki_klx250_2009.php"
+  ]
+ },
+ {
+  "id": "11ce6d21-a545-4ef5-bbd0-a28b0c90957d",
+  "slug": "kawasaki-ninja-zx-6r-2013",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-6R",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-6R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-6R",
+   "https://bikez.com/motorcycles/kawasaki_ninja_zx_6r_2013.php"
+  ]
+ },
+ {
+  "id": "75ee53d6-886d-4107-a243-02a6bc71146e",
+  "slug": "kawasaki-vn1700-voyager-2009",
+  "brand": "Kawasaki",
+  "model": "VN1700 Voyager",
+  "year": 2009,
+  "category": "Custom",
+  "search_model": "Vulcan 1700 Voyager",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Vulcan_1700_Voyager",
+   "https://bikez.com/motorcycles/kawasaki_vulcan_1700_voyager_2009.php"
+  ]
+ },
+ {
+  "id": "8d6e45e3-3856-4536-bdb3-d8bf10f802ec",
+  "slug": "mv-agusta-brutale-1090-rr-2010",
+  "brand": "MV Agusta",
+  "model": "Brutale 1090 RR",
+  "year": 2010,
+  "category": "Roadster",
+  "search_model": "Brutale 1090 RR",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_1090_RR",
+   "https://bikez.com/motorcycles/mv_agusta_brutale_1090_rr_2010.php"
+  ]
+ },
+ {
+  "id": "5543b6d4-aab9-42f4-b12e-7991dbdbec43",
+  "slug": "mv-agusta-brutale-675-2012",
+  "brand": "MV Agusta",
+  "model": "Brutale 675",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Brutale 675",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_675",
+   "https://bikez.com/motorcycles/mv_agusta_brutale_675_2012.php"
+  ]
+ },
+ {
+  "id": "d27e4d9e-34fe-4c34-8e77-a09ee10611ce",
+  "slug": "mv-agusta-f3-675-2013",
+  "brand": "MV Agusta",
+  "model": "F3 675",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "F3 675",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F3_675",
+   "https://bikez.com/motorcycles/mv_agusta_f3_675_2013.php"
+  ]
+ },
+ {
+  "id": "037be6dd-a8e8-40da-94fc-34d8dbf3dcdf",
+  "slug": "mv-agusta-f3-800-2013",
+  "brand": "MV Agusta",
+  "model": "F3 800",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "F3 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F3_800",
+   "https://bikez.com/motorcycles/mv_agusta_f3_800_2013.php"
+  ]
+ },
+ {
+  "id": "cb79548f-a83e-4807-870b-4174dbcfcb1d",
+  "slug": "mv-agusta-f4-1000-r-2010",
+  "brand": "MV Agusta",
+  "model": "F4 1000 R",
+  "year": 2010,
+  "category": "Sportive",
+  "search_model": "F4 1000 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F4_1000_R",
+   "https://bikez.com/motorcycles/mv_agusta_f4_1000_r_2010.php"
+  ]
+ },
+ {
+  "id": "76136487-2853-4788-9e1e-e1c596c31559",
+  "slug": "mv-agusta-f4-rr-2011",
+  "brand": "MV Agusta",
+  "model": "F4 RR",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "F4 RR",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F4_RR",
+   "https://bikez.com/motorcycles/mv_agusta_f4_rr_2011.php"
+  ]
+ },
+ {
+  "id": "71f62944-6164-460e-acf6-d331081f0b58",
+  "slug": "suzuki-an400a-2009",
+  "brand": "Suzuki",
+  "model": "AN400A",
+  "year": 2009,
+  "category": "Scooter",
+  "search_model": "Burgman 400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Burgman_400",
+   "https://bikez.com/motorcycles/suzuki_burgman_400_2009.php"
+  ]
+ },
+ {
+  "id": "f65c2192-cd38-4c61-a7c6-3d9781e6d773",
+  "slug": "suzuki-an650z-2013",
+  "brand": "Suzuki",
+  "model": "AN650Z",
+  "year": 2013,
+  "category": "Scooter",
+  "search_model": "Burgman 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Burgman_650",
+   "https://bikez.com/motorcycles/suzuki_burgman_650_2013.php"
+  ]
+ },
+ {
+  "id": "489679cd-dd15-4006-a541-ce2819026e17",
+  "slug": "suzuki-vz-1500-2009",
+  "brand": "Suzuki",
+  "model": "VZ 1500",
+  "year": 2009,
+  "category": "Custom",
+  "search_model": "Boulevard M90",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Boulevard_M90",
+   "https://bikez.com/motorcycles/suzuki_boulevard_m90_2009.php"
+  ]
+ },
+ {
+  "id": "3ceb7b9c-4617-4105-a9dd-5ce833cb8529",
+  "slug": "triumph-speed-triple-r-1050-2012",
+  "brand": "Triumph",
+  "model": "Speed Triple R 1050",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Speed Triple R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Speed_Triple_R",
+   "https://bikez.com/motorcycles/triumph_speed_triple_r_2012.php"
+  ]
+ },
+ {
+  "id": "1e8943e8-a395-4cf3-9319-1cf9a6a9808f",
+  "slug": "triumph-tiger-1200-2010",
+  "brand": "Triumph",
+  "model": "Tiger 1200",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Tiger Explorer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_2010.php"
+  ]
+ },
+ {
+  "id": "f880b4f9-8352-4f86-8c5a-fa00f441ef7a",
+  "slug": "triumph-tiger-sport-2013",
+  "brand": "Triumph",
+  "model": "Tiger Sport",
+  "year": 2013,
+  "category": "Trail",
+  "search_model": "Tiger Sport",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Sport",
+   "https://bikez.com/motorcycles/triumph_tiger_sport_2013.php"
+  ]
+ },
+ {
+  "id": "02253487-d54d-465d-b243-e5db6e386aec",
+  "slug": "yamaha-tmax-530-2012",
+  "brand": "Yamaha",
+  "model": "TMax 530",
+  "year": 2012,
+  "category": "Scooter",
+  "search_model": "TMAX 530",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TMAX_530",
+   "https://bikez.com/motorcycles/yamaha_tmax_530_2012.php"
+  ]
+ },
+ {
+  "id": "445e22ac-c8b2-46b2-9bf2-2623622a656c",
+  "slug": "yamaha-wr125r-2010",
+  "brand": "Yamaha",
+  "model": "WR125R",
+  "year": 2010,
+  "category": "Enduro",
+  "search_model": "WR125R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_WR125R",
+   "https://bikez.com/motorcycles/yamaha_wr125r_2010.php"
+  ]
+ },
+ {
+  "id": "2a332647-321d-4bf5-a5d5-2b375a56a945",
+  "slug": "yamaha-wr125x-2009",
+  "brand": "Yamaha",
+  "model": "WR125X",
+  "year": 2009,
+  "category": "Enduro",
+  "search_model": "WR125X",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_WR125X",
+   "https://bikez.com/motorcycles/yamaha_wr125x_2009.php"
+  ]
+ },
+ {
+  "id": "c2e3270e-c3f2-493d-89dd-a655eedf6104",
+  "slug": "yamaha-xvs950a-2009",
+  "brand": "Yamaha",
+  "model": "XVS950A",
+  "year": 2009,
+  "category": "Custom",
+  "search_model": "XVS950A Midnight Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS950A_Midnight_Star",
+   "https://bikez.com/motorcycles/yamaha_xvs950a_midnight_star_2009.php"
+  ]
+ },
+ {
+  "id": "ee0a2f67-313b-4068-8609-44d17017b816",
+  "slug": "yamaha-xvs950cu-2013",
+  "brand": "Yamaha",
+  "model": "XVS950CU",
+  "year": 2013,
+  "category": "Custom",
+  "search_model": "XVS950CU Bolt",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS950CU_Bolt",
+   "https://bikez.com/motorcycles/yamaha_xvs950cu_bolt_2013.php"
+  ]
+ },
+ {
+  "id": "635a5cab-b9d7-46fd-bf74-8c79c2a84cf2",
+  "slug": "yamaha-yb125-2009",
+  "brand": "Yamaha",
+  "model": "YB125",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "YBR125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YBR125",
+   "https://bikez.com/motorcycles/yamaha_ybr125_2009.php"
+  ]
+ }
+]

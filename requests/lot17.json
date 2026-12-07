@@ -1,0 +1,832 @@
+[
+ {
+  "id": "bf575718-08fe-463e-ad4f-3863ced08982",
+  "slug": "bmw-f-900-r-a2-2020",
+  "brand": "BMW",
+  "model": "F 900 R A2",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "F 900 R",
+  "pages": []
+ },
+ {
+  "id": "661289c0-5db7-413a-b0e0-b653aead3dde",
+  "slug": "bmw-f-900-xr-a2-2020",
+  "brand": "BMW",
+  "model": "F 900 XR A2",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "F 900 XR",
+  "pages": []
+ },
+ {
+  "id": "e078f648-e6f7-4b39-a259-fbf9e8f9e764",
+  "slug": "bmw-r-ninet-pure-a2-2021",
+  "brand": "BMW",
+  "model": "R NINET PURE A2",
+  "year": 2021,
+  "category": "Néo-rétro",
+  "search_model": "R nineT Pure",
+  "pages": []
+ },
+ {
+  "id": "53a51989-9721-4fbf-87d4-df0f6dfcb470",
+  "slug": "bmw-s1000xr-2020",
+  "brand": "BMW",
+  "model": "S1000XR",
+  "year": 2020,
+  "category": "Trail routier",
+  "search_model": "S 1000 XR",
+  "pages": []
+ },
+ {
+  "id": "b19ee090-fdb7-4e05-aa00-6b3f17e4a671",
+  "slug": "ducati-desertx-v2-2026",
+  "brand": "Ducati",
+  "model": "DesertX (V2)",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "DesertX",
+  "pages": []
+ },
+ {
+  "id": "784a54aa-f9f8-47f6-8de4-051922907481",
+  "slug": "ducati-desertx-rally-2024",
+  "brand": "Ducati",
+  "model": "DesertX Rally",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "DesertX Rally",
+  "pages": []
+ },
+ {
+  "id": "0b9b37f3-4053-4794-b869-43fbcfa1ba31",
+  "slug": "ducati-desmo450-eds-2026",
+  "brand": "Ducati",
+  "model": "DESMO450 EDS",
+  "year": 2026,
+  "category": "Enduro",
+  "search_model": "Desmo450 MX",
+  "pages": []
+ },
+ {
+  "id": "fe1b94bd-e029-4f2f-bb49-53fed2f0990e",
+  "slug": "ducati-diavel-1260-lamborghini-2021",
+  "brand": "Ducati",
+  "model": "DIAVEL 1260 LAMBORGHINI",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Diavel 1260 Lamborghini",
+  "pages": []
+ },
+ {
+  "id": "6910f608-2f40-4a96-bf64-21f92f3a98c4",
+  "slug": "ducati-diavel-v4-2023",
+  "brand": "Ducati",
+  "model": "Diavel V4",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Diavel V4",
+  "pages": []
+ },
+ {
+  "id": "be0a46f5-0b63-474c-abf2-705f4f9ae964",
+  "slug": "ducati-diavel-v4-rs-2026",
+  "brand": "Ducati",
+  "model": "Diavel V4 RS",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Diavel V4 RS",
+  "pages": []
+ },
+ {
+  "id": "51c48d7d-5745-44f8-a54d-2ba8d7687dda",
+  "slug": "ducati-ducati-diavel-for-bentley-2024",
+  "brand": "Ducati",
+  "model": "DUCATI DIAVEL FOR BENTLEY",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Diavel for Bentley",
+  "pages": []
+ },
+ {
+  "id": "cd9c5cd7-4b6b-4313-958f-8d020cec0dba",
+  "slug": "ducati-monster-1200-2024",
+  "brand": "Ducati",
+  "model": "Monster 1200",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Monster 1200",
+  "pages": []
+ },
+ {
+  "id": "23e5e968-5beb-44d8-990f-6e150561a020",
+  "slug": "ducati-multistrada-1260-s-grand-tour-2020",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1260 S GRAND TOUR",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Multistrada 1260 S Grand Tour",
+  "pages": []
+ },
+ {
+  "id": "7ff11182-a743-456b-81d5-acc28e8e713b",
+  "slug": "ducati-multistrada-v2-890-2025",
+  "brand": "Ducati",
+  "model": "Multistrada V2 (890)",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Multistrada V2",
+  "pages": []
+ },
+ {
+  "id": "ba1c48c0-f2fe-4a0f-8eaf-796edb7bec2b",
+  "slug": "ducati-multistrada-v2-s-2022",
+  "brand": "Ducati",
+  "model": "MULTISTRADA V2 S",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Multistrada V2 S",
+  "pages": []
+ },
+ {
+  "id": "881b9315-c14d-4949-b409-3261413a45a1",
+  "slug": "ducati-multistrada-v2-multistrada-v2-s-2022",
+  "brand": "Ducati",
+  "model": "MULTISTRADA V2, MULTISTRADA V2 S",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Multistrada V2",
+  "pages": []
+ },
+ {
+  "id": "96b8ff8c-2e1d-4546-afe1-78d0e8d382f7",
+  "slug": "ducati-multistrada-v4-pikes-peak-2022",
+  "brand": "Ducati",
+  "model": "MULTISTRADA V4 PIKES PEAK",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Multistrada V4 Pikes Peak",
+  "pages": []
+ },
+ {
+  "id": "26c574df-12fb-4ccb-8167-53f50edc3cfd",
+  "slug": "ducati-multistrada-v4-s-grand-tour-2024",
+  "brand": "Ducati",
+  "model": "Multistrada V4 S Grand Tour",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "Multistrada V4 S Grand Tour",
+  "pages": []
+ },
+ {
+  "id": "c8c8b981-ed70-4a1b-98b8-baf247a5f6d6",
+  "slug": "ducati-multistrada-v4-multistrada-v4-s-2020",
+  "brand": "Ducati",
+  "model": "MULTISTRADA V4, MULTISTRADA V4 S",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Multistrada V4",
+  "pages": []
+ },
+ {
+  "id": "92d0e6da-6cb0-4d4b-b1fa-72129e701115",
+  "slug": "ducati-panigale-v2-890-2025",
+  "brand": "Ducati",
+  "model": "Panigale V2 (890)",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V2",
+  "pages": []
+ },
+ {
+  "id": "c0f20551-624f-4a3c-bcc7-22f815154037",
+  "slug": "ducati-panigale-v4-euro-5-2025",
+  "brand": "Ducati",
+  "model": "Panigale V4 Euro 5",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V4",
+  "pages": []
+ },
+ {
+  "id": "d959f59f-24cf-449b-8418-b5211c7edcb4",
+  "slug": "ducati-panigale-v4-r-2024",
+  "brand": "Ducati",
+  "model": "Panigale V4 R",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "Panigale V4 R",
+  "pages": []
+ },
+ {
+  "id": "8a537c16-002a-4c94-871b-758bf82d9251",
+  "slug": "ducati-panigale-v4-s-euro-5-2025",
+  "brand": "Ducati",
+  "model": "Panigale V4 S Euro 5",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V4 S",
+  "pages": []
+ },
+ {
+  "id": "d113c581-5294-43f3-9fe6-749e45944703",
+  "slug": "ducati-panigale-v4-sp-2021",
+  "brand": "Ducati",
+  "model": "Panigale V4 SP",
+  "year": 2021,
+  "category": "Sportive",
+  "search_model": "Panigale V4 SP",
+  "pages": []
+ },
+ {
+  "id": "98a5f544-e600-4b93-82a0-43286e6f2b33",
+  "slug": "ducati-panigale-v4-sp2-2022",
+  "brand": "Ducati",
+  "model": "PANIGALE V4 SP2",
+  "year": 2022,
+  "category": "Sportive",
+  "search_model": "Panigale V4 Sp2",
+  "pages": []
+ },
+ {
+  "id": "e50e7e9e-bf7b-4932-93bf-16209c4c346c",
+  "slug": "ducati-scrambler-800-2024",
+  "brand": "Ducati",
+  "model": "Scrambler 800",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler Icon",
+  "pages": []
+ },
+ {
+  "id": "b483bc40-40fc-4979-8968-33b4011f21d5",
+  "slug": "ducati-scrambler-ducati-1100-pro-2020",
+  "brand": "Ducati",
+  "model": "SCRAMBLER DUCATI 1100 PRO",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Scrambler 1100 Pro",
+  "pages": []
+ },
+ {
+  "id": "48e148e8-274a-43dd-b8df-490850f6ea71",
+  "slug": "ducati-scrambler-ducati-1100-sport-pro-2020",
+  "brand": "Ducati",
+  "model": "SCRAMBLER DUCATI 1100 SPORT PRO",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Scrambler 1100 Sport Pro",
+  "pages": []
+ },
+ {
+  "id": "fc83a3e9-0991-4b5f-a001-9ceadff433d3",
+  "slug": "ducati-scrambler-icon-2023",
+  "brand": "Ducati",
+  "model": "Scrambler Icon",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler Icon",
+  "pages": []
+ },
+ {
+  "id": "d5a60f11-f23f-4872-b506-349d48bb02db",
+  "slug": "ducati-scrambler-urban-motard-2022",
+  "brand": "Ducati",
+  "model": "Scrambler Urban Motard",
+  "year": 2022,
+  "category": "Supermotard",
+  "search_model": "Scrambler Urban Motard",
+  "pages": []
+ },
+ {
+  "id": "67e63ba8-1c5a-44ad-be70-dc8a6fa577f2",
+  "slug": "ducati-streetfighter-v2-890-2025",
+  "brand": "Ducati",
+  "model": "Streetfighter V2 (890)",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Streetfighter V2",
+  "pages": []
+ },
+ {
+  "id": "67ff2922-bf4f-4e4d-a562-5e9f9a253520",
+  "slug": "ducati-streetfighter-v4-sp-2022",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER V4 SP",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Streetfighter V4 Sp",
+  "pages": []
+ },
+ {
+  "id": "98b7fb62-62cc-48ba-9048-0d93ced81b6e",
+  "slug": "ducati-streetfighter-v4-streetfighter-v4s-2020",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER V4, STREETFIGHTER V4S",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Streetfighter V4",
+  "pages": []
+ },
+ {
+  "id": "30b2340f-da13-4357-8273-6a91e9328955",
+  "slug": "ducati-superleggera-v4-2020",
+  "brand": "Ducati",
+  "model": "Superleggera V4",
+  "year": 2020,
+  "category": "Hypersport",
+  "search_model": "Superleggera V4",
+  "pages": []
+ },
+ {
+  "id": "70aaf134-3d31-43ac-8ae1-c95b423ccc25",
+  "slug": "ducati-superleggera-v4-centenario-2026",
+  "brand": "Ducati",
+  "model": "Superleggera V4 Centenario",
+  "year": 2026,
+  "category": "Hypersport",
+  "search_model": "Superleggera V4 Centenario",
+  "pages": []
+ },
+ {
+  "id": "796bcdbd-a2a6-4b6c-aa0f-e71100e93b6a",
+  "slug": "ducati-supersport-950-s-2021",
+  "brand": "Ducati",
+  "model": "SUPERSPORT 950 S",
+  "year": 2021,
+  "category": "Sportive",
+  "search_model": "Supersport 950 S",
+  "pages": []
+ },
+ {
+  "id": "024de7bc-8c77-40e6-9276-a590a5d8d133",
+  "slug": "honda-cbr1000st-2020",
+  "brand": "Honda",
+  "model": "CBR1000ST",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "CBR1000RR-R Fireblade",
+  "pages": []
+ },
+ {
+  "id": "1a9c37d7-2eeb-4277-b2eb-4ab738a38dcd",
+  "slug": "honda-cmx1100a-2021",
+  "brand": "Honda",
+  "model": "CMX1100A",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel",
+  "pages": []
+ },
+ {
+  "id": "95a3598c-eca4-419e-81f9-1b2eb53c8b1e",
+  "slug": "honda-cmx1100d-2021",
+  "brand": "Honda",
+  "model": "CMX1100D",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel DCT",
+  "pages": []
+ },
+ {
+  "id": "d50acc22-ff2c-48bd-a053-4e6c8c00ed32",
+  "slug": "honda-cmx500a2-2020",
+  "brand": "Honda",
+  "model": "CMX500A2",
+  "year": 2020,
+  "category": "Custom",
+  "search_model": "CMX500 Rebel",
+  "pages": []
+ },
+ {
+  "id": "2a628761-9ab9-4c86-9c5a-d1eb02e34d25",
+  "slug": "honda-crf1100l-africa-twin-adventure-sports-2020",
+  "brand": "Honda",
+  "model": "CRF1100L Africa Twin Adventure Sports",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "CRF1100L Africa Twin Adventure Sports",
+  "pages": []
+ },
+ {
+  "id": "7b450913-da55-4c03-908e-783235ed86fd",
+  "slug": "honda-crf300lra-2021",
+  "brand": "Honda",
+  "model": "CRF300LRA",
+  "year": 2021,
+  "category": "Enduro",
+  "search_model": "CRF300 Rally",
+  "pages": []
+ },
+ {
+  "id": "5ba75cee-9158-4712-905a-1c027108b6ae",
+  "slug": "honda-gl1800bd-2020",
+  "brand": "Honda",
+  "model": "GL1800BD",
+  "year": 2020,
+  "category": "Touring",
+  "search_model": "GL1800 Gold Wing",
+  "pages": []
+ },
+ {
+  "id": "db7ef220-1235-4841-a270-61843ab53268",
+  "slug": "honda-msx125-grom-2021",
+  "brand": "Honda",
+  "model": "MSX125 Grom",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "MSX125 Grom",
+  "pages": []
+ },
+ {
+  "id": "6410eeda-24b3-40cf-b534-164afe9d1dee",
+  "slug": "ktm-890-adventure-2021",
+  "brand": "KTM",
+  "model": "890 Adventure",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure",
+  "pages": []
+ },
+ {
+  "id": "cf01f58d-ed88-4099-bc14-5975b6b4529d",
+  "slug": "ktm-890-adventure-r-2021",
+  "brand": "KTM",
+  "model": "890 Adventure R",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure R",
+  "pages": []
+ },
+ {
+  "id": "a089ad1b-1a07-4029-aec3-d79b91162316",
+  "slug": "suzuki-dl-1050-2020",
+  "brand": "Suzuki",
+  "model": "DL 1050",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "V-Strom 1050",
+  "pages": []
+ },
+ {
+  "id": "d7adb007-a95f-4d3f-b8a9-408dad9c68e7",
+  "slug": "suzuki-gsx-s-1000-2021",
+  "brand": "Suzuki",
+  "model": "GSX-S 1000",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Gsx-S 1000",
+  "pages": []
+ },
+ {
+  "id": "110b1f88-e60e-4f2c-913b-dadcc96049c6",
+  "slug": "suzuki-gsx-s-950-2021",
+  "brand": "Suzuki",
+  "model": "GSX-S 950",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Gsx-S 950",
+  "pages": []
+ },
+ {
+  "id": "a33cec63-44dd-422e-b34f-529ebcb86da5",
+  "slug": "suzuki-gsx-s950w-2021",
+  "brand": "Suzuki",
+  "model": "GSX-S950W",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "GSX-S950",
+  "pages": []
+ },
+ {
+  "id": "69f70d43-4e69-47e0-ac08-441c088c855c",
+  "slug": "suzuki-v-strom-1050-2020",
+  "brand": "Suzuki",
+  "model": "V-Strom 1050",
+  "year": 2020,
+  "category": "Trail routier",
+  "search_model": "V-Strom 1050",
+  "pages": []
+ },
+ {
+  "id": "13d98ce7-bf83-4cd6-b602-879e15984f50",
+  "slug": "triumph-bonneville-bobber-tfc-2020",
+  "brand": "Triumph",
+  "model": "BONNEVILLE BOBBER TFC",
+  "year": 2020,
+  "category": "Custom",
+  "search_model": "Bonneville Bobber Tfc",
+  "pages": []
+ },
+ {
+  "id": "25229607-44e3-4875-b64b-b10f4122072a",
+  "slug": "triumph-bonneville-t100-2021",
+  "brand": "Triumph",
+  "model": "Bonneville T100",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Bonneville T100",
+  "pages": []
+ },
+ {
+  "id": "7fb79cac-905f-4b1b-9981-942ea323d5b7",
+  "slug": "triumph-bonneville-t100-bud-ekins-2020",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T100 BUD EKINS",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Bonneville T100 Bud Ekins",
+  "pages": []
+ },
+ {
+  "id": "e316a1ce-dfd6-427f-b1f0-0d4f313a9548",
+  "slug": "triumph-bonneville-t120-bud-ekins-2020",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 BUD EKINS",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Bud Ekins",
+  "pages": []
+ },
+ {
+  "id": "ef917f3a-8509-478b-b66f-2c918a5e5c2a",
+  "slug": "triumph-rocket-3-gt-2020",
+  "brand": "Triumph",
+  "model": "ROCKET 3 GT",
+  "year": 2020,
+  "category": "Custom",
+  "search_model": "Rocket 3 Gt",
+  "pages": []
+ },
+ {
+  "id": "db31ac25-f60b-4c22-a15b-42e4a6deae8c",
+  "slug": "triumph-rocket-3-gt-triple-black-2021",
+  "brand": "Triumph",
+  "model": "ROCKET 3 GT TRIPLE BLACK",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Rocket 3 Gt Triple Black",
+  "pages": []
+ },
+ {
+  "id": "d30ea254-d4ec-42a9-8e45-1a53d5f6233d",
+  "slug": "triumph-rocket-3-r-2020",
+  "brand": "Triumph",
+  "model": "ROCKET 3 R",
+  "year": 2020,
+  "category": "Custom",
+  "search_model": "Rocket 3 R",
+  "pages": []
+ },
+ {
+  "id": "5b6e3657-560f-48f8-addd-b13f1853e656",
+  "slug": "triumph-rocket-3-r-black-2021",
+  "brand": "Triumph",
+  "model": "ROCKET 3 R BLACK",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Rocket 3 R Black",
+  "pages": []
+ },
+ {
+  "id": "f05d2da0-928c-454d-af6a-91f5581e4204",
+  "slug": "triumph-rocket-3-tfc-2020",
+  "brand": "Triumph",
+  "model": "ROCKET 3 TFC",
+  "year": 2020,
+  "category": "Custom",
+  "search_model": "Rocket 3 Tfc",
+  "pages": []
+ },
+ {
+  "id": "e870e51f-666d-4bda-a764-0f8875fc2b63",
+  "slug": "triumph-scrambler-1200-bond-edition-2020",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 1200 BOND EDITION",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 Bond Edition",
+  "pages": []
+ },
+ {
+  "id": "64d94d9c-146d-4161-9be7-fb4dcf99e023",
+  "slug": "triumph-scrambler-1200-steve-mcqueen-edition-2021",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 1200 STEVE MCQUEEN EDITION",
+  "year": 2021,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 Steve Mcqueen Edition",
+  "pages": []
+ },
+ {
+  "id": "4113a99a-b0c1-4c24-af82-9a57c18e5e39",
+  "slug": "triumph-street-scrambler-sandstorm-2021",
+  "brand": "Triumph",
+  "model": "STREET SCRAMBLER SANDSTORM",
+  "year": 2021,
+  "category": "Trail",
+  "search_model": "Street Scrambler Sandstorm",
+  "pages": []
+ },
+ {
+  "id": "b7b588fc-a40b-4ac3-936c-e32f4e9cbf7f",
+  "slug": "triumph-street-triple-r-lrh-2020",
+  "brand": "Triumph",
+  "model": "STREET TRIPLE R (LRH)",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Street Triple R",
+  "pages": []
+ },
+ {
+  "id": "d73ce37b-dd6a-4116-84e5-26b1487e4428",
+  "slug": "triumph-street-twin-goldline-2021",
+  "brand": "Triumph",
+  "model": "STREET TWIN GOLDLINE",
+  "year": 2021,
+  "category": "Néo-rétro",
+  "search_model": "Street Twin Goldline",
+  "pages": []
+ },
+ {
+  "id": "eea09e4a-4daf-4062-b938-51cb70ac2015",
+  "slug": "triumph-thruxton-rs-showcase-2020",
+  "brand": "Triumph",
+  "model": "THRUXTON RS SHOWCASE",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "Thruxton Rs Showcase",
+  "pages": []
+ },
+ {
+  "id": "8372ea37-cf9c-4488-8497-351b41975ff0",
+  "slug": "triumph-tiger-1200-alpine-2020",
+  "brand": "Triumph",
+  "model": "TIGER 1200 ALPINE",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Alpine",
+  "pages": []
+ },
+ {
+  "id": "e195d768-05fc-46b2-8dd7-fc7e8c1de0db",
+  "slug": "triumph-tiger-1200-desert-2020",
+  "brand": "Triumph",
+  "model": "TIGER 1200 DESERT",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Desert",
+  "pages": []
+ },
+ {
+  "id": "06513de6-6dae-427d-94ed-0cd213456e89",
+  "slug": "triumph-tiger-900-2020",
+  "brand": "Triumph",
+  "model": "Tiger 900",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tiger 900",
+  "pages": []
+ },
+ {
+  "id": "e65614fe-7292-4e71-b74e-37ab49f32a96",
+  "slug": "triumph-tiger-900-gt-lrh-2020",
+  "brand": "Triumph",
+  "model": "TIGER 900 GT (LRH)",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tiger 900 GT",
+  "pages": []
+ },
+ {
+  "id": "0bac3675-cbd2-4270-979e-b01487efe1ba",
+  "slug": "triumph-tiger-900-gt-pro-2020",
+  "brand": "Triumph",
+  "model": "Tiger 900 GT Pro",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tiger 900 GT Pro",
+  "pages": []
+ },
+ {
+  "id": "1b4cb8fe-c739-426b-9d91-00a895c088d0",
+  "slug": "triumph-tiger-900-rally-2020",
+  "brand": "Triumph",
+  "model": "Tiger 900 Rally",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tiger 900 Rally",
+  "pages": []
+ },
+ {
+  "id": "882d6abe-9ae5-4f1c-96eb-a2037eef374f",
+  "slug": "triumph-tiger-900-rally-pro-2020",
+  "brand": "Triumph",
+  "model": "TIGER 900 RALLY PRO",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tiger 900 Rally Pro",
+  "pages": []
+ },
+ {
+  "id": "da2b94c5-e0b8-47fb-8c7b-94b83d959770",
+  "slug": "yamaha-r7-2021",
+  "brand": "Yamaha",
+  "model": "R7",
+  "year": 2021,
+  "category": "Sportive",
+  "search_model": "R7",
+  "pages": []
+ },
+ {
+  "id": "3bd87ce9-bd9f-42a3-9edd-6e453e47b2fc",
+  "slug": "yamaha-tenere-700-2020",
+  "brand": "Yamaha",
+  "model": "TENERE 700",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tenere 700",
+  "pages": []
+ },
+ {
+  "id": "66873798-2b37-4aa5-8ee5-418d99eaaca8",
+  "slug": "yamaha-tenere-700-rally-2020",
+  "brand": "Yamaha",
+  "model": "TENERE 700 RALLY",
+  "year": 2020,
+  "category": "Trail",
+  "search_model": "Tenere 700 Rally",
+  "pages": []
+ },
+ {
+  "id": "baaae822-d9e9-495d-8fa5-d7e3c3e39f04",
+  "slug": "yamaha-tracer-7-2021",
+  "brand": "Yamaha",
+  "model": "Tracer 7",
+  "year": 2021,
+  "category": "Trail",
+  "search_model": "Tracer 7",
+  "pages": []
+ },
+ {
+  "id": "53bcf6a1-aa9a-483e-a161-b49cd204f797",
+  "slug": "yamaha-tracer-7-gt-2021",
+  "brand": "Yamaha",
+  "model": "Tracer 7 GT",
+  "year": 2021,
+  "category": "Trail",
+  "search_model": "Tracer 7 GT",
+  "pages": []
+ },
+ {
+  "id": "cf575e6b-d1a1-44be-bbb4-a03726536a14",
+  "slug": "yamaha-tracer-9-2021",
+  "brand": "Yamaha",
+  "model": "Tracer 9",
+  "year": 2021,
+  "category": "Trail",
+  "search_model": "Tracer 9",
+  "pages": []
+ },
+ {
+  "id": "05e24e47-c427-4d7e-88f6-419184d72613",
+  "slug": "yamaha-xsr-125-2021",
+  "brand": "Yamaha",
+  "model": "XSR 125",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Xsr 125",
+  "pages": []
+ },
+ {
+  "id": "f08a62e3-6714-4264-9b43-f08ed08fa269",
+  "slug": "yamaha-xvs950cud-a-2020",
+  "brand": "Yamaha",
+  "model": "XVS950CUD-A",
+  "year": 2020,
+  "category": "Custom",
+  "search_model": "XV950 Bolt",
+  "pages": []
+ },
+ {
+  "id": "1d7a953a-4661-4480-bbfa-0bee5abf3393",
+  "slug": "yamaha-yzf1000-2020",
+  "brand": "Yamaha",
+  "model": "YZF1000",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "YZF-R1",
+  "pages": []
+ },
+ {
+  "id": "7469a370-07df-4639-9070-0c0e907a0a8e",
+  "slug": "yamaha-yzf1000d-2020",
+  "brand": "Yamaha",
+  "model": "YZF1000D",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "YZF-R1M",
+  "pages": []
+ }
+]

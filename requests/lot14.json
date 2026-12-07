@@ -1,0 +1,123 @@
+[
+ {
+  "id": "d098bf5e-dfbc-4240-be0d-ac9466bec390",
+  "slug": "cf-moto-650-gt-2019",
+  "brand": "CF Moto",
+  "model": "650 GT",
+  "year": 2019,
+  "category": "Sport-GT",
+  "search_model": "650 GT",
+  "pages": [
+   "https://www.motoplanete.com/cfmoto/7422/650-GT-2019/contact.html",
+   "https://www.motoplanete.com/cfmoto/10891/650-GT-2020/contact.html",
+   "https://www.cfmoto.com.au/model/650gt-abs",
+   "https://moto.motorionline.com/en/cfmoto-650gt-modello-caratteristiche-dotazione-informazioni/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "2cd0d691-1e08-459b-89fd-09cfdfa91271",
+  "slug": "cf-moto-650-mt-2020",
+  "brand": "CF Moto",
+  "model": "650 MT",
+  "year": 2020,
+  "category": "Trail routier",
+  "search_model": "650 MT",
+  "pages": [
+   "https://www.lerepairedesmotards.com/technique/fiches/tech-cf-moto-650-mt.php",
+   "https://moto-trips.com/motorcycle-catalog/cf-moto/650mt/2020"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "767eb43c-4e1b-4dfa-be59-92173d99807b",
+  "slug": "cf-moto-650-nk-tt-2016",
+  "brand": "CF Moto",
+  "model": "650 NK-TT",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "650 NK",
+  "pages": [
+   "https://www.lerepairedesmotards.com/technique/fiches/tech-cfmoto-650-nk-tt.php",
+   "https://www.cyclechaos.com/wiki/CF_Moto_650NK_Isle_of_Man_TT_Edition",
+   "https://bikereview.com.au/?p=25279"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "a90a73c9-434b-4926-9c9a-56327bc4fa97",
+  "slug": "cf-moto-675-nk-2025",
+  "brand": "CF Moto",
+  "model": "675 NK",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "675 NK",
+  "pages": [
+   "https://www.motoplanete.com/cfmoto/11280/675-NK-2025/contact.html",
+   "https://www.motorcyclespecs.co.za/model/CF_Moto/CF-Moto-675NK-2025.htm",
+   "https://cfmoto.ca/675nk-2026",
+   "https://paultan.org/2025/06/23/2025-cfmoto-675nk-naked-sports-in-malaysia-rm34k"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "d0437ac5-c8b6-4eb1-8547-831b82384276",
+  "slug": "cf-moto-700-cl-x-2023",
+  "brand": "CF Moto",
+  "model": "700 CL-X",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "700 CL-X Heritage",
+  "pages": [
+   "https://www.motoplanete.com/cfmoto/10787/700-CL-X-Heritage-2023/contact.html",
+   "https://cfmoto.ca/en/models/motos/700cl-x-heritage-2024",
+   "https://moto.motorionline.com/en/cfmoto-700cl-x-heritage-model-features-equipment-information/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "3aacc0f9-f8c9-4c67-934e-1b38aeb1b36f",
+  "slug": "cf-moto-700-mt-2024",
+  "brand": "CF Moto",
+  "model": "700 MT",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "700 MT",
+  "pages": [
+   "https://www.motoplanete.com/cfmoto/10717/700-MT-2024/contact.html",
+   "https://www.1000ps.com/en-gb/article/3012083/nueva-cfmoto-700mt-trail-2025",
+   "https://www.lerepairedesmotards.com/essais/motos/cfmoto-700-mt.php"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "62848054-f930-4597-95d8-e1bc996b39cc",
+  "slug": "cf-moto-800-mt-2022",
+  "brand": "CF Moto",
+  "model": "800 MT",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "800 MT Touring",
+  "pages": [
+   "https://www.motoplanete.com/cfmoto/9274/800-MT-Touring-2022/contact.html",
+   "https://www.motoplanete.com/cfmoto/10784/800-MT-Sport-2022/contact.html",
+   "https://www.zigwheels.my/new-motorcycles/cfmoto/800-mt/colors"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "18556d8e-a8e8-4194-bdd3-c66162b5d58a",
+  "slug": "cf-moto-800-mt-es-2026",
+  "brand": "CF Moto",
+  "model": "800 MT-ES",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "800 MT-ES",
+  "pages": [
+   "https://www.motoplanete.com/cfmoto/11831/800-MT-ES-2026/contact.html",
+   "https://www.motorcyclespecs.co.za/model/CF_Moto/cfmoto-800mt-es-2026.html",
+   "https://www.motofichas.com/marcas/cfmoto/800mt-es"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ }
+]

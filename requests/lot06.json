@@ -1,0 +1,482 @@
+[
+ {
+  "id": "ef5bb5e5-98fe-49c6-8981-e13529c3adf9",
+  "slug": "aprilia-rs-660-2020",
+  "brand": "Aprilia",
+  "model": "RS 660",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "RS 660",
+  "pages": []
+ },
+ {
+  "id": "e7ade1f5-d97e-40ab-8e86-82287c1c9f1b",
+  "slug": "benelli-trk-902-xplorer-2026",
+  "brand": "Benelli",
+  "model": "TRK 902 Xplorer",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "TRK 902 Xplorer",
+  "pages": []
+ },
+ {
+  "id": "de80d552-a421-462e-85c0-2f383d11be99",
+  "slug": "bmw-k-1600-gt-2022",
+  "brand": "BMW",
+  "model": "K 1600 GT",
+  "year": 2022,
+  "category": "Touring",
+  "search_model": "K 1600 GT",
+  "pages": []
+ },
+ {
+  "id": "423ec84a-0785-4ec9-b948-7380c2402052",
+  "slug": "cf-moto-450-cl-c-2024",
+  "brand": "CF Moto",
+  "model": "450 CL-C",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "450 CL-C",
+  "pages": []
+ },
+ {
+  "id": "51c48d7d-5745-44f8-a54d-2ba8d7687dda",
+  "slug": "ducati-ducati-diavel-for-bentley-2024",
+  "brand": "Ducati",
+  "model": "DUCATI DIAVEL FOR BENTLEY",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Diavel for Bentley",
+  "pages": []
+ },
+ {
+  "id": "b0efee40-87d2-4d18-97b3-9b3bc3a75ad2",
+  "slug": "harley-davidson-livewire-2020",
+  "brand": "Harley-Davidson",
+  "model": "Livewire",
+  "year": 2020,
+  "category": "Custom",
+  "search_model": "Livewire",
+  "pages": []
+ },
+ {
+  "id": "7bf878e6-cf8f-4ca6-b919-de746434a480",
+  "slug": "honda-cbr600r3-2024",
+  "brand": "Honda",
+  "model": "CBR600R3",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "CBR600RR",
+  "pages": []
+ },
+ {
+  "id": "3d99a848-9edd-4463-96d8-0c0ff5c62d04",
+  "slug": "husqvarna-vitpilen-401-2018",
+  "brand": "Husqvarna",
+  "model": "Vitpilen 401",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Vitpilen 401",
+  "pages": []
+ },
+ {
+  "id": "ff4869cf-b1c3-4fb7-bccb-b3e4e93d1b23",
+  "slug": "indian-sport-scout-2025",
+  "brand": "Indian",
+  "model": "Sport Scout",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Sport Scout",
+  "pages": []
+ },
+ {
+  "id": "58655892-0243-4e80-9be2-5231af8817bf",
+  "slug": "kawasaki-ninja-125-2019",
+  "brand": "Kawasaki",
+  "model": "Ninja 125",
+  "year": 2019,
+  "category": "Sportive",
+  "search_model": "Ninja 125",
+  "pages": []
+ },
+ {
+  "id": "bf17a23e-e91a-4e06-b82b-25e7ffe808c4",
+  "slug": "ktm-890-duke-r-2020",
+  "brand": "KTM",
+  "model": "890 Duke R",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "890 Duke R",
+  "pages": []
+ },
+ {
+  "id": "cda3783a-39d6-4de5-903a-6d54c9860c89",
+  "slug": "kymco-downtown-gt-125-2024",
+  "brand": "Kymco",
+  "model": "Downtown GT 125",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "Downtown GT 125",
+  "pages": []
+ },
+ {
+  "id": "4b86dfb3-659d-4f7a-af85-91654a7b6d81",
+  "slug": "moto-guzzi-v85-strada-2024",
+  "brand": "Moto Guzzi",
+  "model": "V85 Strada",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "V85 Strada",
+  "pages": []
+ },
+ {
+  "id": "295115e1-4afc-498a-9d94-aba97b0ed458",
+  "slug": "mv-agusta-lxp-orioli-2024",
+  "brand": "MV Agusta",
+  "model": "LXP Orioli",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "LXP Orioli",
+  "pages": []
+ },
+ {
+  "id": "cdc46fe4-6f43-4944-bfc9-83bbc880c240",
+  "slug": "piaggio-mp3-530-hpe-2022",
+  "brand": "Piaggio",
+  "model": "MP3 530 HPE",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "MP3 530 HPE",
+  "pages": []
+ },
+ {
+  "id": "1cef3e8a-8131-4b36-bb70-28578819f82b",
+  "slug": "royal-enfield-himalayan-450-2024",
+  "brand": "Royal Enfield",
+  "model": "Himalayan 450",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "Himalayan 450",
+  "pages": []
+ },
+ {
+  "id": "7db5d5a0-e0e0-48b1-bdc0-7aea3e8bed38",
+  "slug": "suzuki-gsx-s1000t-2022",
+  "brand": "Suzuki",
+  "model": "GSX-S1000T",
+  "year": 2022,
+  "category": "Sport-GT",
+  "search_model": "GSX-S1000T",
+  "pages": []
+ },
+ {
+  "id": "157f47db-096e-4bc3-9eae-943cb718f582",
+  "slug": "triumph-scrambler-400x-2024",
+  "brand": "Triumph",
+  "model": "Scrambler 400X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "Scrambler 400X",
+  "pages": []
+ },
+ {
+  "id": "d2de79e9-5a68-4e17-9920-f455cd5d6e5e",
+  "slug": "vespa-gts-300-hpe-2019",
+  "brand": "Vespa",
+  "model": "GTS 300 HPE",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "GTS 300 HPE",
+  "pages": []
+ },
+ {
+  "id": "19f221c7-fae4-4eef-adb3-0e225eab21cf",
+  "slug": "yamaha-mtt890d-s-2025",
+  "brand": "Yamaha",
+  "model": "MTT890D-S",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Tracer 9 GT",
+  "pages": []
+ },
+ {
+  "id": "0e44b66b-f548-4c67-80e9-28413f760b8e",
+  "slug": "zero-motorcycles-dsr-2024",
+  "brand": "Zero Motorcycles",
+  "model": "DSR",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "DSR",
+  "pages": []
+ },
+ {
+  "id": "d460c9b3-35ea-47c8-9932-bd1b1a86d65b",
+  "slug": "aprilia-tuono-v4-1100-rr-2019",
+  "brand": "Aprilia",
+  "model": "TUONO V4 1100 RR",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Tuono V4 1100 RR",
+  "pages": []
+ },
+ {
+  "id": "2c161984-315f-4395-ac76-547942f4bab0",
+  "slug": "benelli-leoncino-bobber-400-2025",
+  "brand": "Benelli",
+  "model": "Leoncino Bobber 400",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Leoncino Bobber 400",
+  "pages": []
+ },
+ {
+  "id": "cd952e64-6752-44a6-8cf1-018042d64ffc",
+  "slug": "bmw-k1600-gtl-2022",
+  "brand": "BMW",
+  "model": "K1600 GTL",
+  "year": 2022,
+  "category": "Touring",
+  "search_model": "K1600 GTL",
+  "pages": []
+ },
+ {
+  "id": "94fc69fc-55d0-4f14-a239-c7dde9fc6b4a",
+  "slug": "cf-moto-450-mt-2024",
+  "brand": "CF Moto",
+  "model": "450 MT",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "450 MT",
+  "pages": []
+ },
+ {
+  "id": "004322cc-dda4-4605-ac09-cf8d3e1efffd",
+  "slug": "ducati-hypermotard-698-mono-2024",
+  "brand": "Ducati",
+  "model": "Hypermotard 698 Mono",
+  "year": 2024,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 698 Mono",
+  "pages": []
+ },
+ {
+  "id": "4ec692fd-3fad-4b5a-8996-27ed492da8e5",
+  "slug": "harley-davidson-breakout-2018",
+  "brand": "Harley-Davidson",
+  "model": "Breakout",
+  "year": 2018,
+  "category": "Custom",
+  "search_model": "Breakout",
+  "pages": []
+ },
+ {
+  "id": "2c342a0f-5086-48c0-a2c8-45b64e61541e",
+  "slug": "honda-cbr650r-2024",
+  "brand": "Honda",
+  "model": "CBR650R",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "CBR650R",
+  "pages": []
+ },
+ {
+  "id": "0257bff6-5dda-49ef-bcaa-88d03aaf741d",
+  "slug": "husqvarna-vitpilen-701-2018",
+  "brand": "Husqvarna",
+  "model": "Vitpilen 701",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Vitpilen 701",
+  "pages": []
+ },
+ {
+  "id": "d625edad-f48f-453f-af6d-10f2c8a45366",
+  "slug": "indian-super-scout-2025",
+  "brand": "Indian",
+  "model": "Super Scout",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Super Scout",
+  "pages": []
+ },
+ {
+  "id": "d9645390-af90-465d-8274-4c770d5d9c45",
+  "slug": "kawasaki-w800-street-cafe-2019",
+  "brand": "Kawasaki",
+  "model": "W800 Street & Cafe",
+  "year": 2019,
+  "category": "Néo-rétro",
+  "search_model": "W800 Cafe",
+  "pages": []
+ },
+ {
+  "id": "c0ae5311-238e-4d57-9329-6302298bf94a",
+  "slug": "ktm-690-enduro-r-2019",
+  "brand": "KTM",
+  "model": "690 Enduro R",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "690 Enduro R",
+  "pages": []
+ },
+ {
+  "id": "db28e45e-72cb-43bf-a832-9e1c161ca93a",
+  "slug": "kymco-downtown-gt-350-2024",
+  "brand": "Kymco",
+  "model": "Downtown GT 350",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "Downtown GT 350",
+  "pages": []
+ },
+ {
+  "id": "9a4007a2-81d4-403a-95d0-19b973a2d0f1",
+  "slug": "moto-guzzi-v100-mandello-2023",
+  "brand": "Moto Guzzi",
+  "model": "V100 Mandello",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "V100 Mandello",
+  "pages": []
+ },
+ {
+  "id": "9fe8fb13-ba10-4a20-8f48-4a12c4999cb2",
+  "slug": "mv-agusta-superveloce-1000-serie-oro-2024",
+  "brand": "MV Agusta",
+  "model": "Superveloce 1000 Serie Oro",
+  "year": 2024,
+  "category": "Hypersport",
+  "search_model": "Superveloce 1000 Serie Oro",
+  "pages": []
+ },
+ {
+  "id": "9bbe82d6-5a28-40e5-bb76-c6306f762c05",
+  "slug": "piaggio-mp3-400-hpe-2021",
+  "brand": "Piaggio",
+  "model": "MP3 400 HPE",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "MP3 400 HPE",
+  "pages": []
+ },
+ {
+  "id": "da02c2b7-a55b-424f-b975-fbdd64c5e6b4",
+  "slug": "royal-enfield-bullet-350-2023",
+  "brand": "Royal Enfield",
+  "model": "Bullet 350",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Bullet 350",
+  "pages": []
+ },
+ {
+  "id": "a59f4c3a-e0d9-4e09-a196-b41b300dafe8",
+  "slug": "suzuki-gsx-s950u-2022",
+  "brand": "Suzuki",
+  "model": "GSX-S950U",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "GSX-S950",
+  "pages": []
+ },
+ {
+  "id": "f39e0da3-a351-4755-901a-48d34605b3bd",
+  "slug": "triumph-speed-400-2024",
+  "brand": "Triumph",
+  "model": "Speed 400",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Speed 400",
+  "pages": []
+ },
+ {
+  "id": "c7429af6-d64d-4c62-a813-fbe570732f5e",
+  "slug": "vespa-gts-300ie-2014",
+  "brand": "Vespa",
+  "model": "GTS 300ie",
+  "year": 2014,
+  "category": "Scooter",
+  "search_model": "GTS 300ie",
+  "pages": []
+ },
+ {
+  "id": "be7f6197-4cf6-4b8d-9d92-db0921450672",
+  "slug": "zero-motorcycles-sr-2024",
+  "brand": "Zero Motorcycles",
+  "model": "SR",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "SR",
+  "pages": []
+ },
+ {
+  "id": "aad11ab9-4428-46ac-9976-e67954d259fd",
+  "slug": "aprilia-dorsoduro-1200-2016",
+  "brand": "Aprilia",
+  "model": "Dorsoduro 1200",
+  "year": 2016,
+  "category": "Supermotard",
+  "search_model": "Dorsoduro 1200",
+  "pages": []
+ },
+ {
+  "id": "a3840073-1c1c-440b-914f-c8b1efe0815b",
+  "slug": "benelli-tornado-500-2024",
+  "brand": "Benelli",
+  "model": "Tornado 500",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Tornado 500",
+  "pages": []
+ },
+ {
+  "id": "2ae791db-0b7a-4f4f-8b29-ad01f63ca7f1",
+  "slug": "bmw-r18-b-2022",
+  "brand": "BMW",
+  "model": "R18 B",
+  "year": 2022,
+  "category": "Custom",
+  "search_model": "R18 B",
+  "pages": []
+ },
+ {
+  "id": "3aacc0f9-f8c9-4c67-934e-1b38aeb1b36f",
+  "slug": "cf-moto-700-mt-2024",
+  "brand": "CF Moto",
+  "model": "700 MT",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "700 MT",
+  "pages": []
+ },
+ {
+  "id": "cd9c5cd7-4b6b-4313-958f-8d020cec0dba",
+  "slug": "ducati-monster-1200-2024",
+  "brand": "Ducati",
+  "model": "Monster 1200",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Monster 1200",
+  "pages": []
+ },
+ {
+  "id": "8bcdb98b-374d-4e00-8ee1-4ed79d85379a",
+  "slug": "harley-davidson-fat-bob-2018",
+  "brand": "Harley-Davidson",
+  "model": "Fat Bob",
+  "year": 2018,
+  "category": "Custom",
+  "search_model": "Fat Bob",
+  "pages": []
+ },
+ {
+  "id": "55447200-e674-462b-98b3-d4fadb88c603",
+  "slug": "husqvarna-701-enduro-2016",
+  "brand": "Husqvarna",
+  "model": "701 Enduro",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "701 Enduro",
+  "pages": []
+ }
+]

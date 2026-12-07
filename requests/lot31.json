@@ -1,0 +1,534 @@
+[
+ {
+  "id": "33ef6611-a239-4200-9c71-55710d16d74b",
+  "slug": "honda-cb-500-1993",
+  "brand": "Honda",
+  "model": "CB 500",
+  "year": 1993,
+  "category": "Roadster",
+  "search_model": "CB500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB500",
+   "https://bikez.com/motorcycles/honda_cb500_1993.php",
+   "https://bikez.com/motorcycles/honda_cb500_1994.php"
+  ]
+ },
+ {
+  "id": "a9430631-9811-43c4-890b-0a75237418ab",
+  "slug": "honda-cb500s-1998",
+  "brand": "Honda",
+  "model": "CB500S",
+  "year": 1998,
+  "category": "Roadster",
+  "search_model": "CB500S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB500S",
+   "https://bikez.com/motorcycles/honda_cb500s_1998.php",
+   "https://bikez.com/motorcycles/honda_cb500s_1999.php"
+  ]
+ },
+ {
+  "id": "ce2629d5-3a7b-4d85-97ca-7bb9561eab83",
+  "slug": "honda-cbr1100xx-super-blackbird-1996",
+  "brand": "Honda",
+  "model": "CBR1100XX Super Blackbird",
+  "year": 1996,
+  "category": "Sport-GT",
+  "search_model": "CBR1100XX Blackbird",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR1100XX_Blackbird",
+   "https://bikez.com/motorcycles/honda_cbr1100xx_blackbird_1996.php",
+   "https://bikez.com/motorcycles/honda_cbr1100xx_blackbird_1997.php"
+  ]
+ },
+ {
+  "id": "d3e81b82-13d8-40b3-88c8-1b4599166cb5",
+  "slug": "honda-gl1800-2001",
+  "brand": "Honda",
+  "model": "GL1800",
+  "year": 2001,
+  "category": "Touring",
+  "search_model": "GL1800 Gold Wing",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_GL1800_Gold_Wing",
+   "https://bikez.com/motorcycles/honda_gl1800_gold_wing_2001.php",
+   "https://bikez.com/motorcycles/honda_gl1800_gold_wing_2002.php"
+  ]
+ },
+ {
+  "id": "e505e451-5d93-4352-a7be-fd60ecd2c081",
+  "slug": "honda-nt650v-1998",
+  "brand": "Honda",
+  "model": "NT650V",
+  "year": 1998,
+  "category": "Touring",
+  "search_model": "NT650V Deauville",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NT650V_Deauville",
+   "https://bikez.com/motorcycles/honda_nt650v_deauville_1998.php",
+   "https://bikez.com/motorcycles/honda_nt650v_deauville_1999.php"
+  ]
+ },
+ {
+  "id": "057180b8-5b3b-4e7d-9d46-448aaa36da38",
+  "slug": "honda-slr650-1996",
+  "brand": "Honda",
+  "model": "SLR650",
+  "year": 1996,
+  "category": "Trail",
+  "search_model": "SLR650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_SLR650",
+   "https://bikez.com/motorcycles/honda_slr650_1996.php",
+   "https://bikez.com/motorcycles/honda_slr650_1997.php"
+  ]
+ },
+ {
+  "id": "2c165a11-910a-4d23-a4f6-18c0ab700fc2",
+  "slug": "honda-st-1300-a-2002",
+  "brand": "Honda",
+  "model": "ST 1300 A",
+  "year": 2002,
+  "category": "Touring",
+  "search_model": "ST1300 Pan European",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_ST1300_Pan_European",
+   "https://bikez.com/motorcycles/honda_st1300_pan_european_2002.php",
+   "https://bikez.com/motorcycles/honda_st1300_pan_european_2003.php"
+  ]
+ },
+ {
+  "id": "4519d8ea-8f0e-441b-b9e3-47de8f2a0fd0",
+  "slug": "honda-vfr-800-fi-1997",
+  "brand": "Honda",
+  "model": "VFR 800 FI",
+  "year": 1997,
+  "category": "Sport-GT",
+  "search_model": "VFR800FI",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VFR800FI",
+   "https://bikez.com/motorcycles/honda_vfr800fi_1997.php",
+   "https://bikez.com/motorcycles/honda_vfr800fi_1998.php"
+  ]
+ },
+ {
+  "id": "cd17629b-dd8c-4531-82c5-d6f04734f848",
+  "slug": "honda-vt-1100-c3-1998",
+  "brand": "Honda",
+  "model": "VT 1100 C3",
+  "year": 1998,
+  "category": "Custom",
+  "search_model": "VT1100C3 Shadow Aero",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT1100C3_Shadow_Aero",
+   "https://bikez.com/motorcycles/honda_vt1100c3_shadow_aero_1998.php",
+   "https://bikez.com/motorcycles/honda_vt1100c3_shadow_aero_1999.php"
+  ]
+ },
+ {
+  "id": "efccc303-fb3c-4088-9087-8fa9eadc32ae",
+  "slug": "honda-vt1100-c2-1995",
+  "brand": "Honda",
+  "model": "VT1100 C2",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "VT1100C2 Shadow ACE",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT1100C2_Shadow_ACE",
+   "https://bikez.com/motorcycles/honda_vt1100c2_shadow_ace_1995.php",
+   "https://bikez.com/motorcycles/honda_vt1100c2_shadow_ace_1996.php"
+  ]
+ },
+ {
+  "id": "52020234-3795-4ffc-8420-3da3a6f23dce",
+  "slug": "honda-vt750c2-1997",
+  "brand": "Honda",
+  "model": "VT750C2",
+  "year": 1997,
+  "category": "Custom",
+  "search_model": "VT750C2 Shadow ACE",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT750C2_Shadow_ACE",
+   "https://bikez.com/motorcycles/honda_vt750c2_shadow_ace_1997.php",
+   "https://bikez.com/motorcycles/honda_vt750c2_shadow_ace_1998.php"
+  ]
+ },
+ {
+  "id": "8abdd005-303d-4c44-8e2e-6379aa6a7c2d",
+  "slug": "honda-vt750dc-shadow-spirit-2000",
+  "brand": "Honda",
+  "model": "VT750DC Shadow Spirit",
+  "year": 2000,
+  "category": "Custom",
+  "search_model": "VT750DC Shadow Spirit",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT750DC_Shadow_Spirit",
+   "https://bikez.com/motorcycles/honda_vt750dc_shadow_spirit_2000.php",
+   "https://bikez.com/motorcycles/honda_vt750dc_shadow_spirit_2001.php"
+  ]
+ },
+ {
+  "id": "78576d23-7dce-4b56-8396-01aec2c265b0",
+  "slug": "honda-vtx1800-2001",
+  "brand": "Honda",
+  "model": "VTX1800",
+  "year": 2001,
+  "category": "Roadster",
+  "search_model": "VTX1800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VTX1800",
+   "https://bikez.com/motorcycles/honda_vtx1800_2001.php",
+   "https://bikez.com/motorcycles/honda_vtx1800_2002.php"
+  ]
+ },
+ {
+  "id": "6e08bb82-f28c-449a-b2ad-632ac87fbbbb",
+  "slug": "honda-xl1000v-1999",
+  "brand": "Honda",
+  "model": "XL1000V",
+  "year": 1999,
+  "category": "Trail",
+  "search_model": "XL1000V Varadero",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+   "https://bikez.com/motorcycles/honda_xl1000v_varadero_1999.php",
+   "https://bikez.com/motorcycles/honda_xl1000v_varadero_2000.php"
+  ]
+ },
+ {
+  "id": "f90088dc-8aca-4a39-871d-3891967ccaaf",
+  "slug": "honda-xl650v-transalp-2000",
+  "brand": "Honda",
+  "model": "XL650V TRANSALP",
+  "year": 2000,
+  "category": "Trail",
+  "search_model": "XL650V Transalp",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL650V_Transalp",
+   "https://bikez.com/motorcycles/honda_xl650v_transalp_2000.php",
+   "https://bikez.com/motorcycles/honda_xl650v_transalp_2001.php"
+  ]
+ },
+ {
+  "id": "951c32ca-c493-441e-9a93-68d80d52605a",
+  "slug": "honda-xrv750-africa-twin-1990",
+  "brand": "Honda",
+  "model": "XRV750 Africa Twin",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XRV750 Africa Twin",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XRV750_Africa_Twin",
+   "https://bikez.com/motorcycles/honda_xrv750_africa_twin_1990.php",
+   "https://bikez.com/motorcycles/honda_xrv750_africa_twin_1991.php"
+  ]
+ },
+ {
+  "id": "ec63ef20-47df-41a4-adc6-7c9eafa64621",
+  "slug": "suzuki-gr650-tempter-1990",
+  "brand": "Suzuki",
+  "model": "GR650 Tempter",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "GR650 Tempter",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GR650_Tempter",
+   "https://bikez.com/motorcycles/suzuki_gr650_tempter_1990.php",
+   "https://bikez.com/motorcycles/suzuki_gr650_tempter_1991.php"
+  ]
+ },
+ {
+  "id": "dfdd4029-0c2d-47db-9182-c4779c8230dd",
+  "slug": "suzuki-vs-400-intruder-1996",
+  "brand": "Suzuki",
+  "model": "VS 400 Intruder",
+  "year": 1996,
+  "category": "Custom",
+  "search_model": "Intruder 400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Intruder_400",
+   "https://bikez.com/motorcycles/suzuki_intruder_400_1996.php",
+   "https://bikez.com/motorcycles/suzuki_intruder_400_1997.php"
+  ]
+ },
+ {
+  "id": "49909d56-61c4-43e2-9049-5937e8e45c19",
+  "slug": "suzuki-vs-600-intruder-1995",
+  "brand": "Suzuki",
+  "model": "VS 600 Intruder",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "Intruder 600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Intruder_600",
+   "https://bikez.com/motorcycles/suzuki_intruder_600_1995.php",
+   "https://bikez.com/motorcycles/suzuki_intruder_600_1996.php"
+  ]
+ },
+ {
+  "id": "2b1ebc77-5c0f-440c-bdbb-3ed40fcfd213",
+  "slug": "suzuki-vs-700-intruder-1990",
+  "brand": "Suzuki",
+  "model": "VS 700 Intruder",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "Intruder 700",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Intruder_700",
+   "https://bikez.com/motorcycles/suzuki_intruder_700_1990.php",
+   "https://bikez.com/motorcycles/suzuki_intruder_700_1991.php"
+  ]
+ },
+ {
+  "id": "0e48d9f7-eb6e-429c-9f34-8a786d243b35",
+  "slug": "suzuki-vs-800-glp-1992",
+  "brand": "Suzuki",
+  "model": "VS 800 GLP",
+  "year": 1992,
+  "category": "Custom",
+  "search_model": "Intruder 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Intruder_800",
+   "https://bikez.com/motorcycles/suzuki_intruder_800_1992.php",
+   "https://bikez.com/motorcycles/suzuki_intruder_800_1993.php"
+  ]
+ },
+ {
+  "id": "b34f0e6a-8d81-4d90-8630-cec805464c17",
+  "slug": "suzuki-vs-800-intruder-1994",
+  "brand": "Suzuki",
+  "model": "VS 800 Intruder",
+  "year": 1994,
+  "category": "Custom",
+  "search_model": "Intruder 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_Intruder_800",
+   "https://bikez.com/motorcycles/suzuki_intruder_800_1994.php",
+   "https://bikez.com/motorcycles/suzuki_intruder_800_1995.php"
+  ]
+ },
+ {
+  "id": "ac1342ed-0c6d-429b-8e59-05749a59b7c3",
+  "slug": "yamaha-fjr1300-2001",
+  "brand": "Yamaha",
+  "model": "FJR1300",
+  "year": 2001,
+  "category": "Sport-GT",
+  "search_model": "FJR1300",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FJR1300",
+   "https://bikez.com/motorcycles/yamaha_fjr1300_2001.php",
+   "https://bikez.com/motorcycles/yamaha_fjr1300_2002.php"
+  ]
+ },
+ {
+  "id": "94daa469-7e6f-471d-9409-b54c194876f7",
+  "slug": "yamaha-fz6-s-2004",
+  "brand": "Yamaha",
+  "model": "FZ6-S",
+  "year": 2004,
+  "category": "Roadster",
+  "search_model": "FZ6 Fazer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZ6_Fazer",
+   "https://bikez.com/motorcycles/yamaha_fz6_fazer_2004.php",
+   "https://bikez.com/motorcycles/yamaha_fz6_fazer_2005.php"
+  ]
+ },
+ {
+  "id": "54c18ed1-26e6-4869-b909-571a472b0205",
+  "slug": "yamaha-fzs1000-2001",
+  "brand": "Yamaha",
+  "model": "FZS1000",
+  "year": 2001,
+  "category": "Roadster",
+  "search_model": "FZS1000 Fazer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZS1000_Fazer",
+   "https://bikez.com/motorcycles/yamaha_fzs1000_fazer_2001.php",
+   "https://bikez.com/motorcycles/yamaha_fzs1000_fazer_2002.php"
+  ]
+ },
+ {
+  "id": "e90b28ad-5ed2-48a5-b28c-d5f78e452d9e",
+  "slug": "yamaha-fzs600-1998",
+  "brand": "Yamaha",
+  "model": "FZS600",
+  "year": 1998,
+  "category": "Roadster",
+  "search_model": "FZS600 Fazer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZS600_Fazer",
+   "https://bikez.com/motorcycles/yamaha_fzs600_fazer_1998.php",
+   "https://bikez.com/motorcycles/yamaha_fzs600_fazer_1999.php"
+  ]
+ },
+ {
+  "id": "4f780a68-506a-4549-a1f8-92050e641343",
+  "slug": "yamaha-xv1600-wildstar-1999",
+  "brand": "Yamaha",
+  "model": "XV1600 Wildstar",
+  "year": 1999,
+  "category": "Custom",
+  "search_model": "XV1600 Wild Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XV1600_Wild_Star",
+   "https://bikez.com/motorcycles/yamaha_xv1600_wild_star_1999.php",
+   "https://bikez.com/motorcycles/yamaha_xv1600_wild_star_2000.php"
+  ]
+ },
+ {
+  "id": "66eff995-a1b9-4e6f-8a04-863ae33416e1",
+  "slug": "yamaha-xv1600a-1999",
+  "brand": "Yamaha",
+  "model": "XV1600A",
+  "year": 1999,
+  "category": "Custom",
+  "search_model": "XV1600A Wild Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XV1600A_Wild_Star",
+   "https://bikez.com/motorcycles/yamaha_xv1600a_wild_star_1999.php",
+   "https://bikez.com/motorcycles/yamaha_xv1600a_wild_star_2000.php"
+  ]
+ },
+ {
+  "id": "ba5ba947-3dec-4a4f-9bf1-6727ebcd447e",
+  "slug": "yamaha-xvs1100-dragstar-1999",
+  "brand": "Yamaha",
+  "model": "XVS1100 DragStar",
+  "year": 1999,
+  "category": "Custom",
+  "search_model": "XVS1100 Drag Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS1100_Drag_Star",
+   "https://bikez.com/motorcycles/yamaha_xvs1100_drag_star_1999.php",
+   "https://bikez.com/motorcycles/yamaha_xvs1100_drag_star_2000.php"
+  ]
+ },
+ {
+  "id": "d064cee6-73e0-427d-8c6b-646637751fb0",
+  "slug": "yamaha-xvs1100a-drag-star-classic-2000",
+  "brand": "Yamaha",
+  "model": "XVS1100A Drag Star Classic",
+  "year": 2000,
+  "category": "Custom",
+  "search_model": "XVS1100A Drag Star Classic",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS1100A_Drag_Star_Classic",
+   "https://bikez.com/motorcycles/yamaha_xvs1100a_drag_star_classic_2000.php",
+   "https://bikez.com/motorcycles/yamaha_xvs1100a_drag_star_classic_2001.php"
+  ]
+ },
+ {
+  "id": "596e49d7-b168-4175-b3c5-5652b6864dd0",
+  "slug": "yamaha-xvs650-1997",
+  "brand": "Yamaha",
+  "model": "XVS650",
+  "year": 1997,
+  "category": "Custom",
+  "search_model": "XVS650 Drag Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS650_Drag_Star",
+   "https://bikez.com/motorcycles/yamaha_xvs650_drag_star_1997.php",
+   "https://bikez.com/motorcycles/yamaha_xvs650_drag_star_1998.php"
+  ]
+ },
+ {
+  "id": "966a90d3-5904-4cde-8989-293e527f4ce8",
+  "slug": "yamaha-xvs650a-1998",
+  "brand": "Yamaha",
+  "model": "XVS650A",
+  "year": 1998,
+  "category": "Custom",
+  "search_model": "XVS650A Drag Star Classic",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS650A_Drag_Star_Classic",
+   "https://bikez.com/motorcycles/yamaha_xvs650a_drag_star_classic_1998.php",
+   "https://bikez.com/motorcycles/yamaha_xvs650a_drag_star_classic_1999.php"
+  ]
+ },
+ {
+  "id": "3c1e900b-8ede-4e29-8dbc-d2c87e2ed19a",
+  "slug": "yamaha-yzf-r1-09-2009",
+  "brand": "Yamaha",
+  "model": "YZF R1 09",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "YZF-R1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R1",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_2009.php",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_2010.php"
+  ]
+ },
+ {
+  "id": "53675ef4-090a-486d-bc4b-3495fd10e042",
+  "slug": "yamaha-yzf-r1-2000",
+  "brand": "Yamaha",
+  "model": "YZF-R1",
+  "year": 2000,
+  "category": "Sportive",
+  "search_model": "YZF-R1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R1",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_2000.php",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_2001.php"
+  ]
+ },
+ {
+  "id": "862dff6f-7499-4b2f-9b10-4c94df44b454",
+  "slug": "yamaha-yzf-r1-1999",
+  "brand": "Yamaha",
+  "model": "YZF-R1",
+  "year": 1999,
+  "category": "Sportive",
+  "search_model": "YZF-R1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R1",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_1999.php",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_2000.php"
+  ]
+ },
+ {
+  "id": "1c0cd113-60bc-481b-8cbf-6737962fe68e",
+  "slug": "yamaha-yzf-r6-2002",
+  "brand": "Yamaha",
+  "model": "YZF-R6",
+  "year": 2002,
+  "category": "Sportive",
+  "search_model": "YZF-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2002.php",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2003.php"
+  ]
+ },
+ {
+  "id": "158a008b-033f-4a0d-bb62-15634ab2cf06",
+  "slug": "yamaha-yzf-r6-2004",
+  "brand": "Yamaha",
+  "model": "YZF-R6",
+  "year": 2004,
+  "category": "Sportive",
+  "search_model": "YZF-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2004.php",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2005.php"
+  ]
+ },
+ {
+  "id": "2f0fbf12-6f7d-4b96-922c-bcf8f5bbcb2d",
+  "slug": "yamaha-yzf-r6-1999",
+  "brand": "Yamaha",
+  "model": "YZF-R6",
+  "year": 1999,
+  "category": "Sportive",
+  "search_model": "YZF-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_1999.php",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2000.php"
+  ]
+ }
+]

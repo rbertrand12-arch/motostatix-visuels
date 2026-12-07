@@ -1,0 +1,88 @@
+[
+ {
+  "id": "a80f7577-20cd-4796-b64c-6a2b2fd0d422",
+  "slug": "honda-cb500fac-2026",
+  "brand": "Honda",
+  "model": "CB500FAC",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "CB500 Hornet",
+  "pages": [
+   "https://www.honda.co.uk/motorcycles/range/street/cb500-hornet/overview.html"
+  ]
+ },
+ {
+  "id": "1b834302-67e3-44de-9beb-b9baeb491a57",
+  "slug": "indian-chief-vintage-2026",
+  "brand": "Indian",
+  "model": "Chief Vintage",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Chief Vintage",
+  "pages": [
+   "https://www.indianmotorcycle.com/en-us/chief-vintage/"
+  ]
+ },
+ {
+  "id": "8e1ef801-167a-4005-8fce-2b6e9fa77048",
+  "slug": "bmw-ce-02-2024",
+  "brand": "BMW",
+  "model": "CE 02",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "CE 02",
+  "pages": [
+   "https://www.bmw-motorrad.co.uk/en/models/urban_mobility/ce02.html",
+   "https://www.press.bmwgroup.com/global/article/detail/T0425346EN/the-new-bmw-ce-02"
+  ]
+ },
+ {
+  "id": "a81fcd07-5303-4f11-913a-763dc0f4ecce",
+  "slug": "honda-cbr500rac-2026",
+  "brand": "Honda",
+  "model": "CBR500RAC",
+  "year": 2026,
+  "category": "Sportive",
+  "search_model": "CBR500R",
+  "pages": [
+   "https://www.honda.co.uk/motorcycles/range/supersports/cbr500r/overview.html"
+  ]
+ },
+ {
+  "id": "3b615520-a283-4b2f-a5f4-d707a39cbc3b",
+  "slug": "aprilia-rs-457-2024",
+  "brand": "Aprilia",
+  "model": "RS 457",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "RS 457",
+  "pages": [
+   "https://www.aprilia.com/en_EN/models/rs-457/"
+  ]
+ },
+ {
+  "id": "4783d8e5-63fb-43cc-8869-466d6395e754",
+  "slug": "harley-davidson-street-glide-117-2024",
+  "brand": "Harley-Davidson",
+  "model": "Street Glide 117",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Street Glide 117",
+  "pages": [
+   "https://www.harley-davidson.com/fr/fr/motorcycles/street-glide.html"
+  ]
+ },
+ {
+  "id": "17dc6b17-49e7-47db-8102-32e5e0da887f",
+  "slug": "honda-cmx1100d3-2025",
+  "brand": "Honda",
+  "model": "CMX1100D3",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Rebel 1100",
+  "pages": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/rebel-1100/overview.html",
+   "https://www.honda.co.uk/motorcycles/range/street/cmx1100-rebel/overview.html"
+  ]
+ }
+]

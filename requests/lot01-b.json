@@ -1,0 +1,115 @@
+[
+ {
+  "id": "0b3cbc88-e9fb-4ffd-bc04-15b53fc5b8c5",
+  "slug": "honda-cb750-hornet-e-clutch-2026",
+  "brand": "Honda",
+  "model": "CB750 Hornet E-Clutch",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": [
+   "https://www.honda.co.uk/motorcycles/range/street/hornet.html",
+   "https://powersports.honda.com/motorcycle/standard/cb750-hornet/2026/cb750-hornet-e-clutch"
+  ]
+ },
+ {
+  "id": "fac7d990-6c88-422a-940a-86aee3a31ec5",
+  "slug": "suzuki-sv650gx-2026",
+  "brand": "Suzuki",
+  "model": "SV650GX",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": [
+   "https://www.motoplanete.com/suzuki/11722/SV-7GX-2026/contact.html"
+  ]
+ },
+ {
+  "id": "45c08bac-ccff-41c3-9aba-7de75dc4e3e2",
+  "slug": "yamaha-tracer-7-y-amt-2026",
+  "brand": "Yamaha",
+  "model": "Tracer 7 Y-AMT",
+  "year": 2026,
+  "category": "Trail",
+  "pages": [
+   "https://www.motoplanete.com/yamaha/11647/Tracer-7-2026/contact.html"
+  ]
+ },
+ {
+  "id": "9a61c5fe-a0f9-4a5e-a80e-be0f4cb0d2cb",
+  "slug": "yamaha-wr125-a-2026",
+  "brand": "Yamaha",
+  "model": "WR125-A",
+  "year": 2026,
+  "category": "Enduro",
+  "pages": [
+   "https://www.motoplanete.com/yamaha/11623/WR-125-R-2026/contact.html"
+  ]
+ },
+ {
+  "id": "c1ac454c-5aba-4371-913e-fcafcd2050ec",
+  "slug": "ktm-1390-super-adventure-s-2025",
+  "brand": "KTM",
+  "model": "1390 Super Adventure S",
+  "year": 2025,
+  "category": "Trail routier",
+  "pages": [
+   "https://www.ktm.com/it-ch/models/adventure/2025-ktm-1390-superadventures.html"
+  ]
+ },
+ {
+  "id": "18daf292-2ee1-4355-ae55-503378d3f900",
+  "slug": "triumph-scrambler-400-xc-2026",
+  "brand": "Triumph",
+  "model": "Scrambler 400 XC",
+  "year": 2026,
+  "category": "Trail",
+  "pages": [
+   "https://www.motorcyclespecs.co.za/model/triu/triumph-scrambler-400xc-2026.html",
+   "https://www.motoo.com.br/triumph/scrambler-400-xc/fotos/1600_1200/10900_1.html"
+  ]
+ },
+ {
+  "id": "e379d19f-346a-411d-80b2-61725cb1fcd7",
+  "slug": "ducati-panigale-v4-lamborghini-2026",
+  "brand": "Ducati",
+  "model": "Panigale V4 Lamborghini",
+  "year": 2026,
+  "category": "Sportive",
+  "pages": [
+   "https://www.motoplanete.com/ducati/11261/1100-Panigale-V4-Lamborghini-2025/contact.html",
+   "https://www.ducati.com/ww/en/bikes/panigale/panigale-v4-lamborghini"
+  ]
+ },
+ {
+  "id": "29400e0e-fb1f-45d2-a566-3bff12288727",
+  "slug": "ktm-1390-super-duke-rr-2026",
+  "brand": "KTM",
+  "model": "1390 Super Duke RR",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": [
+   "https://www.motoplanete.com/ktm/12118/Superduke-1390-RR-2026/contact.html",
+   "https://www.ktm.com/it-ch/models/naked-bike/2026-ktm-1390-superdukerr.html"
+  ]
+ },
+ {
+  "id": "7cebb518-ee3d-494c-a10e-900b5337f09b",
+  "slug": "ktm-freeride-e-2026",
+  "brand": "KTM",
+  "model": "Freeride E",
+  "year": 2026,
+  "category": "Trail",
+  "pages": [
+   "https://www.ktm.com/en-eg/models/electric/freeride/2027-ktm-freeridee.html"
+  ]
+ },
+ {
+  "id": "69d3ca19-c1fc-40f6-aaee-fe70fbbf8ff6",
+  "slug": "suzuki-gsx800t-2025",
+  "brand": "Suzuki",
+  "model": "GSX800T",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "pages": [],
+  "search_model": "GSX-8T"
+ }
+]

@@ -1,0 +1,5619 @@
+[
+ {
+  "catalog_id": "376ab4f6-f474-4dad-88a3-6411ca77682a",
+  "lot": "lot37",
+  "label": "MV Agusta Superveloce 800 (2020)",
+  "base": "mv-agusta-superveloce-800-2020-376a-23d28f63cf1a.webp",
+  "sha": "23d28f63cf1a5a5f8f31fc366bee83716301d513d417eb39dd3d71832f6ad5ec",
+  "points": {
+   "frontAxle": {
+    "x": 1262.6,
+    "y": 742.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1013.5,
+    "y": 355.7
+   },
+   "peg": {
+    "x": 570.5,
+    "y": 691.5
+   },
+   "rearAxle": {
+    "x": 300.2,
+    "y": 728.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.9
+   },
+   "seat": {
+    "x": 544.9,
+    "y": 366.9
+   }
+  },
+  "source_url": "https://www.mvagusta.com/media/5b7d8a79-e3c4-435d-9830-c944cea68f3d/conversions/main-m.png",
+  "source_page": "https://www.mvagusta.com/us/en/models/f3",
+  "rights": "site_constructeur",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "46fbd694-8308-4da9-84ee-d93b649ebdd8",
+  "lot": "lot37",
+  "label": "Fantic Stealth 500 (2026)",
+  "base": "fantic-stealth-500-2026-46fb-0617fef2d903.webp",
+  "sha": "0617fef2d903dd759ab69628ba9d533706b58192137ee01bee3617da7affdcdc",
+  "points": {
+   "frontAxle": {
+    "x": 1267.8,
+    "y": 747.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 957.5,
+    "y": 216.5
+   },
+   "peg": {
+    "x": 605.7,
+    "y": 697.9
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 731.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 936.0
+   },
+   "seat": {
+    "x": 533.7,
+    "y": 371.7
+   }
+  },
+  "source_url": "https://www.fantic.com//Uploads/Veicoli/d88e49097ebc435f9ec3de9a1f24f521.jpg?v=1.0&w=950&h=570&bkg=fff",
+  "source_page": "https://fantic.com/at-fr/moto/street/stealth-500_iac0r",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5c11baa7-a5fe-4552-b058-ef121ed50c49",
+  "lot": "lot37",
+  "label": "MV Agusta F3 RR (2024)",
+  "base": "mv-agusta-f3-rr-2024-5c11-df1aedec1805.webp",
+  "sha": "df1aedec1805c5e99218181de073033ae1a0c721797acc96f93331591c2c05e9",
+  "points": {
+   "frontAxle": {
+    "x": 1262.6,
+    "y": 738.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1023.1,
+    "y": 350.9
+   },
+   "peg": {
+    "x": 568.9,
+    "y": 681.9
+   },
+   "rearAxle": {
+    "x": 295.4,
+    "y": 725.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.6
+   },
+   "seat": {
+    "x": 543.3,
+    "y": 365.3
+   }
+  },
+  "source_url": "https://www.mvagusta.com/images/models/f3/main-xl.png",
+  "source_page": "https://www.mvagusta.com/us/en/models/f3",
+  "rights": "site_constructeur",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "71f8bc82-93ba-4d2d-a147-3b6ae5f65b93",
+  "lot": "lot37",
+  "label": "MV Agusta Enduro Veloce (2025)",
+  "base": "mv-agusta-enduro-veloce-2025-71f8-9f92d899a045.webp",
+  "sha": "9f92d899a045685fe7e1b99135ad66320d8da863c2f9338f81843783024a9da4",
+  "points": {
+   "frontAxle": {
+    "x": 1266.2,
+    "y": 742.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 893.6,
+    "y": 230.9
+   },
+   "peg": {
+    "x": 660.0,
+    "y": 736.3
+   },
+   "rearAxle": {
+    "x": 298.6,
+    "y": 747.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.3
+   },
+   "seat": {
+    "x": 592.9,
+    "y": 434.0
+   }
+  },
+  "source_url": "https://www.mvagusta.com/images/models/enduro-veloce/main-xl.png",
+  "source_page": "https://www.mvagusta.com/us/en/models/enduro-veloce",
+  "rights": "site_constructeur",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "001d794c-e2ad-4ba4-9b80-f89417b40a14",
+  "lot": "lot39a",
+  "label": "BMW R 80 R (1993)",
+  "base": "bmw-r-80-r-1993-001d-d3f0baebdfe8.webp",
+  "sha": "d3f0baebdfe806bbcfbfda6d6115eb8f01b81a669445b1ae432632a9c5d85e23",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 765.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1003.9,
+    "y": 286.9
+   },
+   "peg": {
+    "x": 575.3,
+    "y": 728.3
+   },
+   "rearAxle": {
+    "x": 293.8,
+    "y": 741.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 426.0
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4254/34980619270_0d99ff5e7f_b.jpg",
+  "source_page": "https://www.motoplanete.com/bmw/2484/R-1100-RS-1993/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "023cc89d-1012-4030-897a-185b571262d9",
+  "lot": "lot39a",
+  "label": "Suzuki GSX600F (1990)",
+  "base": "suzuki-gsx600f-1990-023c-37289150dae0.webp",
+  "sha": "37289150dae0e6c7b2b259e5fd9de1246f14c49a6762533869d6d3032f45935f",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 742.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 999.3,
+    "y": 288.2
+   },
+   "peg": {
+    "x": 551.9,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 725.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.1
+   },
+   "seat": {
+    "x": 547.5,
+    "y": 408.8
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/a/a7/Suzuki-gsx600-1987-1997-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX600F",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "056e8e55-f4b7-46f3-8679-80436650606d",
+  "lot": "lot39a",
+  "label": "Honda VT600C Shadow VLX (1990)",
+  "base": "honda-vt600c-shadow-vlx-1990-056e-88feee5628f8.webp",
+  "sha": "88feee5628f81b53086fbfb5da46dd012986ad968cd2a7b396ab5cb447348fce",
+  "points": {
+   "frontAxle": {
+    "x": 1281.2,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 846.8,
+    "y": 331.8
+   },
+   "peg": {
+    "x": 904.9,
+    "y": 812.6
+   },
+   "rearAxle": {
+    "x": 278.8,
+    "y": 767.6
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 547.5,
+    "y": 533.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/3/36/Honda-shadow-600-1995-1.jpg/120px-Honda-shadow-600-1995-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow_VLX",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "07464d54-7405-44d9-a703-ef210bdffa7f",
+  "lot": "lot39a",
+  "label": "Ducati Multistrada 1200 S Pikes Peak (2011)",
+  "base": "ducati-multistrada-1200-s-pikes-peak-2011-0746-b31721b5442d.webp",
+  "sha": "b31721b5442dad7d9ed9fb4d65038a9fb169067a87fe02ddd0dd10feb934a3a7",
+  "points": {
+   "frontAxle": {
+    "x": 1267.8,
+    "y": 768.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 951.1,
+    "y": 235.7
+   },
+   "peg": {
+    "x": 653.6,
+    "y": 749.1
+   },
+   "rearAxle": {
+    "x": 292.2,
+    "y": 758.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.8
+   },
+   "seat": {
+    "x": 618.5,
+    "y": 418.0
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4222/35418386855_d294efccce_b.jpg",
+  "source_page": "https://www.motoplanete.com/ducati/3434/Multistrada-1200-S-Pikes-Peak-2011/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "0a5a4fbb-4eaf-4b81-aff1-f1bea2151078",
+  "lot": "lot39b",
+  "label": "Kawasaki Ninja ZX-12R (2002)",
+  "base": "kawasaki-ninja-zx-12r-2002-0a5a-09bcded7396a.webp",
+  "sha": "09bcded7396a4adeb8aef1654f593debbdaae262b535b4eae569453789ae0f1e",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1038.6,
+    "y": 337.6
+   },
+   "peg": {
+    "x": 562.1,
+    "y": 709.5
+   },
+   "rearAxle": {
+    "x": 284.6,
+    "y": 747.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.4
+   },
+   "seat": {
+    "x": 549.0,
+    "y": 382.6
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/1b/Kawasaki-zx-12-2001-2006-0.jpeg/120px-Kawasaki-zx-12-2001-2006-0.jpeg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-12R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "0eebabe8-d3eb-449d-9f82-5a6d3fd9197c",
+  "lot": "lot39a",
+  "label": "Yamaha V-Max (1989)",
+  "base": "yamaha-v-max-1989-0eeb-f5f7f7f447c5.webp",
+  "sha": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 903.5,
+    "y": 298.4
+   },
+   "peg": {
+    "x": 685.6,
+    "y": 771.9
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 756.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 937.8
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 465.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/240px-Vmx-v-max-1200_1993_3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "0f4efe0e-8ca4-4be4-8315-9b3c166ee048",
+  "lot": "lot39a",
+  "label": "Yamaha XV1700 Road Star Warrior (2004)",
+  "base": "yamaha-xv1700-road-star-warrior-2004-0f4e-ff3998036300.webp",
+  "sha": "ff399803630092747033b0029997fb55b75bd52520ccef89821d68f8ea8aa7ef",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 771.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 883.1,
+    "y": 362.3
+   },
+   "peg": {
+    "x": 887.5,
+    "y": 795.2
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 779.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.9
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 530.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/7/7c/Yamaha-road-star-midnight-warrior-2010-2010-1.jpg/120px-Yamaha-road-star-midnight-warrior-2010-2010-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XV1700_Road_Star_Warrior",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "1063625f-6021-4daf-86e2-d791aa592b46",
+  "lot": "lot39a",
+  "label": "Honda CBR900RR Fireblade (2000)",
+  "base": "honda-cbr900rr-fireblade-2000-1063-2b0bf54441c7.webp",
+  "sha": "2b0bf54441c7d4b63a739d90470f6ff849779f133d24f20257680734836fff8c",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 750.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1060.4,
+    "y": 330.3
+   },
+   "peg": {
+    "x": 579.5,
+    "y": 700.8
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 384.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/1/1f/Honda-cbr-900-rr-fireblade-2-2003-2003-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR900RR_Fireblade",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "138be4da-129e-4fd3-ba7d-99f9b81002c3",
+  "lot": "lot39a",
+  "label": "Ducati Hypermotard 939 (2016)",
+  "base": "ducati-hypermotard-939-2016-138b-1e5decd82a83.webp",
+  "sha": "1e5decd82a83f9fd689c09e7e92f7c472041af44d576c7e4bae394706943d743",
+  "points": {
+   "frontAxle": {
+    "x": 1279.0,
+    "y": 760.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 979.9,
+    "y": 219.7
+   },
+   "peg": {
+    "x": 682.4,
+    "y": 718.7
+   },
+   "rearAxle": {
+    "x": 293.8,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 647.2,
+    "y": 373.3
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/a/ab/Ducati-hypermotard-939-2016-2016-4.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Ducati_Hypermotard_939",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "151d3112-84eb-4d60-8790-dadb60d1edbf",
+  "lot": "lot39a",
+  "label": "Suzuki GSX600F Katana (1991)",
+  "base": "suzuki-gsx600f-1990-023c-37289150dae0.webp",
+  "sha": "37289150dae0e6c7b2b259e5fd9de1246f14c49a6762533869d6d3032f45935f",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 745.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 997.9,
+    "y": 291.1
+   },
+   "peg": {
+    "x": 554.8,
+    "y": 719.7
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 726.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.1
+   },
+   "seat": {
+    "x": 535.9,
+    "y": 405.9
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/a/a7/Suzuki-gsx600-1987-1997-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX600F_Katana",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "162e10a0-1ff4-45df-8756-141a26eed3cb",
+  "lot": "lot39a",
+  "label": "Honda Valkyrie (2014)",
+  "base": "honda-valkyrie-2014-162e-741897de9dd1.webp",
+  "sha": "741897de9dd17ccc010cf262e1fc49b5840832955c4ef0f7d5d91350c1b781b0",
+  "points": {
+   "frontAxle": {
+    "x": 1275.4,
+    "y": 769.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 820.7,
+    "y": 344.8
+   },
+   "peg": {
+    "x": 716.1,
+    "y": 796.6
+   },
+   "rearAxle": {
+    "x": 299.1,
+    "y": 769.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.3
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 527.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/9/98/Honda-Valkyrie-97--1.jpg/240px-Honda-Valkyrie-97--1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_Valkyrie",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "197d6ecf-16a9-4544-9094-7530608c39aa",
+  "lot": "lot39a",
+  "label": "Yamaha XT 600 Z (1990)",
+  "base": "yamaha-xt-600-z-1990-197d-35b6d5a67d73.webp",
+  "sha": "35b6d5a67d73e1204f98915b9312d85df365d2d21ffe53e486f4d766f479d354",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 734.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 932.5,
+    "y": 185.0
+   },
+   "peg": {
+    "x": 620.2,
+    "y": 724.0
+   },
+   "rearAxle": {
+    "x": 296.2,
+    "y": 741.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 544.6,
+    "y": 392.8
+   }
+  },
+  "source_url": "https://www.motoplanete.com/yamaha/galerie/Yamaha-XTZ-750-Super-Tenere/6.webp",
+  "source_page": "https://www.motoplanete.com/yamaha/11480/XTZ-750-Super-Tenere-1989/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "1c55c597-67c6-41b8-8119-44b9e7531399",
+  "lot": "lot39a",
+  "label": "Suzuki GSX-R1100 (1993)",
+  "base": "suzuki-gsx-r1100-1993-1c55-d1c37b3a1a9c.webp",
+  "sha": "d1c37b3a1a9c57a858e654553403c7ef05067fbeab39e0e4dfaaf618cf93a7f1",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 740.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 939.4
+   },
+   "grip": {
+    "x": 1000.8,
+    "y": 349.2
+   },
+   "peg": {
+    "x": 553.4,
+    "y": 690.6
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 735.6
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 534.5,
+    "y": 424.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/49/Suzuki-GSXR1100-88.jpg/120px-Suzuki-GSXR1100-88.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R1100",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "1e04f078-46ca-4fb9-9cab-de1158ec71b5",
+  "lot": "lot39a",
+  "label": "Ducati Monster 600 (1994)",
+  "base": "ducati-monster-600-1994-1e04-bb075084d4be.webp",
+  "sha": "bb075084d4be2f2a5203d4a664ca2ede137f6fe70dbfeb3d0ca7042936f54361",
+  "points": {
+   "frontAxle": {
+    "x": 1259.8,
+    "y": 769.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1003.9,
+    "y": 285.3
+   },
+   "peg": {
+    "x": 594.5,
+    "y": 731.5
+   },
+   "rearAxle": {
+    "x": 305.0,
+    "y": 753.9
+   },
+   "rearGround": {
+    "x": 298.6,
+    "y": 952.2
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 425.0
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4273/35143529582_0c50cd3518_b.jpg",
+  "source_page": "https://www.motoplanete.com/ducati/503/600-Monster--1994/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "1efb60bd-c93b-40e3-a470-b0cb3e05dd88",
+  "lot": "lot39a",
+  "label": "Triumph Tiger 800 XRT (2015)",
+  "base": "triumph-tiger-800-xrt-2015-1efb-bc992c648f90.webp",
+  "sha": "bc992c648f90f12ad644c099e7dc68824bd19343bad51a8aff6b8a18c531471d",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 748.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 979.0,
+    "y": 246.1
+   },
+   "peg": {
+    "x": 692.8,
+    "y": 754.5
+   },
+   "rearAxle": {
+    "x": 297.7,
+    "y": 745.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 610.0,
+    "y": 418.9
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4201/34933017770_b6d7b25913_b.jpg",
+  "source_page": "https://www.motoplanete.com/triumph/5450/TIGER-800-XRT-2015/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "210813c6-40d2-40bf-9b98-69922ec086c9",
+  "lot": "lot39a",
+  "label": "Honda CBR 1000 RR-5 (2005)",
+  "base": "honda-cbr-1000-rr-5-2005-2108-29aced8a25c1.webp",
+  "sha": "29aced8a25c1f1b1719420de7a95ce7fc3fb3b458a51c0e91ceb2534114afb38",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 753.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1040.0,
+    "y": 357.9
+   },
+   "peg": {
+    "x": 560.6,
+    "y": 689.1
+   },
+   "rearAxle": {
+    "x": 277.3,
+    "y": 745.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 387.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/41/Honda-CBR1000RR-05--repsol.jpg/120px-Honda-CBR1000RR-05--repsol.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR1000RR_Fireblade",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "22760587-a21b-46e5-b634-677411353657",
+  "lot": "lot39a",
+  "label": "Suzuki GSF1200 Bandit (1997)",
+  "base": "suzuki-gsf1200-bandit-1997-2276-527c0166b6e1.webp",
+  "sha": "527c0166b6e14da692d191e5c3e1c74fbb3621eab9f508e9e7a57625c72cdff4",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 942.5
+   },
+   "grip": {
+    "x": 971.7,
+    "y": 264.9
+   },
+   "peg": {
+    "x": 573.7,
+    "y": 735.6
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 517.0,
+    "y": 403.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/5/5e/Suzuki-gsf1200-2001-2001-1.jpg/1200px-Suzuki-gsf1200-2001-2001-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSF1200_Bandit",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "265f95fc-94af-4fa4-8041-9076e1d9b8a5",
+  "lot": "lot39a",
+  "label": "Ducati Multistrada 1200 S Pikes Peak (2013)",
+  "base": "ducati-multistrada-1200-s-pikes-peak-2013-265f-7d44d239cae7.webp",
+  "sha": "7d44d239cae756b02b0700e50cc62e1d96c1e3ce501923af0f71a60acd42ec4d",
+  "points": {
+   "frontAxle": {
+    "x": 1261.4,
+    "y": 768.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 930.3,
+    "y": 222.9
+   },
+   "peg": {
+    "x": 640.8,
+    "y": 737.9
+   },
+   "rearAxle": {
+    "x": 292.2,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 597.7,
+    "y": 408.4
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4261/35321801921_162a10ea89_b.jpg",
+  "source_page": "https://www.motoplanete.com/ducati/4388/Multistrada-1200-S-Pikes-Peak-2013/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "2a67b36d-b3e2-4997-b292-c13027b6f678",
+  "lot": "lot39a",
+  "label": "Kawasaki Z750 (2003)",
+  "base": "kawasaki-z750-2003-2a67-2db52ece7099.webp",
+  "sha": "2db52ece709911f1faa014051aafd2ad4064c30f7cb5cbc80da5e69d5e6ba7b5",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 964.5,
+    "y": 279.5
+   },
+   "peg": {
+    "x": 588.2,
+    "y": 729.8
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 758.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.4
+   },
+   "seat": {
+    "x": 557.7,
+    "y": 405.9
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/c/cb/Kawasaki-Z750S-05.jpg/120px-Kawasaki-Z750S-05.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Z750",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "2b06466d-ee07-4305-a9eb-03edfabf822e",
+  "lot": "lot39a",
+  "label": "Honda VT1100C Shadow (1990)",
+  "base": "honda-vt1100c-shadow-1990-2b06-97db3016b62f.webp",
+  "sha": "97db3016b62f14178733b9c8461ab72cc1dacac46149bfb2ef9c3a8417e25e1a",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 757.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.7
+   },
+   "grip": {
+    "x": 814.9,
+    "y": 314.3
+   },
+   "peg": {
+    "x": 893.3,
+    "y": 776.3
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 766.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 515.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/4/49/2005-Honda-ShadowSpiritVT1100C.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT1100C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "2e167722-b8ed-4a08-b6db-349389c111bb",
+  "lot": "lot39a",
+  "label": "Yamaha V-Max (1990)",
+  "base": "yamaha-v-max-1989-0eeb-f5f7f7f447c5.webp",
+  "sha": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 769.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 903.5,
+    "y": 296.9
+   },
+   "peg": {
+    "x": 684.1,
+    "y": 770.5
+   },
+   "rearAxle": {
+    "x": 283.1,
+    "y": 757.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 937.8
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 465.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/240px-Vmx-v-max-1200_1993_3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "2fbb1adb-917d-446b-be1b-9814cbbe125a",
+  "lot": "lot39a",
+  "label": "Honda F6C (GL 1500 C) (1997)",
+  "base": "honda-valkyrie-2014-162e-741897de9dd1.webp",
+  "sha": "741897de9dd17ccc010cf262e1fc49b5840832955c4ef0f7d5d91350c1b781b0",
+  "points": {
+   "frontAxle": {
+    "x": 1276.8,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 823.6,
+    "y": 344.8
+   },
+   "peg": {
+    "x": 714.6,
+    "y": 801.0
+   },
+   "rearAxle": {
+    "x": 300.6,
+    "y": 763.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.3
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 527.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/9/98/Honda-Valkyrie-97--1.jpg/480px-Honda-Valkyrie-97--1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_Valkyrie",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "31aad723-039d-4882-a22b-4bf2bda91cd7",
+  "lot": "lot39b",
+  "label": "Yamaha YZF1000R Thunderace (1999)",
+  "base": "yamaha-yzf1000r-thunderace-1999-31aa-76b8d6051b40.webp",
+  "sha": "76b8d6051b40d428a57cba169fbfa9c842c52b8efab48d1710b2ed4d71dc2a67",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 753.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 944.1
+   },
+   "grip": {
+    "x": 1042.9,
+    "y": 363.7
+   },
+   "peg": {
+    "x": 575.1,
+    "y": 719.7
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 748.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 549.0,
+    "y": 416.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/9/95/Yamaha-YZF1000-96.jpg/240px-Yamaha-YZF1000-96.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_YZF1000R_Thunderace",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "335b1b96-5e80-4338-aa88-f4d63520c26b",
+  "lot": "lot39a",
+  "label": "Suzuki GSF1250SA (2007)",
+  "base": "suzuki-gsf1250sa-2007-335b-1851558ca5ed.webp",
+  "sha": "1851558ca5ed07ea4037467cc70ae0d50d03382d0afa0780bf028351f2d5810c",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 763.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 942.8
+   },
+   "grip": {
+    "x": 961.6,
+    "y": 273.7
+   },
+   "peg": {
+    "x": 599.8,
+    "y": 735.6
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 756.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 425.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/5/52/Suzuki-gsf1250sa-bandit-2007-2007-0.jpg/120px-Suzuki-gsf1250sa-bandit-2007-2007-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSF1250S_Bandit",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "34b0bf0e-1f18-4bae-b495-1b9796c01d18",
+  "lot": "lot39a",
+  "label": "Kawasaki GPX600R (1990)",
+  "base": "kawasaki-gpx600r-1990-34b0-bbb11f01f1e1.webp",
+  "sha": "bbb11f01f1e16eb0936f3c6f34231572307b4105b0aec6eaca41820c7012bcdf",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 754.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.1
+   },
+   "grip": {
+    "x": 986.3,
+    "y": 295.5
+   },
+   "peg": {
+    "x": 551.9,
+    "y": 716.7
+   },
+   "rearAxle": {
+    "x": 283.1,
+    "y": 740.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 517.0,
+    "y": 430.6
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/4d/Kawasaki-GPX600R--C2--1.jpg/120px-Kawasaki-GPX600R--C2--1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_GPX600R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "36b12718-66d8-4f7c-9bc2-493d9de359df",
+  "lot": "lot39a",
+  "label": "Yamaha YZF600R Thundercat (1998)",
+  "base": "yamaha-yzf600r-thundercat-1998-36b1-da95cd3ddfbc.webp",
+  "sha": "da95cd3ddfbcee819abbd016cf5f0270c2b9aac3dd4583d7ce5bb7f7e68baa33",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 763.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1000.8,
+    "y": 321.6
+   },
+   "peg": {
+    "x": 573.7,
+    "y": 702.2
+   },
+   "rearAxle": {
+    "x": 284.6,
+    "y": 740.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.9
+   },
+   "seat": {
+    "x": 554.8,
+    "y": 397.1
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4220/34930589885_c3893fd138_b.jpg",
+  "source_page": "https://www.motoplanete.com/yamaha/2419/YZF-600-R-THUNDERCAT-1998/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "3750c6aa-d959-4ca6-9e64-49e0ecd43a18",
+  "lot": "lot39a",
+  "label": "Honda DN-01 (2008)",
+  "base": "honda-dn-01-2008-3750-b5cba8376a97.webp",
+  "sha": "b5cba8376a971cb14b74ac132a57a6816b827b343e6e6fe7c70751b3044a7fcb",
+  "points": {
+   "frontAxle": {
+    "x": 1275.4,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 944.1
+   },
+   "grip": {
+    "x": 858.4,
+    "y": 326.0
+   },
+   "peg": {
+    "x": 929.6,
+    "y": 771.9
+   },
+   "rearAxle": {
+    "x": 301.1,
+    "y": 765.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 591.1,
+    "y": 523.5
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/8/88/2009_Honda_DN-01.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_DN-01",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "378da8a3-3cef-473a-9bac-f06466e09a55",
+  "lot": "lot39a",
+  "label": "Kawasaki GPX600R (1990)",
+  "base": "kawasaki-gpx600r-1990-34b0-bbb11f01f1e1.webp",
+  "sha": "bbb11f01f1e16eb0936f3c6f34231572307b4105b0aec6eaca41820c7012bcdf",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.1
+   },
+   "grip": {
+    "x": 984.8,
+    "y": 299.8
+   },
+   "peg": {
+    "x": 550.5,
+    "y": 713.8
+   },
+   "rearAxle": {
+    "x": 280.2,
+    "y": 741.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 519.9,
+    "y": 434.9
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/4d/Kawasaki-GPX600R--C2--1.jpg/120px-Kawasaki-GPX600R--C2--1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_GPX600R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "38d6e5cb-05b7-4416-8136-fa47754747c3",
+  "lot": "lot39a",
+  "label": "Suzuki GSX-R600 (2003)",
+  "base": "suzuki-gsx-r600-2003-38d6-7c58eb1f856f.webp",
+  "sha": "7c58eb1f856f0281aad2697cd7f6e8d7f4e3286edf12fa7903f7ca20ab8ade66",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 754.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1045.8,
+    "y": 352.1
+   },
+   "peg": {
+    "x": 557.7,
+    "y": 693.5
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 740.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.9
+   },
+   "seat": {
+    "x": 535.9,
+    "y": 375.4
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/f/fb/Suzuki-gsxr600-01--4.jpg/120px-Suzuki-gsxr600-01--4.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R600",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "3ffd158d-0846-43c8-8b0e-75c730e2f06e",
+  "lot": "lot39a",
+  "label": "Ducati 888 Strada (1993)",
+  "base": "ducati-888-strada-1993-3ffd-e4e8e651f897.webp",
+  "sha": "e4e8e651f89797c95fba028dc774ef3f2c6fda3e3d1b8019502333cf4dcd9aa6",
+  "points": {
+   "frontAxle": {
+    "x": 1262.6,
+    "y": 739.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1043.9,
+    "y": 382.9
+   },
+   "peg": {
+    "x": 548.1,
+    "y": 702.7
+   },
+   "rearAxle": {
+    "x": 301.1,
+    "y": 746.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 535.3,
+    "y": 419.6
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/8/89/Ducati-888-93-01.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Ducati_888_Strada",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "41e9b5a3-ee19-4ba8-b076-90011b571a60",
+  "lot": "lot39a",
+  "label": "Kawasaki Ninja ZX-7R (1996)",
+  "base": "kawasaki-ninja-zx-7r-1996-41e9-cf9b0eb3ff9b.webp",
+  "sha": "cf9b0eb3ff9bf2df72210ceb126d9a4ee092568d27f2d090d43b15122759dd10",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 744.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 936.1
+   },
+   "grip": {
+    "x": 1025.5,
+    "y": 378.3
+   },
+   "peg": {
+    "x": 553.4,
+    "y": 712.4
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 747.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 509.8,
+    "y": 410.2
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/0/03/Kawasaki-ZX7R--5.jpg/240px-Kawasaki-ZX7R--5.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-7R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "43dc4138-4dd6-4972-afb1-b307837a304e",
+  "lot": "lot39a",
+  "label": "Yamaha XV1600 Wild Star (2002)",
+  "base": "yamaha-xv1600-wild-star-2002-43dc-c723de4eb924.webp",
+  "sha": "c723de4eb9249620fa51093a2d6ba3218dad02a7e875b747e80c7a2c7741f9a9",
+  "points": {
+   "frontAxle": {
+    "x": 1262.6,
+    "y": 778.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.1
+   },
+   "grip": {
+    "x": 858.4,
+    "y": 357.9
+   },
+   "peg": {
+    "x": 902.0,
+    "y": 809.7
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 776.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 569.3,
+    "y": 541.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/e/ee/Yamaha-xv1600-wild-star-1999-2003-1.jpg/240px-Yamaha-xv1600-wild-star-1999-2003-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XV1600_Wild_Star",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "4519d8ea-8f0e-441b-b9e3-47de8f2a0fd0",
+  "lot": "lot39a",
+  "label": "Honda VFR 800 FI (1997)",
+  "base": "honda-vfr-800-fi-1997-4519-3e86579d7fa1.webp",
+  "sha": "3e86579d7fa1e17ea8e223864e1a7a34621661d9f97a8601e8c5a923e7292838",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 763.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 993.5,
+    "y": 323.1
+   },
+   "peg": {
+    "x": 576.6,
+    "y": 724.0
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 553.4,
+    "y": 416.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/6/69/Honda-interceptor-2003-2003-2.jpg/120px-Honda-interceptor-2003-2003-2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VFR800",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "4770f15a-6fde-4a75-8b21-32f2c787fc3c",
+  "lot": "lot39a",
+  "label": "Honda VT600C Shadow (1990)",
+  "base": "honda-vt600c-shadow-1990-4770-e1d74c465746.webp",
+  "sha": "e1d74c465746867e8dd172cf17f3391476721ec5653ac73f911c283bf5932ab1",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 838.1,
+    "y": 384.1
+   },
+   "peg": {
+    "x": 899.1,
+    "y": 796.6
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 761.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.5
+   },
+   "seat": {
+    "x": 543.2,
+    "y": 556.9
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/16/Honda-shadow-600-2001-2001-0.jpg/120px-Honda-shadow-600-2001-2001-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "48d3ead1-00dc-4ec1-be66-c682fa76ffb3",
+  "lot": "lot39a",
+  "label": "Ducati Monster 900 (1993)",
+  "base": "ducati-monster-900-1993-48d3-2538393ed8d0.webp",
+  "sha": "2538393ed8d00077609276466109b405ff4955b485c9bd6e854eaed7ec0ea037",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 753.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.6
+   },
+   "grip": {
+    "x": 1013.5,
+    "y": 277.3
+   },
+   "peg": {
+    "x": 575.3,
+    "y": 729.9
+   },
+   "rearAxle": {
+    "x": 285.8,
+    "y": 745.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 423.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/2/25/1996-Ducati-Monster-900.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Ducati_Monster_900",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "48f66d82-9589-4200-acf7-b51ab0e3abd1",
+  "lot": "lot39a",
+  "label": "Yamaha FZR400 (1990)",
+  "base": "yamaha-fzr400-1990-48f6-9f438ff0c2f9.webp",
+  "sha": "9f438ff0c2f91fcbc14c076d05464ac3634205b9cfad08a7ec67ec3b13d1dd3e",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 751.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 983.4,
+    "y": 304.2
+   },
+   "peg": {
+    "x": 533.0,
+    "y": 708.0
+   },
+   "rearAxle": {
+    "x": 280.2,
+    "y": 737.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 938.8
+   },
+   "seat": {
+    "x": 501.1,
+    "y": 394.2
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/0/0c/Yamaha-fzr400-1984-1989-2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZR400",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "4ba975b8-1e52-4e9d-ac5d-c8d79e26172a",
+  "lot": "lot39a",
+  "label": "Victory Gunner (2016)",
+  "base": "victory-gunner-2016-4ba9-22c94d89319f.webp",
+  "sha": "22c94d89319f7b27e7749f929978a1490d2a6226752fab58e96c1114bbd0c20f",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 773.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 878.8,
+    "y": 310.0
+   },
+   "peg": {
+    "x": 868.6,
+    "y": 793.7
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.1
+   },
+   "seat": {
+    "x": 534.5,
+    "y": 541.0
+   }
+  },
+  "source_url": "https://www.motorcyclespecs.co.za/Gallery%20C/Victory%20Gunne%2015%20%202.jpg",
+  "source_page": "https://www.motorcyclespecs.co.za/model/Victory/victory_gunner%2015.htm",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "4c1a7192-9a12-43c7-a372-6a7c2ea362c3",
+  "lot": "lot39a",
+  "label": "Kawasaki VN750 Vulcan (1990)",
+  "base": "kawasaki-vn750-vulcan-1990-4c1a-1ade38886cad.webp",
+  "sha": "1ade38886cad8f554e1cb995c30fa8f1226e68b82f1101ac2ce1ee570ef1ad67",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 757.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 823.6,
+    "y": 262.0
+   },
+   "peg": {
+    "x": 865.7,
+    "y": 769.0
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 754.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.4
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 492.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/b/bf/Kawasaki-VN750-86--2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_VN750_Vulcan",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "4e08c253-32d1-4089-9901-0d3885c8664c",
+  "lot": "lot39a",
+  "label": "Kawasaki ZRX1200R (2001)",
+  "base": "kawasaki-zrx1200r-2001-4e08-22566b96df24.webp",
+  "sha": "22566b96df240a04fd5ea1318192d0ce90c30ea1c6ee6542f6a439c76a23a9ed",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 764.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 963.0,
+    "y": 291.1
+   },
+   "peg": {
+    "x": 594.0,
+    "y": 732.7
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.9
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 425.5
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4252/34982259030_56249da16e_b.jpg",
+  "source_page": "https://www.motoplanete.com/kawasaki/2776/ZRX-1200-R-2001/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "4fd15c9d-1a51-4d4f-9d50-ff3a5abc7735",
+  "lot": "lot39a",
+  "label": "Harley-Davidson Café Sportster (2011)",
+  "base": "harley-davidson-caf-sportster-2011-4fd1-50310dc23c4f.webp",
+  "sha": "50310dc23c4f623ce51965c2b6a2614fea095542ba125651acf26c9c5f62df48",
+  "points": {
+   "frontAxle": {
+    "x": 1279.0,
+    "y": 769.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 898.3,
+    "y": 240.5
+   },
+   "peg": {
+    "x": 565.7,
+    "y": 750.7
+   },
+   "rearAxle": {
+    "x": 274.6,
+    "y": 776.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 530.5,
+    "y": 446.8
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/9/97/2007-Harley-Davidson-XR1200-Prototype.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Harley-Davidson_XR1200",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "52156918-32ab-40fa-b518-22084866bb64",
+  "lot": "lot39a",
+  "label": "Yamaha FJ1200 (1991)",
+  "base": "yamaha-fj1200-1991-5215-722f1b0fca06.webp",
+  "sha": "722f1b0fca064d3285fb5150892ea381f461e158fe0c81c63a2a3d3903e2b134",
+  "points": {
+   "frontAxle": {
+    "x": 1269.6,
+    "y": 757.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 963.0,
+    "y": 315.8
+   },
+   "peg": {
+    "x": 605.7,
+    "y": 735.6
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 741.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 938.5
+   },
+   "seat": {
+    "x": 557.7,
+    "y": 439.3
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/3/30/Yamaha-fj-1200-2-1986-1991-0.jpg/120px-Yamaha-fj-1200-2-1986-1991-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FJ1200",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "53d815e5-b175-45f8-806a-c94009e69757",
+  "lot": "lot39a",
+  "label": "Suzuki V-STROM 1000 (DL 1000) (2004)",
+  "base": "suzuki-v-strom-1000-dl-1000-2004-53d8-6d4dd05f6c60.webp",
+  "sha": "6d4dd05f6c6054c6232a4a6c29cc7c38da2ef6765f009b2062f5adb6a8fbf740",
+  "points": {
+   "frontAxle": {
+    "x": 1269.6,
+    "y": 754.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 944.1,
+    "y": 244.6
+   },
+   "peg": {
+    "x": 665.2,
+    "y": 764.7
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 764.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 589.7,
+    "y": 427.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/a/a5/Suzuki-dl1000-v-strom-1000-2003-2003-1.jpg/120px-Suzuki-dl1000-v-strom-1000-2003-2003-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_V-Strom_1000",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "556a4853-724e-4e4b-845c-9787d79a4734",
+  "lot": "lot39a",
+  "label": "Ducati SS 750 I.E. (1999)",
+  "base": "ducati-ss-750-i-e-1999-556a-1dfb02617b3a.webp",
+  "sha": "1dfb02617b3a4dd8641b5ca352939b64691a97bc60c2ed2cfaa9d32c7c51f866",
+  "points": {
+   "frontAxle": {
+    "x": 1272.6,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.6
+   },
+   "grip": {
+    "x": 1039.1,
+    "y": 341.3
+   },
+   "peg": {
+    "x": 543.3,
+    "y": 696.3
+   },
+   "rearAxle": {
+    "x": 287.4,
+    "y": 737.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 556.1,
+    "y": 402.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/4/4c/Ducati-750ss-1991-1991-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Ducati_750SS",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "55ddadbb-8aeb-4fe2-9456-04e4c4dcd8dc",
+  "lot": "lot39a",
+  "label": "Yamaha YZF 750 R (1993)",
+  "base": "yamaha-yzf-750-r-1993-55dd-e8a26307ccdb.webp",
+  "sha": "e8a26307ccdbb3bd0ea094ce03362b7323cd2855088e0dafd7ca37b7ca629679",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 745.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1029.9,
+    "y": 350.7
+   },
+   "peg": {
+    "x": 569.3,
+    "y": 681.9
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 745.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 531.6,
+    "y": 421.8
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4280/35460661915_049fc9d421_b.jpg",
+  "source_page": "https://www.motoplanete.com/yamaha/4068/YZF-750-R-1993/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5769f921-6a5f-468e-9bb3-33ce90d205f0",
+  "lot": "lot39a",
+  "label": "Suzuki GSF600S Bandit (1996)",
+  "base": "suzuki-gsf600s-bandit-1996-5769-49c0b9947765.webp",
+  "sha": "49c0b9947765db096dccf59d0f009d2e717fcd72dbc89da7a88d31187eadb6cf",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 771.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 950.0,
+    "y": 267.8
+   },
+   "peg": {
+    "x": 573.7,
+    "y": 737.1
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 754.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 538.8,
+    "y": 418.9
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/6/61/Suzuki-gsf600-2003-2003-1.jpg/120px-Suzuki-gsf600-2003-2003-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSF600S_Bandit",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5ae66586-b645-44bd-9dc0-6d0ede42c967",
+  "lot": "lot39b",
+  "label": "Honda CBR 600 RR-8 (2008)",
+  "base": "honda-cbr-600-rr-8-2008-5ae6-252c2473f8d5.webp",
+  "sha": "252c2473f8d5d826e8053d2048e465620c5e704ecaa9e35914ea416945fe182e",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 754.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1050.2,
+    "y": 349.2
+   },
+   "peg": {
+    "x": 572.2,
+    "y": 700.8
+   },
+   "rearAxle": {
+    "x": 278.8,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 553.4,
+    "y": 376.8
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/c/cf/2006_CBR600RR.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR600RR",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5c65c34e-3df7-4898-854b-df29e2f43172",
+  "lot": "lot39b",
+  "label": "Suzuki GSX-R 1100 (1990)",
+  "base": "suzuki-gsx-r1100-1993-1c55-d1c37b3a1a9c.webp",
+  "sha": "d1c37b3a1a9c57a858e654553403c7ef05067fbeab39e0e4dfaaf618cf93a7f1",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 738.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 939.4
+   },
+   "grip": {
+    "x": 1002.3,
+    "y": 352.1
+   },
+   "peg": {
+    "x": 554.8,
+    "y": 690.6
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 737.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 527.2,
+    "y": 420.4
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/49/Suzuki-GSXR1100-88.jpg/120px-Suzuki-GSXR1100-88.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R1100",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5c8c9d1e-4080-4079-904e-cea16bf0d832",
+  "lot": "lot39b",
+  "label": "KTM 450 EXC (2002)",
+  "base": "ktm-450-exc-2002-5c8c-c51a9bd86c0b.webp",
+  "sha": "c51a9bd86c0b15ee5a58f893bd92dbb4aee8534081a0570cc957133d44566264",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 721.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 922.4,
+    "y": 118.2
+   },
+   "peg": {
+    "x": 663.8,
+    "y": 664.4
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 734.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 633.3,
+    "y": 323.1
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/f/f8/KTM-450-EXC-03.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/KTM_450_EXC",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5f648e80-f248-48e2-82a1-f6a04db1a835",
+  "lot": "lot39a",
+  "label": "Suzuki GSX R600 K1 (2001)",
+  "base": "suzuki-gsx-r600-2003-38d6-7c58eb1f856f.webp",
+  "sha": "7c58eb1f856f0281aad2697cd7f6e8d7f4e3286edf12fa7903f7ca20ab8ade66",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 760.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1047.3,
+    "y": 355.0
+   },
+   "peg": {
+    "x": 557.7,
+    "y": 693.5
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.9
+   },
+   "seat": {
+    "x": 544.6,
+    "y": 381.2
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/f/fb/Suzuki-gsxr600-01--4.jpg/120px-Suzuki-gsxr600-01--4.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R600",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5f828a0c-c01e-4bba-9232-6fb20816a1d7",
+  "lot": "lot39a",
+  "label": "Yamaha YZF600R Thundercat (1996)",
+  "base": "yamaha-yzf600r-thundercat-1998-36b1-da95cd3ddfbc.webp",
+  "sha": "da95cd3ddfbcee819abbd016cf5f0270c2b9aac3dd4583d7ce5bb7f7e68baa33",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 760.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 999.3,
+    "y": 314.3
+   },
+   "peg": {
+    "x": 573.7,
+    "y": 702.2
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 741.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.9
+   },
+   "seat": {
+    "x": 551.9,
+    "y": 400.0
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4220/34930589885_c3893fd138_b.jpg",
+  "source_page": "https://www.motoplanete.com/yamaha/412/YZF-600-R-THUNDERCAT-1996/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "622ffcfb-8765-417d-b790-0fc95470c8f0",
+  "lot": "lot39b",
+  "label": "Yamaha FZ 750 (1990)",
+  "base": "yamaha-fz-750-1990-622f-e264083d57ac.webp",
+  "sha": "e264083d57aca45414f86b439b745d6072afd1ef4bf860049e5340b21f3b651d",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 763.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 973.2,
+    "y": 327.4
+   },
+   "peg": {
+    "x": 601.3,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 284.6,
+    "y": 735.6
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 936.8
+   },
+   "seat": {
+    "x": 547.5,
+    "y": 424.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/e/ef/Yamaha-FZ750-85--2.jpg/120px-Yamaha-FZ750-85--2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZ750",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "6954820b-50e6-46c5-8a06-de93abde8803",
+  "lot": "lot39a",
+  "label": "Yamaha FJR1300AE (2014)",
+  "base": "yamaha-fjr1300ae-2014-6954-b11915d25733.webp",
+  "sha": "b11915d2573313685817e5846c178895a362271b03b1feeebb8b0f476daa8e45",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 761.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 938.7
+   },
+   "grip": {
+    "x": 939.8,
+    "y": 291.1
+   },
+   "peg": {
+    "x": 608.6,
+    "y": 754.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 766.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 453.0
+   }
+  },
+  "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2015-Yamaha-FJR1300ESd-small.jpg",
+  "source_page": "https://www.totalmotorcycle.com/motorcycles/2015/2015-yamaha-fjr1300es",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "6b317a88-eb80-4382-a8da-e6dbb33c5123",
+  "lot": "lot39a",
+  "label": "Suzuki DL1000 V-Strom (2003)",
+  "base": "suzuki-v-strom-1000-dl-1000-2004-53d8-6d4dd05f6c60.webp",
+  "sha": "6d4dd05f6c6054c6232a4a6c29cc7c38da2ef6765f009b2062f5adb6a8fbf740",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 945.6,
+    "y": 243.2
+   },
+   "peg": {
+    "x": 665.2,
+    "y": 760.3
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 761.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 586.8,
+    "y": 426.2
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/a/a5/Suzuki-dl1000-v-strom-1000-2003-2003-1.jpg/120px-Suzuki-dl1000-v-strom-1000-2003-2003-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_DL1000_V-Strom",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "6e115fc6-d0f9-43cd-ae25-e3d2dd2cb3be",
+  "lot": "lot39a",
+  "label": "Suzuki DR750S Big (1990)",
+  "base": "suzuki-dr750s-big-1990-6e11-5a6b2784338c.webp",
+  "sha": "5a6b2784338c63620490b605c675373ab6ea2c2f6c452c5dcc1c4b7e6cda72c2",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 734.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 874.4,
+    "y": 206.8
+   },
+   "peg": {
+    "x": 695.7,
+    "y": 738.5
+   },
+   "rearAxle": {
+    "x": 296.2,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.5
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 385.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/2/20/Suzuki-DR750S-88--6.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_DR750S_Big",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "6e320e33-d1e0-4182-a5db-df94ed25f410",
+  "lot": "lot39a",
+  "label": "Yamaha FJR 1300 A (2003)",
+  "base": "yamaha-fjr-1300-a-2003-6e32-3ca3c859647e.webp",
+  "sha": "3ca3c859647eb337459dc8fd1a9048d7b1514dcbd4cf56465ba0f9fd43f0653e",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 764.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.2
+   },
+   "grip": {
+    "x": 922.4,
+    "y": 273.7
+   },
+   "peg": {
+    "x": 598.4,
+    "y": 748.7
+   },
+   "rearAxle": {
+    "x": 275.9,
+    "y": 767.6
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 430.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/d/d6/Yamaha-FJR1300-AE-06--3.jpg/270px-Yamaha-FJR1300-AE-06--3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FJR1300",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "6fd1d92e-18fd-4abf-8f1b-780ec9535ca3",
+  "lot": "lot39b",
+  "label": "Ducati M 1000 (2003)",
+  "base": "ducati-m-1000-2003-6fd1-f4228cab7aea.webp",
+  "sha": "f4228cab7aea5b2f100c310ff317bb1b0d43735ae2645f90f2994cd8939aba66",
+  "points": {
+   "frontAxle": {
+    "x": 1279.7,
+    "y": 753.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1051.6,
+    "y": 285.3
+   },
+   "peg": {
+    "x": 592.6,
+    "y": 710.9
+   },
+   "rearAxle": {
+    "x": 297.7,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 409.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/9/97/Ducati-monster-1000-2008-2008-4.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Ducati_Monster_1000",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "71b0f244-2ccf-4b8c-aa94-df56a06901e4",
+  "lot": "lot39b",
+  "label": "Honda CB1000R (2008)",
+  "base": "honda-cb1000r-2008-71b0-86d615c1da99.webp",
+  "sha": "86d615c1da994075ebe08318ec2222a941dd1b8a272edf3d0ed552df0347722b",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 754.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 940.9
+   },
+   "grip": {
+    "x": 984.8,
+    "y": 259.1
+   },
+   "peg": {
+    "x": 589.7,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 754.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 405.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/0/0f/Honda-cb1000ra-2012-2012-0.jpg/1200px-Honda-cb1000ra-2012-2012-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CB1000R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "73067b77-d839-49f5-8fe6-8eb3a510d26f",
+  "lot": "lot39a",
+  "label": "Suzuki VL1500 Intruder LC (1998)",
+  "base": "suzuki-vl1500-intruder-lc-1998-7306-98ed74a2d32f.webp",
+  "sha": "98ed74a2d32fad89bc11229b532917f80903a4c373474e67f68c602d79b33c06",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 779.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 855.5,
+    "y": 373.9
+   },
+   "peg": {
+    "x": 925.3,
+    "y": 817.0
+   },
+   "rearAxle": {
+    "x": 297.7,
+    "y": 777.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.9
+   },
+   "seat": {
+    "x": 594.0,
+    "y": 545.3
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4280/34534318324_aefc7ea604_b.jpg",
+  "source_page": "https://www.motoplanete.com/suzuki/2685/LC-1500-INTRUDER-1998/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "735d2d5b-2b52-4722-9171-a1bbd2a3e0e9",
+  "lot": "lot39a",
+  "label": "Honda VT600C Shadow (1990)",
+  "base": "honda-vt600c-shadow-1990-4770-e1d74c465746.webp",
+  "sha": "e1d74c465746867e8dd172cf17f3391476721ec5653ac73f911c283bf5932ab1",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 769.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 836.6,
+    "y": 375.4
+   },
+   "peg": {
+    "x": 902.0,
+    "y": 795.2
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.5
+   },
+   "seat": {
+    "x": 549.0,
+    "y": 558.4
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/16/Honda-shadow-600-2001-2001-0.jpg/120px-Honda-shadow-600-2001-2001-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "7383c3c4-ed07-4f86-bf7d-714a0fa15dde",
+  "lot": "lot39a",
+  "label": "Yamaha TDM900 (2014)",
+  "base": "yamaha-tdm900-2014-7383-d8c3de793e5e.webp",
+  "sha": "d8c3de793e5ef808c8100dcb0ecfef3cefc1e75875ef8fdedc0e4b87c3db1763",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 760.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 928.2,
+    "y": 240.2
+   },
+   "peg": {
+    "x": 630.4,
+    "y": 751.6
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 756.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 547.5,
+    "y": 413.1
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b4/Yamaha-tdm-900-abs-2004-2012-2.jpg/120px-Yamaha-tdm-900-abs-2004-2012-2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_TDM900",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "75a6bd57-01ce-4c94-982d-8b246431a5cc",
+  "lot": "lot39b",
+  "label": "Honda CB750 Seven Fifty (1991)",
+  "base": "honda-cb750-seven-fifty-1991-75a6-9d3e0a35506d.webp",
+  "sha": "9d3e0a35506df15e714411559020127c5acd7fa5acd47fca2a02c20c187d8147",
+  "points": {
+   "frontAxle": {
+    "x": 1269.6,
+    "y": 760.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 940.7
+   },
+   "grip": {
+    "x": 951.4,
+    "y": 267.8
+   },
+   "peg": {
+    "x": 618.7,
+    "y": 741.4
+   },
+   "rearAxle": {
+    "x": 277.3,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 554.8,
+    "y": 442.2
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4279/34823718650_27feb0d3d1_b.jpg",
+  "source_page": "https://www.motoplanete.com/honda/304/CB-750-SEVEN-FIFTY-1991/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "77444084-1d8f-4e4a-8be0-30385c03c57f",
+  "lot": "lot39a",
+  "label": "Yamaha Vmx 1200 Vmax (2001)",
+  "base": "yamaha-v-max-1989-0eeb-f5f7f7f447c5.webp",
+  "sha": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 903.5,
+    "y": 301.3
+   },
+   "peg": {
+    "x": 682.7,
+    "y": 773.4
+   },
+   "rearAxle": {
+    "x": 283.1,
+    "y": 758.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 937.8
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 465.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/240px-Vmx-v-max-1200_1993_3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "7aea0a81-9bf9-4e71-be0a-dcf586e2863e",
+  "lot": "lot39a",
+  "label": "Honda VF750C Magna (1990)",
+  "base": "honda-vf750c-magna-1990-7aea-a43c0ec38b79.webp",
+  "sha": "a43c0ec38b797b386dded5fff7bb87be328ceebbe245d2684bfa7b47752a2d77",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 855.5,
+    "y": 341.9
+   },
+   "peg": {
+    "x": 832.3,
+    "y": 783.6
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 776.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 541.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b0/1_2_b.jpg/240px-1_2_b.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VF750C_Magna",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "7e28fd9c-de8c-4420-8974-a4c9f1b9b307",
+  "lot": "lot39a",
+  "label": "Kawasaki VN750 Vulcan (1990)",
+  "base": "kawasaki-vn750-vulcan-1990-4c1a-1ade38886cad.webp",
+  "sha": "1ade38886cad8f554e1cb995c30fa8f1226e68b82f1101ac2ce1ee570ef1ad67",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 825.0,
+    "y": 259.1
+   },
+   "peg": {
+    "x": 865.7,
+    "y": 769.0
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 754.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.4
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 492.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/b/bf/Kawasaki-VN750-86--2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_VN750_Vulcan",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "802cbf49-820d-420a-bb0f-aab14a036daa",
+  "lot": "lot39a",
+  "label": "Yamaha V-Max (1990)",
+  "base": "yamaha-v-max-1989-0eeb-f5f7f7f447c5.webp",
+  "sha": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+  "points": {
+   "frontAxle": {
+    "x": 1275.4,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 910.7,
+    "y": 296.9
+   },
+   "peg": {
+    "x": 681.2,
+    "y": 771.9
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 758.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 937.8
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 465.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/240px-Vmx-v-max-1200_1993_3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "877e347c-c3c1-4452-9ea3-e99dcd82bbc4",
+  "lot": "lot39b",
+  "label": "Suzuki GSX 750 F (1990)",
+  "base": "suzuki-gsx-750-f-1990-877e-8a96a94a54fe.webp",
+  "sha": "8a96a94a54fecdb644567a50d8cf9c4a4809a1941a3c772f92316a74ee369de4",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.8
+   },
+   "grip": {
+    "x": 996.4,
+    "y": 320.1
+   },
+   "peg": {
+    "x": 572.2,
+    "y": 725.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 750.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 432.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/13/Suzuki-gsx750-2003-2003-1.jpg/120px-Suzuki-gsx750-2003-2003-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX750F_Katana",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "87b7648c-f0b8-43a8-81bd-2c6e65784e5d",
+  "lot": "lot39a",
+  "label": "Suzuki VL1500 Intruder LC (1998)",
+  "base": "suzuki-vl1500-intruder-lc-1998-7306-98ed74a2d32f.webp",
+  "sha": "98ed74a2d32fad89bc11229b532917f80903a4c373474e67f68c602d79b33c06",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 776.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 855.5,
+    "y": 373.9
+   },
+   "peg": {
+    "x": 922.4,
+    "y": 814.1
+   },
+   "rearAxle": {
+    "x": 297.7,
+    "y": 776.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.9
+   },
+   "seat": {
+    "x": 595.5,
+    "y": 545.3
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4280/34534318324_aefc7ea604_b.jpg",
+  "source_page": "https://www.motoplanete.com/suzuki/2685/LC-1500-INTRUDER-1998/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "8a726eb8-e988-47b0-b161-af6a9f0e70af",
+  "lot": "lot39a",
+  "label": "Yamaha FZ6 (2004)",
+  "base": "yamaha-fz6-2004-8a72-2bd674332dd4.webp",
+  "sha": "2bd674332dd4d1a3944cea60a11bfd7a3fc7b0d75038dd97529bf2c240a8b0f2",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 751.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 941.4
+   },
+   "grip": {
+    "x": 963.0,
+    "y": 262.0
+   },
+   "peg": {
+    "x": 601.3,
+    "y": 725.5
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 748.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 553.4,
+    "y": 401.5
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/49/Yamaha-fz6-s2-fazer-2006-2010-2.jpg/120px-Yamaha-fz6-s2-fazer-2006-2010-2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZ6",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "8b929dc5-1f77-429d-8e5f-26a82aab097b",
+  "lot": "lot39a",
+  "label": "Yamaha FZ750 (1990)",
+  "base": "yamaha-fz-750-1990-622f-e264083d57ac.webp",
+  "sha": "e264083d57aca45414f86b439b745d6072afd1ef4bf860049e5340b21f3b651d",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 763.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 976.1,
+    "y": 331.8
+   },
+   "peg": {
+    "x": 605.7,
+    "y": 716.7
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 734.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 936.8
+   },
+   "seat": {
+    "x": 549.0,
+    "y": 430.6
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/e/ef/Yamaha-FZ750-85--2.jpg/120px-Yamaha-FZ750-85--2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZ750",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "8be788c0-bc48-48ea-9f37-bd248f9a9988",
+  "lot": "lot39a",
+  "label": "Yamaha MT-01 (2003)",
+  "base": "yamaha-mt-01-2003-8be7-1781deaf09dd.webp",
+  "sha": "1781deaf09dd707eae0670d09e57afaf88830ca88931ae427c5e388065cffcb0",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 767.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 986.3,
+    "y": 288.2
+   },
+   "peg": {
+    "x": 578.1,
+    "y": 740.0
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 434.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/3/3c/Yamaha-MT-01-SP-07.jpg/120px-Yamaha-MT-01-SP-07.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_MT-01",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "8c44b668-e490-4d32-85fd-2f863556ac5e",
+  "lot": "lot39a",
+  "label": "BMW R1200RS (2015)",
+  "base": "bmw-r1200rs-2015-8c44-990adda0a369.webp",
+  "sha": "990adda0a3690866405cf006cba723c78f44340cf47209f91119c7d1b8c300c4",
+  "points": {
+   "frontAxle": {
+    "x": 1272.6,
+    "y": 753.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 941.5
+   },
+   "grip": {
+    "x": 983.1,
+    "y": 254.9
+   },
+   "peg": {
+    "x": 612.1,
+    "y": 731.5
+   },
+   "rearAxle": {
+    "x": 305.0,
+    "y": 747.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 570.5,
+    "y": 448.4
+   }
+  },
+  "source_url": "https://www.totalmotorcycle.com/motorcycles/2016/2016-BMW-R1200RS2.jpg",
+  "source_page": "https://www.totalmotorcycle.com/motorcycles/2016/2016-bmw-r1200rs",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "9121c2aa-e9d9-491c-b97c-47603609a029",
+  "lot": "lot39a",
+  "label": "Yamaha YZF1000R Thunderace (1996)",
+  "base": "yamaha-yzf1000r-thunderace-1999-31aa-76b8d6051b40.webp",
+  "sha": "76b8d6051b40d428a57cba169fbfa9c842c52b8efab48d1710b2ed4d71dc2a67",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 751.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 944.1
+   },
+   "grip": {
+    "x": 1041.5,
+    "y": 360.8
+   },
+   "peg": {
+    "x": 573.7,
+    "y": 715.3
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 748.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 556.3,
+    "y": 420.4
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/9/95/Yamaha-YZF1000-96.jpg/240px-Yamaha-YZF1000-96.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_YZF1000R_Thunderace",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "9339c57c-d88d-4f19-bea0-d55978b73a7b",
+  "lot": "lot39a",
+  "label": "Kawasaki ZZR600 (1993)",
+  "base": "kawasaki-zzr600-1993-9339-d51813f08238.webp",
+  "sha": "d51813f082386746dc68a59340a501a4e2fe3c99da95d8873059295d232ccc72",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1012.4,
+    "y": 339.0
+   },
+   "peg": {
+    "x": 563.5,
+    "y": 710.9
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 748.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.4
+   },
+   "seat": {
+    "x": 544.6,
+    "y": 385.5
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/1/17/Kawasaki-zzr600-2005-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_ZZR600",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "948f12c3-d4df-4169-b9a1-9fe7cc05f5cf",
+  "lot": "lot39a",
+  "label": "Yamaha YZF600R Thundercat (1998)",
+  "base": "yamaha-yzf600r-thundercat-1998-36b1-da95cd3ddfbc.webp",
+  "sha": "da95cd3ddfbcee819abbd016cf5f0270c2b9aac3dd4583d7ce5bb7f7e68baa33",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 760.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 997.9,
+    "y": 317.2
+   },
+   "peg": {
+    "x": 570.8,
+    "y": 705.1
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 740.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.9
+   },
+   "seat": {
+    "x": 550.5,
+    "y": 397.1
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4220/34930589885_c3893fd138_b.jpg",
+  "source_page": "https://www.motoplanete.com/yamaha/2419/YZF-600-R-THUNDERCAT-1998/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "9ba536f3-3dc7-4ae5-a85e-28734269daf7",
+  "lot": "lot39a",
+  "label": "Kawasaki GPZ600R (1990)",
+  "base": "kawasaki-gpz600r-1990-9ba5-eee23de69c37.webp",
+  "sha": "eee23de69c37335eeca2dfbdc9f898f7b095b09ab6d806d0aecd02b82a7676ae",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 761.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 993.5,
+    "y": 315.8
+   },
+   "peg": {
+    "x": 554.8,
+    "y": 722.6
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 740.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.1
+   },
+   "seat": {
+    "x": 515.6,
+    "y": 424.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/1e/Gpz600r_mod1.jpg/120px-Gpz600r_mod1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_GPZ600R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "9c7a1f82-dcd5-412c-81df-e421296ce0e2",
+  "lot": "lot39a",
+  "label": "Kawasaki ZR-7 (1999)",
+  "base": "kawasaki-zr-7-1999-9c7a-28f305ddc615.webp",
+  "sha": "28f305ddc61552411457c1fe2720ef0e62c3929d7390eba23a531554cdaf5f4b",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 963.0,
+    "y": 270.8
+   },
+   "peg": {
+    "x": 596.9,
+    "y": 761.8
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 750.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.7
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 413.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/8/8f/Kawasaki-zr-7-2-1999-2004-2.jpg/120px-Kawasaki-zr-7-2-1999-2004-2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_ZR-7",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "9d223455-bf81-4798-a96a-82f8f38b7e27",
+  "lot": "lot39a",
+  "label": "KTM 660 Supermoto (2002)",
+  "base": "ktm-660-supermoto-2002-9d22-cad348bfc6e0.webp",
+  "sha": "cad348bfc6e02b9490ed75f4188e1fb86d13ce2e8fbf2f8e75aa160b822c48b2",
+  "points": {
+   "frontAxle": {
+    "x": 1276.8,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 923.8,
+    "y": 208.3
+   },
+   "peg": {
+    "x": 665.2,
+    "y": 724.0
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 628.9,
+    "y": 371.0
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4371/37121351066_a978c885fb_b.jpg",
+  "source_page": "https://www.motoplanete.com/ktm/2508/640-SUPERMOTO-2002/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "9fb22f23-6c84-4a8f-9be8-263f77f69d54",
+  "lot": "lot39a",
+  "label": "Yamaha FZX750 (1991)",
+  "base": "yamaha-fzx750-1991-9fb2-1dd1cd08a158.webp",
+  "sha": "1dd1cd08a1581e0d89f9b2bf81b0424f8cce301b98e77d457569c90577122f99",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 929.6,
+    "y": 292.5
+   },
+   "peg": {
+    "x": 621.6,
+    "y": 770.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 763.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.5
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 479.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/2/29/Yamaha-fzx750-fazer-1984-1990-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZX750",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "a20c4bc5-f9d7-438f-8683-5e062ce6d975",
+  "lot": "lot39a",
+  "label": "Honda VFR400R (1990)",
+  "base": "honda-vfr400r-1990-a20c-fbb8636ce7a0.webp",
+  "sha": "fbb8636ce7a0224f0bc0fc1e7bc98312e4b5ae5062cbb29e90660d66dd52bd9f",
+  "points": {
+   "frontAxle": {
+    "x": 1276.8,
+    "y": 751.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 942.2
+   },
+   "grip": {
+    "x": 997.9,
+    "y": 323.1
+   },
+   "peg": {
+    "x": 524.3,
+    "y": 693.5
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 734.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 483.6,
+    "y": 404.4
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/0/0b/Honda-VFR400R-87--3.jpg/120px-Honda-VFR400R-87--3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VFR400R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "a24ae336-aed7-4822-b78e-325a716fb24e",
+  "lot": "lot39a",
+  "label": "Honda VT600C Shadow (1993)",
+  "base": "honda-vt600c-shadow-1990-4770-e1d74c465746.webp",
+  "sha": "e1d74c465746867e8dd172cf17f3391476721ec5653ac73f911c283bf5932ab1",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 764.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 833.7,
+    "y": 379.7
+   },
+   "peg": {
+    "x": 904.9,
+    "y": 798.1
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.5
+   },
+   "seat": {
+    "x": 551.9,
+    "y": 559.8
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/16/Honda-shadow-600-2001-2001-0.jpg/120px-Honda-shadow-600-2001-2001-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "a8a10021-97ff-4ddc-b7cf-4ab58fcad904",
+  "lot": "lot39b",
+  "label": "Honda CB250 (1991)",
+  "base": "honda-cb250-1991-a8a1-5e4facd22c48.webp",
+  "sha": "5e4facd22c48753f0694883bfc4e21f921f1e89e75cdb25de0f4e3ed5c8897d8",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 740.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 877.3,
+    "y": 241.7
+   },
+   "peg": {
+    "x": 697.2,
+    "y": 760.3
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 742.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.8
+   },
+   "seat": {
+    "x": 533.0,
+    "y": 445.1
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/7/71/Honda-cb250-2004-2004-0.jpg/1200px-Honda-cb250-2004-2004-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CB250",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "aa5c0803-c407-4d8a-9289-e1a681a9cc0e",
+  "lot": "lot39a",
+  "label": "Yamaha V-Max (1997)",
+  "base": "yamaha-v-max-1989-0eeb-f5f7f7f447c5.webp",
+  "sha": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 767.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 907.8,
+    "y": 298.4
+   },
+   "peg": {
+    "x": 682.7,
+    "y": 771.9
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 766.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 937.8
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 465.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/240px-Vmx-v-max-1200_1993_3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "ab5b8ce0-98d0-43f2-92d3-0f057a242748",
+  "lot": "lot39a",
+  "label": "Yamaha YZF600R Thundercat (1996)",
+  "base": "yamaha-yzf600r-thundercat-1998-36b1-da95cd3ddfbc.webp",
+  "sha": "da95cd3ddfbcee819abbd016cf5f0270c2b9aac3dd4583d7ce5bb7f7e68baa33",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 997.9,
+    "y": 318.7
+   },
+   "peg": {
+    "x": 575.1,
+    "y": 706.6
+   },
+   "rearAxle": {
+    "x": 283.1,
+    "y": 738.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.9
+   },
+   "seat": {
+    "x": 546.1,
+    "y": 398.6
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4220/34930589885_c3893fd138_b.jpg",
+  "source_page": "https://www.motoplanete.com/yamaha/412/YZF-600-R-THUNDERCAT-1996/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ab8db5f9-9092-4daa-ac31-f36b5c3367dd",
+  "lot": "lot39a",
+  "label": "Honda VT1300CXA (2010)",
+  "base": "honda-vt1300cxa-2010-ab8d-b61a4a959066.webp",
+  "sha": "b61a4a959066c62897bf755631f597dc90c1c824453ba5febb1f5ad9bc118ec6",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 780.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 819.2,
+    "y": 384.1
+   },
+   "peg": {
+    "x": 865.7,
+    "y": 811.2
+   },
+   "rearAxle": {
+    "x": 296.2,
+    "y": 782.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 512.7,
+    "y": 586.0
+   }
+  },
+  "source_url": "https://www.motorcyclespecs.co.za/Gallery%20B/Honda%20VT1300CX%2011%20%202.jpg",
+  "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_vt1300cxa_11.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ac1342ed-0c6d-429b-8e59-05749a59b7c3",
+  "lot": "lot39a",
+  "label": "Yamaha FJR1300 (2001)",
+  "base": "yamaha-fjr-1300-a-2003-6e32-3ca3c859647e.webp",
+  "sha": "3ca3c859647eb337459dc8fd1a9048d7b1514dcbd4cf56465ba0f9fd43f0653e",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.2
+   },
+   "grip": {
+    "x": 922.4,
+    "y": 276.6
+   },
+   "peg": {
+    "x": 592.6,
+    "y": 748.7
+   },
+   "rearAxle": {
+    "x": 274.4,
+    "y": 769.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 430.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/d/d6/Yamaha-FJR1300-AE-06--3.jpg/270px-Yamaha-FJR1300-AE-06--3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FJR1300",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ad4fca8b-663d-4264-9daa-96fda6bbe4ae",
+  "lot": "lot39a",
+  "label": "Triumph SPEED TRIPLE S (2016)",
+  "base": "triumph-speed-triple-s-2016-ad4f-0e9216395010.webp",
+  "sha": "0e9216395010ba5c0821f7d80c9c1ffa6032252835ccc9587248e77c7edab3a8",
+  "points": {
+   "frontAxle": {
+    "x": 1259.4,
+    "y": 750.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 992.1,
+    "y": 237.3
+   },
+   "peg": {
+    "x": 575.1,
+    "y": 671.7
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 731.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.7
+   },
+   "seat": {
+    "x": 579.5,
+    "y": 387.0
+   }
+  },
+  "source_url": "https://www.motoplanete.com/triumph/zoom-700px/triumph-1050-Speed-Triple-100-S-2016-700px.webp",
+  "source_page": "https://www.motoplanete.com/triumph/5654/1050-SPEED-TRIPLE-100-S-2016/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "b2219fbc-cd93-4049-b2fb-6e2b5c5e5c6e",
+  "lot": "lot39b",
+  "label": "Honda CB1000R (2008)",
+  "base": "honda-cb1000r-2008-71b0-86d615c1da99.webp",
+  "sha": "86d615c1da994075ebe08318ec2222a941dd1b8a272edf3d0ed552df0347722b",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 753.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 940.9
+   },
+   "grip": {
+    "x": 984.8,
+    "y": 257.7
+   },
+   "peg": {
+    "x": 588.2,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 750.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 405.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/0/0f/Honda-cb1000ra-2012-2012-0.jpg/1200px-Honda-cb1000ra-2012-2012-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CB1000R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "b3ae8160-737a-4290-bfb0-22dc2e0e3bd1",
+  "lot": "lot39a",
+  "label": "Honda VT1100C Shadow (1991)",
+  "base": "honda-vt1100c-shadow-1990-2b06-97db3016b62f.webp",
+  "sha": "97db3016b62f14178733b9c8461ab72cc1dacac46149bfb2ef9c3a8417e25e1a",
+  "points": {
+   "frontAxle": {
+    "x": 1269.6,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.7
+   },
+   "grip": {
+    "x": 819.2,
+    "y": 311.4
+   },
+   "peg": {
+    "x": 887.5,
+    "y": 776.3
+   },
+   "rearAxle": {
+    "x": 293.3,
+    "y": 766.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 515.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/4/49/2005-Honda-ShadowSpiritVT1100C.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT1100C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "b71e4126-9ac7-4443-af83-416b9f5a7c08",
+  "lot": "lot39a",
+  "label": "Honda VT600C Shadow (1994)",
+  "base": "honda-vt600c-shadow-1990-4770-e1d74c465746.webp",
+  "sha": "e1d74c465746867e8dd172cf17f3391476721ec5653ac73f911c283bf5932ab1",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 839.5,
+    "y": 375.4
+   },
+   "peg": {
+    "x": 900.6,
+    "y": 796.6
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 756.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.5
+   },
+   "seat": {
+    "x": 543.2,
+    "y": 559.8
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/16/Honda-shadow-600-2001-2001-0.jpg/120px-Honda-shadow-600-2001-2001-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "b778f81c-4ef0-45f7-bb05-69f27e81652d",
+  "lot": "lot39a",
+  "label": "Suzuki GSX750F Katana (1991)",
+  "base": "suzuki-gsx-750-f-1990-877e-8a96a94a54fe.webp",
+  "sha": "8a96a94a54fecdb644567a50d8cf9c4a4809a1941a3c772f92316a74ee369de4",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.8
+   },
+   "grip": {
+    "x": 1002.3,
+    "y": 321.6
+   },
+   "peg": {
+    "x": 572.2,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 747.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.6,
+    "y": 432.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/13/Suzuki-gsx750-2003-2003-1.jpg/120px-Suzuki-gsx750-2003-2003-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX750F_Katana",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "b9fac75b-4396-4cc9-a684-09ebd00edc83",
+  "lot": "lot39b",
+  "label": "Suzuki GSX-S 1000 F (2015)",
+  "base": "suzuki-gsx-s-1000-f-2015-b9fa-794068e67669.webp",
+  "sha": "794068e676695b3577bdb2d2a307885e3920f10ef42317446ab1c616a9404e27",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 979.0,
+    "y": 259.1
+   },
+   "peg": {
+    "x": 585.3,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 751.6
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.4
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 414.0
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4248/34951456475_870a347303_b.jpg",
+  "source_page": "https://www.motoplanete.com/suzuki/5331/GSX-S-1000-F-2015/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "baf32947-b903-4a58-9e5d-4e52d36011d4",
+  "lot": "lot39b",
+  "label": "Honda CBR1000F (1990)",
+  "base": "honda-cbr1000f-1990-baf3-6c70000a6681.webp",
+  "sha": "6c70000a6681fe73e245d9055d45514c020dafd8f8127920094b924b384d65ea",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 769.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 999.3,
+    "y": 346.3
+   },
+   "peg": {
+    "x": 586.8,
+    "y": 740.0
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 757.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 456.0
+   }
+  },
+  "source_url": "https://www.motorcyclespecs.co.za/Gallery/Honda%20CBR1000F%2092%20%204.jpg",
+  "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_cbr1000f_90.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "be3ad602-b893-436e-ae45-7662ec1b48b8",
+  "lot": "lot39a",
+  "label": "Triumph Daytona Super Three (1994)",
+  "base": "triumph-daytona-super-three-1994-be3a-8336fd70b085.webp",
+  "sha": "8336fd70b0855ab3de20c1acd7e9d1d53447ac9bf78ce55fa1a7dba6c1f7ab4d",
+  "points": {
+   "frontAxle": {
+    "x": 1253.6,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 993.5,
+    "y": 339.0
+   },
+   "peg": {
+    "x": 527.2,
+    "y": 705.1
+   },
+   "rearAxle": {
+    "x": 264.3,
+    "y": 750.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.6
+   },
+   "seat": {
+    "x": 522.9,
+    "y": 418.9
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4273/34578531013_be6815fb3b_b.jpg",
+  "source_page": "https://www.motoplanete.com/triumph/3520/900-DAYTONA-SUPER-III-1994/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "bf1074e0-8ec6-4283-bd48-ec2446095f36",
+  "lot": "lot39a",
+  "label": "Suzuki GSX650F (2008)",
+  "base": "suzuki-gsx650f-2008-bf10-58b2fdad7959.webp",
+  "sha": "58b2fdad79591c82a751a0c3328ad527becc8cfa35f472e401eb2987be9f7afd",
+  "points": {
+   "frontAxle": {
+    "x": 1269.6,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 989.2,
+    "y": 285.3
+   },
+   "peg": {
+    "x": 598.4,
+    "y": 734.2
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 756.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 425.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/7/76/Suzuki-gsx-650f-2009-1.jpg/120px-Suzuki-gsx-650f-2009-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX650F",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "c07ac810-f36f-4a45-bf3c-b18b17c29a18",
+  "lot": "lot39a",
+  "label": "Kawasaki Ninja 250R (2001)",
+  "base": "kawasaki-ninja-250r-2001-c07a-b2ff48d637d0.webp",
+  "sha": "b2ff48d637d0d685a342bda145d7ce4f2114b8be8f6a68d01cce90a536747927",
+  "points": {
+   "frontAxle": {
+    "x": 1262.3,
+    "y": 753.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 967.4,
+    "y": 289.6
+   },
+   "peg": {
+    "x": 605.7,
+    "y": 726.9
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 748.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.1
+   },
+   "seat": {
+    "x": 547.5,
+    "y": 411.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/f/fb/Kawasaki-gpx-250r-ex250-ninja-2008-2.jpg/258px-Kawasaki-gpx-250r-ex250-ninja-2008-2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_250R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "c294cf40-2fe6-4007-8f5e-0edae363988e",
+  "lot": "lot39a",
+  "label": "Yamaha FZS1000 Fazer (2001)",
+  "base": "yamaha-fzs1000-fazer-2001-c294-eb114ed1eadc.webp",
+  "sha": "eb114ed1eadc660209c7fd70ada29a935c276c93600e1e509b765a95629b4bab",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 763.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 977.6,
+    "y": 273.7
+   },
+   "peg": {
+    "x": 623.1,
+    "y": 728.4
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 415.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/45/Yamaha-fz-1-fazer-2012-2015-1.jpg/120px-Yamaha-fz-1-fazer-2012-2015-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZS1000_Fazer",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "c43b239d-8104-4fd8-b862-0cb1b4014fe0",
+  "lot": "lot39a",
+  "label": "Kawasaki GPX750R (1990)",
+  "base": "kawasaki-gpx750r-1990-c43b-85517d0959d3.webp",
+  "sha": "85517d0959d3202f87850882d06c26cb1554eaafed6f01172c6746788abfc50f",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 757.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.5
+   },
+   "grip": {
+    "x": 1008.1,
+    "y": 314.3
+   },
+   "peg": {
+    "x": 586.8,
+    "y": 732.7
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 738.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 544.6,
+    "y": 420.4
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/2/2e/Kawasaki-GPX750R-86.jpg/120px-Kawasaki-GPX750R-86.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_GPX750R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ca6b74aa-1286-4ccb-ab0e-5260923a2979",
+  "lot": "lot39a",
+  "label": "Yamaha TT600 (1990)",
+  "base": "yamaha-tt600-1990-ca6b-369a1b4c5338.webp",
+  "sha": "369a1b4c5338084f6cc6eff65eec2247686280f54f241d8f010c45a8e3a03fc0",
+  "points": {
+   "frontAxle": {
+    "x": 1269.6,
+    "y": 729.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 894.8,
+    "y": 161.8
+   },
+   "peg": {
+    "x": 681.2,
+    "y": 673.2
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 732.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 935.5
+   },
+   "seat": {
+    "x": 624.5,
+    "y": 326.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/b/b7/Yamaha-tt600-1998-1998-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_TT600",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "cc01a99c-f27a-452e-9482-e3e4f1cb54a3",
+  "lot": "lot39a",
+  "label": "Yamaha V-Max (1990)",
+  "base": "yamaha-v-max-1989-0eeb-f5f7f7f447c5.webp",
+  "sha": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 769.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 904.9,
+    "y": 295.5
+   },
+   "peg": {
+    "x": 684.1,
+    "y": 770.5
+   },
+   "rearAxle": {
+    "x": 286.1,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 937.8
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 465.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/240px-Vmx-v-max-1200_1993_3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "cd29cbc6-0332-4d9a-b2ad-8d0f8c88b41d",
+  "lot": "lot39a",
+  "label": "Suzuki GSX-R1100 (1993)",
+  "base": "suzuki-gsx-r1100-1993-1c55-d1c37b3a1a9c.webp",
+  "sha": "d1c37b3a1a9c57a858e654553403c7ef05067fbeab39e0e4dfaaf618cf93a7f1",
+  "points": {
+   "frontAxle": {
+    "x": 1265.2,
+    "y": 741.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 939.4
+   },
+   "grip": {
+    "x": 1000.8,
+    "y": 355.0
+   },
+   "peg": {
+    "x": 550.5,
+    "y": 692.0
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 737.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 541.7,
+    "y": 424.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/49/Suzuki-GSXR1100-88.jpg/120px-Suzuki-GSXR1100-88.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R1100",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ce2629d5-3a7b-4d85-97ca-7bb9561eab83",
+  "lot": "lot39a",
+  "label": "Honda CBR1100XX Super Blackbird (1996)",
+  "base": "honda-cbr1100xx-super-blackbird-1996-ce26-ce24794d6f53.webp",
+  "sha": "ce24794d6f5394dd1b3384b806cfeece197007d65ffae803a67cdad8fab9442c",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 764.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1032.8,
+    "y": 344.8
+   },
+   "peg": {
+    "x": 563.5,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.1
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 423.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/8/88/Honda-cbr-1100xx-super-blackbird-1999-2007-4.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR1100XX_Blackbird",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ce717997-4851-48fb-8245-6d9a960a25c8",
+  "lot": "lot39a",
+  "label": "Ducati Hypermotard 1100 EVO SP (2010)",
+  "base": "ducati-hypermotard-1100-evo-sp-2010-ce71-356f2c46bfb7.webp",
+  "sha": "356f2c46bfb726f5833f8d1e2ee8b43ddb3d399da193a8e76329c24467ba8100",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 760.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.6
+   },
+   "grip": {
+    "x": 938.3,
+    "y": 216.5
+   },
+   "peg": {
+    "x": 676.0,
+    "y": 704.3
+   },
+   "rearAxle": {
+    "x": 298.6,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 628.1,
+    "y": 358.9
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/5/50/Ducati-hypermotard-1100-evo-sp-2-2012-2012-1.jpg/1200px-Ducati-hypermotard-1100-evo-sp-2-2012-2012-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Ducati_Hypermotard_1100_EVO_SP",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "d0ebacac-063c-4929-92af-99ab37f2a165",
+  "lot": "lot39a",
+  "label": "Kawasaki Ninja ZX-7R (1996)",
+  "base": "kawasaki-ninja-zx-7r-1996-41e9-cf9b0eb3ff9b.webp",
+  "sha": "cf9b0eb3ff9bf2df72210ceb126d9a4ee092568d27f2d090d43b15122759dd10",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 745.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 936.1
+   },
+   "grip": {
+    "x": 1029.9,
+    "y": 384.1
+   },
+   "peg": {
+    "x": 557.7,
+    "y": 709.5
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 745.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 514.1,
+    "y": 410.2
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/0/03/Kawasaki-ZX7R--5.jpg/240px-Kawasaki-ZX7R--5.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-7R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "d4b60092-08ee-4e79-8c23-d622485621cb",
+  "lot": "lot39a",
+  "label": "Ducati Monster 695 (2007)",
+  "base": "ducati-monster-695-2007-d4b6-e448563e7cb6.webp",
+  "sha": "e448563e7cb69a241d5a3896904c358eaee8d4bbffe01683ddbc0817a003952b",
+  "points": {
+   "frontAxle": {
+    "x": 1264.6,
+    "y": 763.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 942.9
+   },
+   "grip": {
+    "x": 1032.7,
+    "y": 307.7
+   },
+   "peg": {
+    "x": 599.3,
+    "y": 733.1
+   },
+   "rearAxle": {
+    "x": 290.6,
+    "y": 745.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 429.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/3/37/Ducati-monster-695-2007-2007-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Ducati_Monster_695",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "d5128c53-54c0-414b-9d7b-34d14f99759c",
+  "lot": "lot39b",
+  "label": "Ducati Hypermotard 939 (2016)",
+  "base": "ducati-hypermotard-939-2016-d512-a40abb109a32.webp",
+  "sha": "a40abb109a324024fa2d005f1dacf5aeb739c67b764a4e30f5825fd6fac50558",
+  "points": {
+   "frontAxle": {
+    "x": 1279.7,
+    "y": 763.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 984.8,
+    "y": 218.5
+   },
+   "peg": {
+    "x": 682.7,
+    "y": 719.7
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 745.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.8
+   },
+   "seat": {
+    "x": 649.2,
+    "y": 372.4
+   }
+  },
+  "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2016-Ducati-Hypermotard-939d-small.jpg",
+  "source_page": "https://www.totalmotorcycle.com/motorcycles/2016/2016-ducati-hypermotard-939",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "d880187c-705c-4173-bff0-835b42d55d30",
+  "lot": "lot39b",
+  "label": "MV Agusta Brutale 1078 RR (2009)",
+  "base": "mv-agusta-brutale-1078-rr-2009-d880-93ce5302b274.webp",
+  "sha": "93ce5302b274d3f480371b2e1167af28a1243d3cafebccd1109cbd78faed4400",
+  "points": {
+   "frontAxle": {
+    "x": 1262.6,
+    "y": 739.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 935.1
+   },
+   "grip": {
+    "x": 954.3,
+    "y": 249.0
+   },
+   "peg": {
+    "x": 556.3,
+    "y": 684.8
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 737.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 551.9,
+    "y": 378.3
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/d/d1/MV-Agusta-F4-Brutale-1098-08--2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_1078_RR",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "dd32e692-b46c-4cba-be00-ed3508882dad",
+  "lot": "lot39a",
+  "label": "Honda NSR125R (1990)",
+  "base": "honda-nsr125r-1990-dd32-be762c4170e2.webp",
+  "sha": "be762c4170e20f734e6f8c197543981b9df44fc5d0ee9be4394796b4f8108cd5",
+  "points": {
+   "frontAxle": {
+    "x": 1262.6,
+    "y": 742.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 995.0,
+    "y": 296.9
+   },
+   "peg": {
+    "x": 528.7,
+    "y": 718.2
+   },
+   "rearAxle": {
+    "x": 277.3,
+    "y": 726.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.6
+   },
+   "seat": {
+    "x": 531.6,
+    "y": 388.4
+   }
+  },
+  "source_url": "https://www.motorcyclespecs.co.za/Gallery/Honda%20NSR125%2091.jpg",
+  "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_nsr125r_90.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ddca280e-6dff-48fe-94eb-87a7be5f7a64",
+  "lot": "lot39a",
+  "label": "Suzuki VZ800 Marauder (1998)",
+  "base": "suzuki-vz800-marauder-1998-ddca-efb0d1d46058.webp",
+  "sha": "efb0d1d4605879262b78374c1f8003271d5851424a888d68720f52346cf39ea8",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 773.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 858.4,
+    "y": 339.0
+   },
+   "peg": {
+    "x": 858.4,
+    "y": 802.5
+   },
+   "rearAxle": {
+    "x": 300.6,
+    "y": 763.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 524.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/c/c9/Suzuki-vz800-marauder-2003-2003-0.jpg/120px-Suzuki-vz800-marauder-2003-2003-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_VZ800_Marauder",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "dfdd4029-0c2d-47db-9182-c4779c8230dd",
+  "lot": "lot39a",
+  "label": "Suzuki VS400 Intruder (1996)",
+  "base": "suzuki-vs400-intruder-1996-dfdd-201e58a0ebcb.webp",
+  "sha": "201e58a0ebcb48f8c59e2012843f26cc348570356a06f8c3990efca0ec945578",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 748.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 936.8
+   },
+   "grip": {
+    "x": 813.4,
+    "y": 305.6
+   },
+   "peg": {
+    "x": 820.7,
+    "y": 780.7
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 763.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 546.1,
+    "y": 511.9
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4230/35348195756_afd3ee9d27_b.jpg",
+  "source_page": "https://www.motoplanete.com/suzuki/2183/VS-1400-INTRUDER-1996/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e19b7916-3bd5-41fe-b256-54820058fa70",
+  "lot": "lot39a",
+  "label": "Yamaha FZR400 (1990)",
+  "base": "yamaha-fzr400-1990-48f6-9f438ff0c2f9.webp",
+  "sha": "9f438ff0c2f91fcbc14c076d05464ac3634205b9cfad08a7ec67ec3b13d1dd3e",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 750.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 989.2,
+    "y": 305.6
+   },
+   "peg": {
+    "x": 531.6,
+    "y": 708.0
+   },
+   "rearAxle": {
+    "x": 280.2,
+    "y": 734.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 938.8
+   },
+   "seat": {
+    "x": 499.6,
+    "y": 395.7
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/0/0c/Yamaha-fzr400-1984-1989-2.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZR400",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e267a987-a11d-4411-8852-80b817be70ae",
+  "lot": "lot39a",
+  "label": "Yamaha SZR660 (1996)",
+  "base": "yamaha-szr660-1996-e267-247b16a701ea.webp",
+  "sha": "247b16a701ea2ce408af2fb742192c64fe4c64fbc305531a33c69c29056df183",
+  "points": {
+   "frontAxle": {
+    "x": 1287.0,
+    "y": 748.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 940.6
+   },
+   "grip": {
+    "x": 1042.9,
+    "y": 344.8
+   },
+   "peg": {
+    "x": 560.6,
+    "y": 696.4
+   },
+   "rearAxle": {
+    "x": 299.1,
+    "y": 748.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 544.6,
+    "y": 395.7
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4228/35324141086_7cf49ce8da_b.jpg",
+  "source_page": "https://www.motoplanete.com/yamaha/3625/SZR-660-1996/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "e26af64a-5bc5-4dad-8323-367ff880e426",
+  "lot": "lot39a",
+  "label": "Suzuki Hayabusa (2013)",
+  "base": "suzuki-hayabusa-2013-e26a-2e65d2e35365.webp",
+  "sha": "2e65d2e3536500e96b71872c85a6a0d30825baea21b30b2eb8e00465dd41f129",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 769.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1032.8,
+    "y": 371.0
+   },
+   "peg": {
+    "x": 576.6,
+    "y": 722.6
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.8
+   },
+   "seat": {
+    "x": 549.0,
+    "y": 429.1
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/0/0f/Suzuki-gsx-1300r-hayabusa-2003-2003-0.jpg/120px-Suzuki-gsx-1300r-hayabusa-2003-2003-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_Hayabusa",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e2c8b0aa-1935-437c-ac86-1ac5cc99520e",
+  "lot": "lot39a",
+  "label": "Honda XR 600 R (1990)",
+  "base": "honda-xr-600-r-1990-e2c8-5200ebcb74bf.webp",
+  "sha": "5200ebcb74bf9f8bf6315599d7d2b0a2074931d38209d490e805dd5aa83e6be7",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 721.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.1
+   },
+   "grip": {
+    "x": 877.3,
+    "y": 163.3
+   },
+   "peg": {
+    "x": 685.6,
+    "y": 679.0
+   },
+   "rearAxle": {
+    "x": 299.1,
+    "y": 731.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 624.5,
+    "y": 305.6
+   }
+  },
+  "source_url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/Honda%20XR600R%2091%20%2001.jpg",
+  "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_xr600r_91.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e34624d8-828a-4e4b-9763-26c6e7d32828",
+  "lot": "lot39a",
+  "label": "Suzuki GSF1200S Bandit (1997)",
+  "base": "suzuki-gsf1200-bandit-1997-2276-527c0166b6e1.webp",
+  "sha": "527c0166b6e14da692d191e5c3e1c74fbb3621eab9f508e9e7a57625c72cdff4",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 756.0
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 942.5
+   },
+   "grip": {
+    "x": 964.5,
+    "y": 267.8
+   },
+   "peg": {
+    "x": 573.7,
+    "y": 735.6
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 750.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 519.9,
+    "y": 403.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/5/5e/Suzuki-gsf1200-2001-2001-1.jpg/1200px-Suzuki-gsf1200-2001-2001-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSF1200S_Bandit",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e4436365-1ade-4899-813d-d0ceac493241",
+  "lot": "lot39b",
+  "label": "Honda CB400 Super Four (1992)",
+  "base": "honda-cb400-super-four-1992-e443-3237517176e4.webp",
+  "sha": "3237517176e466f8d4327c2b7e89f6adca54e14e6c0a145617942c00477ed8cb",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.2
+   },
+   "grip": {
+    "x": 952.9,
+    "y": 249.0
+   },
+   "peg": {
+    "x": 563.5,
+    "y": 729.8
+   },
+   "rearAxle": {
+    "x": 283.1,
+    "y": 740.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 527.2,
+    "y": 417.5
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/2/25/Honda-CB400-Super-Four-SE--1.jpg/120px-Honda-CB400-Super-Four-SE--1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CB400_Super_Four",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e7dd6166-028f-487d-a65f-fc90b3683a46",
+  "lot": "lot39a",
+  "label": "Suzuki GSX600F (1998)",
+  "base": "suzuki-gsx600f-1990-023c-37289150dae0.webp",
+  "sha": "37289150dae0e6c7b2b259e5fd9de1246f14c49a6762533869d6d3032f45935f",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 742.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 999.3,
+    "y": 289.6
+   },
+   "peg": {
+    "x": 553.4,
+    "y": 718.2
+   },
+   "rearAxle": {
+    "x": 284.6,
+    "y": 726.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.1
+   },
+   "seat": {
+    "x": 540.3,
+    "y": 410.2
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/a/a7/Suzuki-gsx600-1987-1997-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX600F",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e8d3ab57-4cc4-4ddb-837e-4d213b49e30d",
+  "lot": "lot39b",
+  "label": "Honda CBR1100XX Super Blackbird (1997)",
+  "base": "honda-cbr1100xx-super-blackbird-1996-ce26-ce24794d6f53.webp",
+  "sha": "ce24794d6f5394dd1b3384b806cfeece197007d65ffae803a67cdad8fab9442c",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1027.0,
+    "y": 344.8
+   },
+   "peg": {
+    "x": 567.9,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 942.1
+   },
+   "seat": {
+    "x": 554.8,
+    "y": 421.8
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/8/88/Honda-cbr-1100xx-super-blackbird-1999-2007-4.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR1100XX_Super_Blackbird",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e90b28ad-5ed2-48a5-b28c-d5f78e452d9e",
+  "lot": "lot39a",
+  "label": "Yamaha FZS600 (1998)",
+  "base": "yamaha-fzs600-1998-e90b-9a4bce0de014.webp",
+  "sha": "9a4bce0de0148846c1e10c6875f8599e762999a4ee63ef030db4990bfbd360e8",
+  "points": {
+   "frontAxle": {
+    "x": 1269.6,
+    "y": 754.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.9
+   },
+   "grip": {
+    "x": 961.6,
+    "y": 262.0
+   },
+   "peg": {
+    "x": 578.1,
+    "y": 721.1
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 741.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 535.9,
+    "y": 407.3
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/5/52/Yamaha-fzs-600-fazer-2-2004-2004-0.jpg/120px-Yamaha-fzs-600-fazer-2-2004-2004-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZS600_Fazer",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e9a91e94-862b-4d7f-a529-ff2a57b1a98a",
+  "lot": "lot39a",
+  "label": "Yamaha YZF750R (1998)",
+  "base": "yamaha-yzf750r-1998-e9a9-3e332a367b8c.webp",
+  "sha": "3e332a367b8ca08a50f1c43185ed6d8e08448c46d8085098f8da4d9e76db0606",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 750.2
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1025.5,
+    "y": 353.6
+   },
+   "peg": {
+    "x": 562.1,
+    "y": 702.2
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 747.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 528.7,
+    "y": 418.9
+   }
+  },
+  "source_url": "https://www.motoplanete.com/yamaha/zoom-700px/yamaha-YZF-750-R-1997-700px.webp",
+  "source_page": "https://www.motoplanete.com/yamaha/4072/YZF-750-R-1997/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ec2ecd65-80e6-4f0c-af16-6e90306fd2b8",
+  "lot": "lot39a",
+  "label": "Yamaha V-Max (1998)",
+  "base": "yamaha-v-max-1989-0eeb-f5f7f7f447c5.webp",
+  "sha": "f5f7f7f447c588ee0d3aa74573e20d9e68181f1916960d8580e54a0753aa416e",
+  "points": {
+   "frontAxle": {
+    "x": 1275.4,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 906.4,
+    "y": 296.9
+   },
+   "peg": {
+    "x": 681.2,
+    "y": 770.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 758.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 937.8
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 465.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Vmx-v-max-1200_1993_3.jpg/240px-Vmx-v-max-1200_1993_3.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_V-Max",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "ed40d490-96f6-4edf-9887-ee8e0aa9bfbb",
+  "lot": "lot39a",
+  "label": "Kawasaki GPZ400 (1993)",
+  "base": "kawasaki-gpz400-1993-ed40-f4f0538067b2.webp",
+  "sha": "f4f0538067b2c008a74e7d74d60bc0b6a80f9b5d0a9ae0391864be35d11e7e3a",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 764.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1005.2,
+    "y": 304.2
+   },
+   "peg": {
+    "x": 563.5,
+    "y": 718.2
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 511.2,
+    "y": 429.1
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/d/d9/Kawasaki-gpz400-1983-1986-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_GPZ400",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ee1c6ec4-42ad-4298-a6f8-bc9e6ef6890e",
+  "lot": "lot39a",
+  "label": "Yamaha WR450F (2016)",
+  "base": "yamaha-wr450f-2016-ee1c-95caeb9bdb7e.webp",
+  "sha": "95caeb9bdb7e05ccd781005ed4833f6b37194f84498ea35587bde6ff750e0b02",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 719.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 939.4
+   },
+   "grip": {
+    "x": 910.7,
+    "y": 141.5
+   },
+   "peg": {
+    "x": 662.3,
+    "y": 676.1
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 737.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 620.2,
+    "y": 317.2
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/9/92/Yamaha-wr450-2016-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_WR450F",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "ef61c07f-e525-477c-8d1b-54c939b2f992",
+  "lot": "lot39b",
+  "label": "Honda CBF600S (2004)",
+  "base": "honda-cbf600s-2004-ef61-46cecfeb1057.webp",
+  "sha": "46cecfeb10575b6b50ac6290126054efcd6c7e1f29fef5cdb5bbceb40f051c39",
+  "points": {
+   "frontAxle": {
+    "x": 1278.3,
+    "y": 761.8
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.2
+   },
+   "grip": {
+    "x": 976.1,
+    "y": 253.3
+   },
+   "peg": {
+    "x": 615.8,
+    "y": 742.9
+   },
+   "rearAxle": {
+    "x": 294.8,
+    "y": 750.2
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 588.2,
+    "y": 439.3
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/c/c3/Honda-cbf-600s-2008-2008-0.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_CBF600S",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "f215cade-27ac-4bde-b2e2-53b0c8c2b5a5",
+  "lot": "lot39a",
+  "label": "Honda VT1100C Shadow (1990)",
+  "base": "honda-vt1100c-shadow-1990-2b06-97db3016b62f.webp",
+  "sha": "97db3016b62f14178733b9c8461ab72cc1dacac46149bfb2ef9c3a8417e25e1a",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.7
+   },
+   "grip": {
+    "x": 813.4,
+    "y": 311.4
+   },
+   "peg": {
+    "x": 886.0,
+    "y": 776.3
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 769.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 515.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/4/49/2005-Honda-ShadowSpiritVT1100C.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT1100C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "f2b3daef-cd3a-493e-abcd-8ba3634abcc5",
+  "lot": "lot39b",
+  "label": "Honda CB Two Fifty (1993)",
+  "base": "honda-cb750-seven-fifty-1991-75a6-9d3e0a35506d.webp",
+  "sha": "9d3e0a35506df15e714411559020127c5acd7fa5acd47fca2a02c20c187d8147",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 757.4
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 940.7
+   },
+   "grip": {
+    "x": 951.4,
+    "y": 269.3
+   },
+   "peg": {
+    "x": 615.8,
+    "y": 741.4
+   },
+   "rearAxle": {
+    "x": 281.7,
+    "y": 756.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 549.0,
+    "y": 440.7
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4279/34823718650_27feb0d3d1_b.jpg",
+  "source_page": "https://www.motoplanete.com/honda/306/CB-750-SEVEN-FIFTY-1993/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "f43a3ee0-4dc4-473c-9abb-d4f730dde29e",
+  "lot": "lot39a",
+  "label": "Suzuki GS500 (2002)",
+  "base": "suzuki-gs500-2002-f43a-771671df5504.webp",
+  "sha": "771671df550418764c5943fd261a2b26fd668aea6761403496ed049e2ee309af",
+  "points": {
+   "frontAxle": {
+    "x": 1263.7,
+    "y": 754.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.7
+   },
+   "grip": {
+    "x": 967.4,
+    "y": 254.8
+   },
+   "peg": {
+    "x": 563.5,
+    "y": 718.2
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 745.8
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 521.4,
+    "y": 423.3
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/1/1c/Suzuki-gs500-2009-2009-1.jpg/1200px-Suzuki-gs500-2009-2009-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GS500",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "f4572c56-fdcd-49ff-9bb1-1d8f2375b422",
+  "lot": "lot39a",
+  "label": "Honda VF750C Magna (1990)",
+  "base": "honda-vf750c-magna-1990-7aea-a43c0ec38b79.webp",
+  "sha": "a43c0ec38b797b386dded5fff7bb87be328ceebbe245d2684bfa7b47752a2d77",
+  "points": {
+   "frontAxle": {
+    "x": 1273.9,
+    "y": 771.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 854.1,
+    "y": 344.8
+   },
+   "peg": {
+    "x": 832.3,
+    "y": 786.5
+   },
+   "rearAxle": {
+    "x": 290.4,
+    "y": 773.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 541.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/b/b0/1_2_b.jpg/240px-1_2_b.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VF750C_Magna",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "f4aff0de-b5f6-40cb-9db9-34636c26fd8e",
+  "lot": "lot39a",
+  "label": "Triumph Tiger 800 XR (2015)",
+  "base": "triumph-tiger-800-xr-2015-f4af-eeafad019064.webp",
+  "sha": "eeafad0190644ecaf74b1d8b87a6f2bc33a50ea354bc779269777c4d1b29c213",
+  "points": {
+   "frontAxle": {
+    "x": 1272.5,
+    "y": 751.6
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 981.9,
+    "y": 237.3
+   },
+   "peg": {
+    "x": 679.7,
+    "y": 760.3
+   },
+   "rearAxle": {
+    "x": 283.1,
+    "y": 747.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 936.2
+   },
+   "seat": {
+    "x": 610.0,
+    "y": 407.3
+   }
+  },
+  "source_url": "https://www.motoplanete.com/triumph/galerie/Triumph-800-Tiger-XR-2015/10.webp",
+  "source_page": "https://www.motoplanete.com/triumph/6406/Tiger-800-XR-2015/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "f4df7ac3-ab0a-4869-acef-11a88fd66706",
+  "lot": "lot39a",
+  "label": "BMW R 1200 GS (2003)",
+  "base": "bmw-r-1200-gs-2003-f4df-cf4a8868b9e4.webp",
+  "sha": "cf4a8868b9e4de8433b7d88b8736b194902499d0afedb3bc5c2743877a3237d9",
+  "points": {
+   "frontAxle": {
+    "x": 1255.0,
+    "y": 753.9
+   },
+   "frontGround": {
+    "x": 1248.2,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 901.5,
+    "y": 227.7
+   },
+   "peg": {
+    "x": 607.3,
+    "y": 741.1
+   },
+   "rearAxle": {
+    "x": 313.0,
+    "y": 749.1
+   },
+   "rearGround": {
+    "x": 315.5,
+    "y": 942.9
+   },
+   "seat": {
+    "x": 544.9,
+    "y": 424.4
+   }
+  },
+  "source_url": "https://farm5.staticflickr.com/4262/35038994721_2e8215fe32_b.jpg",
+  "source_page": "https://www.motoplanete.com/bmw/2232/R-1150-GS-2003/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": true
+ },
+ {
+  "catalog_id": "fa19eb35-8983-4f1b-97e4-2d97c42c4714",
+  "lot": "lot39a",
+  "label": "Honda VT1100C Shadow (1990)",
+  "base": "honda-vt1100c-shadow-1990-2b06-97db3016b62f.webp",
+  "sha": "97db3016b62f14178733b9c8461ab72cc1dacac46149bfb2ef9c3a8417e25e1a",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.7
+   },
+   "grip": {
+    "x": 811.9,
+    "y": 311.4
+   },
+   "peg": {
+    "x": 888.9,
+    "y": 771.9
+   },
+   "rearAxle": {
+    "x": 291.9,
+    "y": 766.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 515.0
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/4/49/2005-Honda-ShadowSpiritVT1100C.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_VT1100C_Shadow",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "faf09cc9-6258-468f-8929-5ab0709c7b39",
+  "lot": "lot39a",
+  "label": "Kawasaki GPX600R (1990)",
+  "base": "kawasaki-gpx600r-1990-34b0-bbb11f01f1e1.webp",
+  "sha": "bbb11f01f1e16eb0936f3c6f34231572307b4105b0aec6eaca41820c7012bcdf",
+  "points": {
+   "frontAxle": {
+    "x": 1259.4,
+    "y": 758.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.1
+   },
+   "grip": {
+    "x": 986.3,
+    "y": 298.4
+   },
+   "peg": {
+    "x": 547.5,
+    "y": 716.7
+   },
+   "rearAxle": {
+    "x": 287.5,
+    "y": 742.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 519.9,
+    "y": 433.5
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/4/4d/Kawasaki-GPX600R--C2--1.jpg/120px-Kawasaki-GPX600R--C2--1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_GPX600R",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "faf627e2-ccc0-4745-8772-a55d70968768",
+  "lot": "lot39a",
+  "label": "Suzuki SV 650 S (1999)",
+  "base": "suzuki-sv-650-s-1999-faf6-7aeb5253753b.webp",
+  "sha": "7aeb5253753bc6b5dd7834048eb65e6f63da322afd265a3b55b763eabcaa916b",
+  "points": {
+   "frontAxle": {
+    "x": 1266.7,
+    "y": 766.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 992.1,
+    "y": 283.8
+   },
+   "peg": {
+    "x": 585.3,
+    "y": 719.7
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 753.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 419.5
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/5/50/Suzuki-sv650a-abs-2009-2009-1.jpg/120px-Suzuki-sv650a-abs-2009-2009-1.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_SV650S",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "fcec14c8-cf46-42f5-bec3-ce67bd41a6eb",
+  "lot": "lot39a",
+  "label": "Suzuki B-King (2007)",
+  "base": "suzuki-b-king-2007-fcec-0ab47da4177c.webp",
+  "sha": "0ab47da4177c5d591665664636df9b20f2a8395dd4ce70a8655e9b20b0cba0b2",
+  "points": {
+   "frontAxle": {
+    "x": 1268.1,
+    "y": 770.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 986.3,
+    "y": 296.9
+   },
+   "peg": {
+    "x": 599.8,
+    "y": 737.1
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 757.4
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.1
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 440.5
+   }
+  },
+  "source_url": "https://www.cyclechaos.com/images/thumb/f/fd/Suzuki-B-King-1300.jpg/120px-Suzuki-B-King-1300.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_B-King",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ }
+]

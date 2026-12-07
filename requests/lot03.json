@@ -1,0 +1,502 @@
+[
+ {
+  "id": "6faf99b2-39f5-45a0-b148-fc261aead65d",
+  "slug": "aprilia-rs-125-2025",
+  "brand": "Aprilia",
+  "model": "RS 125",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "RS 125",
+  "pages": []
+ },
+ {
+  "id": "6f835550-5b26-4297-adcd-3208de47c8ca",
+  "slug": "bmw-m-1000-rr-2025",
+  "brand": "BMW",
+  "model": "M 1000 RR",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "M 1000 RR",
+  "pages": []
+ },
+ {
+  "id": "3819188e-129c-4728-be42-15958b7ef9f8",
+  "slug": "ducati-panigale-v2-superquadro-final-edition-2025",
+  "brand": "Ducati",
+  "model": "PANIGALE V2 SUPERQUADRO FINAL EDITION",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V2 Final Edition",
+  "pages": []
+ },
+ {
+  "id": "a924fb32-54ce-4466-872e-855d756c8a05",
+  "slug": "harley-davidson-pan-america-1250-limited-2026",
+  "brand": "Harley-Davidson",
+  "model": "Pan America 1250 Limited",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Pan America 1250 Limited",
+  "pages": []
+ },
+ {
+  "id": "a80f7577-20cd-4796-b64c-6a2b2fd0d422",
+  "slug": "honda-cb500fac-2026",
+  "brand": "Honda",
+  "model": "CB500FAC",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "CB500 Hornet",
+  "pages": []
+ },
+ {
+  "id": "d135608f-0284-4a97-85c7-f871355d5612",
+  "slug": "husqvarna-vitpilen-801-2025",
+  "brand": "Husqvarna",
+  "model": "Vitpilen 801",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Vitpilen 801",
+  "pages": []
+ },
+ {
+  "id": "1b834302-67e3-44de-9beb-b9baeb491a57",
+  "slug": "indian-chief-vintage-2026",
+  "brand": "Indian",
+  "model": "Chief Vintage",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Chief Vintage",
+  "pages": []
+ },
+ {
+  "id": "c04c392b-d9be-499b-87dd-5eff2d1fc856",
+  "slug": "kawasaki-ninja-e-1-2024",
+  "brand": "Kawasaki",
+  "model": "NINJA E-1",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "Ninja e-1",
+  "pages": []
+ },
+ {
+  "id": "5d9b8007-13b3-424a-a628-ba844b282870",
+  "slug": "ktm-1390-super-duke-r-2024",
+  "brand": "KTM",
+  "model": "1390 Super Duke R",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "1390 Super Duke R",
+  "pages": []
+ },
+ {
+  "id": "b0b73a4e-4fd4-46cb-8ed3-fbf1d034b008",
+  "slug": "mv-agusta-brutale-serie-oro-2026",
+  "brand": "MV Agusta",
+  "model": "Brutale Serie Oro",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Brutale Serie Oro",
+  "pages": []
+ },
+ {
+  "id": "6879af40-c973-480c-8971-2ebfe16664a6",
+  "slug": "royal-enfield-flying-flea-c6-2027",
+  "brand": "Royal Enfield",
+  "model": "Flying Flea C6",
+  "year": 2027,
+  "category": "Néo-rétro",
+  "search_model": "Flying Flea C6",
+  "pages": []
+ },
+ {
+  "id": "37adb0e4-ac60-497d-a348-73a4a7b96326",
+  "slug": "suzuki-gsx800tu-2026",
+  "brand": "Suzuki",
+  "model": "GSX800TU",
+  "year": 2026,
+  "category": "Néo-rétro",
+  "search_model": "GSX-8T",
+  "pages": []
+ },
+ {
+  "id": "f0d4b7ac-73e0-4b24-8219-4a65e82fa2c4",
+  "slug": "triumph-trident-800-2026",
+  "brand": "Triumph",
+  "model": "Trident 800",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Trident 800",
+  "pages": []
+ },
+ {
+  "id": "7899b5a8-8f26-4b4c-814c-2f1567bceedd",
+  "slug": "yamaha-mtt690-s-2026",
+  "brand": "Yamaha",
+  "model": "MTT690-S",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Tracer 7",
+  "pages": []
+ },
+ {
+  "id": "60bcfb62-e8ad-4fb9-a670-4834c76f16c6",
+  "slug": "aprilia-rs-660-factory-2025",
+  "brand": "Aprilia",
+  "model": "RS 660 FACTORY",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "RS 660 FACTORY",
+  "pages": []
+ },
+ {
+  "id": "2ff8a07b-c98d-403a-83fd-e965209c96f8",
+  "slug": "bmw-s1000r-2025",
+  "brand": "BMW",
+  "model": "S1000R",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "S 1000 R",
+  "pages": []
+ },
+ {
+  "id": "c0f20551-624f-4a3c-bcc7-22f815154037",
+  "slug": "ducati-panigale-v4-euro-5-2025",
+  "brand": "Ducati",
+  "model": "Panigale V4 Euro 5",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V4",
+  "pages": []
+ },
+ {
+  "id": "e1461706-21a0-4eac-b8fb-62763637deae",
+  "slug": "harley-davidson-pan-america-1250-st-2025",
+  "brand": "Harley-Davidson",
+  "model": "Pan America 1250 ST",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Pan America 1250 ST",
+  "pages": []
+ },
+ {
+  "id": "0d678e39-c4bc-4f18-a664-f0f0658792b5",
+  "slug": "honda-cb500xac-2026",
+  "brand": "Honda",
+  "model": "CB500XAC",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "NX500",
+  "pages": []
+ },
+ {
+  "id": "b867d0e3-0a62-4755-a415-791adc85ee76",
+  "slug": "husqvarna-svartpilen-801-2024",
+  "brand": "Husqvarna",
+  "model": "Svartpilen 801",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Svartpilen 801",
+  "pages": []
+ },
+ {
+  "id": "58486617-fa5f-4872-ab91-3de75de0f3c1",
+  "slug": "indian-sport-scout-rt-2026",
+  "brand": "Indian",
+  "model": "Sport Scout RT",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Sport Scout RT",
+  "pages": []
+ },
+ {
+  "id": "05025a03-97fa-45b0-9699-438c99d97b49",
+  "slug": "kawasaki-ninja-h2r-2024",
+  "brand": "Kawasaki",
+  "model": "Ninja H2R",
+  "year": 2024,
+  "category": "Hypersport",
+  "search_model": "Ninja H2R",
+  "pages": []
+ },
+ {
+  "id": "71faa32a-d67a-4626-af87-e3d631542ef8",
+  "slug": "ktm-1390-super-duke-r-evo-2024",
+  "brand": "KTM",
+  "model": "1390 Super Duke R Evo",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "1390 Super Duke R Evo",
+  "pages": []
+ },
+ {
+  "id": "71f8bc82-93ba-4d2d-a147-3b6ae5f65b93",
+  "slug": "mv-agusta-enduro-veloce-2025",
+  "brand": "MV Agusta",
+  "model": "Enduro Veloce",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "Enduro Veloce",
+  "pages": []
+ },
+ {
+  "id": "e4168a6d-7529-4e21-86ad-9a5af2c512f8",
+  "slug": "royal-enfield-bullet-650-2026",
+  "brand": "Royal Enfield",
+  "model": "Bullet 650",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Bullet 650",
+  "pages": []
+ },
+ {
+  "id": "13cb3863-525f-45b9-831a-bfe8ccb92ff1",
+  "slug": "suzuki-gsx800u-2024",
+  "brand": "Suzuki",
+  "model": "GSX800U",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "GSX-8S",
+  "pages": []
+ },
+ {
+  "id": "a3d2a090-db3f-486d-9251-d7f66426d321",
+  "slug": "triumph-rocket-3-r-evel-knievel-le-2025",
+  "brand": "Triumph",
+  "model": "ROCKET 3 R EVEL KNIEVEL LE",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Rocket 3 Evel Knievel",
+  "pages": []
+ },
+ {
+  "id": "6bb62637-5b58-464e-ba59-9665d3757a5d",
+  "slug": "yamaha-mtt690-su-2026",
+  "brand": "Yamaha",
+  "model": "MTT690-SU",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Tracer 7",
+  "pages": []
+ },
+ {
+  "id": "4fccf355-91c1-43eb-aad4-1b2f908559dd",
+  "slug": "aprilia-tuareg-660-rally-2025",
+  "brand": "Aprilia",
+  "model": "TUAREG 660 RALLY",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "TUAREG 660 RALLY",
+  "pages": []
+ },
+ {
+  "id": "8e1ef801-167a-4005-8fce-2b6e9fa77048",
+  "slug": "bmw-ce-02-2024",
+  "brand": "BMW",
+  "model": "CE 02",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "CE 02",
+  "pages": []
+ },
+ {
+  "id": "8a537c16-002a-4c94-871b-758bf82d9251",
+  "slug": "ducati-panigale-v4-s-euro-5-2025",
+  "brand": "Ducati",
+  "model": "Panigale V4 S Euro 5",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V4 S",
+  "pages": []
+ },
+ {
+  "id": "c9a05d27-f558-40b0-a833-5b25f26ea2f8",
+  "slug": "harley-davidson-road-glide-117-2024",
+  "brand": "Harley-Davidson",
+  "model": "Road Glide 117",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Road Glide 117",
+  "pages": []
+ },
+ {
+  "id": "a81fcd07-5303-4f11-913a-763dc0f4ecce",
+  "slug": "honda-cbr500rac-2026",
+  "brand": "Honda",
+  "model": "CBR500RAC",
+  "year": 2026,
+  "category": "Sportive",
+  "search_model": "CBR500R",
+  "pages": []
+ },
+ {
+  "id": "d06eaec6-fee5-4fa4-848f-6ef574edf440",
+  "slug": "husqvarna-vitpilen-125-2024",
+  "brand": "Husqvarna",
+  "model": "Vitpilen 125",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Vitpilen 125",
+  "pages": []
+ },
+ {
+  "id": "15c5bb5d-54d5-41d7-9b20-b83dc38f4e09",
+  "slug": "indian-scout-bobber-2025",
+  "brand": "Indian",
+  "model": "Scout Bobber",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Scout Bobber",
+  "pages": []
+ },
+ {
+  "id": "43fbc719-8955-421c-bfb8-575a85dae460",
+  "slug": "kawasaki-z500-2024",
+  "brand": "Kawasaki",
+  "model": "Z500",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Z500",
+  "pages": []
+ },
+ {
+  "id": "b5a5cb3a-e729-44d8-85d1-996e21db10f7",
+  "slug": "ktm-990-duke-2024",
+  "brand": "KTM",
+  "model": "990 Duke",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "990 Duke",
+  "pages": []
+ },
+ {
+  "id": "43b2aa3d-f73f-4bed-9fc5-8c9502dd6ecf",
+  "slug": "mv-agusta-turismo-veloce-r-2025",
+  "brand": "MV Agusta",
+  "model": "TURISMO VELOCE R",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "TURISMO VELOCE R",
+  "pages": []
+ },
+ {
+  "id": "e39b8002-2bb0-486d-91b7-9eeb3fb7230a",
+  "slug": "royal-enfield-bear-650-2025",
+  "brand": "Royal Enfield",
+  "model": "Bear 650",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Bear 650",
+  "pages": []
+ },
+ {
+  "id": "6e39f0d9-2e09-40bb-bb3d-ab60d8fc9085",
+  "slug": "suzuki-avenis-125-2023",
+  "brand": "Suzuki",
+  "model": "Avenis 125",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Avenis 125",
+  "pages": []
+ },
+ {
+  "id": "e44ac5dd-2d01-422d-9861-10cbd9b0466d",
+  "slug": "triumph-speed-triple-1200-rx-2025",
+  "brand": "Triumph",
+  "model": "Speed Triple 1200 RX",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Speed Triple 1200 RX",
+  "pages": []
+ },
+ {
+  "id": "e53620a3-c48b-470d-b2be-eb755c023251",
+  "slug": "yamaha-mtt690d-s-2026",
+  "brand": "Yamaha",
+  "model": "MTT690D-S",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Tracer 7 GT",
+  "pages": []
+ },
+ {
+  "id": "3b615520-a283-4b2f-a5f4-d707a39cbc3b",
+  "slug": "aprilia-rs-457-2024",
+  "brand": "Aprilia",
+  "model": "RS 457",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "RS 457",
+  "pages": []
+ },
+ {
+  "id": "6d11e959-e8a8-444e-89b2-7b7a178049af",
+  "slug": "bmw-f-800-gs-2024",
+  "brand": "BMW",
+  "model": "F 800 GS",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "F 800 GS",
+  "pages": []
+ },
+ {
+  "id": "a2794401-1e69-4d9e-9259-01c1e565c9c7",
+  "slug": "ducati-panigale-v4-tricolore-2025",
+  "brand": "Ducati",
+  "model": "Panigale V4 Tricolore",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V4 Tricolore",
+  "pages": []
+ },
+ {
+  "id": "4783d8e5-63fb-43cc-8869-466d6395e754",
+  "slug": "harley-davidson-street-glide-117-2024",
+  "brand": "Harley-Davidson",
+  "model": "Street Glide 117",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Street Glide 117",
+  "pages": []
+ },
+ {
+  "id": "17dc6b17-49e7-47db-8102-32e5e0da887f",
+  "slug": "honda-cmx1100d3-2025",
+  "brand": "Honda",
+  "model": "CMX1100D3",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Rebel 1100",
+  "pages": []
+ },
+ {
+  "id": "af68823e-16e1-4ad9-840b-b279edc931f2",
+  "slug": "husqvarna-norden-901-2022",
+  "brand": "Husqvarna",
+  "model": "Norden 901",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Norden 901",
+  "pages": []
+ },
+ {
+  "id": "1a97f049-8d5e-4d11-8d80-56848245e905",
+  "slug": "indian-scout-classic-2025",
+  "brand": "Indian",
+  "model": "Scout Classic",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Scout Classic",
+  "pages": []
+ },
+ {
+  "id": "d614a855-b0d1-4072-bc9c-39ff9eb39ad4",
+  "slug": "kawasaki-z7-hybrid-2024",
+  "brand": "Kawasaki",
+  "model": "Z7 HYBRID",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Z7 Hybrid",
+  "pages": []
+ }
+]

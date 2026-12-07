@@ -1,0 +1,253 @@
+[
+ {
+  "id": "a12785f6-7e1d-4db4-b44b-04e769184e59",
+  "slug": "benelli-tornado-naked-twin-550-2026",
+  "brand": "Benelli",
+  "model": "Tornado Naked Twin 550",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Tornado Naked Twin 550",
+  "pages": [
+   "https://www.benelli.com/rs-sr/products/tornado-naked-twin-550"
+  ]
+ },
+ {
+  "id": "18556d8e-a8e8-4194-bdd3-c66162b5d58a",
+  "slug": "cf-moto-800-mt-es-2026",
+  "brand": "CF Moto",
+  "model": "800 MT-ES",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "800 MT-ES",
+  "pages": [
+   "https://www.cfmoto.com.au/model/800mt-explore"
+  ]
+ },
+ {
+  "id": "4bc676f3-15bf-4e8e-8efb-329622071106",
+  "slug": "husqvarna-svartpilen-125-2021",
+  "brand": "Husqvarna",
+  "model": "Svartpilen 125",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Svartpilen 125",
+  "pages": [
+   "https://www.husqvarna-motorcycles.com/en-se/models/naked/svartpilen/svartpilen-125-2024.html"
+  ]
+ },
+ {
+  "id": "4d51050a-275e-49da-a52f-7f91c05858ae",
+  "slug": "kymco-x-tera-350-2027",
+  "brand": "Kymco",
+  "model": "X-Tera 350",
+  "year": 2027,
+  "category": "Scooter",
+  "search_model": "X-Tera 350",
+  "pages": []
+ },
+ {
+  "id": "fc5a9427-e55e-4fa8-baa9-378478e53cfb",
+  "slug": "mv-agusta-brutale-1000-2024",
+  "brand": "MV Agusta",
+  "model": "BRUTALE 1000",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Brutale 1000",
+  "pages": [
+   "https://www.mvagusta.com/product/brutale/brutale-1000-rs"
+  ]
+ },
+ {
+  "id": "da7b1f45-13a1-46b1-8a6b-a2f84d6518be",
+  "slug": "piaggio-mp3-310-2025",
+  "brand": "Piaggio",
+  "model": "MP3 310",
+  "year": 2025,
+  "category": "Scooter",
+  "search_model": "MP3 310",
+  "pages": [
+   "https://www.piaggio.com/en_EN/models/mp3-310/"
+  ]
+ },
+ {
+  "id": "3f9f3845-f2d2-43eb-a7c6-97adaea3dd1b",
+  "slug": "suzuki-burgman-street-125ex-2023",
+  "brand": "Suzuki",
+  "model": "Burgman Street 125EX",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Burgman Street 125EX",
+  "pages": [
+   "https://www.suzuki.fr/moto/scooters/burgman-street-125ex"
+  ]
+ },
+ {
+  "id": "956bc477-30ae-47c2-93dd-2112097e8a16",
+  "slug": "vespa-elettrica-2019",
+  "brand": "Vespa",
+  "model": "Elettrica",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "Elettrica",
+  "pages": [
+   "https://www.vespa.com/en_EN/vespa-models/elettrica.html"
+  ]
+ },
+ {
+  "id": "bac15e6f-73e6-4a64-b50e-7dc11f02ca34",
+  "slug": "zero-motorcycles-xb-2026",
+  "brand": "Zero Motorcycles",
+  "model": "XB",
+  "year": 2026,
+  "category": "Enduro",
+  "search_model": "XB",
+  "pages": [
+   "https://zeromotorcycles.com/en-gb/model/zero-xb"
+  ]
+ },
+ {
+  "id": "2c0e4695-bba6-4aba-bcec-08c38bf889bd",
+  "slug": "benelli-trk-602-x-2026",
+  "brand": "Benelli",
+  "model": "TRK 602 X",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "TRK 602 X",
+  "pages": [
+   "https://www.motoplanete.us/benelli/12082/TRK-602-X-2026/contact.html",
+   "https://www.1000ps.com/en-gb/article/3013370/benelli-trk-602-x-nowa-średnia-enduro-2025"
+  ]
+ },
+ {
+  "id": "a90a73c9-434b-4926-9c9a-56327bc4fa97",
+  "slug": "cf-moto-675-nk-2025",
+  "brand": "CF Moto",
+  "model": "675 NK",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "675 NK",
+  "pages": [
+   "https://www.cfmoto.com.au/model/675nk",
+   "https://cfmoto.ca/675nk-2026"
+  ]
+ },
+ {
+  "id": "00540eec-c802-435b-99fc-dcb5e3f2a9bc",
+  "slug": "husqvarna-hqv-450-rally-factory-replica-2019",
+  "brand": "Husqvarna",
+  "model": "HQV 450 RALLY FACTORY REPLICA",
+  "year": 2019,
+  "category": "Enduro",
+  "search_model": "450 Rally",
+  "pages": []
+ },
+ {
+  "id": "35b007e5-f19e-41d2-902e-05fcd0089cf5",
+  "slug": "kymco-cv3-575-2026",
+  "brand": "Kymco",
+  "model": "CV3 575",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "CV3 575",
+  "pages": [
+   "https://www.1000ps.com/en-us/model/13363/kymco-cv3-575i-abs",
+   "https://www.motofichas.com/marcas/kymco/cv3-575"
+  ]
+ },
+ {
+  "id": "5c11baa7-a5fe-4552-b058-ef121ed50c49",
+  "slug": "mv-agusta-f3-rr-2024",
+  "brand": "MV Agusta",
+  "model": "F3 RR",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "F3 RR",
+  "pages": [
+   "https://www.mvagusta.com/product/f3/f3-rr"
+  ]
+ },
+ {
+  "id": "477df923-e292-4e28-a7a0-dfa0df392ee0",
+  "slug": "piaggio-1-2022",
+  "brand": "Piaggio",
+  "model": "1",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "1",
+  "pages": [
+   "https://www.piaggio.com/en_EN/models/piaggio-1/"
+  ]
+ },
+ {
+  "id": "fc840612-7f89-42de-958c-3805b6073ae0",
+  "slug": "vespa-gts-125-2019",
+  "brand": "Vespa",
+  "model": "GTS 125",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "GTS 125",
+  "pages": [
+   "https://www.vespa.com/en_EN/vespa-models/gts.html"
+  ]
+ },
+ {
+  "id": "c254ad1c-be48-4d69-853d-ecd6eb906535",
+  "slug": "zero-motorcycles-xe-2026",
+  "brand": "Zero Motorcycles",
+  "model": "XE",
+  "year": 2026,
+  "category": "Enduro",
+  "search_model": "XE",
+  "pages": [
+   "https://zeromotorcycles.com/model/zero-xe"
+  ]
+ },
+ {
+  "id": "aa58055c-c118-4c1e-9631-dee1b0be018b",
+  "slug": "aprilia-sr-gt-125-2022",
+  "brand": "Aprilia",
+  "model": "SR GT 125",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "SR GT 125",
+  "pages": [
+   "https://www.aprilia.com/en_EN/models/sr-gt-125/"
+  ]
+ },
+ {
+  "id": "795a5171-4ce0-4853-97a0-27418ccf0fb4",
+  "slug": "benelli-trk-902-stradale-2026",
+  "brand": "Benelli",
+  "model": "TRK 902 Stradale",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "TRK 902 Stradale",
+  "pages": [
+   "https://www.benelli.com/rs-sr/products/trk-902-stradale"
+  ]
+ },
+ {
+  "id": "df1c41fd-558a-45a9-9afc-5680cd722cc4",
+  "slug": "cf-moto-800-mt-x-2025",
+  "brand": "CF Moto",
+  "model": "800 MT-X",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "800 MT-X",
+  "pages": [
+   "https://www.cfmoto.com.au/model/800mt-x"
+  ]
+ },
+ {
+  "id": "5d96e102-b142-4281-b2c0-425fd34329b9",
+  "slug": "husqvarna-svartpilen-401-2018",
+  "brand": "Husqvarna",
+  "model": "Svartpilen 401",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Svartpilen 401",
+  "pages": [
+   "https://www.husqvarna-motorcycles.com/en-se/models/naked/svartpilen/svartpilen-401-2024.html"
+  ]
+ }
+]

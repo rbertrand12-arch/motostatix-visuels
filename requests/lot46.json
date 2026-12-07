@@ -1,0 +1,1276 @@
+[
+ {
+  "id": "e85204d9-f3f0-456c-a0c6-0ff88fa926ee",
+  "slug": "honda-nc750sa-2014-e852",
+  "brand": "Honda",
+  "model": "NC750SA",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Nc750Sa",
+  "pages": [],
+  "spec_sites": true,
+  "relance": 1
+ },
+ {
+  "id": "8c44b668-e490-4d32-85fd-2f863556ac5e",
+  "slug": "bmw-r1200rs-2015-8c44",
+  "brand": "BMW",
+  "model": "R1200RS",
+  "year": 2015,
+  "category": "Roadster",
+  "search_model": "R 1200 RS",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2015/2015-bmw-r1200rs",
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-bmw-r1200rs"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "efc3eea4-f998-436b-a71c-0e1e7ad7d6cd",
+  "slug": "norton-atlas-650-2019-efc3",
+  "brand": "Norton",
+  "model": "Atlas 650",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Atlas 650",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "6d11ed13-0680-4d65-84d8-c26a7e62cecb",
+  "slug": "suzuki-gsx-r-600-ad-1997-6d11",
+  "brand": "Suzuki",
+  "model": "GSX R 600 AD",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "GSX-R600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R600",
+   "https://bikez.com/motorcycles/suzuki_gsx_r600_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cc678db6-1ea5-432e-9637-82a0796114aa",
+  "slug": "yamaha-xv-750-virago-1990-cc67",
+  "brand": "Yamaha",
+  "model": "XV 750 Virago",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "XV750 Virago",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XV750_Virago",
+   "https://bikez.com/motorcycles/yamaha_xv750_virago_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c346c44f-0b68-4e0f-9423-f7f591023137",
+  "slug": "honda-v65-magna-1990-c346",
+  "brand": "Honda",
+  "model": "V65 Magna",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "V65 Magna",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_V65_Magna",
+   "https://bikez.com/motorcycles/honda_v65_magna_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "210813c6-40d2-40bf-9b98-69922ec086c9",
+  "slug": "honda-cbr-1000-rr-5-2005-2108",
+  "brand": "Honda",
+  "model": "CBR 1000 RR-5",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "CBR1000RR Fireblade",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR1000RR_Fireblade",
+   "https://bikez.com/motorcycles/honda_cbr1000rr_fireblade_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e90b28ad-5ed2-48a5-b28c-d5f78e452d9e",
+  "slug": "yamaha-fzs600-1998-e90b",
+  "brand": "Yamaha",
+  "model": "FZS600",
+  "year": 1998,
+  "category": "Roadster",
+  "search_model": "FZS600 Fazer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZS600_Fazer",
+   "https://bikez.com/motorcycles/yamaha_fzs600_fazer_1998.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "57addf0c-024b-44f2-8f21-a4ee317e7f5a",
+  "slug": "bmw-s-1000-rr-2009-57ad",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "S 1000 Rr",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "53d815e5-b175-45f8-806a-c94009e69757",
+  "slug": "suzuki-v-strom-1000-dl-1000-2004-53d8",
+  "brand": "Suzuki",
+  "model": "V-STROM 1000 (DL 1000)",
+  "year": 2004,
+  "category": "Trail",
+  "search_model": "V-Strom 1000 (Dl 1000)",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_V-Strom_1000",
+   "https://bikez.com/motorcycles/suzuki_v_strom_1000_2004.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "26570c62-e847-4b3a-a533-dbfd83c6b7b9",
+  "slug": "honda-cbr1000rr-sp-fireblade-2014-2657",
+  "brand": "Honda",
+  "model": "CBR1000RR SP Fireblade",
+  "year": 2014,
+  "category": "Sportive",
+  "search_model": "Cbr1000Rr Sp Fireblade",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "500932ed-4eb6-4b2c-9b78-b259c9e5d3a0",
+  "slug": "bmw-r1150-gs-adventure-2002-5009",
+  "brand": "BMW",
+  "model": "R1150 GS Adventure",
+  "year": 2002,
+  "category": "Trail",
+  "search_model": "R1150 Gs Adventure",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1150GS_Adventure",
+   "https://bikez.com/motorcycles/bmw_r1150gs_adventure_2002.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "65d9be06-7586-48bd-8c7a-5d0fb0b4898e",
+  "slug": "ktm-990-adventure-78-kw-2009-65d9",
+  "brand": "KTM",
+  "model": "990 ADVENTURE (78 KW)",
+  "year": 2009,
+  "category": "Trail",
+  "search_model": "990 Adventure (78 Kw)",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "a83ce212-04ef-45bd-893d-1d1fb1fd2588",
+  "slug": "bmw-k-75-s-1990-a83c",
+  "brand": "BMW",
+  "model": "K 75 S",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "K75S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K75S",
+   "https://bikez.com/motorcycles/bmw_k75s_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3c67f7ce-4f5b-47b3-901b-c06f5a25a122",
+  "slug": "aprilia-tuono-1000-2007-3c67",
+  "brand": "Aprilia",
+  "model": "Tuono 1000",
+  "year": 2007,
+  "category": "Roadster",
+  "search_model": "Tuono 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Aprilia_Tuono_1000_R",
+   "https://bikez.com/motorcycles/aprilia_tuono_1000_r_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3878e5f4-25b0-4d91-b808-89bc48e7e6e4",
+  "slug": "ducati-monster-1100-evo-2011-3878",
+  "brand": "Ducati",
+  "model": "MONSTER 1100 EVO",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Monster 1100 Evo",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "76136487-2853-4788-9e1e-e1c596c31559",
+  "slug": "mv-agusta-f4-rr-2011-7613",
+  "brand": "MV Agusta",
+  "model": "F4 RR",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "F4 RR",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F4_RR",
+   "https://bikez.com/motorcycles/mv_agusta_f4_rr_2011.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "70178fab-b2b1-4066-9efb-d21fca6a979e",
+  "slug": "yamaha-mt-03-2005-7017",
+  "brand": "Yamaha",
+  "model": "MT-03",
+  "year": 2005,
+  "category": "Roadster",
+  "search_model": "Mt-03",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_MT-03",
+   "https://bikez.com/motorcycles/yamaha_mt_03_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fe02e62b-a77f-4111-95a5-326f2bd31069",
+  "slug": "bmw-f-650-1993-fe02",
+  "brand": "BMW",
+  "model": "F 650",
+  "year": 1993,
+  "category": "Trail",
+  "search_model": "F650 Funduro",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_F650_Funduro",
+   "https://bikez.com/motorcycles/bmw_f650_funduro_1993.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "36e1faf8-48a9-47c4-af88-bcb633cae6c3",
+  "slug": "suzuki-gsf1200-bandit-s-1996-36e1",
+  "brand": "Suzuki",
+  "model": "GSF1200 Bandit S",
+  "year": 1996,
+  "category": "Roadster",
+  "search_model": "GSF1200S Bandit",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSF1200S_Bandit",
+   "https://bikez.com/motorcycles/suzuki_gsf1200s_bandit_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0902ba7b-5a63-48e7-bd23-14853dd85f58",
+  "slug": "bmw-r-ninet-scrambler-2017-0902",
+  "brand": "BMW",
+  "model": "R nineT Scrambler",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "R nineT Scrambler",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-bmw-r-ninet-scrambler",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-bmw-r-ninet-scrambler"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "69c15068-a484-4caa-bd08-29f95fd3a282",
+  "slug": "triumph-daytona-650-2005-69c1",
+  "brand": "Triumph",
+  "model": "Daytona 650",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "Daytona 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_650",
+   "https://bikez.com/motorcycles/triumph_daytona_650_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8deb645c-f5c8-4b08-9100-24d14705606e",
+  "slug": "mash-seventy-five-125-2017-8deb",
+  "brand": "Mash",
+  "model": "Seventy Five 125",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "Seventy Five 125",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php",
+  "spec_sites": true
+ },
+ {
+  "id": "2d614f35-7555-4c40-bb37-59830fb6b97b",
+  "slug": "triumph-tiger-explorer-2011-2d61",
+  "brand": "Triumph",
+  "model": "TIGER EXPLORER",
+  "year": 2011,
+  "category": "Trail",
+  "search_model": "Tiger Explorer",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "53675ef4-090a-486d-bc4b-3495fd10e042",
+  "slug": "yamaha-rn04-yzf-r1-2000-5367",
+  "brand": "Yamaha",
+  "model": "RN04 YZF-R1",
+  "year": 2000,
+  "category": "Sportive",
+  "search_model": "YZF-R1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R1",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_2000.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "dbe54d52-2cf3-4191-85ff-96f4fc69071c",
+  "slug": "bmw-r-1150-rt-2001-dbe5",
+  "brand": "BMW",
+  "model": "R 1150 RT",
+  "year": 2001,
+  "category": "Touring",
+  "search_model": "R 1150 Rt",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1150RT",
+   "https://bikez.com/motorcycles/bmw_r1150rt_2001.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a92b6eb6-70c5-4dc1-99f3-f949ee56b3ca",
+  "slug": "kawasaki-zxr-400-1991-a92b",
+  "brand": "Kawasaki",
+  "model": "ZXR 400",
+  "year": 1991,
+  "category": "Sportive",
+  "search_model": "ZXR400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZXR400",
+   "https://bikez.com/motorcycles/kawasaki_zxr400_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "42e87923-760a-4f68-bc6c-2d3b75afb8ca",
+  "slug": "honda-nt700v-2006-42e8",
+  "brand": "Honda",
+  "model": "NT700V",
+  "year": 2006,
+  "category": "Touring",
+  "search_model": "Nt700V",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NT700V_Deauville",
+   "https://bikez.com/motorcycles/honda_nt700v_deauville_2006.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "995e4630-6a9c-4739-9d37-7b8f16b196eb",
+  "slug": "yamaha-xtz750-1990-995e",
+  "brand": "Yamaha",
+  "model": "XTZ750",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XTZ750 Super Tenere",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XTZ750_Super_Tenere",
+   "https://bikez.com/motorcycles/yamaha_xtz750_super_tenere_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "803d23fa-f248-45ad-89b3-400fa3d2e2fb",
+  "slug": "suzuki-gsx1300bk-2007-803d",
+  "brand": "Suzuki",
+  "model": "GSX1300BK",
+  "year": 2007,
+  "category": "Roadster",
+  "search_model": "Gsx1300Bk",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_B-King",
+   "https://bikez.com/motorcycles/suzuki_b_king_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4c5fbffd-87a0-4530-9ce1-e8ce5a831981",
+  "slug": "honda-c125a-2018-4c5f",
+  "brand": "Honda",
+  "model": "C125A",
+  "year": 2018,
+  "category": "Néo-rétro",
+  "search_model": "Super Cub C125",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "9783b2b1-f9dd-4e59-aa7f-69488fe72295",
+  "slug": "mash-tt40-caf-racer-2016-9783",
+  "brand": "Mash",
+  "model": "TT40 Café Racer",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "TT40",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php",
+  "spec_sites": true
+ },
+ {
+  "id": "5bb52f37-0bff-49a9-aa58-b7cb5a6583ba",
+  "slug": "yamaha-tracer-900-2018-5bb5",
+  "brand": "Yamaha",
+  "model": "Tracer 900",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tracer 900",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-yamaha-tracer-900",
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-yamaha-tracer-900"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "07de1302-945c-449c-be25-c36061ce1f18",
+  "slug": "ducati-multistrada-1200-s-d-air-2015-07de",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 S D AIR",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 S D Air",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "17a55670-a666-4afc-aaf6-ddf4fc18c3b2",
+  "slug": "yamaha-fzr-600-1990-17a5",
+  "brand": "Yamaha",
+  "model": "FZR 600",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "FZR600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZR600",
+   "https://bikez.com/motorcycles/yamaha_fzr600_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9e5165ba-2693-4a06-b5dd-c4858139678d",
+  "slug": "kawasaki-ninja-zx-9r-1997-9e51",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-9R",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-9R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-9R",
+   "https://bikez.com/motorcycles/kawasaki_ninja_zx_9r_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5c090b82-a59e-4c41-806a-0877395e9f5c",
+  "slug": "ducati-diavel-amg-2012-5c09",
+  "brand": "Ducati",
+  "model": "DIAVEL AMG",
+  "year": 2012,
+  "category": "Custom",
+  "search_model": "Diavel Amg",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "732a1fe5-cab7-4d94-bad8-dd03aa85a8ac",
+  "slug": "harley-davidson-street-750-2014-732a",
+  "brand": "Harley-Davidson",
+  "model": "Street 750",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Street 750",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-harley-davidson-street-750",
+   "https://www.totalmotorcycle.com/motorcycles/2015/2015-harley-davidson-street-750"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "2f0fbf12-6f7d-4b96-922c-bcf8f5bbcb2d",
+  "slug": "yamaha-yzf-r6-1999-2f0f",
+  "brand": "Yamaha",
+  "model": "YZF-R6",
+  "year": 1999,
+  "category": "Sportive",
+  "search_model": "Yzf-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "79a807fd-ace5-4e98-b803-3fb27014cc0a",
+  "slug": "triumph-trophy-se-2013-79a8",
+  "brand": "Triumph",
+  "model": "TROPHY SE",
+  "year": 2013,
+  "category": "Touring",
+  "search_model": "Trophy Se",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "aad11ab9-4428-46ac-9976-e67954d259fd",
+  "slug": "aprilia-dorsoduro-1200-2016-aad1",
+  "brand": "Aprilia",
+  "model": "Dorsoduro 1200",
+  "year": 2016,
+  "category": "Supermotard",
+  "search_model": "Dorsoduro 1200",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "08df96aa-2d1d-481a-b018-80d51d09b289",
+  "slug": "honda-cb500fa-2013-08df",
+  "brand": "Honda",
+  "model": "CB500FA",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Cb500Fa",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "642c9cef-1777-4641-84c7-84fd03cf5ae6",
+  "slug": "yamaha-xj-6-s-diversion-2009-642c",
+  "brand": "Yamaha",
+  "model": "XJ 6 S DIVERSION",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Xj 6 S Diversion",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "849c2e79-9aec-4c28-80a5-28e23327dfcb",
+  "slug": "suzuki-gsx-r600x-2005-849c",
+  "brand": "Suzuki",
+  "model": "GSX-R600X",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "GSX-R600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R600",
+   "https://bikez.com/motorcycles/suzuki_gsx_r600_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b1474ecf-b8c2-4b99-8a9d-0de8a0e71a6e",
+  "slug": "ducati-monster-1100s-2008-b147",
+  "brand": "Ducati",
+  "model": "Monster 1100S",
+  "year": 2008,
+  "category": "Roadster",
+  "search_model": "Monster 1100S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Monster_1100S",
+   "https://bikez.com/motorcycles/ducati_monster_1100s_2008.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3dc8a02c-3af7-4129-969b-e1265acafc5a",
+  "slug": "ktm-duke-ii-1999-3dc8",
+  "brand": "KTM",
+  "model": "DUKE II",
+  "year": 1999,
+  "category": "Roadster",
+  "search_model": "Duke Ii",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/KTM_640_Duke_II",
+   "https://bikez.com/motorcycles/ktm_640_duke_ii_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a2eeef5d-61f7-4a6f-87f4-ad75919876e1",
+  "slug": "ducati-916-1994-a2ee",
+  "brand": "Ducati",
+  "model": "916",
+  "year": 1994,
+  "category": "Sportive",
+  "search_model": "916",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_916",
+   "https://bikez.com/motorcycles/ducati_916_1994.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "90239488-a427-4d6a-9c12-f57156afd891",
+  "slug": "suzuki-gsx-r-750-w-1992-9023",
+  "brand": "Suzuki",
+  "model": "GSX-R 750 W",
+  "year": 1992,
+  "category": "Sportive",
+  "search_model": "GSX-R750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "https://bikez.com/motorcycles/suzuki_gsx_r750_1992.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "dcbad224-f2d5-44ef-9f33-7a535349dee4",
+  "slug": "honda-cbf125m-2009-dcba",
+  "brand": "Honda",
+  "model": "CBF125M",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "CBF125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBF125",
+   "https://bikez.com/motorcycles/honda_cbf125_2009.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c05f5feb-5f6d-4fa7-8bac-fe4c74931631",
+  "slug": "honda-nc750j-2015-c05f",
+  "brand": "Honda",
+  "model": "NC750J",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Nc750J",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "8db7a2e7-477b-411a-923c-fba424476b92",
+  "slug": "yamaha-xt660-2004-8db7",
+  "brand": "Yamaha",
+  "model": "XT660",
+  "year": 2004,
+  "category": "Trail",
+  "search_model": "Xt660",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XT660R",
+   "https://bikez.com/motorcycles/yamaha_xt660r_2004.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f36cc678-4417-4de5-8a66-9630f93bbbb6",
+  "slug": "suzuki-gsxr-750-t-1997-f36c",
+  "brand": "Suzuki",
+  "model": "GSXR 750 T",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "GSX-R750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "https://bikez.com/motorcycles/suzuki_gsx_r750_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7c8e7f82-ad04-49f1-93a1-6f5e923a1bba",
+  "slug": "yamaha-yzf-10-rj-1997-7c8e",
+  "brand": "Yamaha",
+  "model": "YZF 10 RJ",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "YZF1000R Thunderace",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF1000R_Thunderace",
+   "https://bikez.com/motorcycles/yamaha_yzf1000r_thunderace_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "158a008b-033f-4a0d-bb62-15634ab2cf06",
+  "slug": "yamaha-rj09-2004-158a",
+  "brand": "Yamaha",
+  "model": "RJ09",
+  "year": 2004,
+  "category": "Sportive",
+  "search_model": "YZF-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2004.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "af12dfa5-a824-4da2-bd5c-a2b8845cbaeb",
+  "slug": "ducati-sport-1000-2005-af12",
+  "brand": "Ducati",
+  "model": "Sport 1000",
+  "year": 2005,
+  "category": "Sportive",
+  "search_model": "SportClassic Sport 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_SportClassic_Sport_1000",
+   "https://bikez.com/motorcycles/ducati_sportclassic_sport_1000_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "333d3c35-3c42-4997-90e5-eb82e58c12f1",
+  "slug": "mv-agusta-f4-1000-s-2004-333d",
+  "brand": "MV Agusta",
+  "model": "F4 1000 S",
+  "year": 2004,
+  "category": "Sportive",
+  "search_model": "F4 1000 S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F4_1000_S",
+   "https://bikez.com/motorcycles/mv_agusta_f4_1000_s_2004.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c121d5e9-28ff-4439-9205-94a430c5e4e7",
+  "slug": "ducati-sport-1000-biposto-2007-c121",
+  "brand": "Ducati",
+  "model": "Sport 1000 Biposto",
+  "year": 2007,
+  "category": "Sportive",
+  "search_model": "Sport 1000 Biposto",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Sport_1000_Biposto",
+   "https://bikez.com/motorcycles/ducati_sport_1000_biposto_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "037be6dd-a8e8-40da-94fc-34d8dbf3dcdf",
+  "slug": "mv-agusta-f3-800-2013-037b",
+  "brand": "MV Agusta",
+  "model": "F3 800",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "F3 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_F3_800",
+   "https://bikez.com/motorcycles/mv_agusta_f3_800_2013.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c1e0af7c-8055-4eba-83ce-5ea950719cc9",
+  "slug": "kawasaki-vn900-custom-2007-c1e0",
+  "brand": "Kawasaki",
+  "model": "VN900 Custom",
+  "year": 2007,
+  "category": "Custom",
+  "search_model": "Vn900 Custom",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Vulcan_900_Custom",
+   "https://bikez.com/motorcycles/kawasaki_vulcan_900_custom_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "00540eec-c802-435b-99fc-dcb5e3f2a9bc",
+  "slug": "husqvarna-hqv-450-rally-factory-replica-2019-0054",
+  "brand": "Husqvarna",
+  "model": "HQV 450 RALLY FACTORY REPLICA",
+  "year": 2019,
+  "category": "Enduro",
+  "search_model": "450 Rally",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "54c18ed1-26e6-4869-b909-571a472b0205",
+  "slug": "yamaha-fzs1000-2001-54c1",
+  "brand": "Yamaha",
+  "model": "FZS1000",
+  "year": 2001,
+  "category": "Roadster",
+  "search_model": "Fzs1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZS1000_Fazer",
+   "https://bikez.com/motorcycles/yamaha_fzs1000_fazer_2001.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "56b3bc1e-ff55-434d-ac7e-471c15c988b0",
+  "slug": "suzuki-dr-z400sm-2005-56b3",
+  "brand": "Suzuki",
+  "model": "DR-Z400SM",
+  "year": 2005,
+  "category": "Enduro",
+  "search_model": "Dr-Z400Sm",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_DR-Z400SM",
+   "https://bikez.com/motorcycles/suzuki_dr_z400sm_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1c0cd113-60bc-481b-8cbf-6737962fe68e",
+  "slug": "yamaha-rj05-2002-1c0c",
+  "brand": "Yamaha",
+  "model": "RJ05",
+  "year": 2002,
+  "category": "Sportive",
+  "search_model": "YZF-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2002.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a3a104ee-3315-471f-b366-59a9c46fc06e",
+  "slug": "honda-cbr-600-rr-7-2007-a3a1",
+  "brand": "Honda",
+  "model": "CBR 600 RR-7",
+  "year": 2007,
+  "category": "Sportive",
+  "search_model": "Cbr 600 Rr-7",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR600RR",
+   "https://bikez.com/motorcycles/honda_cbr600rr_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "49fe0784-dc6f-4dc7-a2b7-931956f8e0d5",
+  "slug": "moto-morini-corsaro-1200-zt-2018-49fe",
+  "brand": "Moto Morini",
+  "model": "Corsaro 1200 ZT",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Corsaro 1200 ZZ",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php",
+  "spec_sites": true
+ },
+ {
+  "id": "672f5cf4-dc09-424a-bec1-acd85e195af5",
+  "slug": "bmw-f650-gs-dakar-2004-672f",
+  "brand": "BMW",
+  "model": "F650 GS Dakar",
+  "year": 2004,
+  "category": "Trail",
+  "search_model": "F650 Gs Dakar",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_F650GS_Dakar",
+   "https://bikez.com/motorcycles/bmw_f650gs_dakar_2004.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e5a3f534-cea7-4426-9a31-7a7377089750",
+  "slug": "triumph-daytona-955i-ss-2006-e5a3",
+  "brand": "Triumph",
+  "model": "Daytona 955I SS",
+  "year": 2006,
+  "category": "Sportive",
+  "search_model": "Daytona 955i",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_955i",
+   "https://bikez.com/motorcycles/triumph_daytona_955i_2006.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "260137c5-a7e0-4d1f-a194-4ea8d51a9046",
+  "slug": "yamaha-yzf-r6-r-2006-2601",
+  "brand": "Yamaha",
+  "model": "YZF R6 R",
+  "year": 2006,
+  "category": "Sportive",
+  "search_model": "YZF-R6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "https://bikez.com/motorcycles/yamaha_yzf_r6_2006.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "50691346-3990-4e8a-ac16-2159937c9aa7",
+  "slug": "honda-cb1000r-2008-5069",
+  "brand": "Honda",
+  "model": "CB1000R",
+  "year": 2008,
+  "category": "Roadster",
+  "search_model": "Cb1000R",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "ca0e538a-eefe-425f-a537-e0180eb649b9",
+  "slug": "bmw-f-650-gs-2000-ca0e",
+  "brand": "BMW",
+  "model": "F 650 GS",
+  "year": 2000,
+  "category": "Trail",
+  "search_model": "F 650 Gs",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_F650GS",
+   "https://bikez.com/motorcycles/bmw_f650gs_2000.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "feb3915a-f739-48f1-a85a-884917cc694a",
+  "slug": "bmw-r-1150-rs-2001-feb3",
+  "brand": "BMW",
+  "model": "R 1150 RS",
+  "year": 2001,
+  "category": "Sport-GT",
+  "search_model": "R 1150 Rs",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1150RS",
+   "https://bikez.com/motorcycles/bmw_r1150rs_2001.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "20782ddb-e71c-4fdc-ba6f-2ee5430fe46c",
+  "slug": "bmw-r-1200-gs-04-2005-2078",
+  "brand": "BMW",
+  "model": "R 1200 GS 04",
+  "year": 2005,
+  "category": "Trail",
+  "search_model": "R 1200 Gs 04",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1200GS",
+   "https://bikez.com/motorcycles/bmw_r1200gs_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1d314fc1-3c5c-4bb1-a1ce-9b818d1e0860",
+  "slug": "bmw-k1600b-2017-1d31",
+  "brand": "BMW",
+  "model": "K1600B",
+  "year": 2017,
+  "category": "Touring",
+  "search_model": "K 1600 B",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-bmw-k1600b",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-bmw-k1600b"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cbbb07e2-4b0d-4048-a2f5-9d715e9fd2d2",
+  "slug": "triumph-tiger-900-1993-cbbb",
+  "brand": "Triumph",
+  "model": "Tiger 900",
+  "year": 1993,
+  "category": "Trail",
+  "search_model": "Tiger 900",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_900",
+   "https://bikez.com/motorcycles/triumph_tiger_900_1993.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fcbd44fa-0f52-433c-b92c-8da5cee8e0d4",
+  "slug": "yamaha-tdm850-1991-fcbd",
+  "brand": "Yamaha",
+  "model": "TDM850",
+  "year": 1991,
+  "category": "Trail",
+  "search_model": "TDM850",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TDM850",
+   "https://bikez.com/motorcycles/yamaha_tdm850_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e06e74d0-4c2f-4abb-9d00-477dc396efa0",
+  "slug": "bmw-k1100lt-1992-e06e",
+  "brand": "BMW",
+  "model": "K1100LT",
+  "year": 1992,
+  "category": "Touring",
+  "search_model": "K1100LT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K1100LT",
+   "https://bikez.com/motorcycles/bmw_k1100lt_1992.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "917bd295-868e-4b1e-a369-933ce8bee916",
+  "slug": "yamaha-xvz-13-aj-1997-917b",
+  "brand": "Yamaha",
+  "model": "XVZ 13 AJ",
+  "year": 1997,
+  "category": "Touring",
+  "search_model": "Royal Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_Royal_Star",
+   "https://bikez.com/motorcycles/yamaha_royal_star_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a4d46d87-79f7-432f-9e93-8a9cb9927f40",
+  "slug": "yamaha-xv-1100-virago-1992-a4d4",
+  "brand": "Yamaha",
+  "model": "XV 1100 Virago",
+  "year": 1992,
+  "category": "Custom",
+  "search_model": "XV1100 Virago",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XV1100_Virago",
+   "https://bikez.com/motorcycles/yamaha_xv1100_virago_1992.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b4e48b8c-bdd4-49b3-bddc-3634aa5d87ee",
+  "slug": "ducati-st4s-2003-b4e4",
+  "brand": "Ducati",
+  "model": "ST4S",
+  "year": 2003,
+  "category": "Sport-GT",
+  "search_model": "St4S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_ST4S",
+   "https://bikez.com/motorcycles/ducati_st4s_2003.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0fefdd25-dc9a-40a2-ae52-0b087c6d1ae1",
+  "slug": "triumph-tiger-1050-2007-0fef",
+  "brand": "Triumph",
+  "model": "Tiger 1050",
+  "year": 2007,
+  "category": "Trail",
+  "search_model": "Tiger 1050",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_1050",
+   "https://bikez.com/motorcycles/triumph_tiger_1050_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a4921b7c-2868-48cf-986f-0858c99dafd7",
+  "slug": "honda-nc-750-x-2017-a492",
+  "brand": "Honda",
+  "model": "NC 750 X",
+  "year": 2017,
+  "category": "Trail routier",
+  "search_model": "NC750X",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-honda-nc750x",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-honda-nc750x"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8e1bf6c4-c6bb-42c7-a491-c3bf5b2ef04e",
+  "slug": "yamaha-niken-gt-2019-8e1b",
+  "brand": "Yamaha",
+  "model": "Niken GT",
+  "year": 2019,
+  "category": "Trail routier",
+  "search_model": "Niken GT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_Niken_GT",
+   "https://bikez.com/motorcycles/yamaha_niken_gt_2019.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "776207fa-e91b-40ce-981f-b6c68a5a90eb",
+  "slug": "honda-xl700va-2007-7762",
+  "brand": "Honda",
+  "model": "XL700VA",
+  "year": 2007,
+  "category": "Trail",
+  "search_model": "XL700V Transalp",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL700V_Transalp",
+   "https://bikez.com/motorcycles/honda_xl700v_transalp_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "d66af8db-e3b3-40fc-bfba-e551d9f3bc48",
+  "slug": "bmw-r-1100-gs-1994-d66a",
+  "brand": "BMW",
+  "model": "R 1100 GS",
+  "year": 1994,
+  "category": "Trail",
+  "search_model": "R1100GS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1100GS",
+   "https://bikez.com/motorcycles/bmw_r1100gs_1994.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "61515821-6773-47ee-aca9-89023d089cfd",
+  "slug": "yamaha-xj-6-n-2009-6151",
+  "brand": "Yamaha",
+  "model": "XJ 6 N",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Xj 6 N",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "afb1d8f1-cead-466b-a457-b6604d5666fd",
+  "slug": "yamaha-tzr-250-1990-afb1",
+  "brand": "Yamaha",
+  "model": "TZR 250",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "TZR250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TZR250",
+   "https://bikez.com/motorcycles/yamaha_tzr250_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f0d33c90-c630-4625-b822-183745349dc4",
+  "slug": "aprilia-rsv-1000-1999-f0d3",
+  "brand": "Aprilia",
+  "model": "RSV 1000",
+  "year": 1999,
+  "category": "Sportive",
+  "search_model": "Rsv 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Aprilia_RSV_Mille",
+   "https://bikez.com/motorcycles/aprilia_rsv_mille_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "21c25b7c-6ce5-474b-a8ab-ebd5b8656701",
+  "slug": "yamaha-xt660z-2008-21c2",
+  "brand": "Yamaha",
+  "model": "XT660Z",
+  "year": 2008,
+  "category": "Trail",
+  "search_model": "Xt660Z",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XT660Z_Tenere",
+   "https://bikez.com/motorcycles/yamaha_xt660z_tenere_2008.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ba64c8bd-72d7-4059-82a1-2f9ac479e7bf",
+  "slug": "triumph-street-triple-rs-2017-ba64",
+  "brand": "Triumph",
+  "model": "STREET TRIPLE RS",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Street Triple Rs",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "4a6c612a-6b31-4f44-ab34-864f75fbced2",
+  "slug": "honda-cb1100na-2017-4a6c",
+  "brand": "Honda",
+  "model": "CB1100NA",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "CB1100",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "079a78c6-472e-426a-be97-3fdba8636830",
+  "slug": "aprilia-rsv-1000-r-2000-079a",
+  "brand": "Aprilia",
+  "model": "RSV 1000 R",
+  "year": 2000,
+  "category": "Sportive",
+  "search_model": "Rsv 1000 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Aprilia_RSV_Mille_R",
+   "https://bikez.com/motorcycles/aprilia_rsv_mille_r_2000.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fcf06c84-3c2c-4917-95dc-7a6462a0db8f",
+  "slug": "yamaha-niken-2019-fcf0",
+  "brand": "Yamaha",
+  "model": "Niken",
+  "year": 2019,
+  "category": "Trail routier",
+  "search_model": "Niken",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_Niken",
+   "https://bikez.com/motorcycles/yamaha_niken_2019.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e5141f16-260c-47d1-8ccd-0754635510d1",
+  "slug": "honda-gl1800-goldwing-tour-2018-e514",
+  "brand": "Honda",
+  "model": "GL1800 GoldWing Tour",
+  "year": 2018,
+  "category": "Touring",
+  "search_model": "GL1800 Gold Wing Tour",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "21ee69ac-7eda-4998-bc44-c70dbc205c1b",
+  "slug": "honda-fmx-650-2005-21ee",
+  "brand": "Honda",
+  "model": "FMX 650",
+  "year": 2005,
+  "category": "Supermotard",
+  "search_model": "Fmx 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_FMX650",
+   "https://bikez.com/motorcycles/honda_fmx650_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "635a5cab-b9d7-46fd-bf74-8c79c2a84cf2",
+  "slug": "yamaha-yb125-2009-635a",
+  "brand": "Yamaha",
+  "model": "YB125",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "YBR125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YBR125",
+   "https://bikez.com/motorcycles/yamaha_ybr125_2009.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "61ddff30-1fad-40d3-80ba-8ccee803b161",
+  "slug": "moto-morini-corsaro-veloce-1200-2013-61dd",
+  "brand": "Moto Morini",
+  "model": "Corsaro Veloce 1200",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Corsaro Veloce 1200",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php",
+  "spec_sites": true
+ }
+]

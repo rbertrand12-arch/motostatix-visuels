@@ -1,0 +1,502 @@
+[
+ {
+  "id": "2c47d194-9953-4dd5-9d84-7e7695649a31",
+  "slug": "aprilia-rsv4-factory-2024",
+  "brand": "Aprilia",
+  "model": "RSV4 Factory",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "RSV4 Factory",
+  "pages": []
+ },
+ {
+  "id": "a12785f6-7e1d-4db4-b44b-04e769184e59",
+  "slug": "benelli-tornado-naked-twin-550-2026",
+  "brand": "Benelli",
+  "model": "Tornado Naked Twin 550",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Tornado Naked Twin 550",
+  "pages": []
+ },
+ {
+  "id": "6876c496-9963-4025-947c-660db883e3c1",
+  "slug": "bmw-f-900-gs-2024",
+  "brand": "BMW",
+  "model": "F 900 GS",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "F 900 GS",
+  "pages": []
+ },
+ {
+  "id": "18556d8e-a8e8-4194-bdd3-c66162b5d58a",
+  "slug": "cf-moto-800-mt-es-2026",
+  "brand": "CF Moto",
+  "model": "800 MT-ES",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "800 MT-ES",
+  "pages": []
+ },
+ {
+  "id": "71710b20-6942-40fa-849a-4d5c03c353d5",
+  "slug": "ducati-scrambler-ducati-10-anniversario-rizoma-edition-2025",
+  "brand": "Ducati",
+  "model": "SCRAMBLER DUCATI 10 ANNIVERSARIO RIZOMA EDITION",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Scrambler 10 Anniversario Rizoma",
+  "pages": []
+ },
+ {
+  "id": "b90a4c13-53c7-4854-acee-0357cdb02979",
+  "slug": "harley-davidson-road-glide-limited-2023",
+  "brand": "Harley-Davidson",
+  "model": "Road Glide Limited",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Road Glide Limited",
+  "pages": []
+ },
+ {
+  "id": "ebbb6760-804e-47bb-a002-02ad27c21ebf",
+  "slug": "honda-gb350s-2025",
+  "brand": "Honda",
+  "model": "GB350S",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "GB350S",
+  "pages": []
+ },
+ {
+  "id": "4bc676f3-15bf-4e8e-8efb-329622071106",
+  "slug": "husqvarna-svartpilen-125-2021",
+  "brand": "Husqvarna",
+  "model": "Svartpilen 125",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Svartpilen 125",
+  "pages": []
+ },
+ {
+  "id": "e42c23f4-30a0-4d6c-8d75-0b1ab4f4816c",
+  "slug": "indian-scout-sixty-bobber-2025",
+  "brand": "Indian",
+  "model": "Scout Sixty Bobber",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Scout Sixty Bobber",
+  "pages": []
+ },
+ {
+  "id": "bd511909-cf24-4c6c-acca-3e01918ee8d2",
+  "slug": "kawasaki-z900-2024",
+  "brand": "Kawasaki",
+  "model": "Z900",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Z900",
+  "pages": []
+ },
+ {
+  "id": "371101f8-f72a-4cfe-8676-4ad6b3d9a62a",
+  "slug": "ktm-890-duke-r-2023",
+  "brand": "KTM",
+  "model": "890 Duke R",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "890 Duke R",
+  "pages": []
+ },
+ {
+  "id": "4d51050a-275e-49da-a52f-7f91c05858ae",
+  "slug": "kymco-x-tera-350-2027",
+  "brand": "Kymco",
+  "model": "X-Tera 350",
+  "year": 2027,
+  "category": "Scooter",
+  "search_model": "X-Tera 350",
+  "pages": []
+ },
+ {
+  "id": "99f07e25-4e86-4d45-95fd-f20b8009ba6c",
+  "slug": "moto-guzzi-v7-sport-2025",
+  "brand": "Moto Guzzi",
+  "model": "V7 Sport",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "V7 Sport",
+  "pages": []
+ },
+ {
+  "id": "fc5a9427-e55e-4fa8-baa9-378478e53cfb",
+  "slug": "mv-agusta-brutale-1000-2024",
+  "brand": "MV Agusta",
+  "model": "BRUTALE 1000",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Brutale 1000",
+  "pages": []
+ },
+ {
+  "id": "da7b1f45-13a1-46b1-8a6b-a2f84d6518be",
+  "slug": "piaggio-mp3-310-2025",
+  "brand": "Piaggio",
+  "model": "MP3 310",
+  "year": 2025,
+  "category": "Scooter",
+  "search_model": "MP3 310",
+  "pages": []
+ },
+ {
+  "id": "1f3044b5-21fa-4afc-8f73-9153e1c2289a",
+  "slug": "royal-enfield-classic-650-2025",
+  "brand": "Royal Enfield",
+  "model": "Classic 650",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Classic 650",
+  "pages": []
+ },
+ {
+  "id": "3f9f3845-f2d2-43eb-a7c6-97adaea3dd1b",
+  "slug": "suzuki-burgman-street-125ex-2023",
+  "brand": "Suzuki",
+  "model": "Burgman Street 125EX",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Burgman Street 125EX",
+  "pages": []
+ },
+ {
+  "id": "8f710a14-46e6-47f8-b90f-f016166d8413",
+  "slug": "triumph-speed-twin-1200-rs-2025",
+  "brand": "Triumph",
+  "model": "Speed Twin 1200 RS",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Speed Twin 1200 RS",
+  "pages": []
+ },
+ {
+  "id": "956bc477-30ae-47c2-93dd-2112097e8a16",
+  "slug": "vespa-elettrica-2019",
+  "brand": "Vespa",
+  "model": "Elettrica",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "Elettrica",
+  "pages": []
+ },
+ {
+  "id": "d8bc1024-7fc4-4034-a99e-c9aaa9c7ab73",
+  "slug": "yamaha-mtt690d-su-2026",
+  "brand": "Yamaha",
+  "model": "MTT690D-SU",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Tracer 7 GT",
+  "pages": []
+ },
+ {
+  "id": "bac15e6f-73e6-4a64-b50e-7dc11f02ca34",
+  "slug": "zero-motorcycles-xb-2026",
+  "brand": "Zero Motorcycles",
+  "model": "XB",
+  "year": 2026,
+  "category": "Enduro",
+  "search_model": "XB",
+  "pages": []
+ },
+ {
+  "id": "71fe0fe7-7033-4c4e-b23e-ac236be39652",
+  "slug": "aprilia-rs-660-extrema-2023",
+  "brand": "Aprilia",
+  "model": "RS 660 (EXTREMA)",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "RS 660 Extrema",
+  "pages": []
+ },
+ {
+  "id": "2c0e4695-bba6-4aba-bcec-08c38bf889bd",
+  "slug": "benelli-trk-602-x-2026",
+  "brand": "Benelli",
+  "model": "TRK 602 X",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "TRK 602 X",
+  "pages": []
+ },
+ {
+  "id": "7df4a687-e02c-4980-88e3-186c5d09c088",
+  "slug": "bmw-f-900-gs-adventure-2024",
+  "brand": "BMW",
+  "model": "F 900 GS Adventure",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "F 900 GS Adventure",
+  "pages": []
+ },
+ {
+  "id": "a90a73c9-434b-4926-9c9a-56327bc4fa97",
+  "slug": "cf-moto-675-nk-2025",
+  "brand": "CF Moto",
+  "model": "675 NK",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "675 NK",
+  "pages": []
+ },
+ {
+  "id": "67e63ba8-1c5a-44ad-be70-dc8a6fa577f2",
+  "slug": "ducati-streetfighter-v2-890-2025",
+  "brand": "Ducati",
+  "model": "Streetfighter V2 (890)",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Streetfighter V2",
+  "pages": []
+ },
+ {
+  "id": "e1faa8aa-dc34-4223-900f-74635420003d",
+  "slug": "harley-davidson-nightster-2022",
+  "brand": "Harley-Davidson",
+  "model": "Nightster",
+  "year": 2022,
+  "category": "Custom",
+  "search_model": "Nightster",
+  "pages": []
+ },
+ {
+  "id": "a2fbcefa-b8ef-4277-98f3-e72815a70298",
+  "slug": "honda-nt1100de-2025",
+  "brand": "Honda",
+  "model": "NT1100DE",
+  "year": 2025,
+  "category": "Touring",
+  "search_model": "NT1100",
+  "pages": []
+ },
+ {
+  "id": "00540eec-c802-435b-99fc-dcb5e3f2a9bc",
+  "slug": "husqvarna-hqv-450-rally-factory-replica-2019",
+  "brand": "Husqvarna",
+  "model": "HQV 450 RALLY FACTORY REPLICA",
+  "year": 2019,
+  "category": "Enduro",
+  "search_model": "450 Rally",
+  "pages": []
+ },
+ {
+  "id": "b3c11dbd-4c10-421a-849b-dd72358e4e14",
+  "slug": "indian-scout-sixty-classic-2025",
+  "brand": "Indian",
+  "model": "Scout Sixty Classic",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Scout Sixty Classic",
+  "pages": []
+ },
+ {
+  "id": "76b0bb6e-837e-4580-bb39-2d0850a6c44b",
+  "slug": "kawasaki-ninja-zx-4r-2023",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-4R",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-4R",
+  "pages": []
+ },
+ {
+  "id": "3e221975-726a-494f-9cd0-2fb2dbb1156b",
+  "slug": "ktm-890-smt-2023",
+  "brand": "KTM",
+  "model": "890 SMT",
+  "year": 2023,
+  "category": "Supermotard",
+  "search_model": "890 SMT",
+  "pages": []
+ },
+ {
+  "id": "35b007e5-f19e-41d2-902e-05fcd0089cf5",
+  "slug": "kymco-cv3-575-2026",
+  "brand": "Kymco",
+  "model": "CV3 575",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "CV3 575",
+  "pages": []
+ },
+ {
+  "id": "b28e75d6-14e0-4ab2-8eb1-44afbb4b6fff",
+  "slug": "moto-guzzi-stelvio-2024",
+  "brand": "Moto Guzzi",
+  "model": "Stelvio",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "Stelvio",
+  "pages": []
+ },
+ {
+  "id": "5c11baa7-a5fe-4552-b058-ef121ed50c49",
+  "slug": "mv-agusta-f3-rr-2024",
+  "brand": "MV Agusta",
+  "model": "F3 RR",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "F3 RR",
+  "pages": []
+ },
+ {
+  "id": "477df923-e292-4e28-a7a0-dfa0df392ee0",
+  "slug": "piaggio-1-2022",
+  "brand": "Piaggio",
+  "model": "1",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "1",
+  "pages": []
+ },
+ {
+  "id": "d6a33711-1584-456f-ae7c-072ef912fdbe",
+  "slug": "royal-enfield-guerrilla-450-2025",
+  "brand": "Royal Enfield",
+  "model": "Guerrilla 450",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Guerrilla 450",
+  "pages": []
+ },
+ {
+  "id": "53e297ec-f467-414e-9da8-236fbfe40fa4",
+  "slug": "suzuki-dl-800-2023",
+  "brand": "Suzuki",
+  "model": "DL 800",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "V-Strom 800",
+  "pages": []
+ },
+ {
+  "id": "b7540444-d6b5-409e-92a6-96fb55e37544",
+  "slug": "triumph-tiger-sport-800-2025",
+  "brand": "Triumph",
+  "model": "Tiger Sport 800",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "Tiger Sport 800",
+  "pages": []
+ },
+ {
+  "id": "fc840612-7f89-42de-958c-3805b6073ae0",
+  "slug": "vespa-gts-125-2019",
+  "brand": "Vespa",
+  "model": "GTS 125",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "GTS 125",
+  "pages": []
+ },
+ {
+  "id": "75dd6b98-5543-4d72-b9f5-ecbec5ab2bca",
+  "slug": "yamaha-yzf890-u-2026",
+  "brand": "Yamaha",
+  "model": "YZF890-U",
+  "year": 2026,
+  "category": "Sportive",
+  "search_model": "R9",
+  "pages": []
+ },
+ {
+  "id": "c254ad1c-be48-4d69-853d-ecd6eb906535",
+  "slug": "zero-motorcycles-xe-2026",
+  "brand": "Zero Motorcycles",
+  "model": "XE",
+  "year": 2026,
+  "category": "Enduro",
+  "search_model": "XE",
+  "pages": []
+ },
+ {
+  "id": "aa58055c-c118-4c1e-9631-dee1b0be018b",
+  "slug": "aprilia-sr-gt-125-2022",
+  "brand": "Aprilia",
+  "model": "SR GT 125",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "SR GT 125",
+  "pages": []
+ },
+ {
+  "id": "795a5171-4ce0-4853-97a0-27418ccf0fb4",
+  "slug": "benelli-trk-902-stradale-2026",
+  "brand": "Benelli",
+  "model": "TRK 902 Stradale",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "TRK 902 Stradale",
+  "pages": []
+ },
+ {
+  "id": "98bf8a64-8b34-4aa8-b73f-06b86996e14f",
+  "slug": "bmw-m-1000-rr-2024",
+  "brand": "BMW",
+  "model": "M 1000 RR",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "M 1000 RR",
+  "pages": []
+ },
+ {
+  "id": "df1c41fd-558a-45a9-9afc-5680cd722cc4",
+  "slug": "cf-moto-800-mt-x-2025",
+  "brand": "CF Moto",
+  "model": "800 MT-X",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "800 MT-X",
+  "pages": []
+ },
+ {
+  "id": "e6020bac-6cd2-4400-a293-ec8a599d54e8",
+  "slug": "ducati-streetfighter-v2-s-2025",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER V2 S",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Streetfighter V2 S",
+  "pages": []
+ },
+ {
+  "id": "341192bc-ddc8-4086-9d76-4487cbb8ab1c",
+  "slug": "harley-davidson-fat-boy-2021",
+  "brand": "Harley-Davidson",
+  "model": "Fat Boy",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Fat Boy",
+  "pages": []
+ },
+ {
+  "id": "2e9247a6-bac5-403c-84ac-c22d02d758d6",
+  "slug": "honda-cb-125-f-2024",
+  "brand": "Honda",
+  "model": "CB 125 F",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "CB 125 F",
+  "pages": []
+ },
+ {
+  "id": "5d96e102-b142-4281-b2c0-425fd34329b9",
+  "slug": "husqvarna-svartpilen-401-2018",
+  "brand": "Husqvarna",
+  "model": "Svartpilen 401",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Svartpilen 401",
+  "pages": []
+ }
+]

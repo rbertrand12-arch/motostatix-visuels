@@ -1,0 +1,942 @@
+[
+ {
+  "id": "37e9c302-46b5-4755-93cf-276057913da7",
+  "slug": "bmw-f-750-gs-2018",
+  "brand": "BMW",
+  "model": "F 750 GS",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "F 750 Gs",
+  "pages": []
+ },
+ {
+  "id": "f130d424-c003-4e91-9916-0b17006ed801",
+  "slug": "bmw-k1600-grand-america-2018",
+  "brand": "BMW",
+  "model": "K1600 Grand America",
+  "year": 2018,
+  "category": "Touring",
+  "search_model": "K1600 Grand America",
+  "pages": []
+ },
+ {
+  "id": "1d314fc1-3c5c-4bb1-a1ce-9b818d1e0860",
+  "slug": "bmw-k1600b-2017",
+  "brand": "BMW",
+  "model": "K1600B",
+  "year": 2017,
+  "category": "Touring",
+  "search_model": "K1600B",
+  "pages": []
+ },
+ {
+  "id": "07aba19f-e1d6-4cbc-b072-df9e35bc1d68",
+  "slug": "bmw-r-1250-gs-2019",
+  "brand": "BMW",
+  "model": "R 1250 GS",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "R 1250 Gs",
+  "pages": []
+ },
+ {
+  "id": "5e23762a-380c-4d51-845d-654becfc7e2c",
+  "slug": "bmw-r-1250-rs-2019",
+  "brand": "BMW",
+  "model": "R 1250 RS",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "R 1250 Rs",
+  "pages": []
+ },
+ {
+  "id": "5db517fb-0448-4241-a863-426d3271b0a5",
+  "slug": "bmw-r-ninet-pure-2017",
+  "brand": "BMW",
+  "model": "R nineT Pure",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "R nineT Pure",
+  "pages": []
+ },
+ {
+  "id": "f85c3d1f-0c83-469d-ba95-0b8bd541d8ef",
+  "slug": "bmw-r-ninet-racer-2017",
+  "brand": "BMW",
+  "model": "R nineT Racer",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "R nineT Racer",
+  "pages": []
+ },
+ {
+  "id": "0902ba7b-5a63-48e7-bd23-14853dd85f58",
+  "slug": "bmw-r-ninet-scrambler-2017",
+  "brand": "BMW",
+  "model": "R nineT Scrambler",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "R nineT Scrambler",
+  "pages": []
+ },
+ {
+  "id": "36acb2eb-7f58-4704-bf0f-8fe7a929f679",
+  "slug": "ducati-1299-panigale-r-final-edition-2017",
+  "brand": "Ducati",
+  "model": "1299 PANIGALE R FINAL EDITION",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "1299 Panigale R Final Edition",
+  "pages": []
+ },
+ {
+  "id": "05bb9233-644d-4b20-a1ba-b9747665c3ff",
+  "slug": "ducati-1299-superleggera-2017",
+  "brand": "Ducati",
+  "model": "1299 SUPERLEGGERA",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "1299 Superleggera",
+  "pages": []
+ },
+ {
+  "id": "1b3c8ab8-ece0-4fc0-ba68-dfaabc453736",
+  "slug": "ducati-959-panigale-corse-2018",
+  "brand": "Ducati",
+  "model": "959 PANIGALE CORSE",
+  "year": 2018,
+  "category": "Sportive",
+  "search_model": "959 Panigale Corse",
+  "pages": []
+ },
+ {
+  "id": "ac42f81c-e1a0-4427-9704-b866ec038251",
+  "slug": "ducati-diavel-1260-s-2019",
+  "brand": "Ducati",
+  "model": "DIAVEL 1260 S",
+  "year": 2019,
+  "category": "Custom",
+  "search_model": "Diavel 1260 S",
+  "pages": []
+ },
+ {
+  "id": "4398c541-7522-4a96-b091-319ece3a42e3",
+  "slug": "ducati-hypermotard-950-sp-2019",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD 950 SP",
+  "year": 2019,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 950 Sp",
+  "pages": []
+ },
+ {
+  "id": "48ec48c1-439e-41de-b865-b44b2b382b73",
+  "slug": "ducati-monster-1200-25-anniversario-2019",
+  "brand": "Ducati",
+  "model": "MONSTER 1200 25 ANNIVERSARIO",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Monster 1200 25 Anniversario",
+  "pages": []
+ },
+ {
+  "id": "a0e1d88a-0f43-4773-a219-8248cdac11e9",
+  "slug": "ducati-monster-821-2018",
+  "brand": "Ducati",
+  "model": "Monster 821",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Monster 821",
+  "pages": []
+ },
+ {
+  "id": "37f1a1cc-da45-4655-a76c-bc19215b8220",
+  "slug": "ducati-multistrada-1200-enduro-pro-2017",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 ENDURO PRO",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 Enduro Pro",
+  "pages": []
+ },
+ {
+  "id": "f4ced72a-9b3f-42d1-8f69-1ae840c7acae",
+  "slug": "ducati-multistrada-1260-enduro-2018",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1260 ENDURO",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Multistrada 1260 Enduro",
+  "pages": []
+ },
+ {
+  "id": "59c237be-8dc2-49cb-91bb-ebbc6e044c74",
+  "slug": "ducati-multistrada-1260-pikes-peak-2018",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1260 PIKES PEAK",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Multistrada 1260 Pikes Peak",
+  "pages": []
+ },
+ {
+  "id": "fdd844ec-bc76-48b3-be0a-fe9d3f352823",
+  "slug": "ducati-multistrada-1260-s-2017",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1260 S",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "Multistrada 1260 S",
+  "pages": []
+ },
+ {
+  "id": "efdaf43a-c3c0-4879-9e0f-9ae36bf1cc1c",
+  "slug": "ducati-multistrada-950-s-2019",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 950 S",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Multistrada 950 S",
+  "pages": []
+ },
+ {
+  "id": "4fd2724a-0e14-43a2-af6a-d705838eb9b4",
+  "slug": "ducati-panigale-v4-2018",
+  "brand": "Ducati",
+  "model": "Panigale V4",
+  "year": 2018,
+  "category": "Sportive",
+  "search_model": "Panigale V4",
+  "pages": []
+ },
+ {
+  "id": "b0f42cde-226e-47ed-bfe6-9a0637b01ec2",
+  "slug": "ducati-panigale-v4-s-2017",
+  "brand": "Ducati",
+  "model": "PANIGALE V4 S",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "Panigale V4 S",
+  "pages": []
+ },
+ {
+  "id": "a3a5892c-d724-4d17-ba21-7e31232bafe7",
+  "slug": "ducati-panigale-v4-s-corse-2019",
+  "brand": "Ducati",
+  "model": "PANIGALE V4 S CORSE",
+  "year": 2019,
+  "category": "Sportive",
+  "search_model": "Panigale V4 S Corse",
+  "pages": []
+ },
+ {
+  "id": "0fbac5b6-dbe1-4ee1-920a-346c3a3290db",
+  "slug": "ducati-panigale-v4-speciale-2018",
+  "brand": "Ducati",
+  "model": "PANIGALE V4 SPECIALE",
+  "year": 2018,
+  "category": "Sportive",
+  "search_model": "Panigale V4 Speciale",
+  "pages": []
+ },
+ {
+  "id": "782b0475-f274-4168-a20d-e4e4a928d9fc",
+  "slug": "ducati-scrambler-cafe-racer-2017",
+  "brand": "Ducati",
+  "model": "Scrambler Café Racer",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler Café Racer",
+  "pages": []
+ },
+ {
+  "id": "6e2a9a77-fc04-48ed-9c77-679983c634d8",
+  "slug": "honda-adv750-2017",
+  "brand": "Honda",
+  "model": "ADV750",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "X-ADV",
+  "pages": []
+ },
+ {
+  "id": "0cee50eb-b7dd-47a7-bc4d-9241c8f4e66d",
+  "slug": "honda-africa-twin-adventure-sports-2018",
+  "brand": "Honda",
+  "model": "Africa Twin Adventure Sports",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Africa Twin Adventure Sports",
+  "pages": []
+ },
+ {
+  "id": "4c5fbffd-87a0-4530-9ce1-e8ce5a831981",
+  "slug": "honda-c125a-2018",
+  "brand": "Honda",
+  "model": "C125A",
+  "year": 2018,
+  "category": "Néo-rétro",
+  "search_model": "Super Cub C125",
+  "pages": []
+ },
+ {
+  "id": "cf2ed3fb-e511-4772-92d8-76bed0ed75b8",
+  "slug": "honda-cb-1100-ex-et-rs-2017",
+  "brand": "Honda",
+  "model": "CB 1100 EX et RS",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "CB1100 EX",
+  "pages": []
+ },
+ {
+  "id": "618a7115-6239-4d02-816f-6b1805c66745",
+  "slug": "honda-cb1100ca-2017",
+  "brand": "Honda",
+  "model": "CB1100CA",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "CB1100",
+  "pages": []
+ },
+ {
+  "id": "4a6c612a-6b31-4f44-ab34-864f75fbced2",
+  "slug": "honda-cb1100na-2017",
+  "brand": "Honda",
+  "model": "CB1100NA",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "CB1100",
+  "pages": []
+ },
+ {
+  "id": "fb930bb5-1cf9-42de-86f5-cac462e114cc",
+  "slug": "honda-cbf125na-2018",
+  "brand": "Honda",
+  "model": "CBF125NA",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "CB125F",
+  "pages": []
+ },
+ {
+  "id": "8eb61b0b-66dd-40b8-8484-98c652ea48fe",
+  "slug": "honda-cbf300na-2018",
+  "brand": "Honda",
+  "model": "CBF300NA",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "CB300F",
+  "pages": []
+ },
+ {
+  "id": "0d79125d-c0f8-40ca-9fbf-790383fc4f32",
+  "slug": "honda-cbr1000s1-2017",
+  "brand": "Honda",
+  "model": "CBR1000S1",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "CBR1000RR Fireblade SP",
+  "pages": []
+ },
+ {
+  "id": "aa9d1cba-d805-4072-8f57-1696d55f3cce",
+  "slug": "honda-cmx500a-2017",
+  "brand": "Honda",
+  "model": "CMX500A",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "CMX500 Rebel",
+  "pages": []
+ },
+ {
+  "id": "b1832ebb-28fa-484e-b4f3-39d241ba978f",
+  "slug": "honda-crf250la-2017",
+  "brand": "Honda",
+  "model": "CRF250LA",
+  "year": 2017,
+  "category": "Enduro",
+  "search_model": "CRF250L",
+  "pages": []
+ },
+ {
+  "id": "eb952e9c-9ffa-41c0-8718-314b8a5d8339",
+  "slug": "honda-crf250rla-2017",
+  "brand": "Honda",
+  "model": "CRF250RLA",
+  "year": 2017,
+  "category": "Cross",
+  "search_model": "CRF250 Rally",
+  "pages": []
+ },
+ {
+  "id": "e5141f16-260c-47d1-8ccd-0754635510d1",
+  "slug": "honda-gl1800-goldwing-tour-2018",
+  "brand": "Honda",
+  "model": "GL1800 GoldWing Tour",
+  "year": 2018,
+  "category": "Touring",
+  "search_model": "GL1800 Gold Wing Tour",
+  "pages": []
+ },
+ {
+  "id": "17d76c6a-a402-484b-a935-69e981146124",
+  "slug": "honda-gl1800da-2018",
+  "brand": "Honda",
+  "model": "GL1800DA",
+  "year": 2018,
+  "category": "Touring",
+  "search_model": "GL1800 Gold Wing",
+  "pages": []
+ },
+ {
+  "id": "a4921b7c-2868-48cf-986f-0858c99dafd7",
+  "slug": "honda-nc-750-x-2017",
+  "brand": "Honda",
+  "model": "NC 750 X",
+  "year": 2017,
+  "category": "Trail routier",
+  "search_model": "Nc 750 X",
+  "pages": []
+ },
+ {
+  "id": "041e4f7f-30f0-43a4-9cb4-99bbf26b13e1",
+  "slug": "honda-st1300-pan-european-2017",
+  "brand": "Honda",
+  "model": "ST1300 Pan European",
+  "year": 2017,
+  "category": "Touring",
+  "search_model": "ST1300 Pan European",
+  "pages": []
+ },
+ {
+  "id": "aab8c7af-0822-4426-8a5d-63eb7b8c6708",
+  "slug": "honda-z125ma-2018",
+  "brand": "Honda",
+  "model": "Z125MA",
+  "year": 2018,
+  "category": "Néo-rétro",
+  "search_model": "Monkey 125",
+  "pages": []
+ },
+ {
+  "id": "dd92a573-3880-41ba-976d-8482713013b0",
+  "slug": "kawasaki-h2-sx-et-se-2018",
+  "brand": "Kawasaki",
+  "model": "H2 SX et SE",
+  "year": 2018,
+  "category": "Sport-GT",
+  "search_model": "Ninja H2 SX",
+  "pages": []
+ },
+ {
+  "id": "ff441925-ffed-49e3-9bdc-fa6774fcc994",
+  "slug": "kawasaki-ninja-400-2018",
+  "brand": "Kawasaki",
+  "model": "Ninja 400",
+  "year": 2018,
+  "category": "Sportive",
+  "search_model": "Ninja 400",
+  "pages": []
+ },
+ {
+  "id": "ef9caa8d-4530-4b60-b3f8-61942f9ed20a",
+  "slug": "kawasaki-ninja-650-2017",
+  "brand": "Kawasaki",
+  "model": "Ninja 650",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "Ninja 650",
+  "pages": []
+ },
+ {
+  "id": "f0f18773-d303-4bbc-a863-716d3db05b8a",
+  "slug": "kawasaki-ninja-h2-sx-2018",
+  "brand": "Kawasaki",
+  "model": "NINJA H2 SX",
+  "year": 2018,
+  "category": "Sportive",
+  "search_model": "Ninja H2 SX",
+  "pages": []
+ },
+ {
+  "id": "f4d3c827-5ca1-4e51-a6b2-bf34e0009ad6",
+  "slug": "kawasaki-z1000-r-edition-2017",
+  "brand": "Kawasaki",
+  "model": "Z1000 R Edition",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Z1000 R Edition",
+  "pages": []
+ },
+ {
+  "id": "254e985e-3dca-423d-a8fa-be3f02520c78",
+  "slug": "kawasaki-z900-rs-et-cafe-2018",
+  "brand": "Kawasaki",
+  "model": "Z900 RS et Café",
+  "year": 2018,
+  "category": "Néo-rétro",
+  "search_model": "Z900RS",
+  "pages": []
+ },
+ {
+  "id": "33b6b69a-904d-4821-9300-41399391dfba",
+  "slug": "ktm-1090-adventure-2017",
+  "brand": "KTM",
+  "model": "1090 Adventure",
+  "year": 2017,
+  "category": "Trail routier",
+  "search_model": "1090 Adventure",
+  "pages": []
+ },
+ {
+  "id": "228d3844-524a-4636-9757-7ac6e3053daa",
+  "slug": "ktm-1290-super-adventure-r-s-et-t-2017",
+  "brand": "KTM",
+  "model": "1290 Super Adventure R, S et T",
+  "year": 2017,
+  "category": "Trail routier",
+  "search_model": "1290 Super Adventure S",
+  "pages": []
+ },
+ {
+  "id": "cc06f8ac-195c-4f46-b1fa-7ec368ef7d20",
+  "slug": "ktm-1290-super-adventure-s-17-2017",
+  "brand": "KTM",
+  "model": "1290 SUPER ADVENTURE S 17",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "1290 Super Adventure S",
+  "pages": []
+ },
+ {
+  "id": "55d6e9a6-1ba8-4d97-8c30-c545da62e1ff",
+  "slug": "ktm-390-duke-2017",
+  "brand": "KTM",
+  "model": "390 Duke",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "390 Duke",
+  "pages": []
+ },
+ {
+  "id": "8707f051-aa09-4266-b352-a615f551d0e2",
+  "slug": "ktm-790-duke-2018",
+  "brand": "KTM",
+  "model": "790 Duke",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "790 Duke",
+  "pages": []
+ },
+ {
+  "id": "0aa676ab-3e7b-4e7d-b7d5-97ac1a562dbf",
+  "slug": "ktm-exc-125-2018",
+  "brand": "KTM",
+  "model": "EXC 125",
+  "year": 2018,
+  "category": "Enduro",
+  "search_model": "Exc 125",
+  "pages": []
+ },
+ {
+  "id": "555b24c4-ce78-43ce-9f4a-94bb8c102207",
+  "slug": "suzuki-gsx-r-125-2017",
+  "brand": "Suzuki",
+  "model": "GSX-R 125",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "Gsx-R 125",
+  "pages": []
+ },
+ {
+  "id": "9a726d66-d1c4-43d1-98a7-22cba360963d",
+  "slug": "suzuki-v-strom-1000-2017",
+  "brand": "Suzuki",
+  "model": "V-Strom 1000",
+  "year": 2017,
+  "category": "Trail routier",
+  "search_model": "V-Strom 1000",
+  "pages": []
+ },
+ {
+  "id": "8793b73d-577d-40e4-9bc0-d88debc0e175",
+  "slug": "triumph-bonneville-bobber-black-2018",
+  "brand": "Triumph",
+  "model": "BONNEVILLE BOBBER BLACK",
+  "year": 2018,
+  "category": "Custom",
+  "search_model": "Bonneville Bobber Black",
+  "pages": []
+ },
+ {
+  "id": "68b9ca6f-4ce6-4a50-bf9d-bb7b5967f4c2",
+  "slug": "triumph-bonneville-speedmaster-2018",
+  "brand": "Triumph",
+  "model": "Bonneville Speedmaster",
+  "year": 2018,
+  "category": "Custom",
+  "search_model": "Bonneville Speedmaster",
+  "pages": []
+ },
+ {
+  "id": "821a62f5-6488-44a6-8b5c-ec9a7fa7ec69",
+  "slug": "triumph-bonneville-t100-black-2017",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T100 BLACK",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Bonneville T100 Black",
+  "pages": []
+ },
+ {
+  "id": "7e5de502-1b94-4878-90dd-0099a37eb1a9",
+  "slug": "triumph-bonneville-t120-ace-2019",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 ACE",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Ace",
+  "pages": []
+ },
+ {
+  "id": "ee3acda6-42a3-4502-87ce-a06b24927c14",
+  "slug": "triumph-bonneville-t120-diamond-2019",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 DIAMOND",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Diamond",
+  "pages": []
+ },
+ {
+  "id": "6317cc95-f2fc-4c66-9d4c-b6aac7c85ecb",
+  "slug": "triumph-scrambler-1200-xc-2019",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 1200 XC",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 Xc",
+  "pages": []
+ },
+ {
+  "id": "dd5b264b-9ccd-4929-97f2-a22885077f7b",
+  "slug": "triumph-scrambler-1200-xc-showcase-model-2019",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 1200 XC SHOWCASE MODEL",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 Xc Showcase Model",
+  "pages": []
+ },
+ {
+  "id": "77e69306-803e-4553-88ad-aa3687c23700",
+  "slug": "triumph-scrambler-1200-xe-2019",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 1200 XE",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 Xe",
+  "pages": []
+ },
+ {
+  "id": "298ece42-e3e4-440f-a290-3ca3e23d4b59",
+  "slug": "triumph-scrambler-1200-xe-showcase-model-2019",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 1200 XE SHOWCASE MODEL",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 Xe Showcase Model",
+  "pages": []
+ },
+ {
+  "id": "fb4b39a6-1cf2-49c5-9351-e4be2571fc31",
+  "slug": "triumph-speed-triple-rs-2018",
+  "brand": "Triumph",
+  "model": "SPEED TRIPLE RS",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Speed Triple Rs",
+  "pages": []
+ },
+ {
+  "id": "f15be77f-9914-48f1-b2ab-a43002542fd1",
+  "slug": "triumph-speed-triple-s-rs-2018",
+  "brand": "Triumph",
+  "model": "Speed Triple S/RS",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Speed Triple S",
+  "pages": []
+ },
+ {
+  "id": "08756665-73f4-471d-89fc-21c161da2c4c",
+  "slug": "triumph-speed-twin-2019",
+  "brand": "Triumph",
+  "model": "Speed Twin",
+  "year": 2019,
+  "category": "Néo-rétro",
+  "search_model": "Speed Twin",
+  "pages": []
+ },
+ {
+  "id": "fc95f227-b25e-4faa-9d9d-87eae52fdc7c",
+  "slug": "triumph-street-scrambler-2017",
+  "brand": "Triumph",
+  "model": "Street Scrambler",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "Street Scrambler",
+  "pages": []
+ },
+ {
+  "id": "dd3a1d46-fa5b-4d84-8c4d-6f570cccc764",
+  "slug": "triumph-street-triple-765-2017",
+  "brand": "Triumph",
+  "model": "Street Triple 765",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Street Triple 765",
+  "pages": []
+ },
+ {
+  "id": "ba64c8bd-72d7-4059-82a1-2f9ac479e7bf",
+  "slug": "triumph-street-triple-rs-2017",
+  "brand": "Triumph",
+  "model": "STREET TRIPLE RS",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Street Triple Rs",
+  "pages": []
+ },
+ {
+  "id": "fd1d763e-2528-43be-a38f-21bf9a99be98",
+  "slug": "triumph-street-triple-s-2017",
+  "brand": "Triumph",
+  "model": "STREET TRIPLE S",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Street Triple S",
+  "pages": []
+ },
+ {
+  "id": "b8e927e8-c547-4cce-a7b3-52e4547abe1b",
+  "slug": "triumph-street-triple-s-a2-2018",
+  "brand": "Triumph",
+  "model": "Street Triple S A2",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Street Triple S",
+  "pages": []
+ },
+ {
+  "id": "6f0679cc-ee1c-4988-a6eb-0fdb5dcfe5fb",
+  "slug": "triumph-thruxton-tfc-2019",
+  "brand": "Triumph",
+  "model": "THRUXTON TFC",
+  "year": 2019,
+  "category": "Sportive",
+  "search_model": "Thruxton Tfc",
+  "pages": []
+ },
+ {
+  "id": "4497fa0e-2659-4441-a870-487a13e43fe4",
+  "slug": "triumph-tiger-1200-xca-2018",
+  "brand": "Triumph",
+  "model": "TIGER 1200 XCA",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Xca",
+  "pages": []
+ },
+ {
+  "id": "205fed87-2362-4833-b731-48227076ed76",
+  "slug": "triumph-tiger-1200-xcx-2018",
+  "brand": "Triumph",
+  "model": "TIGER 1200 XCX",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Xcx",
+  "pages": []
+ },
+ {
+  "id": "1e32d586-5b51-47da-bcab-aa9123f0ab72",
+  "slug": "triumph-tiger-1200-xrt-2018",
+  "brand": "Triumph",
+  "model": "TIGER 1200 XRT",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Xrt",
+  "pages": []
+ },
+ {
+  "id": "f98183e0-d326-461d-9376-ba636fbd98c8",
+  "slug": "triumph-tiger-1200-xrx-2018",
+  "brand": "Triumph",
+  "model": "TIGER 1200 XRX",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Xrx",
+  "pages": []
+ },
+ {
+  "id": "eb1c94ac-3d04-49fa-bbc6-5d2f1e87f695",
+  "slug": "triumph-tiger-800-xca-2018",
+  "brand": "Triumph",
+  "model": "Tiger 800 XCa",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tiger 800 XCa",
+  "pages": []
+ },
+ {
+  "id": "245b0ed2-ad6a-4e7b-be8b-cb1e5470cee4",
+  "slug": "triumph-tiger-explorer-xca-2017",
+  "brand": "Triumph",
+  "model": "TIGER EXPLORER XCA",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "Tiger Explorer Xca",
+  "pages": []
+ },
+ {
+  "id": "d750178e-5f37-40d9-80c3-289f14d03a50",
+  "slug": "triumph-tiger-xrx-lrh-2018",
+  "brand": "Triumph",
+  "model": "TIGER XRX LRH",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tiger 1200 XRx",
+  "pages": []
+ },
+ {
+  "id": "113e00c2-6e7d-46af-ae85-9b450149275e",
+  "slug": "yamaha-mt-07-2017",
+  "brand": "Yamaha",
+  "model": "MT-07",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Mt-07",
+  "pages": []
+ },
+ {
+  "id": "b1f63249-d75e-45a2-8323-1f689056a22c",
+  "slug": "yamaha-mt-07-2018",
+  "brand": "Yamaha",
+  "model": "MT-07",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Mt-07",
+  "pages": []
+ },
+ {
+  "id": "72e52a76-a71b-4ac3-bd70-241accf6104c",
+  "slug": "yamaha-mt-07-2018-72e5",
+  "brand": "Yamaha",
+  "model": "MT-07",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Mt-07",
+  "pages": []
+ },
+ {
+  "id": "dfc535fa-c888-4f2e-9829-8e54641752b4",
+  "slug": "yamaha-mt-09-2017",
+  "brand": "Yamaha",
+  "model": "MT-09",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Mt-09",
+  "pages": []
+ },
+ {
+  "id": "c0533c4b-7b8c-4224-8b2f-660e3085376f",
+  "slug": "yamaha-mt-10-sp-2017",
+  "brand": "Yamaha",
+  "model": "MT-10 SP",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Mt-10 Sp",
+  "pages": []
+ },
+ {
+  "id": "7c69ad34-c5f1-451e-b724-87578e3708cf",
+  "slug": "yamaha-mt07a-2017",
+  "brand": "Yamaha",
+  "model": "MT07A",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "MT-07",
+  "pages": []
+ },
+ {
+  "id": "ef68752b-d58b-410a-a851-d28a74666d43",
+  "slug": "yamaha-tenere-700-2019",
+  "brand": "Yamaha",
+  "model": "Ténéré 700",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Tenere 700",
+  "pages": []
+ },
+ {
+  "id": "5bb52f37-0bff-49a9-aa58-b7cb5a6583ba",
+  "slug": "yamaha-tracer-900-2018",
+  "brand": "Yamaha",
+  "model": "Tracer 900",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Tracer 900",
+  "pages": []
+ },
+ {
+  "id": "55001d28-0c1e-4aa2-a1c1-71cbda5f0645",
+  "slug": "yamaha-xsr700-xtribute-2019",
+  "brand": "Yamaha",
+  "model": "XSR700 XTRIBUTE",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Xsr700 Xtribute",
+  "pages": []
+ },
+ {
+  "id": "0c0363d9-a9ca-40d5-afde-356d675226c5",
+  "slug": "yamaha-xt1200z-xt1200z-super-tenere-2017",
+  "brand": "Yamaha",
+  "model": "XT1200Z (XT1200Z SUPER TENERE)",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "XT1200Z Super Tenere",
+  "pages": []
+ },
+ {
+  "id": "50440067-d8b2-48e8-bed8-bdaa0704f6e5",
+  "slug": "yamaha-xt1200ze-xt1200ze-super-tenere-2017",
+  "brand": "Yamaha",
+  "model": "XT1200ZE ( XT1200ZE SUPER TENERE)",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "XT1200ZE Super Tenere",
+  "pages": []
+ },
+ {
+  "id": "27a1e7af-b161-4c74-8acd-412abd712082",
+  "slug": "yamaha-xvs950xr-a-2017",
+  "brand": "Yamaha",
+  "model": "XVS950XR-A",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "SCR950",
+  "pages": []
+ },
+ {
+  "id": "0a50f0a1-d797-441a-90e6-73498370cf00",
+  "slug": "yamaha-yzf125-a-2019",
+  "brand": "Yamaha",
+  "model": "YZF125-A",
+  "year": 2019,
+  "category": "Sportive",
+  "search_model": "YZF-R125",
+  "pages": []
+ }
+]

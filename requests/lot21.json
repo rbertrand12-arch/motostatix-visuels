@@ -1,0 +1,821 @@
+[
+ {
+  "id": "9b152232-1305-40a2-bffd-ac2086629b82",
+  "slug": "bmw-r-1200-rt-mu-2010",
+  "brand": "BMW",
+  "model": "R 1200 RT MU",
+  "year": 2010,
+  "category": "Touring",
+  "search_model": "R 1200 Rt Mu",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R_1200_RT_MU",
+   "https://bikez.com/motorcycles/bmw_r_1200_rt_mu_2010.php"
+  ]
+ },
+ {
+  "id": "67f9d6f2-662d-4216-ad39-6eef09286530",
+  "slug": "bmw-k-1300-gt-2009",
+  "brand": "BMW",
+  "model": "K 1300 GT",
+  "year": 2009,
+  "category": "Touring",
+  "search_model": "K 1300 Gt",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K_1300_GT",
+   "https://bikez.com/motorcycles/bmw_k_1300_gt_2009.php"
+  ]
+ },
+ {
+  "id": "57addf0c-024b-44f2-8f21-a4ee317e7f5a",
+  "slug": "bmw-s-1000-rr-2009",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "S 1000 Rr",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_S_1000_RR",
+   "https://bikez.com/motorcycles/bmw_s_1000_rr_2009.php"
+  ]
+ },
+ {
+  "id": "7ab32573-65da-4d7f-9b6d-5ee86d3ef698",
+  "slug": "bsa-scrambler-650-2026",
+  "brand": "BSA",
+  "model": "Scrambler 650",
+  "year": 2026,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BSA_Scrambler_650",
+   "https://bikez.com/motorcycles/bsa_scrambler_650_2026.php"
+  ]
+ },
+ {
+  "id": "dee8e497-5a4e-4f86-96f7-fd8d1e0723ba",
+  "slug": "bsa-bantam-350-2025",
+  "brand": "BSA",
+  "model": "Bantam 350",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Bantam 350",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BSA_Bantam_350",
+   "https://bikez.com/motorcycles/bsa_bantam_350_2025.php"
+  ]
+ },
+ {
+  "id": "fe966559-94b6-4cdf-b615-c83466de7bef",
+  "slug": "bsa-650-gold-star-2023",
+  "brand": "BSA",
+  "model": "650 Gold Star",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "650 Gold Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BSA_650_Gold_Star",
+   "https://bikez.com/motorcycles/bsa_650_gold_star_2023.php"
+  ]
+ },
+ {
+  "id": "b068930a-3aee-4631-ad1c-ed5c3411bf8f",
+  "slug": "ducati-1098r-rs11-2011",
+  "brand": "Ducati",
+  "model": "1098R RS11",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "1098R Rs11",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_1098R_RS11",
+   "https://bikez.com/motorcycles/ducati_1098r_rs11_2011.php"
+  ]
+ },
+ {
+  "id": "3878e5f4-25b0-4d91-b808-89bc48e7e6e4",
+  "slug": "ducati-monster-1100-evo-2011",
+  "brand": "Ducati",
+  "model": "MONSTER 1100 EVO",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Monster 1100 Evo",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Monster_1100_EVO",
+   "https://bikez.com/motorcycles/ducati_monster_1100_evo_2011.php"
+  ]
+ },
+ {
+  "id": "4b0d81b4-70e8-4e95-96fd-94466fb871af",
+  "slug": "ducati-streetfighter-848-2011",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER 848",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Streetfighter 848",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Streetfighter_848",
+   "https://bikez.com/motorcycles/ducati_streetfighter_848_2011.php"
+  ]
+ },
+ {
+  "id": "ebe82d13-a13a-4cdc-9eab-0c9f64a3e3f1",
+  "slug": "ducati-hypermotard-1100-evo-2010",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD 1100 EVO",
+  "year": 2010,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 1100 Evo",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Hypermotard_1100_EVO",
+   "https://bikez.com/motorcycles/ducati_hypermotard_1100_evo_2010.php"
+  ]
+ },
+ {
+  "id": "840b0d3a-6d3f-4f3c-95e6-cca2f63a6632",
+  "slug": "ducati-multistrada-1200-s-sport-2010",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 S SPORT",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 S Sport",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Multistrada_1200_S_Sport",
+   "https://bikez.com/motorcycles/ducati_multistrada_1200_s_sport_2010.php"
+  ]
+ },
+ {
+  "id": "e9632cb6-4d92-488c-9ef9-0aa74f578366",
+  "slug": "ducati-hypermotard-796-2009",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD 796",
+  "year": 2009,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 796",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Hypermotard_796",
+   "https://bikez.com/motorcycles/ducati_hypermotard_796_2009.php"
+  ]
+ },
+ {
+  "id": "de534c6b-0271-4447-85a4-3c6bbab33191",
+  "slug": "ducati-streetfighter-2009",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Streetfighter",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Streetfighter",
+   "https://bikez.com/motorcycles/ducati_streetfighter_2009.php"
+  ]
+ },
+ {
+  "id": "46fbd694-8308-4da9-84ee-d93b649ebdd8",
+  "slug": "fantic-stealth-500-2026",
+  "brand": "Fantic",
+  "model": "Stealth 500",
+  "year": 2026,
+  "category": "Néo-rétro",
+  "search_model": "Stealth 500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Fantic_Stealth_500",
+   "https://bikez.com/motorcycles/fantic_stealth_500_2026.php"
+  ]
+ },
+ {
+  "id": "26648d2d-0aef-471d-a2e2-b31f7d3f5d8a",
+  "slug": "fantic-caballero-500-rally-2025",
+  "brand": "Fantic",
+  "model": "Caballero 500 Rally",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 500 Rally",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Fantic_Caballero_500_Rally",
+   "https://bikez.com/motorcycles/fantic_caballero_500_rally_2025.php"
+  ]
+ },
+ {
+  "id": "c91ba2bd-e1f2-4b26-bb56-5ce8a668b45b",
+  "slug": "fantic-stealth-125-2025",
+  "brand": "Fantic",
+  "model": "Stealth 125",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Stealth 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Fantic_Stealth_125",
+   "https://bikez.com/motorcycles/fantic_stealth_125_2025.php"
+  ]
+ },
+ {
+  "id": "817852e1-d481-4d4a-98f0-f5f08408650d",
+  "slug": "fantic-caballero-125-scrambler-2024",
+  "brand": "Fantic",
+  "model": "Caballero 125 Scrambler",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 125 Scrambler",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Fantic_Caballero_125_Scrambler",
+   "https://bikez.com/motorcycles/fantic_caballero_125_scrambler_2024.php"
+  ]
+ },
+ {
+  "id": "b206d79b-121b-47bd-97c6-a764fbb863f2",
+  "slug": "fantic-caballero-250-2024",
+  "brand": "Fantic",
+  "model": "Caballero 250",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Fantic_Caballero_250",
+   "https://bikez.com/motorcycles/fantic_caballero_250_2024.php"
+  ]
+ },
+ {
+  "id": "99475f57-49f8-47e8-8fca-f27e2877b6f7",
+  "slug": "fantic-caballero-500-2024",
+  "brand": "Fantic",
+  "model": "Caballero 500",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Fantic_Caballero_500",
+   "https://bikez.com/motorcycles/fantic_caballero_500_2024.php"
+  ]
+ },
+ {
+  "id": "0d621d4a-2e0f-4fdb-9d10-b37c89e75b56",
+  "slug": "fantic-caballero-700-scrambler-2023",
+  "brand": "Fantic",
+  "model": "Caballero 700 Scrambler",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 700 Scrambler",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Fantic_Caballero_700_Scrambler",
+   "https://bikez.com/motorcycles/fantic_caballero_700_scrambler_2023.php"
+  ]
+ },
+ {
+  "id": "29ae1c0e-001f-4583-9cb9-bd46cd4e7102",
+  "slug": "harley-davidson-road-king-special-2017",
+  "brand": "Harley-Davidson",
+  "model": "Road King Special",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "Road King Special",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Harley-Davidson_Road_King_Special",
+   "https://bikez.com/motorcycles/harley_davidson_road_king_special_2017.php"
+  ]
+ },
+ {
+  "id": "bb0c0615-7289-403f-85d8-8e7b8162254f",
+  "slug": "harley-davidson-road-glide-ultra-2016",
+  "brand": "Harley-Davidson",
+  "model": "Road Glide Ultra",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Road Glide Ultra",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Harley-Davidson_Road_Glide_Ultra",
+   "https://bikez.com/motorcycles/harley_davidson_road_glide_ultra_2016.php"
+  ]
+ },
+ {
+  "id": "b3c0a8fb-9716-442a-b752-8e98d86476b6",
+  "slug": "honda-cbr600fa-2011",
+  "brand": "Honda",
+  "model": "CBR600FA",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "Cbr600Fa",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR600FA",
+   "https://bikez.com/motorcycles/honda_cbr600fa_2011.php"
+  ]
+ },
+ {
+  "id": "6c1629b3-6675-47cd-890a-8ddcba5518b4",
+  "slug": "honda-cbf1000f-2010",
+  "brand": "Honda",
+  "model": "CBF1000F",
+  "year": 2010,
+  "category": "Roadster",
+  "search_model": "Cbf1000F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBF1000F",
+   "https://bikez.com/motorcycles/honda_cbf1000f_2010.php"
+  ]
+ },
+ {
+  "id": "38633ec1-b806-4981-a6be-f0b70e55c5c0",
+  "slug": "honda-vfr1200f-2010",
+  "brand": "Honda",
+  "model": "VFR1200F",
+  "year": 2010,
+  "category": "Sport-GT",
+  "search_model": "Vfr1200F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VFR1200F",
+   "https://bikez.com/motorcycles/honda_vfr1200f_2010.php"
+  ]
+ },
+ {
+  "id": "ab8db5f9-9092-4daa-ac31-f36b5c3367dd",
+  "slug": "honda-vt1300cxa-2010",
+  "brand": "Honda",
+  "model": "VT1300CXA",
+  "year": 2010,
+  "category": "Custom",
+  "search_model": "Vt1300Cxa",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT1300CXA",
+   "https://bikez.com/motorcycles/honda_vt1300cxa_2010.php"
+  ]
+ },
+ {
+  "id": "369eee40-3acb-4d46-bffb-7e1a4a785e16",
+  "slug": "honda-vt750c2b-2010",
+  "brand": "Honda",
+  "model": "VT750C2B",
+  "year": 2010,
+  "category": "Custom",
+  "search_model": "Vt750C2B",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT750C2B",
+   "https://bikez.com/motorcycles/honda_vt750c2b_2010.php"
+  ]
+ },
+ {
+  "id": "50691346-3990-4e8a-ac16-2159937c9aa7",
+  "slug": "honda-cb1000r-2008",
+  "brand": "Honda",
+  "model": "CB1000R",
+  "year": 2008,
+  "category": "Roadster",
+  "search_model": "Cb1000R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB1000R",
+   "https://bikez.com/motorcycles/honda_cb1000r_2008.php"
+  ]
+ },
+ {
+  "id": "5d748141-3029-40f8-8174-b18b51cc9d0e",
+  "slug": "kawasaki-w800-2011",
+  "brand": "Kawasaki",
+  "model": "W800",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "W800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_W800",
+   "https://bikez.com/motorcycles/kawasaki_w800_2011.php"
+  ]
+ },
+ {
+  "id": "5078c406-fa0f-410b-893b-b322438a45b5",
+  "slug": "kawasaki-z750r-2011",
+  "brand": "Kawasaki",
+  "model": "Z750R",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Z750R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Z750R",
+   "https://bikez.com/motorcycles/kawasaki_z750r_2011.php"
+  ]
+ },
+ {
+  "id": "6b164b16-08fe-4e27-9060-683f952ba5b2",
+  "slug": "kawasaki-vn1700-classic-2009",
+  "brand": "Kawasaki",
+  "model": "VN1700 CLASSIC",
+  "year": 2009,
+  "category": "Custom",
+  "search_model": "Vn1700 Classic",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_VN1700_Classic",
+   "https://bikez.com/motorcycles/kawasaki_vn1700_classic_2009.php"
+  ]
+ },
+ {
+  "id": "65d9be06-7586-48bd-8c7a-5d0fb0b4898e",
+  "slug": "ktm-990-adventure-78-kw-2009",
+  "brand": "KTM",
+  "model": "990 ADVENTURE (78 KW)",
+  "year": 2009,
+  "category": "Trail",
+  "search_model": "990 Adventure (78 Kw)",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/KTM_990_Adventure",
+   "https://bikez.com/motorcycles/ktm_990_adventure_2009.php"
+  ]
+ },
+ {
+  "id": "1576c911-602a-4f63-97c6-6e96ea61255c",
+  "slug": "ktm-990-supermoto-t-85kw-2009",
+  "brand": "KTM",
+  "model": "990 SUPERMOTO T (85KW)",
+  "year": 2009,
+  "category": "Supermotard",
+  "search_model": "990 Supermoto T (85Kw)",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/KTM_990_Supermoto_T",
+   "https://bikez.com/motorcycles/ktm_990_supermoto_t_2009.php"
+  ]
+ },
+ {
+  "id": "b40d5834-43aa-4b81-a28a-2739bb88a1bb",
+  "slug": "ktm-1190-rc8-2008",
+  "brand": "KTM",
+  "model": "1190 RC8",
+  "year": 2008,
+  "category": "Sportive",
+  "search_model": "1190 Rc8",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/KTM_1190_RC8",
+   "https://bikez.com/motorcycles/ktm_1190_rc8_2008.php"
+  ]
+ },
+ {
+  "id": "8f063c9d-7175-4754-939a-a49b5ba2b334",
+  "slug": "mv-agusta-lucky-explorer-5-5-2023",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 5.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 5.5",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Lucky_Explorer_5.5",
+   "https://bikez.com/motorcycles/mv_agusta_lucky_explorer_5_5_2023.php"
+  ]
+ },
+ {
+  "id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+  "slug": "mv-agusta-lucky-explorer-9-5-2023",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 9.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 9.5",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Lucky_Explorer_9.5",
+   "https://bikez.com/motorcycles/mv_agusta_lucky_explorer_9_5_2023.php"
+  ]
+ },
+ {
+  "id": "d453049a-85ff-4c8a-ab8e-d93c3785f96b",
+  "slug": "mv-agusta-brutale-1000-rs-2022",
+  "brand": "MV Agusta",
+  "model": "BRUTALE 1000 RS",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brutale 1000 Rs",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_1000_RS",
+   "https://bikez.com/motorcycles/mv_agusta_brutale_1000_rs_2022.php"
+  ]
+ },
+ {
+  "id": "216941f6-32f2-464a-959a-4a194bff3ff9",
+  "slug": "mv-agusta-brutale-rosso-2021",
+  "brand": "MV Agusta",
+  "model": "BRUTALE ROSSO",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale Rosso",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_Rosso",
+   "https://bikez.com/motorcycles/mv_agusta_brutale_rosso_2021.php"
+  ]
+ },
+ {
+  "id": "77a0a3f6-536c-4a91-9054-0d476130328c",
+  "slug": "mv-agusta-brutale-rr-2021",
+  "brand": "MV Agusta",
+  "model": "BRUTALE RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale Rr",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_RR",
+   "https://bikez.com/motorcycles/mv_agusta_brutale_rr_2021.php"
+  ]
+ },
+ {
+  "id": "173cedfb-13c6-41ad-8c53-3eda3316cffa",
+  "slug": "mv-agusta-dragster-rosso-2021",
+  "brand": "MV Agusta",
+  "model": "DRAGSTER ROSSO",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster Rosso",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Dragster_Rosso",
+   "https://bikez.com/motorcycles/mv_agusta_dragster_rosso_2021.php"
+  ]
+ },
+ {
+  "id": "85adc5ca-8d6b-428d-92c8-f4915b8ec984",
+  "slug": "mv-agusta-dragster-rr-2021",
+  "brand": "MV Agusta",
+  "model": "DRAGSTER RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster Rr",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Dragster_RR",
+   "https://bikez.com/motorcycles/mv_agusta_dragster_rr_2021.php"
+  ]
+ },
+ {
+  "id": "8f50cfec-a5e9-4c9b-8bde-d4343edc414f",
+  "slug": "mv-agusta-rush-1000-2020",
+  "brand": "MV Agusta",
+  "model": "Rush 1000",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Rush 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Rush_1000",
+   "https://bikez.com/motorcycles/mv_agusta_rush_1000_2020.php"
+  ]
+ },
+ {
+  "id": "376ab4f6-f474-4dad-88a3-6411ca77682a",
+  "slug": "mv-agusta-superveloce-800-2020",
+  "brand": "MV Agusta",
+  "model": "Superveloce 800",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "Superveloce 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Superveloce_800",
+   "https://bikez.com/motorcycles/mv_agusta_superveloce_800_2020.php"
+  ]
+ },
+ {
+  "id": "4b6965a9-2f1f-4189-be06-2e7073b6abe6",
+  "slug": "mv-agusta-turismo-veloce-800-lusso-scs-2018",
+  "brand": "MV Agusta",
+  "model": "Turismo Veloce 800 Lusso SCS",
+  "year": 2018,
+  "category": "Trail routier",
+  "search_model": "Turismo Veloce 800 Lusso Scs",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Turismo_Veloce_800_Lusso_SCS",
+   "https://bikez.com/motorcycles/mv_agusta_turismo_veloce_800_lusso_scs_2018.php"
+  ]
+ },
+ {
+  "id": "64bc9056-e60e-48c2-95e5-9aad6e98d8d2",
+  "slug": "mv-agusta-brutale-800-2016",
+  "brand": "MV Agusta",
+  "model": "Brutale 800",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Brutale 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_800",
+   "https://bikez.com/motorcycles/mv_agusta_brutale_800_2016.php"
+  ]
+ },
+ {
+  "id": "ccf97533-d68d-49f3-97b3-fc0d52a5ea2c",
+  "slug": "mv-agusta-stradale-800-2015",
+  "brand": "MV Agusta",
+  "model": "Stradale 800",
+  "year": 2015,
+  "category": "Trail routier",
+  "search_model": "Stradale 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Stradale_800",
+   "https://bikez.com/motorcycles/mv_agusta_stradale_800_2015.php"
+  ]
+ },
+ {
+  "id": "f769747e-f92d-4f55-a518-d7632c06d184",
+  "slug": "norton-commando-961-2023",
+  "brand": "Norton",
+  "model": "Commando 961",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Commando 961",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Norton_Commando_961",
+   "https://bikez.com/motorcycles/norton_commando_961_2023.php"
+  ]
+ },
+ {
+  "id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+  "slug": "norton-v4-sv-2023",
+  "brand": "Norton",
+  "model": "V4 SV",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "V4 Sv",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Norton_V4_SV",
+   "https://bikez.com/motorcycles/norton_v4_sv_2023.php"
+  ]
+ },
+ {
+  "id": "efc3eea4-f998-436b-a71c-0e1e7ad7d6cd",
+  "slug": "norton-atlas-650-2019",
+  "brand": "Norton",
+  "model": "Atlas 650",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Atlas 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Norton_Atlas_650",
+   "https://bikez.com/motorcycles/norton_atlas_650_2019.php"
+  ]
+ },
+ {
+  "id": "f7e5b61a-7e2a-4e36-a27d-76247f8b4466",
+  "slug": "norton-dominator-961-2019",
+  "brand": "Norton",
+  "model": "Dominator 961",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Dominator 961",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Norton_Dominator_961",
+   "https://bikez.com/motorcycles/norton_dominator_961_2019.php"
+  ]
+ },
+ {
+  "id": "862e16e7-edaa-4bf5-885c-13d7f206ff65",
+  "slug": "norton-atlas-2026",
+  "brand": "Norton",
+  "model": "Atlas",
+  "year": 2026,
+  "category": "Trail routier",
+  "search_model": "Atlas",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Norton_Atlas",
+   "https://bikez.com/motorcycles/norton_atlas_2026.php"
+  ]
+ },
+ {
+  "id": "d7560751-cd8b-41bc-9ba0-bfae938d9b80",
+  "slug": "norton-manx-r-2026",
+  "brand": "Norton",
+  "model": "Manx R",
+  "year": 2026,
+  "category": "Sportive",
+  "search_model": "Manx R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Norton_Manx_R",
+   "https://bikez.com/motorcycles/norton_manx_r_2026.php"
+  ]
+ },
+ {
+  "id": "2d614f35-7555-4c40-bb37-59830fb6b97b",
+  "slug": "triumph-tiger-explorer-2011",
+  "brand": "Triumph",
+  "model": "TIGER EXPLORER",
+  "year": 2011,
+  "category": "Trail",
+  "search_model": "Tiger Explorer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_2011.php"
+  ]
+ },
+ {
+  "id": "3930bdf2-a1fd-4a16-a06a-f34e2201117b",
+  "slug": "triumph-sprint-gt-2010",
+  "brand": "Triumph",
+  "model": "SPRINT GT",
+  "year": 2010,
+  "category": "Sport-GT",
+  "search_model": "Sprint Gt",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Sprint_GT",
+   "https://bikez.com/motorcycles/triumph_sprint_gt_2010.php"
+  ]
+ },
+ {
+  "id": "d4d7dd4e-2ff9-4a2a-87c7-17dc82d391c8",
+  "slug": "triumph-tiger-800-2010",
+  "brand": "Triumph",
+  "model": "TIGER 800",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Tiger 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_800",
+   "https://bikez.com/motorcycles/triumph_tiger_800_2010.php"
+  ]
+ },
+ {
+  "id": "756f6861-0666-4298-b170-231413693175",
+  "slug": "triumph-bonneville-865-2009",
+  "brand": "Triumph",
+  "model": "BONNEVILLE 865",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Bonneville 865",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Bonneville_865",
+   "https://bikez.com/motorcycles/triumph_bonneville_865_2009.php"
+  ]
+ },
+ {
+  "id": "5c891ca7-cf9d-4238-9b23-8f3d59c867b6",
+  "slug": "yamaha-xt660za-2011",
+  "brand": "Yamaha",
+  "model": "XT660ZA",
+  "year": 2011,
+  "category": "Trail",
+  "search_model": "Xt660Za",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XT660ZA",
+   "https://bikez.com/motorcycles/yamaha_xt660za_2011.php"
+  ]
+ },
+ {
+  "id": "19493ce7-7e00-47db-b967-accc31ce80cd",
+  "slug": "yamaha-xt1200z-2010",
+  "brand": "Yamaha",
+  "model": "XT1200Z",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Xt1200Z",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XT1200Z",
+   "https://bikez.com/motorcycles/yamaha_xt1200z_2010.php"
+  ]
+ },
+ {
+  "id": "61515821-6773-47ee-aca9-89023d089cfd",
+  "slug": "yamaha-xj-6-n-2009",
+  "brand": "Yamaha",
+  "model": "XJ 6 N",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Xj 6 N",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XJ_6_N",
+   "https://bikez.com/motorcycles/yamaha_xj_6_n_2009.php"
+  ]
+ },
+ {
+  "id": "642c9cef-1777-4641-84c7-84fd03cf5ae6",
+  "slug": "yamaha-xj-6-s-diversion-2009",
+  "brand": "Yamaha",
+  "model": "XJ 6 S DIVERSION",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Xj 6 S Diversion",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XJ_6_S_Diversion",
+   "https://bikez.com/motorcycles/yamaha_xj_6_s_diversion_2009.php"
+  ]
+ },
+ {
+  "id": "3c1e900b-8ede-4e29-8dbc-d2c87e2ed19a",
+  "slug": "yamaha-yzf-r1-09-2009",
+  "brand": "Yamaha",
+  "model": "YZF R1 09",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "Yzf R1 09",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF_R1_09",
+   "https://bikez.com/motorcycles/yamaha_yzf_r1_09_2009.php"
+  ]
+ },
+ {
+  "id": "abd3f1c4-bd52-4445-b623-de6bb79deaa5",
+  "slug": "zero-motorcycles-sr-f-2020",
+  "brand": "Zero Motorcycles",
+  "model": "SR/F",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Sr/F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Zero_Motorcycles_SR/F",
+   "https://bikez.com/motorcycles/zero_motorcycles_sr_f_2020.php"
+  ]
+ },
+ {
+  "id": "f45f1734-f6c3-4de7-9007-f5c966f932b8",
+  "slug": "zero-motorcycles-sr-s-2020",
+  "brand": "Zero Motorcycles",
+  "model": "SR/S",
+  "year": 2020,
+  "category": "Sport-GT",
+  "search_model": "Sr/S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Zero_Motorcycles_SR/S",
+   "https://bikez.com/motorcycles/zero_motorcycles_sr_s_2020.php"
+  ]
+ }
+]

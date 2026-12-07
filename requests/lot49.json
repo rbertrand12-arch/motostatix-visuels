@@ -1,0 +1,646 @@
+[
+ {
+  "id": "bf2f8ad8-87b6-4837-9153-b38b3bda8fc6",
+  "slug": "honda-vt600c-shadow-1996-bf2f",
+  "brand": "Honda",
+  "model": "VT600C Shadow",
+  "year": 1996,
+  "category": "Custom",
+  "search_model": "VT600C Shadow",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+   "https://bikez.com/motorcycles/honda_vt600c_shadow_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ce997c6a-5ca6-4df6-8c21-0b4b5c9a90ad",
+  "slug": "honda-vt700c-shadow-1990-ce99",
+  "brand": "Honda",
+  "model": "VT700C Shadow",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VT700C Shadow",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT700C_Shadow",
+   "https://bikez.com/motorcycles/honda_vt700c_shadow_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ee7c1565-9270-4e77-94f6-b2a2f5cd8595",
+  "slug": "honda-vt800c-shadow-1990-ee7c",
+  "brand": "Honda",
+  "model": "VT800C Shadow",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VT800C Shadow",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT800C_Shadow",
+   "https://bikez.com/motorcycles/honda_vt800c_shadow_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a3fff5ee-f31c-4b4c-b0b3-d9ee9c66c9ff",
+  "slug": "honda-vt600c-shadow-1990-a3ff",
+  "brand": "Honda",
+  "model": "VT600C Shadow",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VT600C Shadow",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+   "https://bikez.com/motorcycles/honda_vt600c_shadow_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8d2b8654-e07c-46c8-aacb-41edd1e26282",
+  "slug": "honda-vt800c-shadow-1990-8d2b",
+  "brand": "Honda",
+  "model": "VT800C Shadow",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VT800C Shadow",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT800C_Shadow",
+   "https://bikez.com/motorcycles/honda_vt800c_shadow_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "95d4e123-b53b-4777-b650-6228a4145837",
+  "slug": "honda-vtr250-1990-95d4",
+  "brand": "Honda",
+  "model": "VTR250",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "VTR250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VTR250",
+   "https://bikez.com/motorcycles/honda_vtr250_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ce2db9a5-baa1-49c1-af25-dbd8ccb70299",
+  "slug": "honda-vtr1000-sp-1-2000-ce2d",
+  "brand": "Honda",
+  "model": "VTR1000 SP-1",
+  "year": 2000,
+  "category": "Sportive",
+  "search_model": "VTR1000 SP-1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VTR1000_SP-1",
+   "https://bikez.com/motorcycles/honda_vtr1000_sp_1_2000.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7f6282b4-fb49-4315-a33c-3a41a0364ec4",
+  "slug": "honda-xl1000v-varadero-2003-7f62",
+  "brand": "Honda",
+  "model": "XL1000V Varadero",
+  "year": 2003,
+  "category": "Trail",
+  "search_model": "XL1000V Varadero",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+   "https://bikez.com/motorcycles/honda_xl1000v_varadero_2003.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6ad08e58-96ee-4559-8d8a-f1775e9d7366",
+  "slug": "honda-xl600rm-1990-6ad0",
+  "brand": "Honda",
+  "model": "XL600RM",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XL600RM",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL600RM",
+   "https://bikez.com/motorcycles/honda_xl600rm_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6e851c7f-0b08-4931-b85f-c04bb17b7e3d",
+  "slug": "honda-xl600v-transalp-1990-6e85",
+  "brand": "Honda",
+  "model": "XL600V Transalp",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XL600V Transalp",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL600V_Transalp",
+   "https://bikez.com/motorcycles/honda_xl600v_transalp_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "2c1c4581-93d1-4248-91fb-6d990c577b9f",
+  "slug": "honda-xl1000v-varadero-2004-2c1c",
+  "brand": "Honda",
+  "model": "XL1000V Varadero",
+  "year": 2004,
+  "category": "Trail",
+  "search_model": "XL1000V Varadero",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+   "https://bikez.com/motorcycles/honda_xl1000v_varadero_2004.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3384449c-df39-4e8d-8909-36bfec716ae0",
+  "slug": "honda-xl600v-transalp-1990-3384",
+  "brand": "Honda",
+  "model": "XL600V Transalp",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XL600V Transalp",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL600V_Transalp",
+   "https://bikez.com/motorcycles/honda_xl600v_transalp_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4a78ae78-5680-47c1-adb9-e69b3125ad27",
+  "slug": "honda-xr250r-1990-4a78",
+  "brand": "Honda",
+  "model": "XR250R",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "XR250R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XR250R",
+   "https://bikez.com/motorcycles/honda_xr250r_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "2fd61fe9-8918-4310-b7b1-52400113a63b",
+  "slug": "honda-xr400r-1996-2fd6",
+  "brand": "Honda",
+  "model": "XR400R",
+  "year": 1996,
+  "category": "Enduro",
+  "search_model": "XR400R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XR400R",
+   "https://bikez.com/motorcycles/honda_xr400r_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "319af50d-b904-4ae2-b97b-7f0d1ccbf057",
+  "slug": "husqvarna-wr-250-1990-319a",
+  "brand": "Husqvarna",
+  "model": "WR 250",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "WR 250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_WR_250",
+   "https://bikez.com/motorcycles/husqvarna_wr_250_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1d793647-02d1-421c-814b-f99be7bc9e4b",
+  "slug": "husqvarna-te-350-1990-1d79",
+  "brand": "Husqvarna",
+  "model": "TE 350",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "TE 350",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_350",
+   "https://bikez.com/motorcycles/husqvarna_te_350_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b6195db0-5a8c-4e56-9f0b-2ad53279e36b",
+  "slug": "husqvarna-te-410-1996-b619",
+  "brand": "Husqvarna",
+  "model": "TE 410",
+  "year": 1996,
+  "category": "Enduro",
+  "search_model": "TE 410",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_410",
+   "https://bikez.com/motorcycles/husqvarna_te_410_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7f7f0494-eb6d-409f-a899-d15aa6484956",
+  "slug": "husqvarna-te-510-1990-7f7f",
+  "brand": "Husqvarna",
+  "model": "TE 510",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "TE 510",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_510",
+   "https://bikez.com/motorcycles/husqvarna_te_510_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "d8e210d1-b068-4bb4-9097-c2c68457155f",
+  "slug": "husqvarna-te-610-1991-d8e2",
+  "brand": "Husqvarna",
+  "model": "TE 610",
+  "year": 1991,
+  "category": "Enduro",
+  "search_model": "TE 610",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_610",
+   "https://bikez.com/motorcycles/husqvarna_te_610_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b55cb074-4d40-4109-bc0c-2f6934db246c",
+  "slug": "husqvarna-te-610-1998-b55c",
+  "brand": "Husqvarna",
+  "model": "TE 610",
+  "year": 1998,
+  "category": "Enduro",
+  "search_model": "TE 610",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_610",
+   "https://bikez.com/motorcycles/husqvarna_te_610_1998.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fd5c01a4-27e8-4787-9e58-4c362f439a20",
+  "slug": "husqvarna-701-supermoto-2016-fd5c",
+  "brand": "Husqvarna",
+  "model": "701 Supermoto",
+  "year": 2016,
+  "category": "Supermotard",
+  "search_model": "701 Supermoto",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_701_Supermoto",
+   "https://bikez.com/motorcycles/husqvarna_701_supermoto_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a6518cdb-6332-44de-a56d-00e2e6f17e10",
+  "slug": "husqvarna-sm-510-r-2009-a651",
+  "brand": "Husqvarna",
+  "model": "SM 510 R",
+  "year": 2009,
+  "category": "Supermotard",
+  "search_model": "SM 510 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_SM_510_R",
+   "https://bikez.com/motorcycles/husqvarna_sm_510_r_2009.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fffcf010-b750-41fb-9134-c7a5aaf3e372",
+  "slug": "husqvarna-sm-610-2005-fffc",
+  "brand": "Husqvarna",
+  "model": "SM 610",
+  "year": 2005,
+  "category": "Supermotard",
+  "search_model": "SM 610",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_SM_610",
+   "https://bikez.com/motorcycles/husqvarna_sm_610_2005.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f587a00f-7ce1-42e7-91d9-4f9a8a2f8676",
+  "slug": "husqvarna-sm-570-r-2001-f587",
+  "brand": "Husqvarna",
+  "model": "SM 570 R",
+  "year": 2001,
+  "category": "Supermotard",
+  "search_model": "SM 570 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_SM_570_R",
+   "https://bikez.com/motorcycles/husqvarna_sm_570_r_2001.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6df3e4ce-e12d-491d-861a-c3ce06dee387",
+  "slug": "husqvarna-smr-510-2008-6df3",
+  "brand": "Husqvarna",
+  "model": "SMR 510",
+  "year": 2008,
+  "category": "Supermotard",
+  "search_model": "SMR 510",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_SMR_510",
+   "https://bikez.com/motorcycles/husqvarna_smr_510_2008.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "22ed4944-ec07-49cd-b9f2-ebc57a4e990a",
+  "slug": "husqvarna-sms-630-2010-22ed",
+  "brand": "Husqvarna",
+  "model": "SMS 630",
+  "year": 2010,
+  "category": "Supermotard",
+  "search_model": "SMS 630",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_SMS_630",
+   "https://bikez.com/motorcycles/husqvarna_sms_630_2010.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "353467d9-587d-4389-b53b-978a2f50b146",
+  "slug": "husqvarna-te-250-2007-3534",
+  "brand": "Husqvarna",
+  "model": "TE 250",
+  "year": 2007,
+  "category": "Enduro",
+  "search_model": "TE 250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_250",
+   "https://bikez.com/motorcycles/husqvarna_te_250_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4c1863ae-90ad-4c08-82fe-46238d54b37c",
+  "slug": "husqvarna-te-410-1999-4c18",
+  "brand": "Husqvarna",
+  "model": "TE 410",
+  "year": 1999,
+  "category": "Enduro",
+  "search_model": "TE 410",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_410",
+   "https://bikez.com/motorcycles/husqvarna_te_410_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7f20a4fe-80a0-455c-848a-6ddc4028f2eb",
+  "slug": "husqvarna-te-450-2007-7f20",
+  "brand": "Husqvarna",
+  "model": "TE 450",
+  "year": 2007,
+  "category": "Enduro",
+  "search_model": "TE 450",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_450",
+   "https://bikez.com/motorcycles/husqvarna_te_450_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6d677d4f-52f7-4af5-9066-a98ff7ce7894",
+  "slug": "husqvarna-te-510-2007-6d67",
+  "brand": "Husqvarna",
+  "model": "TE 510",
+  "year": 2007,
+  "category": "Enduro",
+  "search_model": "TE 510",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_510",
+   "https://bikez.com/motorcycles/husqvarna_te_510_2007.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "bbd18ed5-82fd-4360-aea1-5fc2991161da",
+  "slug": "husqvarna-te-570-2002-bbd1",
+  "brand": "Husqvarna",
+  "model": "TE 570",
+  "year": 2002,
+  "category": "Enduro",
+  "search_model": "TE 570",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_570",
+   "https://bikez.com/motorcycles/husqvarna_te_570_2002.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "90820c0b-6507-4f68-8377-d0e06b2925d4",
+  "slug": "husqvarna-te-610-1997-9082",
+  "brand": "Husqvarna",
+  "model": "TE 610",
+  "year": 1997,
+  "category": "Enduro",
+  "search_model": "TE 610",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_610",
+   "https://bikez.com/motorcycles/husqvarna_te_610_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b7634998-0af7-49e0-a04b-3ddb2aeb9273",
+  "slug": "husqvarna-te-310-2009-b763",
+  "brand": "Husqvarna",
+  "model": "TE 310",
+  "year": 2009,
+  "category": "Enduro",
+  "search_model": "TE 310",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_310",
+   "https://bikez.com/motorcycles/husqvarna_te_310_2009.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "acc3cc14-73a3-459f-94b8-94fea605dd80",
+  "slug": "husqvarna-te-449-2010-acc3",
+  "brand": "Husqvarna",
+  "model": "TE 449",
+  "year": 2010,
+  "category": "Enduro",
+  "search_model": "TE 449",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_449",
+   "https://bikez.com/motorcycles/husqvarna_te_449_2010.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8e61aaec-1828-4c25-a8e4-84005703794a",
+  "slug": "husqvarna-te-511-2011-8e61",
+  "brand": "Husqvarna",
+  "model": "TE 511",
+  "year": 2011,
+  "category": "Enduro",
+  "search_model": "TE 511",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_511",
+   "https://bikez.com/motorcycles/husqvarna_te_511_2011.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b1923ffa-1a51-4d14-b9c5-b6d47162800d",
+  "slug": "husqvarna-wr-125-1995-b192",
+  "brand": "Husqvarna",
+  "model": "WR 125",
+  "year": 1995,
+  "category": "Enduro",
+  "search_model": "WR 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_WR_125",
+   "https://bikez.com/motorcycles/husqvarna_wr_125_1995.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7b9d8cff-35bc-45f4-b3af-dddc2b138a3b",
+  "slug": "husqvarna-wr-300-2009-7b9d",
+  "brand": "Husqvarna",
+  "model": "WR 300",
+  "year": 2009,
+  "category": "Enduro",
+  "search_model": "WR 300",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_WR_300",
+   "https://bikez.com/motorcycles/husqvarna_wr_300_2009.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "baf669fb-df07-4030-96cc-b07090f73f60",
+  "slug": "husqvarna-wr-360-1992-baf6",
+  "brand": "Husqvarna",
+  "model": "WR 360",
+  "year": 1992,
+  "category": "Enduro",
+  "search_model": "WR 360",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_WR_360",
+   "https://bikez.com/motorcycles/husqvarna_wr_360_1992.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f2af4097-cf5a-453a-b625-8890cbe1271d",
+  "slug": "kawasaki-w650-1999-f2af",
+  "brand": "Kawasaki",
+  "model": "W650",
+  "year": 1999,
+  "category": "Roadster",
+  "search_model": "W650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_W650",
+   "https://bikez.com/motorcycles/kawasaki_w650_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cfa638d8-482a-40ab-b24a-4569548ac3cb",
+  "slug": "kawasaki-el250-eliminator-1991-cfa6",
+  "brand": "Kawasaki",
+  "model": "EL250 Eliminator",
+  "year": 1991,
+  "category": "Custom",
+  "search_model": "EL250 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EL250_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_el250_eliminator_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6b34b0a8-b921-4d23-91a0-9da8618ac39d",
+  "slug": "kawasaki-el250-eliminator-1995-6b34",
+  "brand": "Kawasaki",
+  "model": "EL250 Eliminator",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "EL250 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EL250_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_el250_eliminator_1995.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3d8d904b-2f96-4ec0-a925-cca4299d15db",
+  "slug": "kawasaki-el252-eliminator-1996-3d8d",
+  "brand": "Kawasaki",
+  "model": "EL252 Eliminator",
+  "year": 1996,
+  "category": "Custom",
+  "search_model": "EL252 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EL252_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_el252_eliminator_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3d4d778d-e488-4cbc-bad8-20b6b501f72a",
+  "slug": "kawasaki-zl600-eliminator-1995-3d4d",
+  "brand": "Kawasaki",
+  "model": "ZL600 Eliminator",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "ZL600 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZL600_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_zl600_eliminator_1995.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "915ad70f-a697-4a99-b134-b1dc3779d024",
+  "slug": "kawasaki-en500-1990-915a",
+  "brand": "Kawasaki",
+  "model": "EN500",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "EN500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EN500",
+   "https://bikez.com/motorcycles/kawasaki_en500_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8d48af44-7545-4555-841d-d002ac9e6e17",
+  "slug": "kawasaki-en500-1994-8d48",
+  "brand": "Kawasaki",
+  "model": "EN500",
+  "year": 1994,
+  "category": "Custom",
+  "search_model": "EN500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EN500",
+   "https://bikez.com/motorcycles/kawasaki_en500_1994.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "63879158-ef41-4b90-9b57-f7ef6c3a4ea5",
+  "slug": "kawasaki-er-5-1997-6387",
+  "brand": "Kawasaki",
+  "model": "ER-5",
+  "year": 1997,
+  "category": "Roadster",
+  "search_model": "ER-5",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ER-5",
+   "https://bikez.com/motorcycles/kawasaki_er_5_1997.php"
+  ],
+  "spec_sites": true
+ }
+]

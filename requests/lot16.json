@@ -1,0 +1,592 @@
+[
+ {
+  "id": "149a630a-02f5-448e-aacd-9062e034b188",
+  "slug": "bmw-f-450-r-2027",
+  "brand": "BMW",
+  "model": "F 450 R",
+  "year": 2027,
+  "category": "Roadster",
+  "search_model": "F 450 R",
+  "pages": []
+ },
+ {
+  "id": "7df4a687-e02c-4980-88e3-186c5d09c088",
+  "slug": "bmw-f-900-gs-adventure-2024",
+  "brand": "BMW",
+  "model": "F 900 GS Adventure",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "F 900 GS Adventure",
+  "pages": []
+ },
+ {
+  "id": "98bf8a64-8b34-4aa8-b73f-06b86996e14f",
+  "slug": "bmw-m-1000-rr-2024",
+  "brand": "BMW",
+  "model": "M 1000 RR",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "M 1000 RR",
+  "pages": []
+ },
+ {
+  "id": "83d3a717-c139-4a2a-8d0f-6193c44cc03b",
+  "slug": "bmw-r-12-g-s-2025",
+  "brand": "BMW",
+  "model": "R 12 G/S",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "R 12 G/S",
+  "pages": []
+ },
+ {
+  "id": "3957fd56-e14a-432d-a819-1e060518086f",
+  "slug": "bmw-r-12-s-2025",
+  "brand": "BMW",
+  "model": "R 12 S",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "R 12 S",
+  "pages": []
+ },
+ {
+  "id": "bfdaf327-bb4c-4439-a6b6-d0c25ebbd96d",
+  "slug": "bmw-r-1300-gs-2024",
+  "brand": "BMW",
+  "model": "R 1300 GS",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "R 1300 GS",
+  "pages": []
+ },
+ {
+  "id": "4466ccbc-59bf-4b97-b1a5-b91183d8565d",
+  "slug": "bmw-r-18-roctane-2023",
+  "brand": "BMW",
+  "model": "R 18 Roctane",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "R 18 Roctane",
+  "pages": []
+ },
+ {
+  "id": "c11ff64b-4c2e-44a1-a85b-3537381436cb",
+  "slug": "bmw-r12-ninet-2024",
+  "brand": "BMW",
+  "model": "R12 nineT",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "R 12 nineT",
+  "pages": []
+ },
+ {
+  "id": "2ae791db-0b7a-4f4f-8b29-ad01f63ca7f1",
+  "slug": "bmw-r18-b-2022",
+  "brand": "BMW",
+  "model": "R18 B",
+  "year": 2022,
+  "category": "Custom",
+  "search_model": "R 18 B",
+  "pages": []
+ },
+ {
+  "id": "89f287a4-06a7-472f-af80-3b3cfd568b02",
+  "slug": "honda-cb-500-x-2022",
+  "brand": "Honda",
+  "model": "CB 500 X",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "CB500X",
+  "pages": []
+ },
+ {
+  "id": "cf88dadd-27fa-4f80-bf28-c8cb40ad77fe",
+  "slug": "honda-cb1000-hornet-sp-2025",
+  "brand": "Honda",
+  "model": "CB1000 Hornet SP",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "CB1000 Hornet SP",
+  "pages": []
+ },
+ {
+  "id": "e0744245-8f2d-4e7a-851e-346ca4cf2e29",
+  "slug": "honda-cb1000f-2026",
+  "brand": "Honda",
+  "model": "CB1000F",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "CB1000F",
+  "pages": []
+ },
+ {
+  "id": "305bc29c-5c5c-40bb-9bcd-cf4bea7f7add",
+  "slug": "honda-cb1000sp-2025",
+  "brand": "Honda",
+  "model": "CB1000SP",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "CB1000 Hornet SP",
+  "pages": []
+ },
+ {
+  "id": "aed1d36c-da15-461d-9a7a-c088fae7daf8",
+  "slug": "honda-cb650r-2024",
+  "brand": "Honda",
+  "model": "CB650R",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "CB650R",
+  "pages": []
+ },
+ {
+  "id": "0b3cbc88-e9fb-4ffd-bc04-15b53fc5b8c5",
+  "slug": "honda-cb750-hornet-e-clutch-2026",
+  "brand": "Honda",
+  "model": "CB750 Hornet E-Clutch",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "CB750 Hornet",
+  "pages": []
+ },
+ {
+  "id": "89a53f22-40ec-461e-929d-661d468c3075",
+  "slug": "honda-cb750ac-2026",
+  "brand": "Honda",
+  "model": "CB750AC",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "CB750 Hornet",
+  "pages": []
+ },
+ {
+  "id": "f68c5e8a-d182-459b-b419-bb5d8e5e2666",
+  "slug": "honda-cbr1000rr-r-fireblade-sp-2024",
+  "brand": "Honda",
+  "model": "CBR1000RR-R Fireblade SP",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "CBR1000RR-R Fireblade SP",
+  "pages": []
+ },
+ {
+  "id": "9f5d1539-0347-40fe-b111-85df9091d6d0",
+  "slug": "honda-cmx1100-touring-2023",
+  "brand": "Honda",
+  "model": "CMX1100 Touring",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel Touring",
+  "pages": []
+ },
+ {
+  "id": "9ba6a38d-2e20-4101-8235-9f45656d53f7",
+  "slug": "honda-cmx1100a2-2023",
+  "brand": "Honda",
+  "model": "CMX1100A2",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel",
+  "pages": []
+ },
+ {
+  "id": "17136f47-6fa7-4e52-a98d-89d68d60ddab",
+  "slug": "honda-cmx1100d2-2023",
+  "brand": "Honda",
+  "model": "CMX1100D2",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel DCT",
+  "pages": []
+ },
+ {
+  "id": "17dc6b17-49e7-47db-8102-32e5e0da887f",
+  "slug": "honda-cmx1100d3-2025",
+  "brand": "Honda",
+  "model": "CMX1100D3",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel Touring",
+  "pages": []
+ },
+ {
+  "id": "fa245a0d-712d-4cc6-8698-56d98ec4e935",
+  "slug": "honda-crf1100l-africa-twin-2024",
+  "brand": "Honda",
+  "model": "CRF1100L Africa Twin",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "CRF1100L Africa Twin",
+  "pages": []
+ },
+ {
+  "id": "c7f71a4d-9880-46e7-a47b-646479c8460c",
+  "slug": "honda-st125a-2023",
+  "brand": "Honda",
+  "model": "ST125A",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "ST125 Dax",
+  "pages": []
+ },
+ {
+  "id": "347b410c-fff0-44c3-89a0-e79a2de5c6fe",
+  "slug": "honda-xl750-2023",
+  "brand": "Honda",
+  "model": "XL750",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "XL750 Transalp",
+  "pages": []
+ },
+ {
+  "id": "3434cb3f-346a-4ff8-a979-36978e88e8c4",
+  "slug": "honda-xl750-transalp-e-clutch-2026",
+  "brand": "Honda",
+  "model": "XL750 Transalp E-Clutch",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "XL750 Transalp",
+  "pages": []
+ },
+ {
+  "id": "05498c58-5c1a-4509-b928-8f4d37bbec49",
+  "slug": "honda-xl750c-2026",
+  "brand": "Honda",
+  "model": "XL750C",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "XL750 Transalp",
+  "pages": []
+ },
+ {
+  "id": "b40ec6ed-ad38-4ca5-a3d8-ef95c202affa",
+  "slug": "kawasaki-ninja-1100sx-2025",
+  "brand": "Kawasaki",
+  "model": "Ninja 1100SX",
+  "year": 2025,
+  "category": "Sport-GT",
+  "search_model": "Ninja 1100SX",
+  "pages": []
+ },
+ {
+  "id": "76b0bb6e-837e-4580-bb39-2d0850a6c44b",
+  "slug": "kawasaki-ninja-zx-4r-2023",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-4R",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-4R",
+  "pages": []
+ },
+ {
+  "id": "cf391baa-902c-4e38-ae36-ac90bafd9d35",
+  "slug": "kawasaki-z900-se-2022",
+  "brand": "Kawasaki",
+  "model": "Z900 SE",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Z900 SE",
+  "pages": []
+ },
+ {
+  "id": "8163fb27-75cd-4d03-b64b-5d2cf52293e5",
+  "slug": "ktm-125-enduro-r-2025",
+  "brand": "KTM",
+  "model": "125 Enduro R",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "125 Enduro R",
+  "pages": []
+ },
+ {
+  "id": "5d9b8007-13b3-424a-a628-ba844b282870",
+  "slug": "ktm-1390-super-duke-r-2024",
+  "brand": "KTM",
+  "model": "1390 Super Duke R",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "1390 Super Duke R",
+  "pages": []
+ },
+ {
+  "id": "d615cdc2-3c49-4f8a-ae85-9cd3f5f349cd",
+  "slug": "ktm-990-rc-r-2026",
+  "brand": "KTM",
+  "model": "990 RC R",
+  "year": 2026,
+  "category": "Sportive",
+  "search_model": "990 RC R",
+  "pages": []
+ },
+ {
+  "id": "bbb773b2-dfab-4c07-a8ce-00efee09b9a9",
+  "slug": "ktm-brabus-1300-r-2022",
+  "brand": "KTM",
+  "model": "BRABUS 1300 R",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brabus 1300 R",
+  "pages": []
+ },
+ {
+  "id": "53e297ec-f467-414e-9da8-236fbfe40fa4",
+  "slug": "suzuki-dl-800-2023",
+  "brand": "Suzuki",
+  "model": "DL 800",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "V-Strom 800",
+  "pages": []
+ },
+ {
+  "id": "ba81e33b-5d85-4b1e-a4d7-679c627891c1",
+  "slug": "suzuki-gsx-s-1000-gt-2022",
+  "brand": "Suzuki",
+  "model": "GSX-S 1000 GT",
+  "year": 2022,
+  "category": "Sport-GT",
+  "search_model": "GSX-S1000GT",
+  "pages": []
+ },
+ {
+  "id": "0d38f6cf-23ec-40f0-90a5-a27226c92647",
+  "slug": "suzuki-gsx-s-1000-gx-2024",
+  "brand": "Suzuki",
+  "model": "GSX-S 1000 GX",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "GSX-S1000GX",
+  "pages": []
+ },
+ {
+  "id": "7db5d5a0-e0e0-48b1-bdc0-7aea3e8bed38",
+  "slug": "suzuki-gsx-s1000t-2022",
+  "brand": "Suzuki",
+  "model": "GSX-S1000T",
+  "year": 2022,
+  "category": "Sport-GT",
+  "search_model": "GSX-S1000GT",
+  "pages": []
+ },
+ {
+  "id": "4178c4bf-a504-48e9-a711-318a735d943d",
+  "slug": "suzuki-gsx-s1000x-2024",
+  "brand": "Suzuki",
+  "model": "GSX-S1000X",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "GSX-S1000GX",
+  "pages": []
+ },
+ {
+  "id": "fd10f760-7f66-4177-a710-a31090b3ea16",
+  "slug": "suzuki-hayabusa-2024",
+  "brand": "Suzuki",
+  "model": "Hayabusa",
+  "year": 2024,
+  "category": "Hypersport",
+  "search_model": "Hayabusa",
+  "pages": []
+ },
+ {
+  "id": "35a1b699-dbb4-4bc0-b2ec-ed452aa03f8a",
+  "slug": "suzuki-v-strom-800-de-2023",
+  "brand": "Suzuki",
+  "model": "V-Strom 800 DE",
+  "year": 2023,
+  "category": "Trail routier",
+  "search_model": "V-Strom 800DE",
+  "pages": []
+ },
+ {
+  "id": "562eb77a-5e0d-42ce-88be-3b0857eb77ce",
+  "slug": "triumph-bonneville-t120-elvis-presley-2024",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 ELVIS PRESLEY",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Elvis Presley",
+  "pages": []
+ },
+ {
+  "id": "907b37bc-8d0e-41dd-9b91-9f353438024f",
+  "slug": "triumph-daytona-660-2024",
+  "brand": "Triumph",
+  "model": "Daytona 660",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "Daytona 660",
+  "pages": []
+ },
+ {
+  "id": "3cefffc8-dfa3-4b63-91e6-6b301f26ef0f",
+  "slug": "triumph-rocket-3-storm-2024",
+  "brand": "Triumph",
+  "model": "Rocket 3 Storm",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Rocket 3 Storm R",
+  "pages": []
+ },
+ {
+  "id": "0aac6233-551c-42b2-be39-94db3f012ebd",
+  "slug": "triumph-rocket-3-storm-gt-2024",
+  "brand": "Triumph",
+  "model": "ROCKET 3 STORM GT",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Rocket 3 Storm GT",
+  "pages": []
+ },
+ {
+  "id": "157f47db-096e-4bc3-9eae-943cb718f582",
+  "slug": "triumph-scrambler-400x-2024",
+  "brand": "Triumph",
+  "model": "Scrambler 400X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "Scrambler 400 X",
+  "pages": []
+ },
+ {
+  "id": "18daf292-2ee1-4355-ae55-503378d3f900",
+  "slug": "triumph-scrambler-400xc-2026",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 400XC",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Scrambler 400 XC",
+  "pages": []
+ },
+ {
+  "id": "4d6094d3-5cd8-441e-8945-9a8ece44891f",
+  "slug": "triumph-speed-triple-1200-rs-2024",
+  "brand": "Triumph",
+  "model": "Speed Triple 1200 RS",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Speed Triple 1200 RS",
+  "pages": []
+ },
+ {
+  "id": "8f710a14-46e6-47f8-b90f-f016166d8413",
+  "slug": "triumph-speed-twin-1200-rs-2025",
+  "brand": "Triumph",
+  "model": "Speed Twin 1200 RS",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Speed Twin 1200 RS",
+  "pages": []
+ },
+ {
+  "id": "aa39beaa-9402-4606-9b62-38e6dd0de399",
+  "slug": "triumph-street-triple-moto2t-edition-2023",
+  "brand": "Triumph",
+  "model": "STREET TRIPLE MOTO2T EDITION",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "Street Triple 765 Moto2 Edition",
+  "pages": []
+ },
+ {
+  "id": "34571fef-42a6-454b-9c05-bc19b7aa8262",
+  "slug": "triumph-tiger-1200-gt-explorer-2022",
+  "brand": "Triumph",
+  "model": "TIGER 1200 GT EXPLORER",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tiger 1200 GT Explorer",
+  "pages": []
+ },
+ {
+  "id": "7994a9ae-dfe1-434b-a21c-b9a41d8e541f",
+  "slug": "triumph-tiger-1200-gt-pro-2022",
+  "brand": "Triumph",
+  "model": "TIGER 1200 GT PRO",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tiger 1200 GT Pro",
+  "pages": []
+ },
+ {
+  "id": "acdf7813-f07c-4da9-a0fb-39d60833ba2c",
+  "slug": "triumph-tiger-1200-rally-explorer-2022",
+  "brand": "Triumph",
+  "model": "TIGER 1200 RALLY EXPLORER",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Rally Explorer",
+  "pages": []
+ },
+ {
+  "id": "0b92c47c-3b8c-4d88-9e7f-cbe0756bf6ab",
+  "slug": "triumph-tiger-1200-rally-pro-2022",
+  "brand": "Triumph",
+  "model": "TIGER 1200 RALLY PRO",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Rally Pro",
+  "pages": []
+ },
+ {
+  "id": "626bf91b-2580-4241-beef-0ffa1286e244",
+  "slug": "triumph-tiger-900-bond-edition-2022",
+  "brand": "Triumph",
+  "model": "TIGER 900 - BOND EDITION",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tiger 900 Bond Edition",
+  "pages": []
+ },
+ {
+  "id": "8fcb2a6e-9300-40be-9b17-bb9987daa369",
+  "slug": "triumph-tiger-900-rally-aragon-edition-2023",
+  "brand": "Triumph",
+  "model": "TIGER 900 RALLY ARAGON EDITION",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Tiger 900 Rally Pro",
+  "pages": []
+ },
+ {
+  "id": "c8b6c054-cdeb-43dc-a6e8-59467356ff8d",
+  "slug": "triumph-trident-660-2025",
+  "brand": "Triumph",
+  "model": "TRIDENT 660",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Trident 660",
+  "pages": []
+ },
+ {
+  "id": "cad83a38-c68b-40b0-bea2-2ac68f8b29c0",
+  "slug": "yamaha-tenere-700-rally-2025",
+  "brand": "Yamaha",
+  "model": "Ténéré 700 Rally",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "Tenere 700 Rally",
+  "pages": []
+ },
+ {
+  "id": "e96f09a7-8f5d-4edf-80d6-8e21d0699a77",
+  "slug": "yamaha-tenere-700-world-raid-2022",
+  "brand": "Yamaha",
+  "model": "Ténéré 700 World Raid",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tenere 700 World Raid",
+  "pages": []
+ },
+ {
+  "id": "d9e7e1db-f6f4-4276-b232-c12c47b5a2e9",
+  "slug": "yamaha-yzf320-a-2022",
+  "brand": "Yamaha",
+  "model": "YZF320-A",
+  "year": 2022,
+  "category": "Sportive",
+  "search_model": "YZF-R3",
+  "pages": []
+ }
+]

@@ -1,0 +1,842 @@
+[
+ {
+  "id": "8e61aaec-1828-4c25-a8e4-84005703794a",
+  "slug": "husqvarna-te-511-2011-8e61",
+  "brand": "Husqvarna",
+  "model": "TE 511",
+  "year": 2011,
+  "category": "Enduro",
+  "search_model": "TE 511",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_TE_511",
+   "https://bikez.com/motorcycles/husqvarna_te_511_2011.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b1923ffa-1a51-4d14-b9c5-b6d47162800d",
+  "slug": "husqvarna-wr-125-1995-b192",
+  "brand": "Husqvarna",
+  "model": "WR 125",
+  "year": 1995,
+  "category": "Enduro",
+  "search_model": "WR 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_WR_125",
+   "https://bikez.com/motorcycles/husqvarna_wr_125_1995.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7b9d8cff-35bc-45f4-b3af-dddc2b138a3b",
+  "slug": "husqvarna-wr-300-2009-7b9d",
+  "brand": "Husqvarna",
+  "model": "WR 300",
+  "year": 2009,
+  "category": "Enduro",
+  "search_model": "WR 300",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_WR_300",
+   "https://bikez.com/motorcycles/husqvarna_wr_300_2009.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "baf669fb-df07-4030-96cc-b07090f73f60",
+  "slug": "husqvarna-wr-360-1992-baf6",
+  "brand": "Husqvarna",
+  "model": "WR 360",
+  "year": 1992,
+  "category": "Enduro",
+  "search_model": "WR 360",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Husqvarna_WR_360",
+   "https://bikez.com/motorcycles/husqvarna_wr_360_1992.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f2af4097-cf5a-453a-b625-8890cbe1271d",
+  "slug": "kawasaki-w650-1999-f2af",
+  "brand": "Kawasaki",
+  "model": "W650",
+  "year": 1999,
+  "category": "Roadster",
+  "search_model": "W650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_W650",
+   "https://bikez.com/motorcycles/kawasaki_w650_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cfa638d8-482a-40ab-b24a-4569548ac3cb",
+  "slug": "kawasaki-el250-eliminator-1991-cfa6",
+  "brand": "Kawasaki",
+  "model": "EL250 Eliminator",
+  "year": 1991,
+  "category": "Custom",
+  "search_model": "EL250 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EL250_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_el250_eliminator_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6b34b0a8-b921-4d23-91a0-9da8618ac39d",
+  "slug": "kawasaki-el250-eliminator-1995-6b34",
+  "brand": "Kawasaki",
+  "model": "EL250 Eliminator",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "EL250 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EL250_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_el250_eliminator_1995.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3d8d904b-2f96-4ec0-a925-cca4299d15db",
+  "slug": "kawasaki-el252-eliminator-1996-3d8d",
+  "brand": "Kawasaki",
+  "model": "EL252 Eliminator",
+  "year": 1996,
+  "category": "Custom",
+  "search_model": "EL252 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EL252_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_el252_eliminator_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3d4d778d-e488-4cbc-bad8-20b6b501f72a",
+  "slug": "kawasaki-zl600-eliminator-1995-3d4d",
+  "brand": "Kawasaki",
+  "model": "ZL600 Eliminator",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "ZL600 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZL600_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_zl600_eliminator_1995.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "915ad70f-a697-4a99-b134-b1dc3779d024",
+  "slug": "kawasaki-en500-1990-915a",
+  "brand": "Kawasaki",
+  "model": "EN500",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "EN500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EN500",
+   "https://bikez.com/motorcycles/kawasaki_en500_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8d48af44-7545-4555-841d-d002ac9e6e17",
+  "slug": "kawasaki-en500-1994-8d48",
+  "brand": "Kawasaki",
+  "model": "EN500",
+  "year": 1994,
+  "category": "Custom",
+  "search_model": "EN500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_EN500",
+   "https://bikez.com/motorcycles/kawasaki_en500_1994.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "63879158-ef41-4b90-9b57-f7ef6c3a4ea5",
+  "slug": "kawasaki-er-5-1997-6387",
+  "brand": "Kawasaki",
+  "model": "ER-5",
+  "year": 1997,
+  "category": "Roadster",
+  "search_model": "ER-5",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ER-5",
+   "https://bikez.com/motorcycles/kawasaki_er_5_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ee36634b-ee30-4f0e-ba6e-9b2f9c35d693",
+  "slug": "suzuki-gsx-r750-1997-ee36",
+  "brand": "Suzuki",
+  "model": "GSX-R750",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "GSX-R750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "https://bikez.com/motorcycles/suzuki_gsx_r750_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "980f288d-2ce8-4aeb-a182-1c3febf61a8a",
+  "slug": "suzuki-gsx-r400r-1990-980f",
+  "brand": "Suzuki",
+  "model": "GSX-R400R",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "GSX-R400R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R400R",
+   "https://bikez.com/motorcycles/suzuki_gsx_r400r_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "506a3bea-976b-4413-a09e-e2bed58845b6",
+  "slug": "suzuki-gz250-marauder-1999-506a",
+  "brand": "Suzuki",
+  "model": "GZ250 Marauder",
+  "year": 1999,
+  "category": "Custom",
+  "search_model": "GZ250 Marauder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GZ250_Marauder",
+   "https://bikez.com/motorcycles/suzuki_gz250_marauder_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "29a53170-1b0e-42d5-8014-f43f49641559",
+  "slug": "suzuki-vl1500-intruder-lc-1998-29a5",
+  "brand": "Suzuki",
+  "model": "VL1500 Intruder LC",
+  "year": 1998,
+  "category": "Custom",
+  "search_model": "VL1500 Intruder LC",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VL1500_Intruder_LC",
+   "https://bikez.com/motorcycles/suzuki_vl1500_intruder_lc_1998.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "79a4ba8a-8345-43ec-9bab-77708aa130ff",
+  "slug": "suzuki-rmx450z-2010-79a4",
+  "brand": "Suzuki",
+  "model": "RMX450Z",
+  "year": 2010,
+  "category": "Enduro",
+  "search_model": "RMX450Z",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_RMX450Z",
+   "https://bikez.com/motorcycles/suzuki_rmx450z_2010.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3fff3046-a97d-4fa9-abfc-c3090e7718c2",
+  "slug": "suzuki-sv1000s-2003-3fff",
+  "brand": "Suzuki",
+  "model": "SV1000S",
+  "year": 2003,
+  "category": "Roadster",
+  "search_model": "SV1000S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_SV1000S",
+   "https://bikez.com/motorcycles/suzuki_sv1000s_2003.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ce9e9356-a42a-4286-8ba4-701c7b84cf31",
+  "slug": "suzuki-sv1000-2003-ce9e",
+  "brand": "Suzuki",
+  "model": "SV1000",
+  "year": 2003,
+  "category": "Roadster",
+  "search_model": "SV1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_SV1000",
+   "https://bikez.com/motorcycles/suzuki_sv1000_2003.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6c8e7085-714a-48f7-955a-db77547b14ab",
+  "slug": "suzuki-tl1000s-1997-6c8e",
+  "brand": "Suzuki",
+  "model": "TL1000S",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "TL1000S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_TL1000S",
+   "https://bikez.com/motorcycles/suzuki_tl1000s_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "217b65f0-8bbc-43a1-ae1a-4cec825adca7",
+  "slug": "suzuki-tu250x-1998-217b",
+  "brand": "Suzuki",
+  "model": "TU250X",
+  "year": 1998,
+  "category": "Néo-rétro",
+  "search_model": "TU250X",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_TU250X",
+   "https://bikez.com/motorcycles/suzuki_tu250x_1998.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a68b724c-05c5-4707-b221-c7874b61fcdf",
+  "slug": "suzuki-dl650-v-strom-2003-a68b",
+  "brand": "Suzuki",
+  "model": "DL650 V-Strom",
+  "year": 2003,
+  "category": "Trail",
+  "search_model": "DL650 V-Strom",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_DL650_V-Strom",
+   "https://bikez.com/motorcycles/suzuki_dl650_v_strom_2003.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8be239da-8875-4e0f-9588-d299e15b0ebc",
+  "slug": "suzuki-vl1500-intruder-lc-1998-8be2",
+  "brand": "Suzuki",
+  "model": "VL1500 Intruder LC",
+  "year": 1998,
+  "category": "Custom",
+  "search_model": "VL1500 Intruder LC",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VL1500_Intruder_LC",
+   "https://bikez.com/motorcycles/suzuki_vl1500_intruder_lc_1998.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c1601c9c-87c3-4357-ba4c-bd16c4decd83",
+  "slug": "suzuki-vl250-intruder-2000-c160",
+  "brand": "Suzuki",
+  "model": "VL250 Intruder",
+  "year": 2000,
+  "category": "Custom",
+  "search_model": "VL250 Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VL250_Intruder",
+   "https://bikez.com/motorcycles/suzuki_vl250_intruder_2000.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8c9f7694-90c7-431f-8961-9c33c3572a81",
+  "slug": "suzuki-c109rt-2008-8c9f",
+  "brand": "Suzuki",
+  "model": "C109RT",
+  "year": 2008,
+  "category": "Custom",
+  "search_model": "C109RT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_C109RT",
+   "https://bikez.com/motorcycles/suzuki_c109rt_2008.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e5773b94-f4a3-483f-a8fd-b4025f742f45",
+  "slug": "suzuki-c1800r-intruder-2008-e577",
+  "brand": "Suzuki",
+  "model": "C1800R Intruder",
+  "year": 2008,
+  "category": "Custom",
+  "search_model": "C1800R Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_C1800R_Intruder",
+   "https://bikez.com/motorcycles/suzuki_c1800r_intruder_2008.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9ef09306-6159-4d9b-8c20-bfe9ab53d27f",
+  "slug": "suzuki-vs750-intruder-1990-9ef0",
+  "brand": "Suzuki",
+  "model": "VS750 Intruder",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VS750 Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VS750_Intruder",
+   "https://bikez.com/motorcycles/suzuki_vs750_intruder_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5af45162-e4cf-4a91-a843-f19c908c38f3",
+  "slug": "suzuki-vs750-intruder-1990-5af4",
+  "brand": "Suzuki",
+  "model": "VS750 Intruder",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VS750 Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VS750_Intruder",
+   "https://bikez.com/motorcycles/suzuki_vs750_intruder_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7711c262-eab5-43a1-ad7f-45ff6504a5db",
+  "slug": "suzuki-vs800-intruder-1995-7711",
+  "brand": "Suzuki",
+  "model": "VS800 Intruder",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "VS800 Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VS800_Intruder",
+   "https://bikez.com/motorcycles/suzuki_vs800_intruder_1995.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "945c1ea0-a5d9-460c-8050-b1c92c9b7853",
+  "slug": "suzuki-vx800-1996-945c",
+  "brand": "Suzuki",
+  "model": "VX800",
+  "year": 1996,
+  "category": "Roadster",
+  "search_model": "VX800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VX800",
+   "https://bikez.com/motorcycles/suzuki_vx800_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5ca9b8b2-b644-48d3-b04f-757aa3149c79",
+  "slug": "suzuki-vz400-marauder-1997-5ca9",
+  "brand": "Suzuki",
+  "model": "VZ400 Marauder",
+  "year": 1997,
+  "category": "Custom",
+  "search_model": "VZ400 Marauder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VZ400_Marauder",
+   "https://bikez.com/motorcycles/suzuki_vz400_marauder_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a4f45df9-d849-4a19-928a-a6c6b357a9fa",
+  "slug": "suzuki-vz800-marauder-1996-a4f4",
+  "brand": "Suzuki",
+  "model": "VZ800 Marauder",
+  "year": 1996,
+  "category": "Custom",
+  "search_model": "VZ800 Marauder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VZ800_Marauder",
+   "https://bikez.com/motorcycles/suzuki_vz800_marauder_1996.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "439090e1-ddbf-4c88-b3cd-d1cedd54123a",
+  "slug": "suzuki-vz800-marauder-1997-4390",
+  "brand": "Suzuki",
+  "model": "VZ800 Marauder",
+  "year": 1997,
+  "category": "Custom",
+  "search_model": "VZ800 Marauder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VZ800_Marauder",
+   "https://bikez.com/motorcycles/suzuki_vz800_marauder_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "34e13194-b7a0-4f76-bb86-2974cc7ca7e7",
+  "slug": "suzuki-m1800r-intruder-2006-34e1",
+  "brand": "Suzuki",
+  "model": "M1800R Intruder",
+  "year": 2006,
+  "category": "Custom",
+  "search_model": "M1800R Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_M1800R_Intruder",
+   "https://bikez.com/motorcycles/suzuki_m1800r_intruder_2006.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "beff1bdc-8c85-4562-9ca9-58cc62841069",
+  "slug": "suzuki-m1800r-intruder-2008-beff",
+  "brand": "Suzuki",
+  "model": "M1800R Intruder",
+  "year": 2008,
+  "category": "Custom",
+  "search_model": "M1800R Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_M1800R_Intruder",
+   "https://bikez.com/motorcycles/suzuki_m1800r_intruder_2008.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6e3dad9d-14ad-447c-bf59-c0bf46e3ccf3",
+  "slug": "suzuki-m1800r-intruder-2006-6e3d",
+  "brand": "Suzuki",
+  "model": "M1800R Intruder",
+  "year": 2006,
+  "category": "Custom",
+  "search_model": "M1800R Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_M1800R_Intruder",
+   "https://bikez.com/motorcycles/suzuki_m1800r_intruder_2006.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "2438436a-864b-426b-8222-6a4bde1558e2",
+  "slug": "suzuki-xf650-freewind-1997-2438",
+  "brand": "Suzuki",
+  "model": "XF650 Freewind",
+  "year": 1997,
+  "category": "Trail routier",
+  "search_model": "XF650 Freewind",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_XF650_Freewind",
+   "https://bikez.com/motorcycles/suzuki_xf650_freewind_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b4c1505e-a919-4785-a586-0bf30d3765f2",
+  "slug": "triumph-daytona-1000-1992-b4c1",
+  "brand": "Triumph",
+  "model": "Daytona 1000",
+  "year": 1992,
+  "category": "Sportive",
+  "search_model": "Daytona 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_1000",
+   "https://bikez.com/motorcycles/triumph_daytona_1000_1992.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "effee0eb-6f38-41c0-b7c0-c08104e0d772",
+  "slug": "triumph-rocket-iii-touring-2011-effe",
+  "brand": "Triumph",
+  "model": "Rocket III Touring",
+  "year": 2011,
+  "category": "Touring",
+  "search_model": "Rocket III Touring",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Rocket_III_Touring",
+   "https://bikez.com/motorcycles/triumph_rocket_iii_touring_2011.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b7054f9a-925c-4ea0-b5f5-e8a1109e3009",
+  "slug": "triumph-speed-triple-900-1994-b705",
+  "brand": "Triumph",
+  "model": "Speed Triple 900",
+  "year": 1994,
+  "category": "Roadster",
+  "search_model": "Speed Triple 900",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Speed_Triple_900",
+   "https://bikez.com/motorcycles/triumph_speed_triple_900_1994.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "28b0c8dc-680b-4f33-968b-395261d3093a",
+  "slug": "triumph-sprint-executive-1998-28b0",
+  "brand": "Triumph",
+  "model": "Sprint Executive",
+  "year": 1998,
+  "category": "Sport-GT",
+  "search_model": "Sprint Executive",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Sprint_Executive",
+   "https://bikez.com/motorcycles/triumph_sprint_executive_1998.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f3ec926f-7995-4713-870d-bab181ab10cc",
+  "slug": "triumph-daytona-t595-1997-f3ec",
+  "brand": "Triumph",
+  "model": "Daytona T595",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "Daytona T595",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_T595",
+   "https://bikez.com/motorcycles/triumph_daytona_t595_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5c2b51dd-cc1b-45f1-ba96-4470dafd0dcd",
+  "slug": "triumph-tiger-900-1999-5c2b",
+  "brand": "Triumph",
+  "model": "Tiger 900",
+  "year": 1999,
+  "category": "Roadster",
+  "search_model": "Tiger 900",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_900",
+   "https://bikez.com/motorcycles/triumph_tiger_900_1999.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8d2752fb-2db4-40b0-88a4-7bb0ec8db578",
+  "slug": "triumph-speed-triple-t509-1997-8d27",
+  "brand": "Triumph",
+  "model": "Speed Triple T509",
+  "year": 1997,
+  "category": "Roadster",
+  "search_model": "Speed Triple T509",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Speed_Triple_T509",
+   "https://bikez.com/motorcycles/triumph_speed_triple_t509_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a0c1c63e-9142-4874-9416-ae892da8a096",
+  "slug": "triumph-daytona-t595-1997-a0c1",
+  "brand": "Triumph",
+  "model": "Daytona T595",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "Daytona T595",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_T595",
+   "https://bikez.com/motorcycles/triumph_daytona_t595_1997.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "02f160c9-c129-4c3a-b168-a2159bb4420e",
+  "slug": "triumph-thruxton-1200-2016-02f1",
+  "brand": "Triumph",
+  "model": "Thruxton 1200",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "Thruxton 1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Thruxton_1200",
+   "https://bikez.com/motorcycles/triumph_thruxton_1200_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "865b9c66-15bb-4214-a3be-8e526d1ab8a4",
+  "slug": "triumph-thruxton-r-2016-865b",
+  "brand": "Triumph",
+  "model": "Thruxton R",
+  "year": 2016,
+  "category": "Sportive",
+  "search_model": "Thruxton R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Thruxton_R",
+   "https://bikez.com/motorcycles/triumph_thruxton_r_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "10221574-d608-4704-b49b-42df480e2366",
+  "slug": "triumph-tiger-explorer-xca-2016-1022",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XCA",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XCA",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XCA",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xca_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "d79a7df7-24f5-4f98-96ae-6eecd24a12b6",
+  "slug": "triumph-tiger-explorer-xcx-2016-d79a",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XCX",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XCX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XCX",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xcx_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1fb64f33-3447-41b1-87ee-34763b8fab61",
+  "slug": "triumph-tiger-explorer-xrt-2016-1fb6",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XRT",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XRT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XRT",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xrt_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ddd1627b-da53-44db-8fab-5d6657fa4db6",
+  "slug": "triumph-tiger-explorer-xrx-2016-ddd1",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XRX",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XRX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XRX",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xrx_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4a1ecb9e-ce6a-4264-b064-5b046cb2de42",
+  "slug": "triumph-tiger-800-xr-2015-4a1e",
+  "brand": "Triumph",
+  "model": "Tiger 800 XR",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Tiger 800 XR",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_800_XR",
+   "https://bikez.com/motorcycles/triumph_tiger_800_xr_2015.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fd90e394-88fe-4ee3-98ac-fb0f6e0142f6",
+  "slug": "triumph-tiger-explorer-xcx-2016-fd90",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XCX",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XCX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XCX",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xcx_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "517a7a11-6e56-4599-963d-2d2073d19f4d",
+  "slug": "triumph-tiger-explorer-xrx-2016-517a",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XRX",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XRX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XRX",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xrx_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b8dfcfa4-1227-4429-8ac7-cf0387c32d7f",
+  "slug": "triumph-tiger-explorer-xrt-2016-b8df",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XRT",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XRT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XRT",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xrt_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "200d31e9-4247-446e-bc0b-0a56eb721ec9",
+  "slug": "triumph-tiger-explorer-xrx-2016-200d",
+  "brand": "Triumph",
+  "model": "Tiger Explorer XRX",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger Explorer XRX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XRX",
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xrx_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9bfa98a3-e693-4fbc-80ef-43feacb7fd44",
+  "slug": "triumph-tiger-800-xc-2015-9bfa",
+  "brand": "Triumph",
+  "model": "Tiger 800 XC",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Tiger 800 XC",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_800_XC",
+   "https://bikez.com/motorcycles/triumph_tiger_800_xc_2015.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a88aa0e0-7956-49df-ab66-3c27f797744a",
+  "slug": "triumph-tiger-800-xca-2015-a88a",
+  "brand": "Triumph",
+  "model": "Tiger 800 XCA",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Tiger 800 XCA",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_800_XCA",
+   "https://bikez.com/motorcycles/triumph_tiger_800_xca_2015.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "09ecc98d-8ac4-4ac8-bcd6-2650c757ea9f",
+  "slug": "yamaha-xj600s-diversion-1991-09ec",
+  "brand": "Yamaha",
+  "model": "XJ600S Diversion",
+  "year": 1991,
+  "category": "Touring",
+  "search_model": "XJ600S Diversion",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XJ600S_Diversion",
+   "https://bikez.com/motorcycles/yamaha_xj600s_diversion_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e2fadac0-8ada-42c4-9ff4-e4618c9e573a",
+  "slug": "yamaha-xj700-1990-e2fa",
+  "brand": "Yamaha",
+  "model": "XJ700",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "XJ700",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XJ700",
+   "https://bikez.com/motorcycles/yamaha_xj700_1990.php"
+  ],
+  "spec_sites": true
+ }
+]

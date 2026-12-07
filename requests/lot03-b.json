@@ -1,0 +1,125 @@
+[
+ {
+  "id": "d135608f-0284-4a97-85c7-f871355d5612",
+  "slug": "husqvarna-vitpilen-801-2025",
+  "brand": "Husqvarna",
+  "model": "Vitpilen 801",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Vitpilen 801",
+  "pages": [
+   "https://www.husqvarna-motorcycles.com/en-se/models/naked/vitpilen/vitpilen-801-2025.html",
+   "https://www.husqvarna-motorcycles.com/en-se/models/naked/vitpilen/vitpilen-801-2026.html"
+  ]
+ },
+ {
+  "id": "5d9b8007-13b3-424a-a628-ba844b282870",
+  "slug": "ktm-1390-super-duke-r-2024",
+  "brand": "KTM",
+  "model": "1390 Super Duke R",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "1390 Super Duke R",
+  "pages": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-1390-superduker.html"
+  ]
+ },
+ {
+  "id": "b0b73a4e-4fd4-46cb-8ed3-fbf1d034b008",
+  "slug": "mv-agusta-brutale-serie-oro-2026",
+  "brand": "MV Agusta",
+  "model": "Brutale Serie Oro",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Brutale Serie Oro",
+  "pages": [
+   "https://www.mvagusta.com/product/brutale/brutale-serie-oro"
+  ]
+ },
+ {
+  "id": "6879af40-c973-480c-8971-2ebfe16664a6",
+  "slug": "royal-enfield-flying-flea-c6-2027",
+  "brand": "Royal Enfield",
+  "model": "Flying Flea C6",
+  "year": 2027,
+  "category": "Néo-rétro",
+  "search_model": "Flying Flea C6",
+  "pages": [
+   "https://bikewale.com/news/royal-enfield-flying-flea-c6-image-gallery",
+   "https://www.autocarindia.com/auto-images/royal-enfield-flying-flea-c6-image-gallery-440223"
+  ]
+ },
+ {
+  "id": "b867d0e3-0a62-4755-a415-791adc85ee76",
+  "slug": "husqvarna-svartpilen-801-2024",
+  "brand": "Husqvarna",
+  "model": "Svartpilen 801",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Svartpilen 801",
+  "pages": [
+   "https://www.husqvarna-motorcycles.com/en-se/models/naked/svartpilen/svartpilen-801-2024.html"
+  ]
+ },
+ {
+  "id": "71faa32a-d67a-4626-af87-e3d631542ef8",
+  "slug": "ktm-1390-super-duke-r-evo-2024",
+  "brand": "KTM",
+  "model": "1390 Super Duke R Evo",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "1390 Super Duke R Evo",
+  "pages": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-1390-superdukerevo.html"
+  ]
+ },
+ {
+  "id": "71f8bc82-93ba-4d2d-a147-3b6ae5f65b93",
+  "slug": "mv-agusta-enduro-veloce-2025",
+  "brand": "MV Agusta",
+  "model": "Enduro Veloce",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "Enduro Veloce",
+  "pages": [
+   "https://mvagusta.com/product/lxp/enduro-veloce"
+  ]
+ },
+ {
+  "id": "d06eaec6-fee5-4fa4-848f-6ef574edf440",
+  "slug": "husqvarna-vitpilen-125-2024",
+  "brand": "Husqvarna",
+  "model": "Vitpilen 125",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Vitpilen 125",
+  "pages": [
+   "https://www.husqvarna-motorcycles.com/en-se/models/naked/vitpilen/vitpilen-125-2024.html"
+  ]
+ },
+ {
+  "id": "43b2aa3d-f73f-4bed-9fc5-8c9502dd6ecf",
+  "slug": "mv-agusta-turismo-veloce-r-2025",
+  "brand": "MV Agusta",
+  "model": "TURISMO VELOCE R",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "TURISMO VELOCE R",
+  "pages": [
+   "https://www.mvagusta.com/product/turismo-veloce/turismo-veloce-r"
+  ]
+ },
+ {
+  "id": "af68823e-16e1-4ad9-840b-b279edc931f2",
+  "slug": "husqvarna-norden-901-2022",
+  "brand": "Husqvarna",
+  "model": "Norden 901",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Norden 901",
+  "pages": [
+   "https://www.husqvarna-motorcycles.com/en-se/models/travel/norden/norden-901-2022.html",
+   "https://www.husqvarna-motorcycles.com/en-se/models/travel/norden/norden-901-2024.html"
+  ]
+ }
+]

@@ -1,0 +1,524 @@
+[
+ {
+  "id": "5c268366-9fbf-410e-8b1d-c3ac0543bfae",
+  "slug": "bmw-f-900-xr-2025",
+  "brand": "BMW",
+  "model": "F 900 XR",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "F 900 XR",
+  "pages": []
+ },
+ {
+  "id": "3d43551b-cd3b-4c7c-b0ee-f181fa71a2e3",
+  "slug": "bmw-m-1000-r-2025",
+  "brand": "BMW",
+  "model": "M 1000 R",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "M 1000 R",
+  "pages": []
+ },
+ {
+  "id": "83d3a717-c139-4a2a-8d0f-6193c44cc03b",
+  "slug": "bmw-r-12-g-s-2025",
+  "brand": "BMW",
+  "model": "R 12 G/S",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "R 12 G/S",
+  "pages": []
+ },
+ {
+  "id": "3957fd56-e14a-432d-a819-1e060518086f",
+  "slug": "bmw-r-12-s-2025",
+  "brand": "BMW",
+  "model": "R 12 S",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "R 12 S",
+  "pages": []
+ },
+ {
+  "id": "87791edc-0f28-4528-9983-76ca66d622d1",
+  "slug": "bmw-r-1300-gs-adventure-2025",
+  "brand": "BMW",
+  "model": "R 1300 GS Adventure",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "R 1300 GS Adventure",
+  "pages": []
+ },
+ {
+  "id": "d4c0103a-91d7-4ebc-932c-4711f0041c41",
+  "slug": "bmw-s-1000-rr-2025",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "S 1000 RR",
+  "pages": []
+ },
+ {
+  "id": "70aaf134-3d31-43ac-8ae1-c95b423ccc25",
+  "slug": "ducati-superleggera-v4-centenario-2026",
+  "brand": "Ducati",
+  "model": "Superleggera V4 Centenario",
+  "year": 2026,
+  "category": "Hypersport",
+  "search_model": "Superleggera V4 Centenario",
+  "pages": []
+ },
+ {
+  "id": "7ff11182-a743-456b-81d5-acc28e8e713b",
+  "slug": "ducati-multistrada-v2-890-2025",
+  "brand": "Ducati",
+  "model": "Multistrada V2 (890)",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Multistrada V2",
+  "pages": []
+ },
+ {
+  "id": "aeb9c50f-1c81-49c5-b234-50a2886b3681",
+  "slug": "ducati-multistrada-v4-2025",
+  "brand": "Ducati",
+  "model": "Multistrada V4",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Multistrada V4",
+  "pages": []
+ },
+ {
+  "id": "ec541956-7df6-49e4-87f1-54ff6d043bdb",
+  "slug": "ducati-multistrada-v4-s-2025",
+  "brand": "Ducati",
+  "model": "Multistrada V4 S",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Multistrada V4 S",
+  "pages": []
+ },
+ {
+  "id": "92d0e6da-6cb0-4d4b-b1fa-72129e701115",
+  "slug": "ducati-panigale-v2-890-2025",
+  "brand": "Ducati",
+  "model": "Panigale V2 (890)",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V2",
+  "pages": []
+ },
+ {
+  "id": "aebd25b2-eaae-4a73-b8bd-c3951ae982b5",
+  "slug": "ducati-panigale-v2-s-2025",
+  "brand": "Ducati",
+  "model": "Panigale V2 S",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Panigale V2 S",
+  "pages": []
+ },
+ {
+  "id": "b789906b-9489-48c3-896e-a7cc7d4edc4d",
+  "slug": "honda-wn7-2026",
+  "brand": "Honda",
+  "model": "WN7",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "WN7",
+  "pages": []
+ },
+ {
+  "id": "ff1105c0-15d6-4c62-94b7-2b82a2ca0de9",
+  "slug": "honda-ww125s-2026",
+  "brand": "Honda",
+  "model": "WW125S",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "WW125S",
+  "pages": []
+ },
+ {
+  "id": "3434cb3f-346a-4ff8-a979-36978e88e8c4",
+  "slug": "honda-xl750-transalp-e-clutch-2026",
+  "brand": "Honda",
+  "model": "XL750 Transalp E-Clutch",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "XL750 Transalp E-Clutch",
+  "pages": []
+ },
+ {
+  "id": "05498c58-5c1a-4509-b928-8f4d37bbec49",
+  "slug": "honda-xl750c-2026",
+  "brand": "Honda",
+  "model": "XL750C",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "XL750C",
+  "pages": []
+ },
+ {
+  "id": "351aa02b-0a05-4ff7-8b0f-2c3086ca16a3",
+  "slug": "honda-cb1000-hornet-2025",
+  "brand": "Honda",
+  "model": "CB1000 Hornet",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "CB1000 Hornet",
+  "pages": []
+ },
+ {
+  "id": "cf88dadd-27fa-4f80-bf28-c8cb40ad77fe",
+  "slug": "honda-cb1000-hornet-sp-2025",
+  "brand": "Honda",
+  "model": "CB1000 Hornet SP",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "CB1000 Hornet SP",
+  "pages": []
+ },
+ {
+  "id": "305bc29c-5c5c-40bb-9bcd-cf4bea7f7add",
+  "slug": "honda-cb1000sp-2025",
+  "brand": "Honda",
+  "model": "CB1000SP",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "CB1000SP",
+  "pages": []
+ },
+ {
+  "id": "c09b43e3-0c40-483e-8be8-3a6030e8c2b2",
+  "slug": "kawasaki-w230-2025",
+  "brand": "Kawasaki",
+  "model": "W230",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "W230",
+  "pages": []
+ },
+ {
+  "id": "e559b039-a3e0-4a94-ae5c-16922049b339",
+  "slug": "kawasaki-w230-meguro-s1-2025",
+  "brand": "Kawasaki",
+  "model": "W230 / Meguro S1",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "W230 / Meguro S1",
+  "pages": []
+ },
+ {
+  "id": "a9ccb9ab-a043-48c3-aad9-6ca9b4047465",
+  "slug": "kawasaki-eliminator-2024",
+  "brand": "Kawasaki",
+  "model": "Eliminator",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Eliminator",
+  "pages": []
+ },
+ {
+  "id": "65d9635a-34e2-4280-822e-ecbee5e49fae",
+  "slug": "kawasaki-eliminator-500-2024",
+  "brand": "Kawasaki",
+  "model": "Eliminator 500",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Eliminator 500",
+  "pages": []
+ },
+ {
+  "id": "f331652b-b7d9-4ee1-bebf-1a60a231097d",
+  "slug": "kawasaki-ninja-500-2024",
+  "brand": "Kawasaki",
+  "model": "Ninja 500",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "Ninja 500",
+  "pages": []
+ },
+ {
+  "id": "ad0b2239-b1bc-419e-9cec-abdedd792810",
+  "slug": "kawasaki-ninja-7-hybrid-2024",
+  "brand": "Kawasaki",
+  "model": "Ninja 7 Hybrid",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "Ninja 7 Hybrid",
+  "pages": []
+ },
+ {
+  "id": "f04ab56e-bcb8-4d26-9a7a-680c55cd5c6d",
+  "slug": "ktm-1390-super-adventure-s-evo-2025",
+  "brand": "KTM",
+  "model": "1390 Super Adventure S EVO",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "1390 Super Adventure S EVO",
+  "pages": []
+ },
+ {
+  "id": "d4206882-0d2e-44c0-ad14-4c15f8cce1fd",
+  "slug": "ktm-390-adventure-r-2025",
+  "brand": "KTM",
+  "model": "390 Adventure R",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "390 Adventure R",
+  "pages": []
+ },
+ {
+  "id": "5cfdee17-1a7b-45f5-a93d-0dd4d272add5",
+  "slug": "ktm-390-adventure-x-2025",
+  "brand": "KTM",
+  "model": "390 Adventure X",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "390 Adventure X",
+  "pages": []
+ },
+ {
+  "id": "b2a69b8f-27a0-45a9-8f89-572eb0013129",
+  "slug": "ktm-390-enduro-r-2025",
+  "brand": "KTM",
+  "model": "390 Enduro R",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "390 Enduro R",
+  "pages": []
+ },
+ {
+  "id": "d3b964dc-04ef-425b-9bb1-07b12ecb6a45",
+  "slug": "ktm-390-smc-r-2025",
+  "brand": "KTM",
+  "model": "390 SMC R",
+  "year": 2025,
+  "category": "Supermotard",
+  "search_model": "390 SMC R",
+  "pages": []
+ },
+ {
+  "id": "9eba94fe-c04f-409e-9550-b760eed0d7d8",
+  "slug": "ktm-990-duke-r-2025",
+  "brand": "KTM",
+  "model": "990 Duke R",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "990 Duke R",
+  "pages": []
+ },
+ {
+  "id": "0d38f6cf-23ec-40f0-90a5-a27226c92647",
+  "slug": "suzuki-gsx-s-1000-gx-2024",
+  "brand": "Suzuki",
+  "model": "GSX-S 1000 GX",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "GSX-S 1000 GX",
+  "pages": []
+ },
+ {
+  "id": "4178c4bf-a504-48e9-a711-318a735d943d",
+  "slug": "suzuki-gsx-s1000x-2024",
+  "brand": "Suzuki",
+  "model": "GSX-S1000X",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "GSX-S1000X",
+  "pages": []
+ },
+ {
+  "id": "fd10f760-7f66-4177-a710-a31090b3ea16",
+  "slug": "suzuki-hayabusa-2024",
+  "brand": "Suzuki",
+  "model": "Hayabusa",
+  "year": 2024,
+  "category": "Hypersport",
+  "search_model": "Hayabusa",
+  "pages": []
+ },
+ {
+  "id": "c1f35484-9eaf-4970-aa56-80cd3ea0bf3a",
+  "slug": "suzuki-v-strom-1050-se-2024",
+  "brand": "Suzuki",
+  "model": "V-Strom 1050 SE",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "V-Strom 1050 SE",
+  "pages": []
+ },
+ {
+  "id": "edd26959-dd0d-4443-81e2-9ea162b351f2",
+  "slug": "suzuki-v-strom-800-se-2024",
+  "brand": "Suzuki",
+  "model": "V-Strom 800 SE",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "V-Strom 800 SE",
+  "pages": []
+ },
+ {
+  "id": "33c30ace-c489-4090-8b02-9739780a1262",
+  "slug": "suzuki-address-125-2023",
+  "brand": "Suzuki",
+  "model": "Address 125",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Address 125",
+  "pages": []
+ },
+ {
+  "id": "a2e643f3-ac64-4714-af1f-44a69f54f718",
+  "slug": "triumph-tiger-1200-alpine-edition-2026",
+  "brand": "Triumph",
+  "model": "Tiger 1200 Alpine Edition",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Alpine Edition",
+  "pages": []
+ },
+ {
+  "id": "ebad700b-6618-411c-a457-4a06d4570374",
+  "slug": "triumph-tiger-1200-desert-edition-2026",
+  "brand": "Triumph",
+  "model": "Tiger 1200 Desert Edition",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Tiger 1200 Desert Edition",
+  "pages": []
+ },
+ {
+  "id": "ff3b0d32-2d41-48c9-b748-bb6fe88478d0",
+  "slug": "triumph-tiger-900-alpine-edition-2026",
+  "brand": "Triumph",
+  "model": "Tiger 900 Alpine Edition",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Tiger 900 Alpine Edition",
+  "pages": []
+ },
+ {
+  "id": "d899019d-5928-4330-abfc-20a95a9957ea",
+  "slug": "triumph-tiger-900-desert-edition-2026",
+  "brand": "Triumph",
+  "model": "Tiger 900 Desert Edition",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Tiger 900 Desert Edition",
+  "pages": []
+ },
+ {
+  "id": "b714349a-c5e2-4f4c-b514-014a0fb4d9cf",
+  "slug": "triumph-tiger-sport-800-tour-2026",
+  "brand": "Triumph",
+  "model": "Tiger Sport 800 Tour",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Tiger Sport 800 Tour",
+  "pages": []
+ },
+ {
+  "id": "0eef1608-9a0b-4dd4-acc6-b4691fab3747",
+  "slug": "triumph-tracker-400-2026",
+  "brand": "Triumph",
+  "model": "Tracker 400",
+  "year": 2026,
+  "category": "Néo-rétro",
+  "search_model": "Tracker 400",
+  "pages": []
+ },
+ {
+  "id": "75e6c7e2-e930-4172-b66c-da65d0974b22",
+  "slug": "yamaha-rm51-2025",
+  "brand": "Yamaha",
+  "model": "RM51",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "RM51",
+  "pages": []
+ },
+ {
+  "id": "cad83a38-c68b-40b0-bea2-2ac68f8b29c0",
+  "slug": "yamaha-tenere-700-rally-2025",
+  "brand": "Yamaha",
+  "model": "Ténéré 700 Rally",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "Ténéré 700 Rally",
+  "pages": []
+ },
+ {
+  "id": "4cb4c469-6bf3-47c1-a3d4-0023a1ae16c9",
+  "slug": "yamaha-tracer-7-2025",
+  "brand": "Yamaha",
+  "model": "Tracer 7",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Tracer 7",
+  "pages": []
+ },
+ {
+  "id": "ce5e677e-d357-46d1-974b-fdfeed5c8ea4",
+  "slug": "yamaha-tracer-9-2025",
+  "brand": "Yamaha",
+  "model": "Tracer 9",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Tracer 9",
+  "pages": []
+ },
+ {
+  "id": "621d2cf5-d25c-4556-8dac-6b20b7b65c24",
+  "slug": "yamaha-xmax-125-2025",
+  "brand": "Yamaha",
+  "model": "XMAX 125",
+  "year": 2025,
+  "category": "Scooter",
+  "search_model": "XMAX 125",
+  "pages": []
+ },
+ {
+  "id": "e9495400-e41e-49f7-bada-631a7e9e632f",
+  "slug": "yamaha-lcg125-2024",
+  "brand": "Yamaha",
+  "model": "LCG125",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "LCG125",
+  "pages": []
+ },
+ {
+  "id": "4c827e64-a170-40cd-bd80-adbe290c2ca8",
+  "slug": "yamaha-mt-09-2024",
+  "brand": "Yamaha",
+  "model": "MT-09",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "MT-09",
+  "pages": []
+ },
+ {
+  "id": "c1ac454c-5aba-4371-913e-fcafcd2050ec",
+  "slug": "ktm-1390-super-adventure-s-2025",
+  "brand": "KTM",
+  "model": "1390 Super Adventure S",
+  "year": 2025,
+  "category": "Trail routier",
+  "pages": [
+   "https://www.ktm.com/it-ch/models/adventure/2025-ktm-1390-superadventures.html"
+  ]
+ },
+ {
+  "id": "7cebb518-ee3d-494c-a10e-900b5337f09b",
+  "slug": "ktm-freeride-e-2026",
+  "brand": "KTM",
+  "model": "Freeride E",
+  "year": 2026,
+  "category": "Trail",
+  "pages": [
+   "https://www.ktm.com/en-eg/models/electric/freeride/2027-ktm-freeridee.html"
+  ]
+ }
+]

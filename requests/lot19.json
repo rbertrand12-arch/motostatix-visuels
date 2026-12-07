@@ -1,0 +1,902 @@
+[
+ {
+  "id": "536e2f59-db0e-42dc-a3fe-40e8871228d2",
+  "slug": "bmw-k-1600-gtl-exclusive-2014",
+  "brand": "BMW",
+  "model": "K 1600 GTL EXCLUSIVE",
+  "year": 2014,
+  "category": "Touring",
+  "search_model": "K 1600 Gtl Exclusive",
+  "pages": []
+ },
+ {
+  "id": "c713795f-9e3a-4133-8627-0e7441e1f07d",
+  "slug": "bmw-f-800-gs-adventure-2013",
+  "brand": "BMW",
+  "model": "F 800 GS ADVENTURE",
+  "year": 2013,
+  "category": "Trail",
+  "search_model": "F 800 Gs Adventure",
+  "pages": []
+ },
+ {
+  "id": "db7a6532-ec70-4db8-9477-b7bbeb0adf0e",
+  "slug": "bmw-g-650-gs-sertao-2012",
+  "brand": "BMW",
+  "model": "G 650 GS SERTAO",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "G 650 Gs Sertao",
+  "pages": []
+ },
+ {
+  "id": "55d0c7a3-3574-4f22-8134-52aed9438a2f",
+  "slug": "ducati-hypermotard-939-sp-2016",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD 939 SP",
+  "year": 2016,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 939 Sp",
+  "pages": []
+ },
+ {
+  "id": "06b2b8f3-e574-47fa-9e3b-02dca7086587",
+  "slug": "ducati-hyperstrada-939-2016",
+  "brand": "Ducati",
+  "model": "HYPERSTRADA 939",
+  "year": 2016,
+  "category": "Supermotard",
+  "search_model": "Hyperstrada 939",
+  "pages": []
+ },
+ {
+  "id": "27668a12-6f3e-40f5-be0b-5a3e1e2a015e",
+  "slug": "ducati-monster-1200-r-2016",
+  "brand": "Ducati",
+  "model": "MONSTER 1200 R",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Monster 1200 R",
+  "pages": []
+ },
+ {
+  "id": "64e7e619-1137-4326-841d-47ab3c3731ce",
+  "slug": "ducati-multistrada-1200-enduro-2016",
+  "brand": "Ducati",
+  "model": "Multistrada 1200 Enduro",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 Enduro",
+  "pages": []
+ },
+ {
+  "id": "cc7f728e-b3a5-45d8-865a-f02d67b9ea12",
+  "slug": "ducati-multistrada-1200-pikes-peak-2016",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 PIKES PEAK",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 Pikes Peak",
+  "pages": []
+ },
+ {
+  "id": "7cb8a41d-cdc9-4e89-a30b-9261da88007c",
+  "slug": "ducati-scrambler-sixty2-2016",
+  "brand": "Ducati",
+  "model": "Scrambler Sixty2",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler Sixty2",
+  "pages": []
+ },
+ {
+  "id": "15804f32-b7e5-449b-8118-48eeeef531b3",
+  "slug": "ducati-xdiavel-s-2016",
+  "brand": "Ducati",
+  "model": "XDIAVEL S",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Xdiavel S",
+  "pages": []
+ },
+ {
+  "id": "5409384a-b3df-4f7b-ba9e-3a44de396e8a",
+  "slug": "ducati-1299-panigale-s-2015",
+  "brand": "Ducati",
+  "model": "1299 PANIGALE S",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "1299 Panigale S",
+  "pages": []
+ },
+ {
+  "id": "5e6feee2-0b65-4743-9c13-64ff61d66316",
+  "slug": "ducati-959-panigale-2015",
+  "brand": "Ducati",
+  "model": "959 PANIGALE",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "959 Panigale",
+  "pages": []
+ },
+ {
+  "id": "70d79060-18a1-4d0a-8e22-5fa143937af8",
+  "slug": "ducati-diavel-titanium-2015",
+  "brand": "Ducati",
+  "model": "DIAVEL TITANIUM",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Diavel Titanium",
+  "pages": []
+ },
+ {
+  "id": "f472c775-e589-4ba5-a808-9c84fc35dd98",
+  "slug": "ducati-hypermotard-821-2015",
+  "brand": "Ducati",
+  "model": "Hypermotard 821",
+  "year": 2015,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 821",
+  "pages": []
+ },
+ {
+  "id": "07ae5bca-239e-4115-9197-e74331f436d7",
+  "slug": "ducati-multistrada-1200-2015",
+  "brand": "Ducati",
+  "model": "Multistrada 1200",
+  "year": 2015,
+  "category": "Trail routier",
+  "search_model": "Multistrada 1200",
+  "pages": []
+ },
+ {
+  "id": "07de1302-945c-449c-be25-c36061ce1f18",
+  "slug": "ducati-multistrada-1200-s-d-air-2015",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 S D AIR",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 S D Air",
+  "pages": []
+ },
+ {
+  "id": "c442fa9c-eae7-44c7-91df-08e6e90f8586",
+  "slug": "ducati-1199-superleggera-2014",
+  "brand": "Ducati",
+  "model": "1199 SUPERLEGGERA",
+  "year": 2014,
+  "category": "Sportive",
+  "search_model": "1199 Superleggera",
+  "pages": []
+ },
+ {
+  "id": "568c862d-2725-44bb-88bd-986c84fa7d21",
+  "slug": "ducati-diavel-carbon-2014",
+  "brand": "Ducati",
+  "model": "DIAVEL CARBON",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Diavel Carbon",
+  "pages": []
+ },
+ {
+  "id": "381939b6-c07f-44c8-98ea-24cadf819c2f",
+  "slug": "ducati-monster-1200-2014",
+  "brand": "Ducati",
+  "model": "Monster 1200",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Monster 1200",
+  "pages": []
+ },
+ {
+  "id": "af02df66-ecda-421f-88e6-97789f0731f0",
+  "slug": "ducati-monster-1200-s-2014",
+  "brand": "Ducati",
+  "model": "MONSTER 1200 S",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Monster 1200 S",
+  "pages": []
+ },
+ {
+  "id": "30ef6996-eebb-49d5-b448-1143e54f5c41",
+  "slug": "ducati-1199-panigale-r-2013",
+  "brand": "Ducati",
+  "model": "1199 PANIGALE R",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "1199 Panigale R",
+  "pages": []
+ },
+ {
+  "id": "92e7ce3f-b867-4f63-8c10-003aae200479",
+  "slug": "ducati-1199-panigale-s-2013",
+  "brand": "Ducati",
+  "model": "1199 PANIGALE S",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "1199 Panigale S",
+  "pages": []
+ },
+ {
+  "id": "4027d1f5-aee0-4b47-ac4f-4e76e9889b82",
+  "slug": "ducati-899-panigale-2013",
+  "brand": "Ducati",
+  "model": "899 PANIGALE",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "899 Panigale",
+  "pages": []
+ },
+ {
+  "id": "73305742-7bbe-402c-b659-c7ab3405aea4",
+  "slug": "ducati-diavel-strada-2013",
+  "brand": "Ducati",
+  "model": "DIAVEL STRADA",
+  "year": 2013,
+  "category": "Custom",
+  "search_model": "Diavel Strada",
+  "pages": []
+ },
+ {
+  "id": "2e1b982d-8724-4d0d-a581-38e8838151b2",
+  "slug": "ducati-hypermotard-sp-2013",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD SP",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "Hypermotard Sp",
+  "pages": []
+ },
+ {
+  "id": "de3a7a3b-e027-4d02-8d1c-9889cf421ffb",
+  "slug": "ducati-hyperstrada-2013",
+  "brand": "Ducati",
+  "model": "HYPERSTRADA",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "Hyperstrada",
+  "pages": []
+ },
+ {
+  "id": "32f8256f-48fb-4374-a32e-8d6b6bd951e4",
+  "slug": "ducati-monster-796-20th-anniversary-2013",
+  "brand": "Ducati",
+  "model": "MONSTER 796 20TH ANNIVERSARY",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Monster 796 20Th Anniversary",
+  "pages": []
+ },
+ {
+  "id": "84481d32-91d7-4041-97ed-ba249da9ce8d",
+  "slug": "ducati-multistrada-1200-s-2013",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 S",
+  "year": 2013,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 S",
+  "pages": []
+ },
+ {
+  "id": "7ce9aa07-8748-47f1-9d21-e4f219e55733",
+  "slug": "ducati-1199-panigale-2012",
+  "brand": "Ducati",
+  "model": "1199 PANIGALE",
+  "year": 2012,
+  "category": "Sportive",
+  "search_model": "1199 Panigale",
+  "pages": []
+ },
+ {
+  "id": "5c090b82-a59e-4c41-806a-0877395e9f5c",
+  "slug": "ducati-diavel-amg-2012",
+  "brand": "Ducati",
+  "model": "DIAVEL AMG",
+  "year": 2012,
+  "category": "Custom",
+  "search_model": "Diavel Amg",
+  "pages": []
+ },
+ {
+  "id": "11cdbe4e-190b-4728-94fc-a05db52c5f0f",
+  "slug": "honda-cb-125-f-2015",
+  "brand": "Honda",
+  "model": "CB 125 F",
+  "year": 2015,
+  "category": "Roadster",
+  "search_model": "Cb 125 F",
+  "pages": []
+ },
+ {
+  "id": "24abf91f-4488-4682-8e07-ee72e5d3f8e4",
+  "slug": "honda-cbr300ra-2015",
+  "brand": "Honda",
+  "model": "CBR300RA",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "Cbr300Ra",
+  "pages": []
+ },
+ {
+  "id": "c05f5feb-5f6d-4fa7-8bac-fe4c74931631",
+  "slug": "honda-nc750j-2015",
+  "brand": "Honda",
+  "model": "NC750J",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Nc750J",
+  "pages": []
+ },
+ {
+  "id": "f8991b7f-7131-4c84-b88e-bb2a8f5b6335",
+  "slug": "honda-vfr800x-crossrunner-2015",
+  "brand": "Honda",
+  "model": "VFR800X Crossrunner",
+  "year": 2015,
+  "category": "Trail routier",
+  "search_model": "Vfr800X Crossrunner",
+  "pages": []
+ },
+ {
+  "id": "5556f03e-2eba-42a0-bf31-e3f0af867936",
+  "slug": "honda-cb-1100-2014",
+  "brand": "Honda",
+  "model": "CB 1100",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Cb 1100",
+  "pages": []
+ },
+ {
+  "id": "26570c62-e847-4b3a-a533-dbfd83c6b7b9",
+  "slug": "honda-cbr1000rr-sp-fireblade-2014",
+  "brand": "Honda",
+  "model": "CBR1000RR SP Fireblade",
+  "year": 2014,
+  "category": "Sportive",
+  "search_model": "Cbr1000Rr Sp Fireblade",
+  "pages": []
+ },
+ {
+  "id": "9eff38bb-56a7-4d39-812f-8924039ed275",
+  "slug": "honda-ctx700d-2014",
+  "brand": "Honda",
+  "model": "CTX700D",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Ctx700D",
+  "pages": []
+ },
+ {
+  "id": "08a6f461-3836-459b-8f22-0694237b7c1f",
+  "slug": "honda-f6c-2014",
+  "brand": "Honda",
+  "model": "F6C",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "F6C",
+  "pages": []
+ },
+ {
+  "id": "34f6a871-b7ff-43cb-90f7-379411bdf9df",
+  "slug": "honda-msx-125-2014",
+  "brand": "Honda",
+  "model": "MSX 125",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Msx 125",
+  "pages": []
+ },
+ {
+  "id": "258fe50c-32ea-4dbc-a8b8-fad7cb342728",
+  "slug": "honda-nc-750-2014",
+  "brand": "Honda",
+  "model": "NC 750",
+  "year": 2014,
+  "category": "Trail routier",
+  "search_model": "Nc 750",
+  "pages": []
+ },
+ {
+  "id": "e85204d9-f3f0-456c-a0c6-0ff88fa926ee",
+  "slug": "honda-nc750sa-2014",
+  "brand": "Honda",
+  "model": "NC750SA",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Nc750Sa",
+  "pages": []
+ },
+ {
+  "id": "4af99fe5-548c-41c9-802b-40dc61e65d80",
+  "slug": "honda-nc750xd-2014",
+  "brand": "Honda",
+  "model": "NC750XD",
+  "year": 2014,
+  "category": "Trail",
+  "search_model": "Nc750Xd",
+  "pages": []
+ },
+ {
+  "id": "08df96aa-2d1d-481a-b018-80d51d09b289",
+  "slug": "honda-cb500fa-2013",
+  "brand": "Honda",
+  "model": "CB500FA",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Cb500Fa",
+  "pages": []
+ },
+ {
+  "id": "ee7070f4-199e-4efc-86be-198429344fb5",
+  "slug": "honda-cb500xa-2013",
+  "brand": "Honda",
+  "model": "CB500XA",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Cb500Xa",
+  "pages": []
+ },
+ {
+  "id": "4f0d2f54-efb8-493d-9518-669528cd1632",
+  "slug": "honda-cbr-600-rr-2013",
+  "brand": "Honda",
+  "model": "CBR 600 RR",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "Cbr 600 Rr",
+  "pages": []
+ },
+ {
+  "id": "1d4de65e-1879-49b7-b85b-949d640d7060",
+  "slug": "honda-cbr500ra-2013",
+  "brand": "Honda",
+  "model": "CBR500RA",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "Cbr500Ra",
+  "pages": []
+ },
+ {
+  "id": "3526fdc0-1f58-4aba-90d6-ed170a0bb784",
+  "slug": "honda-crf250m-2013",
+  "brand": "Honda",
+  "model": "CRF250M",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "Crf250M",
+  "pages": []
+ },
+ {
+  "id": "4e8333a3-9e33-4520-914b-15d97be432b2",
+  "slug": "honda-gl1800b-2013",
+  "brand": "Honda",
+  "model": "GL1800B",
+  "year": 2013,
+  "category": "Touring",
+  "search_model": "Gl1800B",
+  "pages": []
+ },
+ {
+  "id": "6a95db0a-31ee-4a7b-849c-906d65322603",
+  "slug": "honda-nc700s-2012",
+  "brand": "Honda",
+  "model": "NC700S",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Nc700S",
+  "pages": []
+ },
+ {
+  "id": "ce910528-6930-48f6-807e-3aa7b2205d87",
+  "slug": "honda-nc700x-2012",
+  "brand": "Honda",
+  "model": "NC700X",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "Nc700X",
+  "pages": []
+ },
+ {
+  "id": "83874233-af64-492b-a28e-3651a33b322d",
+  "slug": "honda-transalp-xl700v-2012",
+  "brand": "Honda",
+  "model": "Transalp XL700V",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "Transalp Xl700V",
+  "pages": []
+ },
+ {
+  "id": "1a1d9f85-42e1-4371-92ec-db6b0b863440",
+  "slug": "kawasaki-h2-et-h2r-2015",
+  "brand": "Kawasaki",
+  "model": "H2 et H2R",
+  "year": 2015,
+  "category": "Hypersport",
+  "search_model": "H2 Et H2R",
+  "pages": []
+ },
+ {
+  "id": "f03d81b3-3661-41e8-aa60-d6ed7d15b73a",
+  "slug": "kawasaki-vulcan-1700-nomad-2015",
+  "brand": "Kawasaki",
+  "model": "VULCAN 1700 NOMAD",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Vulcan 1700 Nomad",
+  "pages": []
+ },
+ {
+  "id": "1a2448c9-bab8-450c-8385-9c2b3817f5a8",
+  "slug": "kawasaki-vulcan-900-custom-2015",
+  "brand": "Kawasaki",
+  "model": "VULCAN 900 CUSTOM",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Vulcan 900 Custom",
+  "pages": []
+ },
+ {
+  "id": "36d208f7-f52e-4a1e-80bf-c44c1406bca1",
+  "slug": "kawasaki-vulcan-s-650-2015",
+  "brand": "Kawasaki",
+  "model": "Vulcan S 650",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Vulcan S 650",
+  "pages": []
+ },
+ {
+  "id": "f6620a02-6234-4440-afba-edcfc22f9ab1",
+  "slug": "kawasaki-d-tracker-125-2013",
+  "brand": "Kawasaki",
+  "model": "D-TRACKER 125",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "D-Tracker 125",
+  "pages": []
+ },
+ {
+  "id": "6efd921f-b50a-4a05-a43f-665cbbec9292",
+  "slug": "kawasaki-z800-2012",
+  "brand": "Kawasaki",
+  "model": "Z800",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Z800",
+  "pages": []
+ },
+ {
+  "id": "5a2c41bf-cb07-49cc-830f-139a7627430c",
+  "slug": "ktm-rc-125-2014",
+  "brand": "KTM",
+  "model": "RC 125",
+  "year": 2014,
+  "category": "Sportive",
+  "search_model": "Rc 125",
+  "pages": []
+ },
+ {
+  "id": "3ea3171f-b6e9-4399-a412-eb5149cf3fdf",
+  "slug": "suzuki-dl650xa-2015",
+  "brand": "Suzuki",
+  "model": "DL650XA",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Dl650Xa",
+  "pages": []
+ },
+ {
+  "id": "a7740aba-6af9-490f-bcda-ff689419d605",
+  "slug": "suzuki-dl1000a-2014",
+  "brand": "Suzuki",
+  "model": "DL1000A",
+  "year": 2014,
+  "category": "Trail",
+  "search_model": "Dl1000A",
+  "pages": []
+ },
+ {
+  "id": "938ee259-a27f-4e21-b5c1-978e63d45763",
+  "slug": "suzuki-hayabusa-2013",
+  "brand": "Suzuki",
+  "model": "Hayabusa",
+  "year": 2013,
+  "category": "Hypersport",
+  "search_model": "Hayabusa",
+  "pages": []
+ },
+ {
+  "id": "4be89d15-90d1-4a67-a554-1b0ae3d34dff",
+  "slug": "suzuki-gsx-r1000uf-2012",
+  "brand": "Suzuki",
+  "model": "GSX-R1000UF",
+  "year": 2012,
+  "category": "Sportive",
+  "search_model": "Gsx-R1000Uf",
+  "pages": []
+ },
+ {
+  "id": "952a20cb-c441-49c9-a4c7-36977102059a",
+  "slug": "triumph-1050-speed-triple-2016",
+  "brand": "Triumph",
+  "model": "1050 Speed Triple",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "1050 Speed Triple",
+  "pages": []
+ },
+ {
+  "id": "ffee7936-20de-4dd6-9370-39f690ef6d39",
+  "slug": "triumph-bonneville-t120-black-2016",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 BLACK",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Black",
+  "pages": []
+ },
+ {
+  "id": "4b8909ad-f140-4f5f-9477-7cf90afe0e0e",
+  "slug": "triumph-explorer-1200-xc-2016",
+  "brand": "Triumph",
+  "model": "EXPLORER 1200 XC",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Explorer 1200 Xc",
+  "pages": []
+ },
+ {
+  "id": "9d0ea0ec-7cb5-46f8-bdb5-0957ef1ba0d3",
+  "slug": "triumph-explorer-1200-xr-2016",
+  "brand": "Triumph",
+  "model": "EXPLORER 1200 XR",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Explorer 1200 Xr",
+  "pages": []
+ },
+ {
+  "id": "8b586dc0-49c9-4866-9d26-9e0ae586e111",
+  "slug": "triumph-thruxton-1200-r-2016",
+  "brand": "Triumph",
+  "model": "THRUXTON 1200 R",
+  "year": 2016,
+  "category": "Sportive",
+  "search_model": "Thruxton 1200 R",
+  "pages": []
+ },
+ {
+  "id": "abe74621-7163-417d-a0f8-a0c46ed4ec82",
+  "slug": "triumph-tiger-800-xrt-2016",
+  "brand": "Triumph",
+  "model": "TIGER 800 XRT",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tiger 800 Xrt",
+  "pages": []
+ },
+ {
+  "id": "92c13239-21d0-414a-9b73-d270d704acd0",
+  "slug": "triumph-street-triple-rx-2015",
+  "brand": "Triumph",
+  "model": "STREET TRIPLE RX",
+  "year": 2015,
+  "category": "Roadster",
+  "search_model": "Street Triple Rx",
+  "pages": []
+ },
+ {
+  "id": "331c8ffa-4883-40ac-9bba-b8cda4fa989c",
+  "slug": "triumph-tiger-800-xcx-2015",
+  "brand": "Triumph",
+  "model": "TIGER 800 XCX",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Tiger 800 Xcx",
+  "pages": []
+ },
+ {
+  "id": "b06fc50c-7a71-4d4f-a8e6-e9458e96c8e2",
+  "slug": "triumph-tiger-800-xc-2014",
+  "brand": "Triumph",
+  "model": "Tiger 800 XC",
+  "year": 2014,
+  "category": "Trail",
+  "search_model": "Tiger 800 Xc",
+  "pages": []
+ },
+ {
+  "id": "e24a819c-2d14-4073-ae21-c5392b01d520",
+  "slug": "triumph-thunderbird-commander-2014",
+  "brand": "Triumph",
+  "model": "THUNDERBIRD COMMANDER",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Thunderbird Commander",
+  "pages": []
+ },
+ {
+  "id": "a571e286-40b1-430d-9e4c-842b8037c943",
+  "slug": "triumph-rocket-iii-roadster-2013",
+  "brand": "Triumph",
+  "model": "ROCKET III ROADSTER",
+  "year": 2013,
+  "category": "Custom",
+  "search_model": "Rocket Iii Roadster",
+  "pages": []
+ },
+ {
+  "id": "526acee7-bbc9-4a68-9669-ebe5d69cb0dc",
+  "slug": "triumph-tiger-explorer-xc-2013",
+  "brand": "Triumph",
+  "model": "TIGER EXPLORER XC",
+  "year": 2013,
+  "category": "Trail",
+  "search_model": "Tiger Explorer Xc",
+  "pages": []
+ },
+ {
+  "id": "79a807fd-ace5-4e98-b803-3fb27014cc0a",
+  "slug": "triumph-trophy-se-2013",
+  "brand": "Triumph",
+  "model": "TROPHY SE",
+  "year": 2013,
+  "category": "Touring",
+  "search_model": "Trophy Se",
+  "pages": []
+ },
+ {
+  "id": "ded4e03e-e44b-4e69-ba52-a8efba69f211",
+  "slug": "triumph-speed-triple-r-2012",
+  "brand": "Triumph",
+  "model": "SPEED TRIPLE R",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Speed Triple R",
+  "pages": []
+ },
+ {
+  "id": "f98b8ca8-1ea3-4e02-9de1-bcd4de1be0bc",
+  "slug": "yamaha-fazer8-2016",
+  "brand": "Yamaha",
+  "model": "Fazer8",
+  "year": 2016,
+  "category": "Sport-GT",
+  "search_model": "Fazer8",
+  "pages": []
+ },
+ {
+  "id": "df853937-4f99-44d0-b60c-1d953fb96ff2",
+  "slug": "yamaha-mt-10-mtn1000-2016",
+  "brand": "Yamaha",
+  "model": "MT-10 MTN1000",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Mt-10 Mtn1000",
+  "pages": []
+ },
+ {
+  "id": "a2c23c8a-c1f0-49b4-8800-580052a20c8c",
+  "slug": "yamaha-tracer-700-2016",
+  "brand": "Yamaha",
+  "model": "Tracer 700",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tracer 700",
+  "pages": []
+ },
+ {
+  "id": "c2704695-ee27-4259-adde-6779b0ffc07c",
+  "slug": "yamaha-xsr-900-2016",
+  "brand": "Yamaha",
+  "model": "XSR 900",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Xsr 900",
+  "pages": []
+ },
+ {
+  "id": "1f2cb995-0865-4e53-89c6-9f0cbe50a33f",
+  "slug": "yamaha-xvs950cr-2016",
+  "brand": "Yamaha",
+  "model": "XVS950CR",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Xvs950Cr",
+  "pages": []
+ },
+ {
+  "id": "75404563-96ac-456a-afa8-7130c51b4a7b",
+  "slug": "yamaha-mt-09-tracer-2015",
+  "brand": "Yamaha",
+  "model": "MT-09 Tracer",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Mt-09 Tracer",
+  "pages": []
+ },
+ {
+  "id": "57028d8d-ce9b-49ef-b32c-0570be1f6067",
+  "slug": "yamaha-mt125a-2015",
+  "brand": "Yamaha",
+  "model": "MT125A",
+  "year": 2015,
+  "category": "Roadster",
+  "search_model": "Mt125A",
+  "pages": []
+ },
+ {
+  "id": "3ae003a2-e486-4d5c-a3ef-efe1ffa973c9",
+  "slug": "yamaha-yzf-r125a-2015",
+  "brand": "Yamaha",
+  "model": "YZF-R125A",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "Yzf-R125A",
+  "pages": []
+ },
+ {
+  "id": "0b39ddd3-6fce-4231-a6e4-3acc4b44af6d",
+  "slug": "yamaha-yzf-r3a-2015",
+  "brand": "Yamaha",
+  "model": "YZF-R3A",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "Yzf-R3A",
+  "pages": []
+ },
+ {
+  "id": "87d7ccd5-58bd-415d-b049-ba17a5afbb55",
+  "slug": "yamaha-mt-07-2014",
+  "brand": "Yamaha",
+  "model": "MT-07",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Mt-07",
+  "pages": []
+ },
+ {
+  "id": "629e4929-d928-4fbe-aaa6-4a701b83d489",
+  "slug": "yamaha-mt-09-2014",
+  "brand": "Yamaha",
+  "model": "MT-09",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Mt-09",
+  "pages": []
+ },
+ {
+  "id": "2e1b89e7-9ad8-46ba-aa03-7d4237256af5",
+  "slug": "yamaha-xt-1200-ze-super-tenere-2014",
+  "brand": "Yamaha",
+  "model": "XT 1200 ZE Super Ténéré",
+  "year": 2014,
+  "category": "Trail",
+  "search_model": "Xt 1200 Ze Super Ténéré",
+  "pages": []
+ },
+ {
+  "id": "99d3f17d-6cd9-4842-b5e0-a65044356700",
+  "slug": "yamaha-xv-950-bolt-r-spec-2014",
+  "brand": "Yamaha",
+  "model": "XV 950 Bolt R-Spec",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Xv 950 Bolt R-Spec",
+  "pages": []
+ },
+ {
+  "id": "b116e725-52a6-408f-8f48-bb2ba1fddcc6",
+  "slug": "yamaha-xvs-1300-custom-2014",
+  "brand": "Yamaha",
+  "model": "XVS 1300 Custom",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Xvs 1300 Custom",
+  "pages": []
+ }
+]

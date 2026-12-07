@@ -1,0 +1,782 @@
+[
+ {
+  "id": "796e938f-b18a-4896-953b-f279e03e3863",
+  "slug": "bmw-k-1600-gt-2011",
+  "brand": "BMW",
+  "model": "K 1600 GT",
+  "year": 2011,
+  "category": "Touring",
+  "search_model": "K 1600 Gt",
+  "pages": []
+ },
+ {
+  "id": "9b152232-1305-40a2-bffd-ac2086629b82",
+  "slug": "bmw-r-1200-rt-mu-2010",
+  "brand": "BMW",
+  "model": "R 1200 RT MU",
+  "year": 2010,
+  "category": "Touring",
+  "search_model": "R 1200 Rt Mu",
+  "pages": []
+ },
+ {
+  "id": "67f9d6f2-662d-4216-ad39-6eef09286530",
+  "slug": "bmw-k-1300-gt-2009",
+  "brand": "BMW",
+  "model": "K 1300 GT",
+  "year": 2009,
+  "category": "Touring",
+  "search_model": "K 1300 Gt",
+  "pages": []
+ },
+ {
+  "id": "d2cb567d-c1e2-40e4-96cd-390fad0cc91a",
+  "slug": "bmw-k-1300-r-2009",
+  "brand": "BMW",
+  "model": "K 1300 R",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "K 1300 R",
+  "pages": []
+ },
+ {
+  "id": "8e8dace7-6104-4738-861c-86f556a5cdda",
+  "slug": "bmw-k-1300-s-2009",
+  "brand": "BMW",
+  "model": "K 1300 S",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "K 1300 S",
+  "pages": []
+ },
+ {
+  "id": "57addf0c-024b-44f2-8f21-a4ee317e7f5a",
+  "slug": "bmw-s-1000-rr-2009",
+  "brand": "BMW",
+  "model": "S 1000 RR",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "S 1000 Rr",
+  "pages": []
+ },
+ {
+  "id": "7ab32573-65da-4d7f-9b6d-5ee86d3ef698",
+  "slug": "bsa-scrambler-650-2026",
+  "brand": "BSA",
+  "model": "Scrambler 650",
+  "year": 2026,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler 650",
+  "pages": []
+ },
+ {
+  "id": "dee8e497-5a4e-4f86-96f7-fd8d1e0723ba",
+  "slug": "bsa-bantam-350-2025",
+  "brand": "BSA",
+  "model": "Bantam 350",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Bantam 350",
+  "pages": []
+ },
+ {
+  "id": "fe966559-94b6-4cdf-b615-c83466de7bef",
+  "slug": "bsa-650-gold-star-2023",
+  "brand": "BSA",
+  "model": "650 Gold Star",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "650 Gold Star",
+  "pages": []
+ },
+ {
+  "id": "b068930a-3aee-4631-ad1c-ed5c3411bf8f",
+  "slug": "ducati-1098r-rs11-2011",
+  "brand": "Ducati",
+  "model": "1098R RS11",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "1098R Rs11",
+  "pages": []
+ },
+ {
+  "id": "3878e5f4-25b0-4d91-b808-89bc48e7e6e4",
+  "slug": "ducati-monster-1100-evo-2011",
+  "brand": "Ducati",
+  "model": "MONSTER 1100 EVO",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Monster 1100 Evo",
+  "pages": []
+ },
+ {
+  "id": "4b0d81b4-70e8-4e95-96fd-94466fb871af",
+  "slug": "ducati-streetfighter-848-2011",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER 848",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Streetfighter 848",
+  "pages": []
+ },
+ {
+  "id": "5da91908-62f5-45d0-a563-4a12b39267b6",
+  "slug": "ducati-848-evo-2010",
+  "brand": "Ducati",
+  "model": "848 EVO",
+  "year": 2010,
+  "category": "Sportive",
+  "search_model": "848 Evo",
+  "pages": []
+ },
+ {
+  "id": "ebe82d13-a13a-4cdc-9eab-0c9f64a3e3f1",
+  "slug": "ducati-hypermotard-1100-evo-2010",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD 1100 EVO",
+  "year": 2010,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 1100 Evo",
+  "pages": []
+ },
+ {
+  "id": "f558a797-a493-4414-b6c5-66668fca2d11",
+  "slug": "ducati-monster-796-2010",
+  "brand": "Ducati",
+  "model": "MONSTER 796",
+  "year": 2010,
+  "category": "Roadster",
+  "search_model": "Monster 796",
+  "pages": []
+ },
+ {
+  "id": "840b0d3a-6d3f-4f3c-95e6-cca2f63a6632",
+  "slug": "ducati-multistrada-1200-s-sport-2010",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 S SPORT",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 S Sport",
+  "pages": []
+ },
+ {
+  "id": "439d2041-e742-487b-ae2a-bcfa0eb8f607",
+  "slug": "ducati-1198-1198s-2009",
+  "brand": "Ducati",
+  "model": "1198/1198S",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "1198/1198S",
+  "pages": []
+ },
+ {
+  "id": "e9632cb6-4d92-488c-9ef9-0aa74f578366",
+  "slug": "ducati-hypermotard-796-2009",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD 796",
+  "year": 2009,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 796",
+  "pages": []
+ },
+ {
+  "id": "de534c6b-0271-4447-85a4-3c6bbab33191",
+  "slug": "ducati-streetfighter-2009",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Streetfighter",
+  "pages": []
+ },
+ {
+  "id": "46fbd694-8308-4da9-84ee-d93b649ebdd8",
+  "slug": "fantic-stealth-500-2026",
+  "brand": "Fantic",
+  "model": "Stealth 500",
+  "year": 2026,
+  "category": "Néo-rétro",
+  "search_model": "Stealth 500",
+  "pages": []
+ },
+ {
+  "id": "26648d2d-0aef-471d-a2e2-b31f7d3f5d8a",
+  "slug": "fantic-caballero-500-rally-2025",
+  "brand": "Fantic",
+  "model": "Caballero 500 Rally",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 500 Rally",
+  "pages": []
+ },
+ {
+  "id": "c91ba2bd-e1f2-4b26-bb56-5ce8a668b45b",
+  "slug": "fantic-stealth-125-2025",
+  "brand": "Fantic",
+  "model": "Stealth 125",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "search_model": "Stealth 125",
+  "pages": []
+ },
+ {
+  "id": "817852e1-d481-4d4a-98f0-f5f08408650d",
+  "slug": "fantic-caballero-125-scrambler-2024",
+  "brand": "Fantic",
+  "model": "Caballero 125 Scrambler",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 125 Scrambler",
+  "pages": []
+ },
+ {
+  "id": "b206d79b-121b-47bd-97c6-a764fbb863f2",
+  "slug": "fantic-caballero-250-2024",
+  "brand": "Fantic",
+  "model": "Caballero 250",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 250",
+  "pages": []
+ },
+ {
+  "id": "99475f57-49f8-47e8-8fca-f27e2877b6f7",
+  "slug": "fantic-caballero-500-2024",
+  "brand": "Fantic",
+  "model": "Caballero 500",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 500",
+  "pages": []
+ },
+ {
+  "id": "0d621d4a-2e0f-4fdb-9d10-b37c89e75b56",
+  "slug": "fantic-caballero-700-scrambler-2023",
+  "brand": "Fantic",
+  "model": "Caballero 700 Scrambler",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 700 Scrambler",
+  "pages": []
+ },
+ {
+  "id": "29ae1c0e-001f-4583-9cb9-bd46cd4e7102",
+  "slug": "harley-davidson-road-king-special-2017",
+  "brand": "Harley-Davidson",
+  "model": "Road King Special",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "Road King Special",
+  "pages": []
+ },
+ {
+  "id": "bb0c0615-7289-403f-85d8-8e7b8162254f",
+  "slug": "harley-davidson-road-glide-ultra-2016",
+  "brand": "Harley-Davidson",
+  "model": "Road Glide Ultra",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Road Glide Ultra",
+  "pages": []
+ },
+ {
+  "id": "31b76993-2d1a-4cf7-b396-32934a431b0f",
+  "slug": "honda-cbr250r-2011",
+  "brand": "Honda",
+  "model": "CBR250R",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "Cbr250R",
+  "pages": []
+ },
+ {
+  "id": "b3c0a8fb-9716-442a-b752-8e98d86476b6",
+  "slug": "honda-cbr600fa-2011",
+  "brand": "Honda",
+  "model": "CBR600FA",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "Cbr600Fa",
+  "pages": []
+ },
+ {
+  "id": "6c1629b3-6675-47cd-890a-8ddcba5518b4",
+  "slug": "honda-cbf1000f-2010",
+  "brand": "Honda",
+  "model": "CBF1000F",
+  "year": 2010,
+  "category": "Roadster",
+  "search_model": "Cbf1000F",
+  "pages": []
+ },
+ {
+  "id": "38633ec1-b806-4981-a6be-f0b70e55c5c0",
+  "slug": "honda-vfr1200f-2010",
+  "brand": "Honda",
+  "model": "VFR1200F",
+  "year": 2010,
+  "category": "Sport-GT",
+  "search_model": "Vfr1200F",
+  "pages": []
+ },
+ {
+  "id": "ab8db5f9-9092-4daa-ac31-f36b5c3367dd",
+  "slug": "honda-vt1300cxa-2010",
+  "brand": "Honda",
+  "model": "VT1300CXA",
+  "year": 2010,
+  "category": "Custom",
+  "search_model": "Vt1300Cxa",
+  "pages": []
+ },
+ {
+  "id": "369eee40-3acb-4d46-bffb-7e1a4a785e16",
+  "slug": "honda-vt750c2b-2010",
+  "brand": "Honda",
+  "model": "VT750C2B",
+  "year": 2010,
+  "category": "Custom",
+  "search_model": "Vt750C2B",
+  "pages": []
+ },
+ {
+  "id": "50691346-3990-4e8a-ac16-2159937c9aa7",
+  "slug": "honda-cb1000r-2008",
+  "brand": "Honda",
+  "model": "CB1000R",
+  "year": 2008,
+  "category": "Roadster",
+  "search_model": "Cb1000R",
+  "pages": []
+ },
+ {
+  "id": "5d748141-3029-40f8-8174-b18b51cc9d0e",
+  "slug": "kawasaki-w800-2011",
+  "brand": "Kawasaki",
+  "model": "W800",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "W800",
+  "pages": []
+ },
+ {
+  "id": "5078c406-fa0f-410b-893b-b322438a45b5",
+  "slug": "kawasaki-z750r-2011",
+  "brand": "Kawasaki",
+  "model": "Z750R",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Z750R",
+  "pages": []
+ },
+ {
+  "id": "6b164b16-08fe-4e27-9060-683f952ba5b2",
+  "slug": "kawasaki-vn1700-classic-2009",
+  "brand": "Kawasaki",
+  "model": "VN1700 CLASSIC",
+  "year": 2009,
+  "category": "Custom",
+  "search_model": "Vn1700 Classic",
+  "pages": []
+ },
+ {
+  "id": "65d9be06-7586-48bd-8c7a-5d0fb0b4898e",
+  "slug": "ktm-990-adventure-78-kw-2009",
+  "brand": "KTM",
+  "model": "990 ADVENTURE (78 KW)",
+  "year": 2009,
+  "category": "Trail",
+  "search_model": "990 Adventure (78 Kw)",
+  "pages": []
+ },
+ {
+  "id": "1576c911-602a-4f63-97c6-6e96ea61255c",
+  "slug": "ktm-990-supermoto-t-85kw-2009",
+  "brand": "KTM",
+  "model": "990 SUPERMOTO T (85KW)",
+  "year": 2009,
+  "category": "Supermotard",
+  "search_model": "990 Supermoto T (85Kw)",
+  "pages": []
+ },
+ {
+  "id": "b40d5834-43aa-4b81-a28a-2739bb88a1bb",
+  "slug": "ktm-1190-rc8-2008",
+  "brand": "KTM",
+  "model": "1190 RC8",
+  "year": 2008,
+  "category": "Sportive",
+  "search_model": "1190 Rc8",
+  "pages": []
+ },
+ {
+  "id": "8f063c9d-7175-4754-939a-a49b5ba2b334",
+  "slug": "mv-agusta-lucky-explorer-5-5-2023",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 5.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 5.5",
+  "pages": []
+ },
+ {
+  "id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+  "slug": "mv-agusta-lucky-explorer-9-5-2023",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 9.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 9.5",
+  "pages": []
+ },
+ {
+  "id": "d453049a-85ff-4c8a-ab8e-d93c3785f96b",
+  "slug": "mv-agusta-brutale-1000-rs-2022",
+  "brand": "MV Agusta",
+  "model": "BRUTALE 1000 RS",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brutale 1000 Rs",
+  "pages": []
+ },
+ {
+  "id": "216941f6-32f2-464a-959a-4a194bff3ff9",
+  "slug": "mv-agusta-brutale-rosso-2021",
+  "brand": "MV Agusta",
+  "model": "BRUTALE ROSSO",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale Rosso",
+  "pages": []
+ },
+ {
+  "id": "77a0a3f6-536c-4a91-9054-0d476130328c",
+  "slug": "mv-agusta-brutale-rr-2021",
+  "brand": "MV Agusta",
+  "model": "BRUTALE RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale Rr",
+  "pages": []
+ },
+ {
+  "id": "173cedfb-13c6-41ad-8c53-3eda3316cffa",
+  "slug": "mv-agusta-dragster-rosso-2021",
+  "brand": "MV Agusta",
+  "model": "DRAGSTER ROSSO",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster Rosso",
+  "pages": []
+ },
+ {
+  "id": "85adc5ca-8d6b-428d-92c8-f4915b8ec984",
+  "slug": "mv-agusta-dragster-rr-2021",
+  "brand": "MV Agusta",
+  "model": "DRAGSTER RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster Rr",
+  "pages": []
+ },
+ {
+  "id": "8f50cfec-a5e9-4c9b-8bde-d4343edc414f",
+  "slug": "mv-agusta-rush-1000-2020",
+  "brand": "MV Agusta",
+  "model": "Rush 1000",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Rush 1000",
+  "pages": []
+ },
+ {
+  "id": "376ab4f6-f474-4dad-88a3-6411ca77682a",
+  "slug": "mv-agusta-superveloce-800-2020",
+  "brand": "MV Agusta",
+  "model": "Superveloce 800",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "Superveloce 800",
+  "pages": []
+ },
+ {
+  "id": "4b6965a9-2f1f-4189-be06-2e7073b6abe6",
+  "slug": "mv-agusta-turismo-veloce-800-lusso-scs-2018",
+  "brand": "MV Agusta",
+  "model": "Turismo Veloce 800 Lusso SCS",
+  "year": 2018,
+  "category": "Trail routier",
+  "search_model": "Turismo Veloce 800 Lusso Scs",
+  "pages": []
+ },
+ {
+  "id": "64bc9056-e60e-48c2-95e5-9aad6e98d8d2",
+  "slug": "mv-agusta-brutale-800-2016",
+  "brand": "MV Agusta",
+  "model": "Brutale 800",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Brutale 800",
+  "pages": []
+ },
+ {
+  "id": "ccf97533-d68d-49f3-97b3-fc0d52a5ea2c",
+  "slug": "mv-agusta-stradale-800-2015",
+  "brand": "MV Agusta",
+  "model": "Stradale 800",
+  "year": 2015,
+  "category": "Trail routier",
+  "search_model": "Stradale 800",
+  "pages": []
+ },
+ {
+  "id": "f769747e-f92d-4f55-a518-d7632c06d184",
+  "slug": "norton-commando-961-2023",
+  "brand": "Norton",
+  "model": "Commando 961",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Commando 961",
+  "pages": []
+ },
+ {
+  "id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+  "slug": "norton-v4-sv-2023",
+  "brand": "Norton",
+  "model": "V4 SV",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "V4 Sv",
+  "pages": []
+ },
+ {
+  "id": "efc3eea4-f998-436b-a71c-0e1e7ad7d6cd",
+  "slug": "norton-atlas-650-2019",
+  "brand": "Norton",
+  "model": "Atlas 650",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Atlas 650",
+  "pages": []
+ },
+ {
+  "id": "f7e5b61a-7e2a-4e36-a27d-76247f8b4466",
+  "slug": "norton-dominator-961-2019",
+  "brand": "Norton",
+  "model": "Dominator 961",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Dominator 961",
+  "pages": []
+ },
+ {
+  "id": "862e16e7-edaa-4bf5-885c-13d7f206ff65",
+  "slug": "norton-atlas-2026",
+  "brand": "Norton",
+  "model": "Atlas",
+  "year": 2026,
+  "category": "Trail routier",
+  "search_model": "Atlas",
+  "pages": []
+ },
+ {
+  "id": "d7560751-cd8b-41bc-9ba0-bfae938d9b80",
+  "slug": "norton-manx-r-2026",
+  "brand": "Norton",
+  "model": "Manx R",
+  "year": 2026,
+  "category": "Sportive",
+  "search_model": "Manx R",
+  "pages": []
+ },
+ {
+  "id": "6c886d2d-1a8f-41a0-9982-9623a6302d95",
+  "slug": "suzuki-gsr-750-2011",
+  "brand": "Suzuki",
+  "model": "GSR 750",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Gsr 750",
+  "pages": []
+ },
+ {
+  "id": "0b8fa1fb-1c89-4349-8524-dee2f6e46679",
+  "slug": "suzuki-gsx1250fa-2010",
+  "brand": "Suzuki",
+  "model": "GSX1250FA",
+  "year": 2010,
+  "category": "Sportive",
+  "search_model": "Gsx1250Fa",
+  "pages": []
+ },
+ {
+  "id": "240ee822-794e-4cc4-81aa-122bfb1bc9c6",
+  "slug": "suzuki-sfv-650-2009",
+  "brand": "Suzuki",
+  "model": "SFV 650",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Sfv 650",
+  "pages": []
+ },
+ {
+  "id": "8995d320-1f67-47a1-b554-55e60983a1c1",
+  "slug": "triumph-daytona-675-r-2011",
+  "brand": "Triumph",
+  "model": "DAYTONA 675 R",
+  "year": 2011,
+  "category": "Sportive",
+  "search_model": "Daytona 675 R",
+  "pages": []
+ },
+ {
+  "id": "20028e8a-d70a-46ac-a2c0-135be83a3ad5",
+  "slug": "triumph-street-triple-675-2011",
+  "brand": "Triumph",
+  "model": "Street Triple 675",
+  "year": 2011,
+  "category": "Roadster",
+  "search_model": "Street Triple 675",
+  "pages": []
+ },
+ {
+  "id": "3202dbb8-7ec8-478b-891a-a1f4c88278e0",
+  "slug": "triumph-thunderbird-storm-2011",
+  "brand": "Triumph",
+  "model": "THUNDERBIRD STORM",
+  "year": 2011,
+  "category": "Custom",
+  "search_model": "Thunderbird Storm",
+  "pages": []
+ },
+ {
+  "id": "2d614f35-7555-4c40-bb37-59830fb6b97b",
+  "slug": "triumph-tiger-explorer-2011",
+  "brand": "Triumph",
+  "model": "TIGER EXPLORER",
+  "year": 2011,
+  "category": "Trail",
+  "search_model": "Tiger Explorer",
+  "pages": []
+ },
+ {
+  "id": "3930bdf2-a1fd-4a16-a06a-f34e2201117b",
+  "slug": "triumph-sprint-gt-2010",
+  "brand": "Triumph",
+  "model": "SPRINT GT",
+  "year": 2010,
+  "category": "Sport-GT",
+  "search_model": "Sprint Gt",
+  "pages": []
+ },
+ {
+  "id": "d4d7dd4e-2ff9-4a2a-87c7-17dc82d391c8",
+  "slug": "triumph-tiger-800-2010",
+  "brand": "Triumph",
+  "model": "TIGER 800",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Tiger 800",
+  "pages": []
+ },
+ {
+  "id": "756f6861-0666-4298-b170-231413693175",
+  "slug": "triumph-bonneville-865-2009",
+  "brand": "Triumph",
+  "model": "BONNEVILLE 865",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Bonneville 865",
+  "pages": []
+ },
+ {
+  "id": "5c891ca7-cf9d-4238-9b23-8f3d59c867b6",
+  "slug": "yamaha-xt660za-2011",
+  "brand": "Yamaha",
+  "model": "XT660ZA",
+  "year": 2011,
+  "category": "Trail",
+  "search_model": "Xt660Za",
+  "pages": []
+ },
+ {
+  "id": "19493ce7-7e00-47db-b967-accc31ce80cd",
+  "slug": "yamaha-xt1200z-2010",
+  "brand": "Yamaha",
+  "model": "XT1200Z",
+  "year": 2010,
+  "category": "Trail",
+  "search_model": "Xt1200Z",
+  "pages": []
+ },
+ {
+  "id": "61515821-6773-47ee-aca9-89023d089cfd",
+  "slug": "yamaha-xj-6-n-2009",
+  "brand": "Yamaha",
+  "model": "XJ 6 N",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Xj 6 N",
+  "pages": []
+ },
+ {
+  "id": "642c9cef-1777-4641-84c7-84fd03cf5ae6",
+  "slug": "yamaha-xj-6-s-diversion-2009",
+  "brand": "Yamaha",
+  "model": "XJ 6 S DIVERSION",
+  "year": 2009,
+  "category": "Roadster",
+  "search_model": "Xj 6 S Diversion",
+  "pages": []
+ },
+ {
+  "id": "3c1e900b-8ede-4e29-8dbc-d2c87e2ed19a",
+  "slug": "yamaha-yzf-r1-09-2009",
+  "brand": "Yamaha",
+  "model": "YZF R1 09",
+  "year": 2009,
+  "category": "Sportive",
+  "search_model": "Yzf R1 09",
+  "pages": []
+ },
+ {
+  "id": "7d0df248-042c-4122-9cb3-23a1269624e1",
+  "slug": "yamaha-fz1-n-2008",
+  "brand": "Yamaha",
+  "model": "FZ1 N",
+  "year": 2008,
+  "category": "Roadster",
+  "search_model": "Fz1 N",
+  "pages": []
+ },
+ {
+  "id": "4fe0a223-1e0a-48c3-a2bf-3cfd65889c04",
+  "slug": "yamaha-yzf-r6-08-2008",
+  "brand": "Yamaha",
+  "model": "YZF R6 08",
+  "year": 2008,
+  "category": "Sportive",
+  "search_model": "Yzf R6 08",
+  "pages": []
+ },
+ {
+  "id": "abd3f1c4-bd52-4445-b623-de6bb79deaa5",
+  "slug": "zero-motorcycles-sr-f-2020",
+  "brand": "Zero Motorcycles",
+  "model": "SR/F",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Sr/F",
+  "pages": []
+ },
+ {
+  "id": "f45f1734-f6c3-4de7-9007-f5c966f932b8",
+  "slug": "zero-motorcycles-sr-s-2020",
+  "brand": "Zero Motorcycles",
+  "model": "SR/S",
+  "year": 2020,
+  "category": "Sport-GT",
+  "search_model": "Sr/S",
+  "pages": []
+ }
+]

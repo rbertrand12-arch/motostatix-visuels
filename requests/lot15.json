@@ -1,0 +1,338 @@
+[
+ {
+  "id": "2a2a67e5-4716-4f9a-9f67-8d2083f603ba",
+  "slug": "benelli-leoncino-800-2022",
+  "brand": "Benelli",
+  "model": "Leoncino 800",
+  "year": 2022,
+  "category": "Néo-rétro",
+  "search_model": "800 Leoncino",
+  "pages": [
+   "https://www.motoplanete.com/benelli/9245/800-Leoncino-Trail-2022/contact.html",
+   "https://moto.motorionline.com/en/benelli-leoncino-800-modello-2022-caratteristiche-descrizione-informazioni/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "2c161984-315f-4395-ac76-547942f4bab0",
+  "slug": "benelli-leoncino-bobber-400-2025",
+  "brand": "Benelli",
+  "model": "Leoncino Bobber 400",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Leoncino Bobber 400",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "a3840073-1c1c-440b-914f-c8b1efe0815b",
+  "slug": "benelli-tornado-500-2024",
+  "brand": "Benelli",
+  "model": "Tornado 500",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Tornado 500",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "115126ec-316c-4a75-b705-c2a01ec78e85",
+  "slug": "benelli-tornado-naked-twin-500-2023",
+  "brand": "Benelli",
+  "model": "Tornado Naked Twin 500",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "TNT 500",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "a12785f6-7e1d-4db4-b44b-04e769184e59",
+  "slug": "benelli-tornado-naked-twin-550-2026",
+  "brand": "Benelli",
+  "model": "Tornado Naked Twin 550",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "TNT 550",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "e7ade1f5-d97e-40ab-8e86-82287c1c9f1b",
+  "slug": "benelli-trk-902-xplorer-2026",
+  "brand": "Benelli",
+  "model": "TRK 902 Xplorer",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "TRK 902 Xplorer",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "2cd0d691-1e08-459b-89fd-09cfdfa91271",
+  "slug": "cf-moto-650-mt-2020",
+  "brand": "CF Moto",
+  "model": "650 MT",
+  "year": 2020,
+  "category": "Trail routier",
+  "search_model": "650 MT",
+  "pages": [
+   "https://motodeal.com.ph/articles/motorcycle-reviews/2019-cfmoto-650-mt-review",
+   "https://bikez.com/motorcycles/cf_moto_650mt_abs_2020.php",
+   "https://www.cfmoto.com.au/news/cfmoto-my21-650mt-adventure-tourer-lands",
+   "https://bikewale.com/cfmoto-bikes/650mt"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "18556d8e-a8e8-4194-bdd3-c66162b5d58a",
+  "slug": "cf-moto-800-mt-es-2026",
+  "brand": "CF Moto",
+  "model": "800 MT-ES",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "800 MT-ES",
+  "pages": [
+   "https://www.motorcycles.news/en/motorcycle/cfmoto-800mt-es-2026/",
+   "https://soymotero.net/motos/cfmoto/800mt-es-2026/",
+   "https://www.1000ps.com/en-us/model/13296/cfmoto-800mt-es/2026",
+   "https://www.bikesales.com.au/editorial/details/cfmoto-800mt-es-lands-in-australia-with-new-tech-tricks-151944/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/105/2025/cfmoto.php"
+ },
+ {
+  "id": "d4a52c3b-17f2-4903-a1ef-95d00b0d57b8",
+  "slug": "moto-morini-corsaro-2025",
+  "brand": "Moto Morini",
+  "model": "Corsaro",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Corsaro",
+  "pages": [
+   "https://motomorini.eu/model/corsaro/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "d08997b2-6664-492f-9fd7-6fa35b285294",
+  "slug": "moto-morini-corsaro-sport-2025",
+  "brand": "Moto Morini",
+  "model": "Corsaro Sport",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Corsaro Sport",
+  "pages": [
+   "https://motomorini.eu/model/corsaro-sport/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "49fe0784-dc6f-4dc7-a2b7-931956f8e0d5",
+  "slug": "moto-morini-corsaro-1200-zt-2018",
+  "brand": "Moto Morini",
+  "model": "Corsaro 1200 ZT",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Corsaro 1200 ZZ",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "61ddff30-1fad-40d3-80ba-8ccee803b161",
+  "slug": "moto-morini-corsaro-veloce-1200-2013",
+  "brand": "Moto Morini",
+  "model": "Corsaro Veloce 1200",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Corsaro Veloce 1200",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "18b509f4-3023-403e-97bd-d6182ffbffec",
+  "slug": "moto-morini-granpasso-1200-2014",
+  "brand": "Moto Morini",
+  "model": "Granpasso 1200",
+  "year": 2014,
+  "category": "Trail routier",
+  "search_model": "Granpasso 1200",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "8222da36-7756-4fa6-bddc-8c29906f0fb9",
+  "slug": "moto-morini-milano-2019",
+  "brand": "Moto Morini",
+  "model": "Milano",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Milano 1200",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "36b30814-956d-47aa-a2a5-639c8628bb95",
+  "slug": "moto-morini-scrambler-1200-2014",
+  "brand": "Moto Morini",
+  "model": "Scrambler 1200",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Scrambler 1200",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "a2c3b6e9-e044-4042-9026-83ed4491c685",
+  "slug": "moto-morini-x-cape-1200-2025",
+  "brand": "Moto Morini",
+  "model": "X-Cape 1200",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "X-Cape 1200",
+  "pages": [
+   "https://motomorini.eu/model/x-cape-1200/",
+   "https://motomorini.eu/de/model/x-cape-1200/",
+   "https://www.inmoto.it/listino-nuovo/marche/moto-morini/x-cape-1200"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "a4ca63e9-c190-4da1-8e46-f6c744049e63",
+  "slug": "moto-morini-x-cape-649-2022",
+  "brand": "Moto Morini",
+  "model": "X-Cape 649",
+  "year": 2022,
+  "category": "Trail routier",
+  "search_model": "X-Cape 650",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "c5c6c032-0157-4277-b1e8-ccaca7bc9eed",
+  "slug": "moto-morini-x-cape-700-2025",
+  "brand": "Moto Morini",
+  "model": "X-Cape 700",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "X-Cape 700",
+  "pages": [
+   "https://motomorini.eu/model/x-cape-700/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "4b65ddeb-8ee0-45c5-ae72-524f9f70d665",
+  "slug": "qj-motor-srk-550-2024",
+  "brand": "QJ Motor",
+  "model": "SRK 550",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "SRK 550",
+  "pages": []
+ },
+ {
+  "id": "e5aa8a72-524b-4b98-b888-285ccb7f8885",
+  "slug": "qj-motor-srk-600-rs-2025",
+  "brand": "QJ Motor",
+  "model": "SRK 600 RS",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "SRK 600 RS",
+  "pages": []
+ },
+ {
+  "id": "f3a475f4-bb7f-472e-bb52-36fbdbf2ce6b",
+  "slug": "qj-motor-srt-800-sx-2024",
+  "brand": "QJ Motor",
+  "model": "SRT 800 SX",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "SRT 800 SX",
+  "pages": []
+ },
+ {
+  "id": "7c9dcb7f-0a20-43cc-98ec-2d9757a6bc98",
+  "slug": "voge-525-acx-2023",
+  "brand": "Voge",
+  "model": "525 ACX",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "525 ACX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "9321d043-7210-40d6-af60-0b8b2f5bb260",
+  "slug": "voge-525-dsx-2023",
+  "brand": "Voge",
+  "model": "525 DSX",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "525 DSX",
+  "pages": [
+   "https://soymotero.net/motos/voge/525-dsx-2023/",
+   "https://www.inmoto.it/foto/anteprime/2023/05/09-6350969/voge_ds_525_e_525_x",
+   "https://www.motorradonline.de/enduro/voge-ds-525-ds-525-x-update/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "2116a923-2041-4202-bc6b-3ca1a0490b4d",
+  "slug": "voge-525-r-2023",
+  "brand": "Voge",
+  "model": "525 R",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "525 R",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "dd771831-b5cb-4c0c-954f-9d087ee87a28",
+  "slug": "voge-ds-800x-rally-2025",
+  "brand": "Voge",
+  "model": "DS 800X Rally",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "800 DSX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "ac1195d6-6637-4cb3-905b-2cf815b2c61f",
+  "slug": "voge-ds900x-2024",
+  "brand": "Voge",
+  "model": "DS900X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "900 DSX",
+  "pages": [
+   "https://www.motoplanete.com/voge/10697/900-DSX-2024/contact.html",
+   "https://soymotero.net/motos/voge/900dsx-2024/",
+   "https://goodwood.com/grr/car-reviews/voge/ds900x"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "a5366ec0-bc56-46df-91de-2e546f3f409a",
+  "slug": "zontes-125-gk-2023",
+  "brand": "Zontes",
+  "model": "125 GK",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "125 GK",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/107/2025/zontes.php"
+ },
+ {
+  "id": "d59127c8-c483-44a6-834a-87e702d73613",
+  "slug": "zontes-310-v-2019",
+  "brand": "Zontes",
+  "model": "310 V",
+  "year": 2019,
+  "category": "Custom",
+  "search_model": "310 V",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/107/2025/zontes.php"
+ }
+]

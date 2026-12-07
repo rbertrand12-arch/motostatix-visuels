@@ -1,0 +1,47 @@
+name: Visuels - collecte des photos candidates
+
+# Déclenché par l'ajout d'une demande de lot dans requests/.
+# Les photos candidates sont publiées par tranches de 10 motos sur une branche
+# orpheline jetable visuels-sources/<lot>, sans toucher au site.
+on:
+  push:
+    branches: [main]
+    paths: ['requests/*.json']
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow numpy opencv-python-headless "rembg[cpu]"
+      - name: Collecte par tranches
+        run: |
+          set -e
+          git config --global user.name "motostatix-bot"
+          git config --global user.email "motostatix-bot@users.noreply.github.com"
+          remote="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          for f in $(git diff --name-only HEAD~1 HEAD -- 'requests/*.json'); do
+            lot=$(basename "$f" .json)
+            out="$RUNNER_TEMP/out/$lot"; mkdir -p "$out"
+            n=$(python3 -c "import json,sys;print(len(json.load(open(sys.argv[1]))))" "$f")
+            for start in $(seq 0 10 $((n-1))); do
+              timeout 1200 python3 fetch_sources.py "$f" "$out" "$start" 10 || true
+              # Détourage, classement et cadrage sur le runner (candidats finaux dans _auto/)
+              OMP_NUM_THREADS=2 timeout 1500 /usr/bin/time -f "runner_build maxRSS=%MkB t=%es" python3 runner_build.py "$f" "$out" "$RUNNER_TEMP/work/$lot" "$out/_auto" 6 || true
+              free -m | head -2; df -h / | tail -1
+              cd "$out"
+              [ -d .git ] || git init -q -b "visuels-sources/$lot"
+              git add -A && git commit -q -m "Photos candidates $lot (à partir de $start)" || true
+              git push -q -f "$remote" "visuels-sources/$lot"
+              cd "$GITHUB_WORKSPACE"
+            done
+          done

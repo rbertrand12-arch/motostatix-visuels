@@ -1,0 +1,1248 @@
+[
+ {
+  "id": "fe02e62b-a77f-4111-95a5-326f2bd31069",
+  "slug": "bmw-f-650-1993",
+  "brand": "BMW",
+  "model": "F 650",
+  "year": 1993,
+  "category": "Trail",
+  "search_model": "F650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_F650",
+   "https://bikez.com/motorcycles/bmw_f650_1993.php",
+   "https://bikez.com/motorcycles/bmw_f650_1994.php"
+  ]
+ },
+ {
+  "id": "cb1d3550-3f07-41ae-890f-17bf2125285e",
+  "slug": "bmw-k-100-1990",
+  "brand": "BMW",
+  "model": "K 100",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "K100",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K100",
+   "https://bikez.com/motorcycles/bmw_k100_1990.php",
+   "https://bikez.com/motorcycles/bmw_k100_1991.php"
+  ]
+ },
+ {
+  "id": "f4826255-f027-4117-8150-c5c8d556775f",
+  "slug": "bmw-k-100-rt-1990",
+  "brand": "BMW",
+  "model": "K 100 RT",
+  "year": 1990,
+  "category": "Touring",
+  "search_model": "K100RT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K100RT",
+   "https://bikez.com/motorcycles/bmw_k100rt_1990.php",
+   "https://bikez.com/motorcycles/bmw_k100rt_1991.php"
+  ]
+ },
+ {
+  "id": "63c99d45-4548-4291-8e92-0a1dd4c2eac5",
+  "slug": "bmw-k100rs-1990",
+  "brand": "BMW",
+  "model": "K100RS",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "K100RS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K100RS",
+   "https://bikez.com/motorcycles/bmw_k100rs_1990.php",
+   "https://bikez.com/motorcycles/bmw_k100rs_1991.php"
+  ]
+ },
+ {
+  "id": "1f23ede1-e9c8-4955-98a9-9d1756675294",
+  "slug": "bmw-k-1200-lt-1998",
+  "brand": "BMW",
+  "model": "K 1200 LT",
+  "year": 1998,
+  "category": "Touring",
+  "search_model": "K1200LT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K1200LT",
+   "https://bikez.com/motorcycles/bmw_k1200lt_1998.php",
+   "https://bikez.com/motorcycles/bmw_k1200lt_1999.php"
+  ]
+ },
+ {
+  "id": "a83ce212-04ef-45bd-893d-1d1fb1fd2588",
+  "slug": "bmw-k-75-s-1990",
+  "brand": "BMW",
+  "model": "K 75 S",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "K75S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_K75S",
+   "https://bikez.com/motorcycles/bmw_k75s_1990.php",
+   "https://bikez.com/motorcycles/bmw_k75s_1991.php"
+  ]
+ },
+ {
+  "id": "a2d59d9e-b9fd-423d-91f0-f8e8676595df",
+  "slug": "bmw-r-100-g-s-1990",
+  "brand": "BMW",
+  "model": "R 100 G/S",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "R100GS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R100GS",
+   "https://bikez.com/motorcycles/bmw_r100gs_1990.php",
+   "https://bikez.com/motorcycles/bmw_r100gs_1991.php"
+  ]
+ },
+ {
+  "id": "aff24304-4c59-415e-a336-a86f7647aec6",
+  "slug": "bmw-r-100-rs-1990",
+  "brand": "BMW",
+  "model": "R 100 RS",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "R100RS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R100RS",
+   "https://bikez.com/motorcycles/bmw_r100rs_1990.php",
+   "https://bikez.com/motorcycles/bmw_r100rs_1991.php"
+  ]
+ },
+ {
+  "id": "9a57de80-8736-4b4a-b3ab-9e04d55340e7",
+  "slug": "bmw-r-100-rt-1990",
+  "brand": "BMW",
+  "model": "R 100 RT",
+  "year": 1990,
+  "category": "Touring",
+  "search_model": "R100RT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R100RT",
+   "https://bikez.com/motorcycles/bmw_r100rt_1990.php",
+   "https://bikez.com/motorcycles/bmw_r100rt_1991.php"
+  ]
+ },
+ {
+  "id": "d66af8db-e3b3-40fc-bfba-e551d9f3bc48",
+  "slug": "bmw-r-1100-gs-1994",
+  "brand": "BMW",
+  "model": "R 1100 GS",
+  "year": 1994,
+  "category": "Trail",
+  "search_model": "R1100GS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1100GS",
+   "https://bikez.com/motorcycles/bmw_r1100gs_1994.php",
+   "https://bikez.com/motorcycles/bmw_r1100gs_1995.php"
+  ]
+ },
+ {
+  "id": "9762cc7a-b373-48f0-a9a6-c4681f15c93f",
+  "slug": "bmw-r-1100-r-1995",
+  "brand": "BMW",
+  "model": "R 1100 R",
+  "year": 1995,
+  "category": "Roadster",
+  "search_model": "R1100R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1100R",
+   "https://bikez.com/motorcycles/bmw_r1100r_1995.php",
+   "https://bikez.com/motorcycles/bmw_r1100r_1996.php"
+  ]
+ },
+ {
+  "id": "b135e3a3-8dfd-4e5c-a33e-9b4091d492f6",
+  "slug": "bmw-r-1100-rt-1995",
+  "brand": "BMW",
+  "model": "R 1100 RT",
+  "year": 1995,
+  "category": "Touring",
+  "search_model": "R1100RT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1100RT",
+   "https://bikez.com/motorcycles/bmw_r1100rt_1995.php",
+   "https://bikez.com/motorcycles/bmw_r1100rt_1996.php"
+  ]
+ },
+ {
+  "id": "6e99d107-48fa-4d92-b7c1-93b2b31f0b14",
+  "slug": "bmw-r1100rs-1993",
+  "brand": "BMW",
+  "model": "R1100RS",
+  "year": 1993,
+  "category": "Roadster",
+  "search_model": "R1100RS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R1100RS",
+   "https://bikez.com/motorcycles/bmw_r1100rs_1993.php",
+   "https://bikez.com/motorcycles/bmw_r1100rs_1994.php"
+  ]
+ },
+ {
+  "id": "a7aa3a99-b922-450b-b7c7-2d6fcbbb7fb5",
+  "slug": "bmw-r-850-rt-1996",
+  "brand": "BMW",
+  "model": "R 850 RT",
+  "year": 1996,
+  "category": "Touring",
+  "search_model": "R850RT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R850RT",
+   "https://bikez.com/motorcycles/bmw_r850rt_1996.php",
+   "https://bikez.com/motorcycles/bmw_r850rt_1997.php"
+  ]
+ },
+ {
+  "id": "7b557cde-b0e9-4b85-88b0-2157b1136f7a",
+  "slug": "bmw-r100r-1992",
+  "brand": "BMW",
+  "model": "R100R",
+  "year": 1992,
+  "category": "Roadster",
+  "search_model": "R100R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R100R",
+   "https://bikez.com/motorcycles/bmw_r100r_1992.php",
+   "https://bikez.com/motorcycles/bmw_r100r_1993.php"
+  ]
+ },
+ {
+  "id": "8e87fa84-139f-43a3-9fff-e81390b25fe5",
+  "slug": "ducati-600-super-sport-1994",
+  "brand": "Ducati",
+  "model": "600 Super Sport",
+  "year": 1994,
+  "category": "Sportive",
+  "search_model": "600 SS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_600_SS",
+   "https://bikez.com/motorcycles/ducati_600_ss_1994.php",
+   "https://bikez.com/motorcycles/ducati_600_ss_1995.php"
+  ]
+ },
+ {
+  "id": "fc3d270d-dc9b-471f-9724-3616609dede2",
+  "slug": "ducati-900-ss-1990",
+  "brand": "Ducati",
+  "model": "900 SS",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "900 SS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_900_SS",
+   "https://bikez.com/motorcycles/ducati_900_ss_1990.php",
+   "https://bikez.com/motorcycles/ducati_900_ss_1991.php"
+  ]
+ },
+ {
+  "id": "30c128bc-d944-4721-bea3-f8f1a60d4f31",
+  "slug": "ducati-750-paso-1990",
+  "brand": "Ducati",
+  "model": "750 Paso",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "750 Paso",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_750_Paso",
+   "https://bikez.com/motorcycles/ducati_750_paso_1990.php",
+   "https://bikez.com/motorcycles/ducati_750_paso_1991.php"
+  ]
+ },
+ {
+  "id": "55b6aa42-37bb-4207-b96d-bfac3a551817",
+  "slug": "ducati-888-sp-1991",
+  "brand": "Ducati",
+  "model": "888 SP",
+  "year": 1991,
+  "category": "Sportive",
+  "search_model": "888 SPS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_888_SPS",
+   "https://bikez.com/motorcycles/ducati_888_sps_1991.php",
+   "https://bikez.com/motorcycles/ducati_888_sps_1992.php"
+  ]
+ },
+ {
+  "id": "5d9c48c7-0653-4991-8e74-8a89827077d9",
+  "slug": "harley-davidson-xlh-883-sportster-1990",
+  "brand": "Harley-Davidson",
+  "model": "XLH 883 Sportster",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "Sportster 883",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Harley-Davidson_Sportster_883",
+   "https://bikez.com/motorcycles/harley_davidson_sportster_883_1990.php",
+   "https://bikez.com/motorcycles/harley_davidson_sportster_883_1991.php"
+  ]
+ },
+ {
+  "id": "987de888-5b86-4fc1-90f3-b80e2030d545",
+  "slug": "honda-africa-twin-1990",
+  "brand": "Honda",
+  "model": "Africa Twin",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "Africa Twin",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Africa_Twin",
+   "https://bikez.com/motorcycles/honda_africa_twin_1990.php",
+   "https://bikez.com/motorcycles/honda_africa_twin_1991.php"
+  ]
+ },
+ {
+  "id": "eb1caf46-09a0-4601-abbd-d4ed1058b11e",
+  "slug": "honda-xrv750-africa-twin-1993",
+  "brand": "Honda",
+  "model": "XRV750 Africa Twin",
+  "year": 1993,
+  "category": "Trail",
+  "search_model": "Africa Twin XRV750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Africa_Twin_XRV750",
+   "https://bikez.com/motorcycles/honda_africa_twin_xrv750_1993.php",
+   "https://bikez.com/motorcycles/honda_africa_twin_xrv750_1994.php"
+  ]
+ },
+ {
+  "id": "33ef6611-a239-4200-9c71-55710d16d74b",
+  "slug": "honda-cb-500-1993",
+  "brand": "Honda",
+  "model": "CB 500",
+  "year": 1993,
+  "category": "Roadster",
+  "search_model": "CB 500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB_500",
+   "https://bikez.com/motorcycles/honda_cb_500_1993.php",
+   "https://bikez.com/motorcycles/honda_cb_500_1994.php"
+  ]
+ },
+ {
+  "id": "d41fa30b-2e66-4249-8c2a-4570e1426307",
+  "slug": "honda-cb-750-1976",
+  "brand": "Honda",
+  "model": "CB 750",
+  "year": 1976,
+  "category": "Vintage",
+  "search_model": "CB 750 Four",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB_750_Four",
+   "https://bikez.com/motorcycles/honda_cb_750_four_1976.php",
+   "https://bikez.com/motorcycles/honda_cb_750_four_1977.php"
+  ]
+ },
+ {
+  "id": "cf686312-702d-4280-bac1-ddee0de7793d",
+  "slug": "honda-cbr1100xx-1996",
+  "brand": "Honda",
+  "model": "CBR1100XX",
+  "year": 1996,
+  "category": "Sportive",
+  "search_model": "CBR 1100 XX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CBR_1100_XX",
+   "https://bikez.com/motorcycles/honda_cbr_1100_xx_1996.php",
+   "https://bikez.com/motorcycles/honda_cbr_1100_xx_1997.php"
+  ]
+ },
+ {
+  "id": "2fbb1adb-917d-446b-be1b-9814cbbe125a",
+  "slug": "honda-f6c-gl-1500-c-1997",
+  "brand": "Honda",
+  "model": "F6C (GL 1500 C)",
+  "year": 1997,
+  "category": "Custom",
+  "search_model": "GL1500C Valkyrie",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_GL1500C_Valkyrie",
+   "https://bikez.com/motorcycles/honda_gl1500c_valkyrie_1997.php",
+   "https://bikez.com/motorcycles/honda_gl1500c_valkyrie_1998.php"
+  ]
+ },
+ {
+  "id": "926adb13-073a-4a2a-808c-0563c2b194d7",
+  "slug": "honda-gl-1200-gold-wing-1990",
+  "brand": "Honda",
+  "model": "GL 1200 Gold Wing",
+  "year": 1990,
+  "category": "Touring",
+  "search_model": "Gold Wing GL1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Gold_Wing_GL1200",
+   "https://bikez.com/motorcycles/honda_gold_wing_gl1200_1990.php",
+   "https://bikez.com/motorcycles/honda_gold_wing_gl1200_1991.php"
+  ]
+ },
+ {
+  "id": "cf8e9e9d-911d-4ca9-9b1a-8af0473ec650",
+  "slug": "honda-gl-1500-1991",
+  "brand": "Honda",
+  "model": "GL 1500",
+  "year": 1991,
+  "category": "Touring",
+  "search_model": "Gold Wing GL1500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Gold_Wing_GL1500",
+   "https://bikez.com/motorcycles/honda_gold_wing_gl1500_1991.php",
+   "https://bikez.com/motorcycles/honda_gold_wing_gl1500_1992.php"
+  ]
+ },
+ {
+  "id": "2b73c3a2-9e32-4ca0-af60-5981ef583009",
+  "slug": "honda-nt650-hawk-gt-1990",
+  "brand": "Honda",
+  "model": "NT650 Hawk GT",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "Bros 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Bros_650",
+   "https://bikez.com/motorcycles/honda_bros_650_1990.php",
+   "https://bikez.com/motorcycles/honda_bros_650_1991.php"
+  ]
+ },
+ {
+  "id": "d6e8c7e8-2f54-4425-bb36-63fd5cc7901f",
+  "slug": "honda-ntv-650-1990",
+  "brand": "Honda",
+  "model": "NTV 650",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "NTV 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NTV_650",
+   "https://bikez.com/motorcycles/honda_ntv_650_1990.php",
+   "https://bikez.com/motorcycles/honda_ntv_650_1991.php"
+  ]
+ },
+ {
+  "id": "733c15ac-54bf-4355-9bca-07e877c5134f",
+  "slug": "honda-nx650-dominator-1990",
+  "brand": "Honda",
+  "model": "NX650 Dominator",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "NX 650 Dominator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NX_650_Dominator",
+   "https://bikez.com/motorcycles/honda_nx_650_dominator_1990.php",
+   "https://bikez.com/motorcycles/honda_nx_650_dominator_1991.php"
+  ]
+ },
+ {
+  "id": "fff01677-cf31-4b62-b9e6-a1674f612992",
+  "slug": "honda-rvf750-r-1994",
+  "brand": "Honda",
+  "model": "RVF750 R",
+  "year": 1994,
+  "category": "Sportive",
+  "search_model": "RVF750 RC45",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_RVF750_RC45",
+   "https://bikez.com/motorcycles/honda_rvf750_rc45_1994.php",
+   "https://bikez.com/motorcycles/honda_rvf750_rc45_1995.php"
+  ]
+ },
+ {
+  "id": "057180b8-5b3b-4e7d-9d46-448aaa36da38",
+  "slug": "honda-slr650-1996",
+  "brand": "Honda",
+  "model": "SLR650",
+  "year": 1996,
+  "category": "Trail",
+  "search_model": "SLR 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_SLR_650",
+   "https://bikez.com/motorcycles/honda_slr_650_1996.php",
+   "https://bikez.com/motorcycles/honda_slr_650_1997.php"
+  ]
+ },
+ {
+  "id": "6f2e9c48-ea49-49fa-ae2a-22ed7dd53fcc",
+  "slug": "honda-st1100-p-european-abs-tcs-1992",
+  "brand": "Honda",
+  "model": "ST1100 P.EUROPEAN ABS-TCS",
+  "year": 1992,
+  "category": "Touring",
+  "search_model": "ST 1100 Pan European",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_ST_1100_Pan_European",
+   "https://bikez.com/motorcycles/honda_st_1100_pan_european_1992.php",
+   "https://bikez.com/motorcycles/honda_st_1100_pan_european_1993.php"
+  ]
+ },
+ {
+  "id": "b53c6d1a-634b-490f-877b-cdff37ae03a1",
+  "slug": "honda-transalp-600-v-1990",
+  "brand": "Honda",
+  "model": "Transalp 600 V",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XL 600 V Transalp",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XL_600_V_Transalp",
+   "https://bikez.com/motorcycles/honda_xl_600_v_transalp_1990.php",
+   "https://bikez.com/motorcycles/honda_xl_600_v_transalp_1991.php"
+  ]
+ },
+ {
+  "id": "ed4144eb-f873-4848-a228-8b98c3b4efcc",
+  "slug": "honda-vfr-750-r-1990",
+  "brand": "Honda",
+  "model": "VFR 750 R",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "RC30",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_RC30",
+   "https://bikez.com/motorcycles/honda_rc30_1990.php",
+   "https://bikez.com/motorcycles/honda_rc30_1991.php"
+  ]
+ },
+ {
+  "id": "18b0d30c-3979-4c53-9873-728835204fde",
+  "slug": "honda-vfr750-f-1990",
+  "brand": "Honda",
+  "model": "VFR750 F",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "VFR 750 F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VFR_750_F",
+   "https://bikez.com/motorcycles/honda_vfr_750_f_1990.php",
+   "https://bikez.com/motorcycles/honda_vfr_750_f_1991.php"
+  ]
+ },
+ {
+  "id": "4519d8ea-8f0e-441b-b9e3-47de8f2a0fd0",
+  "slug": "honda-vfr-800-fi-1997",
+  "brand": "Honda",
+  "model": "VFR 800 FI",
+  "year": 1997,
+  "category": "Sport-GT",
+  "search_model": "VFR 800 Fi",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VFR_800_Fi",
+   "https://bikez.com/motorcycles/honda_vfr_800_fi_1997.php",
+   "https://bikez.com/motorcycles/honda_vfr_800_fi_1998.php"
+  ]
+ },
+ {
+  "id": "ea703162-7661-4c28-a384-93414e8fa54c",
+  "slug": "honda-vt-1100-1990",
+  "brand": "Honda",
+  "model": "VT 1100",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "Shadow 1100",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Shadow_1100",
+   "https://bikez.com/motorcycles/honda_shadow_1100_1990.php",
+   "https://bikez.com/motorcycles/honda_shadow_1100_1991.php"
+  ]
+ },
+ {
+  "id": "52020234-3795-4ffc-8420-3da3a6f23dce",
+  "slug": "honda-vt750c2-1997",
+  "brand": "Honda",
+  "model": "VT750C2",
+  "year": 1997,
+  "category": "Custom",
+  "search_model": "Shadow ACE 750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Shadow_ACE_750",
+   "https://bikez.com/motorcycles/honda_shadow_ace_750_1997.php",
+   "https://bikez.com/motorcycles/honda_shadow_ace_750_1998.php"
+  ]
+ },
+ {
+  "id": "bf4a3b91-9a22-42ad-b7cd-1b66a730edca",
+  "slug": "honda-xbr-500-1990",
+  "brand": "Honda",
+  "model": "XBR 500",
+  "year": 1990,
+  "category": "Néo-rétro",
+  "search_model": "XBR 500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XBR_500",
+   "https://bikez.com/motorcycles/honda_xbr_500_1990.php",
+   "https://bikez.com/motorcycles/honda_xbr_500_1991.php"
+  ]
+ },
+ {
+  "id": "e2c8b0aa-1935-437c-ac86-1ac5cc99520e",
+  "slug": "honda-xr-600-r-1990",
+  "brand": "Honda",
+  "model": "XR 600 R",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "XR 600 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_XR_600_R",
+   "https://bikez.com/motorcycles/honda_xr_600_r_1990.php",
+   "https://bikez.com/motorcycles/honda_xr_600_r_1991.php"
+  ]
+ },
+ {
+  "id": "82d96080-e8e2-44f6-8354-962ab44eb855",
+  "slug": "kawasaki-750-h2-mach-iv-1972",
+  "brand": "Kawasaki",
+  "model": "750 H2 Mach IV",
+  "year": 1972,
+  "category": "Vintage",
+  "search_model": "H2 750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_H2_750",
+   "https://bikez.com/motorcycles/kawasaki_h2_750_1972.php",
+   "https://bikez.com/motorcycles/kawasaki_h2_750_1973.php"
+  ]
+ },
+ {
+  "id": "ebdc7478-b59b-4648-9263-a77720dc1d09",
+  "slug": "kawasaki-900-z1-1974",
+  "brand": "Kawasaki",
+  "model": "900 Z1",
+  "year": 1974,
+  "category": "Vintage",
+  "search_model": "Z1 900",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Z1_900",
+   "https://bikez.com/motorcycles/kawasaki_z1_900_1974.php",
+   "https://bikez.com/motorcycles/kawasaki_z1_900_1975.php"
+  ]
+ },
+ {
+  "id": "fe4356cb-fbfc-41bb-96ea-2dc60a97fa2e",
+  "slug": "kawasaki-ex-500-1990",
+  "brand": "Kawasaki",
+  "model": "EX 500",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "GPZ 500 S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_GPZ_500_S",
+   "https://bikez.com/motorcycles/kawasaki_gpz_500_s_1990.php",
+   "https://bikez.com/motorcycles/kawasaki_gpz_500_s_1991.php"
+  ]
+ },
+ {
+  "id": "7cf84289-201c-4819-a566-972095eafa0c",
+  "slug": "kawasaki-kle500-1991",
+  "brand": "Kawasaki",
+  "model": "KLE500",
+  "year": 1991,
+  "category": "Trail",
+  "search_model": "KLE 500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KLE_500",
+   "https://bikez.com/motorcycles/kawasaki_kle_500_1991.php",
+   "https://bikez.com/motorcycles/kawasaki_kle_500_1992.php"
+  ]
+ },
+ {
+  "id": "7aae03aa-060e-4428-a610-88af691b669d",
+  "slug": "kawasaki-klr-650-1990",
+  "brand": "Kawasaki",
+  "model": "KLR 650",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "KLR 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KLR_650",
+   "https://bikez.com/motorcycles/kawasaki_klr_650_1990.php",
+   "https://bikez.com/motorcycles/kawasaki_klr_650_1991.php"
+  ]
+ },
+ {
+  "id": "5931b6dd-1f15-4f77-a0fc-bf1b4796b7c4",
+  "slug": "kawasaki-ninja-zx-6r-1995",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-6R",
+  "year": 1995,
+  "category": "Sportive",
+  "search_model": "ZX-6R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZX-6R",
+   "https://bikez.com/motorcycles/kawasaki_zx_6r_1995.php",
+   "https://bikez.com/motorcycles/kawasaki_zx_6r_1996.php"
+  ]
+ },
+ {
+  "id": "5ddf5326-75a4-4687-84d2-f9a717d996ad",
+  "slug": "kawasaki-ninja-zx-7r-1996",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-7R",
+  "year": 1996,
+  "category": "Sportive",
+  "search_model": "ZX-7R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZX-7R",
+   "https://bikez.com/motorcycles/kawasaki_zx_7r_1996.php",
+   "https://bikez.com/motorcycles/kawasaki_zx_7r_1997.php"
+  ]
+ },
+ {
+  "id": "9e5165ba-2693-4a06-b5dd-c4858139678d",
+  "slug": "kawasaki-ninja-zx-9r-1997",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-9R",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "ZX-9R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZX-9R",
+   "https://bikez.com/motorcycles/kawasaki_zx_9r_1997.php",
+   "https://bikez.com/motorcycles/kawasaki_zx_9r_1998.php"
+  ]
+ },
+ {
+  "id": "00952c87-51f5-4211-b736-697e4a8a8863",
+  "slug": "kawasaki-vn-1500-a-1990",
+  "brand": "Kawasaki",
+  "model": "VN 1500 A",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VN 1500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_VN_1500",
+   "https://bikez.com/motorcycles/kawasaki_vn_1500_1990.php",
+   "https://bikez.com/motorcycles/kawasaki_vn_1500_1991.php"
+  ]
+ },
+ {
+  "id": "51df80d4-f7d2-4457-ad3c-b95084758bcd",
+  "slug": "kawasaki-vn800-1995",
+  "brand": "Kawasaki",
+  "model": "VN800",
+  "year": 1995,
+  "category": "Custom",
+  "search_model": "VN 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_VN_800",
+   "https://bikez.com/motorcycles/kawasaki_vn_800_1995.php",
+   "https://bikez.com/motorcycles/kawasaki_vn_800_1996.php"
+  ]
+ },
+ {
+  "id": "d3a09a9d-601a-4417-8c8a-a7f4697182c1",
+  "slug": "kawasaki-zrx-1100-1997",
+  "brand": "Kawasaki",
+  "model": "ZRX-1100",
+  "year": 1997,
+  "category": "Roadster",
+  "search_model": "ZRX 1100",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZRX_1100",
+   "https://bikez.com/motorcycles/kawasaki_zrx_1100_1997.php",
+   "https://bikez.com/motorcycles/kawasaki_zrx_1100_1998.php"
+  ]
+ },
+ {
+  "id": "b0122cd8-0e4a-4a56-88fa-391741a9169b",
+  "slug": "kawasaki-zxr-750-1990",
+  "brand": "Kawasaki",
+  "model": "ZXR 750",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "ZXR 750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZXR_750",
+   "https://bikez.com/motorcycles/kawasaki_zxr_750_1990.php",
+   "https://bikez.com/motorcycles/kawasaki_zxr_750_1991.php"
+  ]
+ },
+ {
+  "id": "0a290d18-084b-4a8d-b1de-96a8f1b3f3cd",
+  "slug": "kawasaki-zzr1100-1990",
+  "brand": "Kawasaki",
+  "model": "ZZR1100",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "ZZ-R 1100",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZZ-R_1100",
+   "https://bikez.com/motorcycles/kawasaki_zz_r_1100_1990.php",
+   "https://bikez.com/motorcycles/kawasaki_zz_r_1100_1991.php"
+  ]
+ },
+ {
+  "id": "a3312564-a15c-43b3-b516-91c183859672",
+  "slug": "ktm-duke-620-1994",
+  "brand": "KTM",
+  "model": "Duke 620",
+  "year": 1994,
+  "category": "Roadster",
+  "search_model": "Duke 620",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/KTM_Duke_620",
+   "https://bikez.com/motorcycles/ktm_duke_620_1994.php",
+   "https://bikez.com/motorcycles/ktm_duke_620_1995.php"
+  ]
+ },
+ {
+  "id": "a9c4f70a-40cd-4790-bcf4-cd5ade1c422c",
+  "slug": "suzuki-1500-intruder-1998",
+  "brand": "Suzuki",
+  "model": "1500 Intruder",
+  "year": 1998,
+  "category": "Custom",
+  "search_model": "VL 1500 Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VL_1500_Intruder",
+   "https://bikez.com/motorcycles/suzuki_vl_1500_intruder_1998.php",
+   "https://bikez.com/motorcycles/suzuki_vl_1500_intruder_1999.php"
+  ]
+ },
+ {
+  "id": "06618b48-4690-455f-aabb-4f65957946b5",
+  "slug": "suzuki-dr-800-s-1990",
+  "brand": "Suzuki",
+  "model": "DR 800 S",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "DR 800 S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_DR_800_S",
+   "https://bikez.com/motorcycles/suzuki_dr_800_s_1990.php",
+   "https://bikez.com/motorcycles/suzuki_dr_800_s_1991.php"
+  ]
+ },
+ {
+  "id": "197e9ba4-3d81-4663-8a60-eb8cb00fc39d",
+  "slug": "suzuki-gs500e-1990",
+  "brand": "Suzuki",
+  "model": "GS500E",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "GS 500 E",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GS_500_E",
+   "https://bikez.com/motorcycles/suzuki_gs_500_e_1990.php",
+   "https://bikez.com/motorcycles/suzuki_gs_500_e_1991.php"
+  ]
+ },
+ {
+  "id": "c275f0cd-af29-4eed-8fd6-fa7d2afdbcb5",
+  "slug": "suzuki-gsf1200-bandit-1996",
+  "brand": "Suzuki",
+  "model": "GSF1200 Bandit",
+  "year": 1996,
+  "category": "Roadster",
+  "search_model": "GSF 1200 Bandit",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSF_1200_Bandit",
+   "https://bikez.com/motorcycles/suzuki_gsf_1200_bandit_1996.php",
+   "https://bikez.com/motorcycles/suzuki_gsf_1200_bandit_1997.php"
+  ]
+ },
+ {
+  "id": "996c0249-8a58-44f6-a0ab-8b0f8a26d174",
+  "slug": "suzuki-gsf600-bandit-s-1995",
+  "brand": "Suzuki",
+  "model": "GSF600 Bandit S",
+  "year": 1995,
+  "category": "Roadster",
+  "search_model": "GSF 600 S Bandit",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSF_600_S_Bandit",
+   "https://bikez.com/motorcycles/suzuki_gsf_600_s_bandit_1995.php",
+   "https://bikez.com/motorcycles/suzuki_gsf_600_s_bandit_1996.php"
+  ]
+ },
+ {
+  "id": "877e347c-c3c1-4452-9ea3-e99dcd82bbc4",
+  "slug": "suzuki-gsx-750-f-1990",
+  "brand": "Suzuki",
+  "model": "GSX 750 F",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "GSX 750 F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX_750_F",
+   "https://bikez.com/motorcycles/suzuki_gsx_750_f_1990.php",
+   "https://bikez.com/motorcycles/suzuki_gsx_750_f_1991.php"
+  ]
+ },
+ {
+  "id": "5c65c34e-3df7-4898-854b-df29e2f43172",
+  "slug": "suzuki-gsx-r-1100-1990",
+  "brand": "Suzuki",
+  "model": "GSX-R 1100",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "GSX-R 1100",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R_1100",
+   "https://bikez.com/motorcycles/suzuki_gsx_r_1100_1990.php",
+   "https://bikez.com/motorcycles/suzuki_gsx_r_1100_1991.php"
+  ]
+ },
+ {
+  "id": "c71e7fa9-dd82-4819-ac58-d65af24f6ef2",
+  "slug": "suzuki-gt-750-1975",
+  "brand": "Suzuki",
+  "model": "GT 750",
+  "year": 1975,
+  "category": "Vintage",
+  "search_model": "GT 750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GT_750",
+   "https://bikez.com/motorcycles/suzuki_gt_750_1975.php",
+   "https://bikez.com/motorcycles/suzuki_gt_750_1976.php"
+  ]
+ },
+ {
+  "id": "230a86e0-252a-4c6d-b203-0b3a74f867c9",
+  "slug": "suzuki-rf600r-1993",
+  "brand": "Suzuki",
+  "model": "RF600R",
+  "year": 1993,
+  "category": "Sportive",
+  "search_model": "RF 600 R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_RF_600_R",
+   "https://bikez.com/motorcycles/suzuki_rf_600_r_1993.php",
+   "https://bikez.com/motorcycles/suzuki_rf_600_r_1994.php"
+  ]
+ },
+ {
+  "id": "c7f438f1-77fe-47ad-91e8-dd179e46bfb4",
+  "slug": "suzuki-vs800-intruder-1996",
+  "brand": "Suzuki",
+  "model": "VS800 Intruder",
+  "year": 1996,
+  "category": "Custom",
+  "search_model": "VS 800 Intruder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VS_800_Intruder",
+   "https://bikez.com/motorcycles/suzuki_vs_800_intruder_1996.php",
+   "https://bikez.com/motorcycles/suzuki_vs_800_intruder_1997.php"
+  ]
+ },
+ {
+  "id": "63d9c464-02c5-40ca-9e0c-35b6d5809b50",
+  "slug": "suzuki-vx-800-1990",
+  "brand": "Suzuki",
+  "model": "VX 800",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "VX 800",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_VX_800",
+   "https://bikez.com/motorcycles/suzuki_vx_800_1990.php",
+   "https://bikez.com/motorcycles/suzuki_vx_800_1991.php"
+  ]
+ },
+ {
+  "id": "0ed5701e-9245-470a-b40f-6ff0ded035ed",
+  "slug": "suzuki-xf650-freewind-1997",
+  "brand": "Suzuki",
+  "model": "XF650 Freewind",
+  "year": 1997,
+  "category": "Trail routier",
+  "search_model": "XF 650 Freewind",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_XF_650_Freewind",
+   "https://bikez.com/motorcycles/suzuki_xf_650_freewind_1997.php",
+   "https://bikez.com/motorcycles/suzuki_xf_650_freewind_1998.php"
+  ]
+ },
+ {
+  "id": "2638412b-df26-4afb-a542-4c65fd2a706e",
+  "slug": "triumph-daytona-1200-1993",
+  "brand": "Triumph",
+  "model": "Daytona 1200",
+  "year": 1993,
+  "category": "Sportive",
+  "search_model": "Daytona 1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Daytona_1200",
+   "https://bikez.com/motorcycles/triumph_daytona_1200_1993.php",
+   "https://bikez.com/motorcycles/triumph_daytona_1200_1994.php"
+  ]
+ },
+ {
+  "id": "6da6f087-69af-4c49-8363-7b368ae66b75",
+  "slug": "triumph-thunderbird-sport-1998",
+  "brand": "Triumph",
+  "model": "Thunderbird Sport",
+  "year": 1998,
+  "category": "Roadster",
+  "search_model": "Thunderbird Sport",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Thunderbird_Sport",
+   "https://bikez.com/motorcycles/triumph_thunderbird_sport_1998.php",
+   "https://bikez.com/motorcycles/triumph_thunderbird_sport_1999.php"
+  ]
+ },
+ {
+  "id": "cbbb07e2-4b0d-4048-a2f5-9d715e9fd2d2",
+  "slug": "triumph-tiger-900-1993",
+  "brand": "Triumph",
+  "model": "Tiger 900",
+  "year": 1993,
+  "category": "Trail",
+  "search_model": "Tiger 900",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_900",
+   "https://bikez.com/motorcycles/triumph_tiger_900_1993.php",
+   "https://bikez.com/motorcycles/triumph_tiger_900_1994.php"
+  ]
+ },
+ {
+  "id": "beceb9b9-ee8c-43f0-8e84-a0b0bd820d6c",
+  "slug": "triumph-trophy-1200-1992",
+  "brand": "Triumph",
+  "model": "Trophy 1200",
+  "year": 1992,
+  "category": "Sport-GT",
+  "search_model": "Trophy 1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Triumph_Trophy_1200",
+   "https://bikez.com/motorcycles/triumph_trophy_1200_1992.php",
+   "https://bikez.com/motorcycles/triumph_trophy_1200_1993.php"
+  ]
+ },
+ {
+  "id": "a7bf46d4-8d2b-4b9e-b818-da63493fddf5",
+  "slug": "yamaha-gts-1000-1992",
+  "brand": "Yamaha",
+  "model": "GTS 1000",
+  "year": 1992,
+  "category": "Sport-GT",
+  "search_model": "GTS 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_GTS_1000",
+   "https://bikez.com/motorcycles/yamaha_gts_1000_1992.php",
+   "https://bikez.com/motorcycles/yamaha_gts_1000_1993.php"
+  ]
+ },
+ {
+  "id": "9e8b05c8-7bb2-4bcd-88d5-694b344efb3f",
+  "slug": "yamaha-fj-1200-1990",
+  "brand": "Yamaha",
+  "model": "FJ 1200",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "FJ 1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FJ_1200",
+   "https://bikez.com/motorcycles/yamaha_fj_1200_1990.php",
+   "https://bikez.com/motorcycles/yamaha_fj_1200_1991.php"
+  ]
+ },
+ {
+  "id": "d0b0ee1f-cf65-4613-89e2-666f8d2f31a0",
+  "slug": "yamaha-fzr1000-1990",
+  "brand": "Yamaha",
+  "model": "FZR1000",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "FZR 1000",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZR_1000",
+   "https://bikez.com/motorcycles/yamaha_fzr_1000_1990.php",
+   "https://bikez.com/motorcycles/yamaha_fzr_1000_1991.php"
+  ]
+ },
+ {
+  "id": "e90b28ad-5ed2-48a5-b28c-d5f78e452d9e",
+  "slug": "yamaha-fzs600-1998",
+  "brand": "Yamaha",
+  "model": "FZS600",
+  "year": 1998,
+  "category": "Roadster",
+  "search_model": "FZS 600 Fazer",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZS_600_Fazer",
+   "https://bikez.com/motorcycles/yamaha_fzs_600_fazer_1998.php",
+   "https://bikez.com/motorcycles/yamaha_fzs_600_fazer_1999.php"
+  ]
+ },
+ {
+  "id": "fcbd44fa-0f52-433c-b92c-8da5cee8e0d4",
+  "slug": "yamaha-tdm850-1991",
+  "brand": "Yamaha",
+  "model": "TDM850",
+  "year": 1991,
+  "category": "Trail",
+  "search_model": "TDM 850",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TDM_850",
+   "https://bikez.com/motorcycles/yamaha_tdm_850_1991.php",
+   "https://bikez.com/motorcycles/yamaha_tdm_850_1992.php"
+  ]
+ },
+ {
+  "id": "8f129f34-af34-4833-a041-70ab9b723f42",
+  "slug": "yamaha-trx850-1997",
+  "brand": "Yamaha",
+  "model": "TRX850",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "TRX 850",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TRX_850",
+   "https://bikez.com/motorcycles/yamaha_trx_850_1997.php",
+   "https://bikez.com/motorcycles/yamaha_trx_850_1998.php"
+  ]
+ },
+ {
+  "id": "54d90e7f-e9f5-48aa-ba41-92e95fe6af09",
+  "slug": "yamaha-v-max-1200-1990",
+  "brand": "Yamaha",
+  "model": "V-Max 1200",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VMAX 1200",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_VMAX_1200",
+   "https://bikez.com/motorcycles/yamaha_vmax_1200_1990.php",
+   "https://bikez.com/motorcycles/yamaha_vmax_1200_1991.php"
+  ]
+ },
+ {
+  "id": "8f6f17b0-5fba-43c1-be03-91176b603bb5",
+  "slug": "yamaha-xj-900-1991",
+  "brand": "Yamaha",
+  "model": "XJ 900",
+  "year": 1991,
+  "category": "Touring",
+  "search_model": "XJ 900 S Diversion",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XJ_900_S_Diversion",
+   "https://bikez.com/motorcycles/yamaha_xj_900_s_diversion_1991.php",
+   "https://bikez.com/motorcycles/yamaha_xj_900_s_diversion_1992.php"
+  ]
+ },
+ {
+  "id": "b4e7339c-f627-4107-ae09-5049f5ad7910",
+  "slug": "yamaha-xt-500-1977",
+  "brand": "Yamaha",
+  "model": "XT 500",
+  "year": 1977,
+  "category": "Trail",
+  "search_model": "XT 500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XT_500",
+   "https://bikez.com/motorcycles/yamaha_xt_500_1977.php",
+   "https://bikez.com/motorcycles/yamaha_xt_500_1978.php"
+  ]
+ },
+ {
+  "id": "0a94a57e-c589-4fad-b1de-805a540a0e78",
+  "slug": "yamaha-xt600e-1990",
+  "brand": "Yamaha",
+  "model": "XT600E",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XT 600 E",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XT_600_E",
+   "https://bikez.com/motorcycles/yamaha_xt_600_e_1990.php",
+   "https://bikez.com/motorcycles/yamaha_xt_600_e_1991.php"
+  ]
+ },
+ {
+  "id": "8171e089-aa14-4689-a0b7-dc0d1e086f3b",
+  "slug": "yamaha-xtz-660-1991",
+  "brand": "Yamaha",
+  "model": "XTZ 660",
+  "year": 1991,
+  "category": "Trail",
+  "search_model": "XTZ 660 Tenere",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XTZ_660_Tenere",
+   "https://bikez.com/motorcycles/yamaha_xtz_660_tenere_1991.php",
+   "https://bikez.com/motorcycles/yamaha_xtz_660_tenere_1992.php"
+  ]
+ },
+ {
+  "id": "995e4630-6a9c-4739-9d37-7b8f16b196eb",
+  "slug": "yamaha-xtz750-1990",
+  "brand": "Yamaha",
+  "model": "XTZ750",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XTZ 750 Super Tenere",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XTZ_750_Super_Tenere",
+   "https://bikez.com/motorcycles/yamaha_xtz_750_super_tenere_1990.php",
+   "https://bikez.com/motorcycles/yamaha_xtz_750_super_tenere_1991.php"
+  ]
+ },
+ {
+  "id": "a4d46d87-79f7-432f-9e93-8a9cb9927f40",
+  "slug": "yamaha-xv-1100-virago-1992",
+  "brand": "Yamaha",
+  "model": "XV 1100 Virago",
+  "year": 1992,
+  "category": "Custom",
+  "search_model": "XV 1100 Virago",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XV_1100_Virago",
+   "https://bikez.com/motorcycles/yamaha_xv_1100_virago_1992.php",
+   "https://bikez.com/motorcycles/yamaha_xv_1100_virago_1993.php"
+  ]
+ },
+ {
+  "id": "704a308b-670c-4ebf-8343-874765fe3463",
+  "slug": "yamaha-xv-535-virago-1990",
+  "brand": "Yamaha",
+  "model": "XV 535 Virago",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "XV 535 Virago",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XV_535_Virago",
+   "https://bikez.com/motorcycles/yamaha_xv_535_virago_1990.php",
+   "https://bikez.com/motorcycles/yamaha_xv_535_virago_1991.php"
+  ]
+ },
+ {
+  "id": "596e49d7-b168-4175-b3c5-5652b6864dd0",
+  "slug": "yamaha-xvs650-1997",
+  "brand": "Yamaha",
+  "model": "XVS650",
+  "year": 1997,
+  "category": "Custom",
+  "search_model": "XVS 650 Drag Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVS_650_Drag_Star",
+   "https://bikez.com/motorcycles/yamaha_xvs_650_drag_star_1997.php",
+   "https://bikez.com/motorcycles/yamaha_xvs_650_drag_star_1998.php"
+  ]
+ },
+ {
+  "id": "917bd295-868e-4b1e-a369-933ce8bee916",
+  "slug": "yamaha-xvz-13-aj-1997",
+  "brand": "Yamaha",
+  "model": "XVZ 13 AJ",
+  "year": 1997,
+  "category": "Touring",
+  "search_model": "XVZ 1300 Royal Star",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XVZ_1300_Royal_Star",
+   "https://bikez.com/motorcycles/yamaha_xvz_1300_royal_star_1997.php",
+   "https://bikez.com/motorcycles/yamaha_xvz_1300_royal_star_1998.php"
+  ]
+ },
+ {
+  "id": "aaa8e304-a1e6-4a77-81bf-de4bfa894ed2",
+  "slug": "yamaha-yzf-600-rj-1997",
+  "brand": "Yamaha",
+  "model": "YZF 600 RJ",
+  "year": 1997,
+  "category": "Sportive",
+  "search_model": "YZF 600 R Thundercat",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF_600_R_Thundercat",
+   "https://bikez.com/motorcycles/yamaha_yzf_600_r_thundercat_1997.php",
+   "https://bikez.com/motorcycles/yamaha_yzf_600_r_thundercat_1998.php"
+  ]
+ }
+]

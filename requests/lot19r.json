@@ -1,0 +1,170 @@
+[
+ {
+  "id": "5e23762a-380c-4d51-845d-654becfc7e2c",
+  "slug": "bmw-r-1250-rs-2019",
+  "brand": "BMW",
+  "model": "R 1250 RS",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "R 1250 Rs",
+  "pages": [
+   "https://www.motorcyclespecs.co.za/model/bmw/bmw-r1250rs-20.html",
+   "https://cyclechaos.com/wiki/BMW_R1250RS"
+  ]
+ },
+ {
+  "id": "68b9ca6f-4ce6-4a50-bf9d-bb7b5967f4c2",
+  "slug": "triumph-bonneville-speedmaster-2018",
+  "brand": "Triumph",
+  "model": "Bonneville Speedmaster",
+  "year": 2018,
+  "category": "Custom",
+  "search_model": "Bonneville Speedmaster",
+  "pages": [
+   "https://triumph-mediakits.com/en/all-motorcycles/modern-classics/2018-bonneville-speedmaster.html",
+   "https://motorcyclespecs.co.za/model/triu/Triumph_speedmaster_18.htm",
+   "https://cyclechaos.com/wiki/Triumph_Bonneville_Speedmaster"
+  ]
+ },
+ {
+  "id": "dd92a573-3880-41ba-976d-8482713013b0",
+  "slug": "kawasaki-h2-sx-et-se-2018",
+  "brand": "Kawasaki",
+  "model": "H2 SX et SE",
+  "year": 2018,
+  "category": "Sport-GT",
+  "search_model": "Ninja H2 SX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_H2-SX_SE_Ninja"
+  ]
+ },
+ {
+  "id": "cf2ed3fb-e511-4772-92d8-76bed0ed75b8",
+  "slug": "honda-cb-1100-ex-et-rs-2017",
+  "brand": "Honda",
+  "model": "CB 1100 EX et RS",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "CB1100 EX",
+  "pages": [
+   "https://cyclechaos.com/wiki/Honda_CB1100FX",
+   "https://bikez.com/motorcycles/honda_cb1100_ex_2017.php"
+  ]
+ },
+ {
+  "id": "ac42f81c-e1a0-4427-9704-b866ec038251",
+  "slug": "ducati-diavel-1260-s-2019",
+  "brand": "Ducati",
+  "model": "DIAVEL 1260 S",
+  "year": 2019,
+  "category": "Custom",
+  "search_model": "Diavel 1260 S",
+  "pages": [
+   "https://www.motorcyclespecs.co.za/model/ducati/ducati_diavel_1260_s_20.html",
+   "https://www.cyclechaos.com/wiki/Ducati_Diavel_1260_S",
+   "https://www.auto-medienportal.net/artikel/detail/48003"
+  ]
+ },
+ {
+  "id": "ef68752b-d58b-410a-a851-d28a74666d43",
+  "slug": "yamaha-tenere-700-2019",
+  "brand": "Yamaha",
+  "model": "Ténéré 700",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Tenere 700",
+  "pages": [
+   "https://www.motorcyclespecs.co.za/model/yamaha/Yamaha_tenere_700_19.html",
+   "https://www.cyclechaos.com/wiki/Yamaha_Ténéré_700"
+  ]
+ },
+ {
+  "id": "05bb9233-644d-4b20-a1ba-b9747665c3ff",
+  "slug": "ducati-1299-superleggera-2017",
+  "brand": "Ducati",
+  "model": "1299 SUPERLEGGERA",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "1299 Superleggera",
+  "pages": [
+   "https://www.motorcyclespecs.co.za/model/ducati/ducati_1299_superleggera_17_01.htm",
+   "https://cyclechaos.com/wiki/Ducati_1299_Superleggera"
+  ]
+ },
+ {
+  "id": "c0533c4b-7b8c-4224-8b2f-660e3085376f",
+  "slug": "yamaha-mt-10-sp-2017",
+  "brand": "Yamaha",
+  "model": "MT-10 SP",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "Mt-10 Sp",
+  "pages": [
+   "https://www.motorcyclespecs.co.za/model/yamaha/Yamaha_MT-10_SP_17.htm",
+   "https://www.cyclechaos.com/wiki/Yamaha_MT-10-SP"
+  ]
+ },
+ {
+  "id": "7e5de502-1b94-4878-90dd-0099a37eb1a9",
+  "slug": "triumph-bonneville-t120-ace-2019",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 ACE",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Ace",
+  "pages": [
+   "https://triumph-mediakits.com/en/news-articles/new-2019-bonneville-t120-ace.html"
+  ]
+ },
+ {
+  "id": "ee3acda6-42a3-4502-87ce-a06b24927c14",
+  "slug": "triumph-bonneville-t120-diamond-2019",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 DIAMOND",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Diamond",
+  "pages": [
+   "https://triumph-mediakits.com/en/all-motorcycles/modern-classics/2019-bonneville-t120-diamond-edition.html",
+   "https://triumph-mediakits.com/en/news-articles/new-2019-bonneville-t120-diamond-edition.html"
+  ]
+ },
+ {
+  "id": "77e69306-803e-4553-88ad-aa3687c23700",
+  "slug": "triumph-scrambler-1200-xe-2019",
+  "brand": "Triumph",
+  "model": "SCRAMBLER 1200 XE",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 Xe",
+  "pages": [
+   "https://triumph-mediakits.com/en/all-motorcycles/modern-classics/2019-scrambler-1200-xc.html",
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-triumph-scrambler-1200xe"
+  ]
+ },
+ {
+  "id": "37e9c302-46b5-4755-93cf-276057913da7",
+  "slug": "bmw-f-750-gs-2018",
+  "brand": "BMW",
+  "model": "F 750 GS",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "F 750 Gs",
+  "pages": [
+   "https://www.motorcyclespecs.co.za/model/bmw/bmw-f750gs-18.html",
+   "https://www.cyclechaos.com/wiki/BMW_F750GS"
+  ]
+ },
+ {
+  "id": "0d79125d-c0f8-40ca-9fbf-790383fc4f32",
+  "slug": "honda-cbr1000s1-2017",
+  "brand": "Honda",
+  "model": "CBR1000S1",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "CBR1000RR Fireblade SP",
+  "pages": [
+   "https://motorcyclespecs.co.za/model/Honda/honda_Cbr1000rr_sp_17.htm"
+  ]
+ }
+]

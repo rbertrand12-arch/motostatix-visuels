@@ -1,0 +1,626 @@
+[
+ {
+  "id": "87d7ccd5-58bd-415d-b049-ba17a5afbb55",
+  "slug": "yamaha-mt-07-2014",
+  "brand": "Yamaha",
+  "model": "MT-07",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Mt-07",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_mt-07_2014.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_MT-07"
+  ]
+ },
+ {
+  "id": "629e4929-d928-4fbe-aaa6-4a701b83d489",
+  "slug": "yamaha-mt-09-2014",
+  "brand": "Yamaha",
+  "model": "MT-09",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Mt-09",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_mt-09_2014.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_MT-09"
+  ]
+ },
+ {
+  "id": "ce910528-6930-48f6-807e-3aa7b2205d87",
+  "slug": "honda-nc700x-2012",
+  "brand": "Honda",
+  "model": "NC700X",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "Nc700X",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_nc700x_2012.php",
+   "https://www.cyclechaos.com/wiki/Honda_NC700X"
+  ]
+ },
+ {
+  "id": "6a95db0a-31ee-4a7b-849c-906d65322603",
+  "slug": "honda-nc700s-2012",
+  "brand": "Honda",
+  "model": "NC700S",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Nc700S",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_nc700s_2012.php",
+   "https://www.cyclechaos.com/wiki/Honda_NC700S"
+  ]
+ },
+ {
+  "id": "c713795f-9e3a-4133-8627-0e7441e1f07d",
+  "slug": "bmw-f-800-gs-adventure-2013",
+  "brand": "BMW",
+  "model": "F 800 GS ADVENTURE",
+  "year": 2013,
+  "category": "Trail",
+  "search_model": "F 800 Gs Adventure",
+  "pages": [
+   "https://bikez.com/motorcycles/bmw_f_800_gs_adventure_2013.php",
+   "https://www.cyclechaos.com/wiki/BMW_F800GS_Adventure"
+  ]
+ },
+ {
+  "id": "db7a6532-ec70-4db8-9477-b7bbeb0adf0e",
+  "slug": "bmw-g-650-gs-sertao-2012",
+  "brand": "BMW",
+  "model": "G 650 GS SERTAO",
+  "year": 2012,
+  "category": "Trail",
+  "search_model": "G 650 Gs Sertao",
+  "pages": [
+   "https://bikez.com/motorcycles/bmw_g_650_gs_sertao_2012.php",
+   "https://www.cyclechaos.com/wiki/BMW_G650GS_Sertao"
+  ]
+ },
+ {
+  "id": "cc7f728e-b3a5-45d8-865a-f02d67b9ea12",
+  "slug": "ducati-multistrada-1200-pikes-peak-2016",
+  "brand": "Ducati",
+  "model": "MULTISTRADA 1200 PIKES PEAK",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Multistrada 1200 Pikes Peak",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_multistrada_1200_s_pikes_peak_2016.php",
+   "https://www.cyclechaos.com/wiki/Ducati_Multistrada_1200_Pikes_Peak"
+  ]
+ },
+ {
+  "id": "1a2448c9-bab8-450c-8385-9c2b3817f5a8",
+  "slug": "kawasaki-vulcan-900-custom-2015",
+  "brand": "Kawasaki",
+  "model": "VULCAN 900 CUSTOM",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Vulcan 900 Custom",
+  "pages": [
+   "https://bikez.com/motorcycles/kawasaki_vulcan_900_custom_2015.php",
+   "https://www.cyclechaos.com/wiki/Kawasaki_Vulcan_900_Custom"
+  ]
+ },
+ {
+  "id": "f03d81b3-3661-41e8-aa60-d6ed7d15b73a",
+  "slug": "kawasaki-vulcan-1700-nomad-2015",
+  "brand": "Kawasaki",
+  "model": "VULCAN 1700 NOMAD",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Vulcan 1700 Nomad",
+  "pages": [
+   "https://bikez.com/motorcycles/kawasaki_vulcan_1700_nomad_2015.php",
+   "https://www.cyclechaos.com/wiki/Kawasaki_Vulcan_1700_Nomad"
+  ]
+ },
+ {
+  "id": "f6620a02-6234-4440-afba-edcfc22f9ab1",
+  "slug": "kawasaki-d-tracker-125-2013",
+  "brand": "Kawasaki",
+  "model": "D-TRACKER 125",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "D-Tracker 125",
+  "pages": [
+   "https://bikez.com/motorcycles/kawasaki_d-tracker_125_2013.php",
+   "https://www.cyclechaos.com/wiki/Kawasaki_D-Tracker_125"
+  ]
+ },
+ {
+  "id": "5e23762a-380c-4d51-845d-654becfc7e2c",
+  "slug": "bmw-r-1250-rs-2019",
+  "brand": "BMW",
+  "model": "R 1250 RS",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "R 1250 Rs",
+  "pages": [
+   "https://bikez.com/motorcycles/bmw_r_1250_rs_2019.php",
+   "https://www.cyclechaos.com/wiki/BMW_R1250RS"
+  ]
+ },
+ {
+  "id": "1d314fc1-3c5c-4bb1-a1ce-9b818d1e0860",
+  "slug": "bmw-k1600b-2017",
+  "brand": "BMW",
+  "model": "K1600B",
+  "year": 2017,
+  "category": "Touring",
+  "search_model": "K1600B",
+  "pages": [
+   "https://bikez.com/motorcycles/bmw_k_1600_b_2018.php",
+   "https://www.cyclechaos.com/wiki/BMW_K1600B"
+  ]
+ },
+ {
+  "id": "0c0363d9-a9ca-40d5-afde-356d675226c5",
+  "slug": "yamaha-xt1200z-xt1200z-super-tenere-2017",
+  "brand": "Yamaha",
+  "model": "XT1200Z (XT1200Z SUPER TENERE)",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "XT1200Z Super Tenere",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_xt1200z_super_tenere_2017.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_XT1200Z_Super_Tenere"
+  ]
+ },
+ {
+  "id": "245b0ed2-ad6a-4e7b-be8b-cb1e5470cee4",
+  "slug": "triumph-tiger-explorer-xca-2017",
+  "brand": "Triumph",
+  "model": "TIGER EXPLORER XCA",
+  "year": 2017,
+  "category": "Trail",
+  "search_model": "Tiger Explorer Xca",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_tiger_explorer_xca_2017.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_Explorer_XCA"
+  ]
+ },
+ {
+  "id": "7e5de502-1b94-4878-90dd-0099a37eb1a9",
+  "slug": "triumph-bonneville-t120-ace-2019",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 ACE",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Ace",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_bonneville_t120_ace_2019.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Bonneville_T120_Ace"
+  ]
+ },
+ {
+  "id": "ee3acda6-42a3-4502-87ce-a06b24927c14",
+  "slug": "triumph-bonneville-t120-diamond-2019",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 DIAMOND",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Diamond",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_bonneville_t120_diamond_edition_2019.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Bonneville_T120_Diamond_Edition"
+  ]
+ },
+ {
+  "id": "30ef6996-eebb-49d5-b448-1143e54f5c41",
+  "slug": "ducati-1199-panigale-r-2013",
+  "brand": "Ducati",
+  "model": "1199 PANIGALE R",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "1199 Panigale R",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_1199_panigale_r_2013.php",
+   "https://www.cyclechaos.com/wiki/Ducati_1199_Panigale_R"
+  ]
+ },
+ {
+  "id": "f472c775-e589-4ba5-a808-9c84fc35dd98",
+  "slug": "ducati-hypermotard-821-2015",
+  "brand": "Ducati",
+  "model": "Hypermotard 821",
+  "year": 2015,
+  "category": "Supermotard",
+  "search_model": "Hypermotard 821",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_hypermotard_2015.php",
+   "https://www.cyclechaos.com/wiki/Ducati_Hypermotard_821"
+  ]
+ },
+ {
+  "id": "15804f32-b7e5-449b-8118-48eeeef531b3",
+  "slug": "ducati-xdiavel-s-2016",
+  "brand": "Ducati",
+  "model": "XDIAVEL S",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Xdiavel S",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_xdiavel_s_2016.php",
+   "https://www.cyclechaos.com/wiki/Ducati_XDiavel_S"
+  ]
+ },
+ {
+  "id": "08a6f461-3836-459b-8f22-0694237b7c1f",
+  "slug": "honda-f6c-2014",
+  "brand": "Honda",
+  "model": "F6C",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "F6C",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_gold_wing_f6c_2014.php",
+   "https://www.cyclechaos.com/wiki/Honda_Gold_Wing_F6C"
+  ]
+ },
+ {
+  "id": "26570c62-e847-4b3a-a533-dbfd83c6b7b9",
+  "slug": "honda-cbr1000rr-sp-fireblade-2014",
+  "brand": "Honda",
+  "model": "CBR1000RR SP Fireblade",
+  "year": 2014,
+  "category": "Sportive",
+  "search_model": "Cbr1000Rr Sp Fireblade",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_cbr1000rr_sp_2014.php",
+   "https://www.cyclechaos.com/wiki/Honda_CBR1000RR_SP"
+  ]
+ },
+ {
+  "id": "3526fdc0-1f58-4aba-90d6-ed170a0bb784",
+  "slug": "honda-crf250m-2013",
+  "brand": "Honda",
+  "model": "CRF250M",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "Crf250M",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_crf250m_2013.php",
+   "https://www.cyclechaos.com/wiki/Honda_CRF250M"
+  ]
+ },
+ {
+  "id": "99d3f17d-6cd9-4842-b5e0-a65044356700",
+  "slug": "yamaha-xv-950-bolt-r-spec-2014",
+  "brand": "Yamaha",
+  "model": "XV 950 Bolt R-Spec",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Xv 950 Bolt R-Spec",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_bolt_r-spec_2014.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_Bolt_R-Spec"
+  ]
+ },
+ {
+  "id": "2e1b982d-8724-4d0d-a581-38e8838151b2",
+  "slug": "ducati-hypermotard-sp-2013",
+  "brand": "Ducati",
+  "model": "HYPERMOTARD SP",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "Hypermotard Sp",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_hypermotard_sp_2013.php",
+   "https://www.cyclechaos.com/wiki/Ducati_Hypermotard_SP"
+  ]
+ },
+ {
+  "id": "af02df66-ecda-421f-88e6-97789f0731f0",
+  "slug": "ducati-monster-1200-s-2014",
+  "brand": "Ducati",
+  "model": "MONSTER 1200 S",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Monster 1200 S",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_monster_1200_s_2014.php",
+   "https://www.cyclechaos.com/wiki/Ducati_Monster_1200_S"
+  ]
+ },
+ {
+  "id": "27668a12-6f3e-40f5-be0b-5a3e1e2a015e",
+  "slug": "ducati-monster-1200-r-2016",
+  "brand": "Ducati",
+  "model": "MONSTER 1200 R",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Monster 1200 R",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_monster_1200_r_2016.php",
+   "https://www.cyclechaos.com/wiki/Ducati_Monster_1200_R"
+  ]
+ },
+ {
+  "id": "568c862d-2725-44bb-88bd-986c84fa7d21",
+  "slug": "ducati-diavel-carbon-2014",
+  "brand": "Ducati",
+  "model": "DIAVEL CARBON",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Diavel Carbon",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_diavel_carbon_2014.php",
+   "https://www.cyclechaos.com/wiki/Ducati_Diavel_Carbon"
+  ]
+ },
+ {
+  "id": "73305742-7bbe-402c-b659-c7ab3405aea4",
+  "slug": "ducati-diavel-strada-2013",
+  "brand": "Ducati",
+  "model": "DIAVEL STRADA",
+  "year": 2013,
+  "category": "Custom",
+  "search_model": "Diavel Strada",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_diavel_strada_2013.php",
+   "https://www.cyclechaos.com/wiki/Ducati_Diavel_Strada"
+  ]
+ },
+ {
+  "id": "5409384a-b3df-4f7b-ba9e-3a44de396e8a",
+  "slug": "ducati-1299-panigale-s-2015",
+  "brand": "Ducati",
+  "model": "1299 PANIGALE S",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "1299 Panigale S",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_1299_panigale_s_2015.php",
+   "https://www.cyclechaos.com/wiki/Ducati_1299_Panigale_S"
+  ]
+ },
+ {
+  "id": "c442fa9c-eae7-44c7-91df-08e6e90f8586",
+  "slug": "ducati-1199-superleggera-2014",
+  "brand": "Ducati",
+  "model": "1199 SUPERLEGGERA",
+  "year": 2014,
+  "category": "Sportive",
+  "search_model": "1199 Superleggera",
+  "pages": [
+   "https://bikez.com/motorcycles/ducati_1199_superleggera_2014.php",
+   "https://www.cyclechaos.com/wiki/Ducati_1199_Superleggera"
+  ]
+ },
+ {
+  "id": "6efd921f-b50a-4a05-a43f-665cbbec9292",
+  "slug": "kawasaki-z800-2012",
+  "brand": "Kawasaki",
+  "model": "Z800",
+  "year": 2012,
+  "category": "Roadster",
+  "search_model": "Z800",
+  "pages": [
+   "https://bikez.com/motorcycles/kawasaki_z800_2013.php",
+   "https://www.cyclechaos.com/wiki/Kawasaki_Z800"
+  ]
+ },
+ {
+  "id": "938ee259-a27f-4e21-b5c1-978e63d45763",
+  "slug": "suzuki-hayabusa-2013",
+  "brand": "Suzuki",
+  "model": "Hayabusa",
+  "year": 2013,
+  "category": "Hypersport",
+  "search_model": "Hayabusa",
+  "pages": [
+   "https://bikez.com/motorcycles/suzuki_hayabusa_2013.php",
+   "https://www.cyclechaos.com/wiki/Suzuki_Hayabusa"
+  ]
+ },
+ {
+  "id": "79a807fd-ace5-4e98-b803-3fb27014cc0a",
+  "slug": "triumph-trophy-se-2013",
+  "brand": "Triumph",
+  "model": "TROPHY SE",
+  "year": 2013,
+  "category": "Touring",
+  "search_model": "Trophy Se",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_trophy_se_2013.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Trophy_SE"
+  ]
+ },
+ {
+  "id": "a571e286-40b1-430d-9e4c-842b8037c943",
+  "slug": "triumph-rocket-iii-roadster-2013",
+  "brand": "Triumph",
+  "model": "ROCKET III ROADSTER",
+  "year": 2013,
+  "category": "Custom",
+  "search_model": "Rocket Iii Roadster",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_rocket_iii_roadster_2013.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Rocket_III_Roadster"
+  ]
+ },
+ {
+  "id": "331c8ffa-4883-40ac-9bba-b8cda4fa989c",
+  "slug": "triumph-tiger-800-xcx-2015",
+  "brand": "Triumph",
+  "model": "TIGER 800 XCX",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Tiger 800 Xcx",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_tiger_800_xcx_2015.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Tiger_800_XCx"
+  ]
+ },
+ {
+  "id": "11cdbe4e-190b-4728-94fc-a05db52c5f0f",
+  "slug": "honda-cb-125-f-2015",
+  "brand": "Honda",
+  "model": "CB 125 F",
+  "year": 2015,
+  "category": "Roadster",
+  "search_model": "Cb 125 F",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_cb125f_2015.php",
+   "https://www.cyclechaos.com/wiki/Honda_CB125F"
+  ]
+ },
+ {
+  "id": "34f6a871-b7ff-43cb-90f7-379411bdf9df",
+  "slug": "honda-msx-125-2014",
+  "brand": "Honda",
+  "model": "MSX 125",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Msx 125",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_msx125_2014.php",
+   "https://www.cyclechaos.com/wiki/Honda_MSX125"
+  ]
+ },
+ {
+  "id": "a2c23c8a-c1f0-49b4-8800-580052a20c8c",
+  "slug": "yamaha-tracer-700-2016",
+  "brand": "Yamaha",
+  "model": "Tracer 700",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "Tracer 700",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_tracer_700_2016.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_Tracer_700"
+  ]
+ },
+ {
+  "id": "3ae003a2-e486-4d5c-a3ef-efe1ffa973c9",
+  "slug": "yamaha-yzf-r125a-2015",
+  "brand": "Yamaha",
+  "model": "YZF-R125A",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "Yzf-R125A",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_yzf-r125_2015.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R125"
+  ]
+ },
+ {
+  "id": "0b39ddd3-6fce-4231-a6e4-3acc4b44af6d",
+  "slug": "yamaha-yzf-r3a-2015",
+  "brand": "Yamaha",
+  "model": "YZF-R3A",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "Yzf-R3A",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_yzf-r3_2015.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_YZF-R3"
+  ]
+ },
+ {
+  "id": "952a20cb-c441-49c9-a4c7-36977102059a",
+  "slug": "triumph-1050-speed-triple-2016",
+  "brand": "Triumph",
+  "model": "1050 Speed Triple",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "1050 Speed Triple",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_speed_triple_2016.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Speed_Triple"
+  ]
+ },
+ {
+  "id": "ffee7936-20de-4dd6-9370-39f690ef6d39",
+  "slug": "triumph-bonneville-t120-black-2016",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 BLACK",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Black",
+  "pages": [
+   "https://bikez.com/motorcycles/triumph_bonneville_t120_black_2016.php",
+   "https://www.cyclechaos.com/wiki/Triumph_Bonneville_T120_Black"
+  ]
+ },
+ {
+  "id": "08df96aa-2d1d-481a-b018-80d51d09b289",
+  "slug": "honda-cb500fa-2013",
+  "brand": "Honda",
+  "model": "CB500FA",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Cb500Fa",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_cb500f_2013.php",
+   "https://www.cyclechaos.com/wiki/Honda_CB500F"
+  ]
+ },
+ {
+  "id": "ee7070f4-199e-4efc-86be-198429344fb5",
+  "slug": "honda-cb500xa-2013",
+  "brand": "Honda",
+  "model": "CB500XA",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Cb500Xa",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_cb500x_2013.php",
+   "https://www.cyclechaos.com/wiki/Honda_CB500X"
+  ]
+ },
+ {
+  "id": "1d4de65e-1879-49b7-b85b-949d640d7060",
+  "slug": "honda-cbr500ra-2013",
+  "brand": "Honda",
+  "model": "CBR500RA",
+  "year": 2013,
+  "category": "Sportive",
+  "search_model": "Cbr500Ra",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_cbr500r_2013.php",
+   "https://www.cyclechaos.com/wiki/Honda_CBR500R"
+  ]
+ },
+ {
+  "id": "24abf91f-4488-4682-8e07-ee72e5d3f8e4",
+  "slug": "honda-cbr300ra-2015",
+  "brand": "Honda",
+  "model": "CBR300RA",
+  "year": 2015,
+  "category": "Sportive",
+  "search_model": "Cbr300Ra",
+  "pages": [
+   "https://bikez.com/motorcycles/honda_cbr300r_2015.php",
+   "https://www.cyclechaos.com/wiki/Honda_CBR300R"
+  ]
+ },
+ {
+  "id": "f98b8ca8-1ea3-4e02-9de1-bcd4de1be0bc",
+  "slug": "yamaha-fazer8-2016",
+  "brand": "Yamaha",
+  "model": "Fazer8",
+  "year": 2016,
+  "category": "Sport-GT",
+  "search_model": "Fazer8",
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_fz8_2016.php",
+   "https://www.cyclechaos.com/wiki/Yamaha_FZ8"
+  ]
+ },
+ {
+  "id": "3ea3171f-b6e9-4399-a412-eb5149cf3fdf",
+  "slug": "suzuki-dl650xa-2015",
+  "brand": "Suzuki",
+  "model": "DL650XA",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Dl650Xa",
+  "pages": [
+   "https://bikez.com/motorcycles/suzuki_v-strom_650xt_2015.php",
+   "https://www.cyclechaos.com/wiki/Suzuki_V-Strom_650XT"
+  ]
+ }
+]

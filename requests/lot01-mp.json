@@ -1,0 +1,454 @@
+[
+ {
+  "id": "149a630a-02f5-448e-aacd-9062e034b188",
+  "slug": "bmw-f-450-r-2027",
+  "brand": "BMW",
+  "model": "F 450 R",
+  "year": 2027,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "a6a06f5a-7eb7-49e8-b7ec-5a198db0cdeb",
+  "slug": "bmw-f-450-gs-2026",
+  "brand": "BMW",
+  "model": "F 450 GS",
+  "year": 2026,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "1e6b4c0b-56c8-4626-8388-ae927af53f8b",
+  "slug": "bmw-r-1300-r-2026",
+  "brand": "BMW",
+  "model": "R 1300 R",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "01ddf9a0-ecd1-419f-8200-1b3ff7a24671",
+  "slug": "bmw-r-1300-rs-2026",
+  "brand": "BMW",
+  "model": "R 1300 RS",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "957223f6-cd5e-497b-bb84-e4796505f700",
+  "slug": "bmw-r-1300-rt-2026",
+  "brand": "BMW",
+  "model": "R 1300 RT",
+  "year": 2026,
+  "category": "Touring",
+  "pages": []
+ },
+ {
+  "id": "ea8efab7-b11b-423c-b64a-03e714778b27",
+  "slug": "bmw-f-900-r-2025",
+  "brand": "BMW",
+  "model": "F 900 R",
+  "year": 2025,
+  "category": "Roadster",
+  "pages": [
+   "https://www.motoplanete.com/bmw/10955/F-900-R-2025/contact.html"
+  ]
+ },
+ {
+  "id": "b19ee090-fdb7-4e05-aa00-6b3f17e4a671",
+  "slug": "ducati-desertx-v2-2026",
+  "brand": "Ducati",
+  "model": "DesertX (V2)",
+  "year": 2026,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "0b9b37f3-4053-4794-b869-43fbcfa1ba31",
+  "slug": "ducati-desmo450-eds-2026",
+  "brand": "Ducati",
+  "model": "DESMO450 EDS",
+  "year": 2026,
+  "category": "Enduro",
+  "pages": []
+ },
+ {
+  "id": "e6bcc5d9-024d-4544-a043-7c530c29d883",
+  "slug": "ducati-hypermotard-v2-2026",
+  "brand": "Ducati",
+  "model": "Hypermotard V2",
+  "year": 2026,
+  "category": "Supermotard",
+  "pages": []
+ },
+ {
+  "id": "4097fa0e-119a-40c9-8bb5-a6fc32e80e58",
+  "slug": "ducati-hypermotard-v2-sp-2026",
+  "brand": "Ducati",
+  "model": "Hypermotard V2 SP",
+  "year": 2026,
+  "category": "Supermotard",
+  "pages": []
+ },
+ {
+  "id": "6f216f1e-1052-4724-a9f0-58ad20669f5f",
+  "slug": "ducati-monster-890-2026",
+  "brand": "Ducati",
+  "model": "Monster 890",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "43a15332-abd4-4669-898b-6590a707db66",
+  "slug": "ducati-panigale-v2-mm93-2026",
+  "brand": "Ducati",
+  "model": "Panigale V2 MM93",
+  "year": 2026,
+  "category": "Sportive",
+  "pages": []
+ },
+ {
+  "id": "e379d19f-346a-411d-80b2-61725cb1fcd7",
+  "slug": "ducati-panigale-v4-lamborghini-2026",
+  "brand": "Ducati",
+  "model": "Panigale V4 Lamborghini",
+  "year": 2026,
+  "category": "Sportive",
+  "pages": []
+ },
+ {
+  "id": "e0744245-8f2d-4e7a-851e-346ca4cf2e29",
+  "slug": "honda-cb1000f-2026",
+  "brand": "Honda",
+  "model": "CB1000F",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "25195d64-322f-4324-ac35-3be22464ae5e",
+  "slug": "honda-cb1000gt-2026",
+  "brand": "Honda",
+  "model": "CB1000GT",
+  "year": 2026,
+  "category": "Sport-GT",
+  "pages": []
+ },
+ {
+  "id": "0b3cbc88-e9fb-4ffd-bc04-15b53fc5b8c5",
+  "slug": "honda-cb750-hornet-e-clutch-2026",
+  "brand": "Honda",
+  "model": "CB750 Hornet E-Clutch",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "89a53f22-40ec-461e-929d-661d468c3075",
+  "slug": "honda-cb750ac-2026",
+  "brand": "Honda",
+  "model": "CB750AC",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "a55c2bbb-ecc6-4e8c-af3d-d1686cca895f",
+  "slug": "honda-evf9018-2026",
+  "brand": "Honda",
+  "model": "EVF9018",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "74bf2ad6-3a8f-4be9-9e46-4227c2c12919",
+  "slug": "honda-evp4-2026",
+  "brand": "Honda",
+  "model": "EVP4",
+  "year": 2026,
+  "category": "Scooter",
+  "pages": []
+ },
+ {
+  "id": "d9f8e4cf-b7bd-47bd-ba75-9662b7b0b94c",
+  "slug": "kawasaki-kle500-2026",
+  "brand": "Kawasaki",
+  "model": "KLE500",
+  "year": 2026,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "be540535-bd58-4ab7-8e9e-5aa0f8ce2987",
+  "slug": "kawasaki-z650-s-2026",
+  "brand": "Kawasaki",
+  "model": "Z650 S",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "248077f2-e1a2-4ad2-8c1c-9cd7a486465c",
+  "slug": "kawasaki-z900rs-2026",
+  "brand": "Kawasaki",
+  "model": "Z900RS",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "da0b9bc8-8d67-4da3-97d9-91c19ff93260",
+  "slug": "kawasaki-versys-1100-2025",
+  "brand": "Kawasaki",
+  "model": "Versys 1100",
+  "year": 2025,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "db685e7c-e69a-43c6-99ed-cc83cdd4e8ae",
+  "slug": "kawasaki-versys-1100-s-2025",
+  "brand": "Kawasaki",
+  "model": "Versys 1100 S",
+  "year": 2025,
+  "category": "Trail routier",
+  "pages": []
+ },
+ {
+  "id": "ab22ae6e-72b6-4918-82f7-0d94b4f875ef",
+  "slug": "kawasaki-versys-1100-se-2025",
+  "brand": "Kawasaki",
+  "model": "Versys 1100 SE",
+  "year": 2025,
+  "category": "Trail routier",
+  "pages": []
+ },
+ {
+  "id": "ea2535ec-c213-4e81-9010-9cdd712edef9",
+  "slug": "ktm-690-rally-2027",
+  "brand": "KTM",
+  "model": "690 Rally",
+  "year": 2027,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "29400e0e-fb1f-45d2-a566-3bff12288727",
+  "slug": "ktm-1390-super-duke-rr-2026",
+  "brand": "KTM",
+  "model": "1390 Super Duke RR",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "d615cdc2-3c49-4f8a-ae85-9cd3f5f349cd",
+  "slug": "ktm-990-rc-r-2026",
+  "brand": "KTM",
+  "model": "990 RC R",
+  "year": 2026,
+  "category": "Sportive",
+  "pages": []
+ },
+ {
+  "id": "7cebb518-ee3d-494c-a10e-900b5337f09b",
+  "slug": "ktm-freeride-e-2026",
+  "brand": "KTM",
+  "model": "Freeride E",
+  "year": 2026,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "f8b18601-aff9-42d8-8469-8db8fe9b2989",
+  "slug": "ktm-125-smc-r-2025",
+  "brand": "KTM",
+  "model": "125 SMC R",
+  "year": 2025,
+  "category": "Supermotard",
+  "pages": []
+ },
+ {
+  "id": "c1ac454c-5aba-4371-913e-fcafcd2050ec",
+  "slug": "ktm-1390-super-adventure-s-2025",
+  "brand": "KTM",
+  "model": "1390 Super Adventure S",
+  "year": 2025,
+  "category": "Trail routier",
+  "pages": []
+ },
+ {
+  "id": "1fcc937d-ff33-4022-9318-9c54778df77a",
+  "slug": "suzuki-sv-7gx-2026",
+  "brand": "Suzuki",
+  "model": "SV-7GX",
+  "year": 2026,
+  "category": "Trail routier",
+  "pages": []
+ },
+ {
+  "id": "fac7d990-6c88-422a-940a-86aee3a31ec5",
+  "slug": "suzuki-sv650gx-2026",
+  "brand": "Suzuki",
+  "model": "SV650GX",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "9d093d5c-9321-4640-b84c-313ba149aafc",
+  "slug": "suzuki-dr-z4s-2025",
+  "brand": "Suzuki",
+  "model": "DR-Z4S",
+  "year": 2025,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "cae65b8f-fd9c-42b9-860c-622d89c6008d",
+  "slug": "suzuki-gsx-8t-2025",
+  "brand": "Suzuki",
+  "model": "GSX-8T",
+  "year": 2025,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "d89f8e7f-9e96-41bd-a22f-78350f345814",
+  "slug": "suzuki-gsx-8tt-2025",
+  "brand": "Suzuki",
+  "model": "GSX-8TT",
+  "year": 2025,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "69d3ca19-c1fc-40f6-aaee-fe70fbbf8ff6",
+  "slug": "suzuki-gsx800t-2025",
+  "brand": "Suzuki",
+  "model": "GSX800T",
+  "year": 2025,
+  "category": "Néo-rétro",
+  "pages": []
+ },
+ {
+  "id": "4c92816a-d498-4e05-8c79-e43400f7c8ec",
+  "slug": "suzuki-gsx-8r-2024",
+  "brand": "Suzuki",
+  "model": "GSX-8R",
+  "year": 2024,
+  "category": "Sportive",
+  "pages": []
+ },
+ {
+  "id": "df2397e1-849f-4bde-8117-05591c29c265",
+  "slug": "triumph-bonneville-t40-2027",
+  "brand": "Triumph",
+  "model": "Bonneville T40",
+  "year": 2027,
+  "category": "Néo-rétro",
+  "pages": []
+ },
+ {
+  "id": "18daf292-2ee1-4355-ae55-503378d3f900",
+  "slug": "triumph-scrambler-400-xc-2026",
+  "brand": "Triumph",
+  "model": "Scrambler 400 XC",
+  "year": 2026,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "512e11e1-1d59-43b4-bc57-ac8382ea848f",
+  "slug": "triumph-street-triple-765-rx-2026",
+  "brand": "Triumph",
+  "model": "Street Triple 765 RX",
+  "year": 2026,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "d07a86a9-eb6c-4ba1-bba6-3a0329b92f00",
+  "slug": "triumph-tf-250-e-2026",
+  "brand": "Triumph",
+  "model": "TF 250-E",
+  "year": 2026,
+  "category": "Enduro",
+  "pages": []
+ },
+ {
+  "id": "3dc4befb-2b00-4f28-87c5-1471e79a2968",
+  "slug": "triumph-tf-450-e-2026",
+  "brand": "Triumph",
+  "model": "TF 450-E",
+  "year": 2026,
+  "category": "Enduro",
+  "pages": []
+ },
+ {
+  "id": "c488aec6-4f91-4f5a-94dd-9d2db729dd7a",
+  "slug": "triumph-thruxton-400-2026",
+  "brand": "Triumph",
+  "model": "Thruxton 400",
+  "year": 2026,
+  "category": "Sportive",
+  "pages": []
+ },
+ {
+  "id": "52c2de13-856d-4ea0-94d2-5f27eab9fecb",
+  "slug": "yamaha-nmax-155-2026",
+  "brand": "Yamaha",
+  "model": "NMAX 155",
+  "year": 2026,
+  "category": "Scooter",
+  "pages": []
+ },
+ {
+  "id": "45c08bac-ccff-41c3-9aba-7de75dc4e3e2",
+  "slug": "yamaha-tracer-7-y-amt-2026",
+  "brand": "Yamaha",
+  "model": "Tracer 7 Y-AMT",
+  "year": 2026,
+  "category": "Trail",
+  "pages": []
+ },
+ {
+  "id": "9a61c5fe-a0f9-4a5e-a80e-be0f4cb0d2cb",
+  "slug": "yamaha-wr125-a-2026",
+  "brand": "Yamaha",
+  "model": "WR125-A",
+  "year": 2026,
+  "category": "Enduro",
+  "pages": []
+ },
+ {
+  "id": "868b8f3c-496b-4c33-a70e-7ac6ea52f906",
+  "slug": "yamaha-mt-07-2025",
+  "brand": "Yamaha",
+  "model": "MT-07",
+  "year": 2025,
+  "category": "Roadster",
+  "pages": []
+ },
+ {
+  "id": "ef326709-40b8-4083-87d0-e0b65bec96d4",
+  "slug": "yamaha-nmax-125-2025",
+  "brand": "Yamaha",
+  "model": "NMAX 125",
+  "year": 2025,
+  "category": "Scooter",
+  "pages": []
+ },
+ {
+  "id": "ed45384c-725a-4a8b-959d-49776ab92d56",
+  "slug": "yamaha-r9-2025",
+  "brand": "Yamaha",
+  "model": "R9",
+  "year": 2025,
+  "category": "Sportive",
+  "pages": []
+ }
+]

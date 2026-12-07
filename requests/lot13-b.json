@@ -1,0 +1,645 @@
+[
+ {
+  "id": "2613896b-cab1-4e9e-827c-2869d5c56476",
+  "slug": "benelli-imperiale-400-2020",
+  "brand": "Benelli",
+  "model": "Imperiale 400",
+  "year": 2020,
+  "category": "Néo-rétro",
+  "search_model": "400 Imperiale",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/imperiale-400"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "2a2a67e5-4716-4f9a-9f67-8d2083f603ba",
+  "slug": "benelli-leoncino-800-2022",
+  "brand": "Benelli",
+  "model": "Leoncino 800",
+  "year": 2022,
+  "category": "Néo-rétro",
+  "search_model": "Leoncino 800",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/leoncino-800"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "2c161984-315f-4395-ac76-547942f4bab0",
+  "slug": "benelli-leoncino-bobber-400-2025",
+  "brand": "Benelli",
+  "model": "Leoncino Bobber 400",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "Leoncino Bobber 400",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/leoncino-bobber-400",
+   "https://www.benelli.com/fr-fr/products/leoncino-bobber"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "a3840073-1c1c-440b-914f-c8b1efe0815b",
+  "slug": "benelli-tornado-500-2024",
+  "brand": "Benelli",
+  "model": "Tornado 500",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "TNT 500",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/tornado-naked-twin-500",
+   "https://www.benelli.com/fr-fr/products/tnt-500"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "a12785f6-7e1d-4db4-b44b-04e769184e59",
+  "slug": "benelli-tornado-naked-twin-550-2026",
+  "brand": "Benelli",
+  "model": "Tornado Naked Twin 550",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Tornado Naked Twin 550",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/tornado-naked-twin-550",
+   "https://www.benelli.com/fr-fr/products/tornado-550"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "244b5974-b3f6-4d24-9356-c1dcb3f16f7e",
+  "slug": "benelli-trk-702-2024",
+  "brand": "Benelli",
+  "model": "TRK 702",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "TRK 702",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/trk-702"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "ec18a24b-67ba-4e6e-a5fa-f33ca647a4d8",
+  "slug": "benelli-trk-702-x-2024",
+  "brand": "Benelli",
+  "model": "TRK 702 X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "TRK 702 X",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/trk-702-x"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "e7ade1f5-d97e-40ab-8e86-82287c1c9f1b",
+  "slug": "benelli-trk-902-xplorer-2026",
+  "brand": "Benelli",
+  "model": "TRK 902 Xplorer",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "TRK 902 Xplorer",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/trk-902-xplorer"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php"
+ },
+ {
+  "id": "5ee369af-bfba-47c2-b89c-c77b2d1a3e5e",
+  "slug": "brixton-cromwell-1200-2022",
+  "brand": "Brixton",
+  "model": "Cromwell 1200",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Cromwell 1200",
+  "pages": [
+   "https://www.brixton-motorcycles.com/fr/cromwell-1200"
+  ]
+ },
+ {
+  "id": "edaf90ac-3f35-4bd5-b6ef-98a4b47c535f",
+  "slug": "brixton-crossfire-500-2020",
+  "brand": "Brixton",
+  "model": "Crossfire 500",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Crossfire 500",
+  "pages": [
+   "https://www.brixton-motorcycles.com/fr/crossfire-500"
+  ]
+ },
+ {
+  "id": "f2f42ead-cd44-4229-845d-b8f8b20843dd",
+  "slug": "macbor-rockster-125-et-evo-2023",
+  "brand": "Macbor",
+  "model": "Rockster 125 et EVO",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Rockster 125",
+  "pages": []
+ },
+ {
+  "id": "da695c46-498c-44a1-84cd-2718fc21da36",
+  "slug": "macbor-shifter-125-evo-2026",
+  "brand": "Macbor",
+  "model": "Shifter 125 EVO",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "Shifter 125",
+  "pages": []
+ },
+ {
+  "id": "8b68fb01-5e74-48e7-af50-6b19cac40eda",
+  "slug": "mash-400-adventure-2015",
+  "brand": "Mash",
+  "model": "400 Adventure",
+  "year": 2015,
+  "category": "Trail",
+  "search_model": "Adventure 400",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "44481708-6a81-4752-b982-449afa05d73e",
+  "slug": "mash-400-five-hundred-et-scrambler-2019",
+  "brand": "Mash",
+  "model": "400 Five Hundred et Scrambler",
+  "year": 2019,
+  "category": "Néo-rétro",
+  "search_model": "Five Hundred",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "45746488-3d35-40fc-b071-fb6394779415",
+  "slug": "mash-black-seven-125-2017",
+  "brand": "Mash",
+  "model": "Black Seven 125",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "Black Seven 125",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "996871fd-8e57-4ad4-b7da-0189c0454f77",
+  "slug": "mash-fr-750-2025",
+  "brand": "Mash",
+  "model": "FR 750",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "FR 750",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "bd501af7-07b8-4425-9178-0644bcc13e99",
+  "slug": "mash-gt-750-2025",
+  "brand": "Mash",
+  "model": "GT 750",
+  "year": 2025,
+  "category": "Touring",
+  "search_model": "GT 750",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "fe828960-24cc-4303-8a5e-54141ad0e540",
+  "slug": "mash-k-750-2025",
+  "brand": "Mash",
+  "model": "K 750",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "K 750",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "8deb645c-f5c8-4b08-9100-24d14705606e",
+  "slug": "mash-seventy-five-125-2017",
+  "brand": "Mash",
+  "model": "Seventy Five 125",
+  "year": 2017,
+  "category": "Néo-rétro",
+  "search_model": "Seventy Five 125",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "504bf189-e867-478a-ad91-877701a8b102",
+  "slug": "mash-six-hundred-650-2022",
+  "brand": "Mash",
+  "model": "Six Hundred 650",
+  "year": 2022,
+  "category": "Néo-rétro",
+  "search_model": "Six Hundred",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "9783b2b1-f9dd-4e59-aa7f-69488fe72295",
+  "slug": "mash-tt40-caf-racer-2016",
+  "brand": "Mash",
+  "model": "TT40 Café Racer",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "TT40",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "f3f81b3f-c0b0-48fb-b7e0-11d37ed9fcbd",
+  "slug": "mash-x-ride-650-2022",
+  "brand": "Mash",
+  "model": "X-Ride 650",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "X-Ride 650",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php"
+ },
+ {
+  "id": "15444a2f-4454-48a0-a3d1-119e3f0e9c99",
+  "slug": "mbp-c1002v-2023",
+  "brand": "MBP",
+  "model": "C1002V",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "C1002V",
+  "pages": []
+ },
+ {
+  "id": "d0089d09-8533-40d8-85da-23bea9d65c71",
+  "slug": "mbp-t1002v-2023",
+  "brand": "MBP",
+  "model": "T1002V",
+  "year": 2023,
+  "category": "Trail routier",
+  "search_model": "T1002V",
+  "pages": []
+ },
+ {
+  "id": "f8c97ac5-c359-43ea-9704-315cff950a54",
+  "slug": "morbidelli-t1002v-2025",
+  "brand": "Morbidelli",
+  "model": "T1002V",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "T1002V",
+  "pages": []
+ },
+ {
+  "id": "24743aaf-aed6-40fe-8ad8-205e9ea90268",
+  "slug": "morbidelli-t1002vx-2025",
+  "brand": "Morbidelli",
+  "model": "T1002VX",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "T1002VX",
+  "pages": []
+ },
+ {
+  "id": "595d4538-51da-4823-9727-fe71de944599",
+  "slug": "morbidelli-t502x-2026",
+  "brand": "Morbidelli",
+  "model": "T502X",
+  "year": 2026,
+  "category": "Trail routier",
+  "search_model": "T502X",
+  "pages": []
+ },
+ {
+  "id": "e429839e-5a38-4846-b7ab-8a5271fbd9ab",
+  "slug": "moto-morini-3-1-2-sport-2026",
+  "brand": "Moto Morini",
+  "model": "3 1/2 Sport",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "3 1/2 Sport",
+  "pages": [
+   "https://motomorini.eu/model/350-sport/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "f3b66c40-8128-499e-9657-2421d1741a94",
+  "slug": "moto-morini-alltrhike-2026",
+  "brand": "Moto Morini",
+  "model": "Alltrhike",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Alltrhike",
+  "pages": [
+   "https://motomorini.eu/model/alltrhike/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php",
+  "images": [
+   {
+    "url": "https://motomorini.eu/wp-content/uploads/2025/07/Allthrike-right-profile_2-1280x890.png",
+    "page": "https://motomorini.eu/"
+   }
+  ]
+ },
+ {
+  "id": "6c00c7b8-633a-4c0a-8fa9-994e20873f90",
+  "slug": "moto-morini-calibro-2024",
+  "brand": "Moto Morini",
+  "model": "Calibro",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Calibro",
+  "pages": [
+   "https://motomorini.eu/model/new-calibro-custom/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "d4a52c3b-17f2-4903-a1ef-95d00b0d57b8",
+  "slug": "moto-morini-corsaro-2025",
+  "brand": "Moto Morini",
+  "model": "Corsaro",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Corsaro",
+  "pages": [
+   "https://motomorini.eu/model/corsaro/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "63074f89-3fc4-4598-b7bd-3365a1796d22",
+  "slug": "moto-morini-corsaro-gt-2025",
+  "brand": "Moto Morini",
+  "model": "Corsaro GT",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "Corsaro GT",
+  "pages": [
+   "https://motomorini.eu/model/corsaro-gt/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php",
+  "images": [
+   {
+    "url": "https://motomorini.eu/wp-content/uploads/2024/11/Corsaro-GT-right-profile-3-1280x890.png",
+    "page": "https://motomorini.eu/"
+   }
+  ]
+ },
+ {
+  "id": "d08997b2-6664-492f-9fd7-6fa35b285294",
+  "slug": "moto-morini-corsaro-sport-2025",
+  "brand": "Moto Morini",
+  "model": "Corsaro Sport",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "Corsaro Sport",
+  "pages": [
+   "https://motomorini.eu/model/corsaro-sport/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php",
+  "images": [
+   {
+    "url": "https://motomorini.eu/wp-content/uploads/2024/11/Corsaro-sport-right-profile-2-1280x890.png",
+    "page": "https://motomorini.eu/"
+   }
+  ]
+ },
+ {
+  "id": "5cfaebb6-d2e4-4f2b-b377-1fcbb78df62a",
+  "slug": "moto-morini-rumble-2026",
+  "brand": "Moto Morini",
+  "model": "Rumble",
+  "year": 2026,
+  "category": "Custom",
+  "search_model": "Rumble",
+  "pages": [
+   "https://motomorini.eu/model/rumble/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "9238b658-3276-47d4-8d66-f8bebcbbbbe9",
+  "slug": "moto-morini-seiemmezzo-2023",
+  "brand": "Moto Morini",
+  "model": "Seiemmezzo",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "Seiemmezzo STR",
+  "pages": [
+   "https://motomorini.eu/model/seiemmezzo-str/",
+   "https://motomorini.eu/model/seiemmezzo-scr/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "a2c3b6e9-e044-4042-9026-83ed4491c685",
+  "slug": "moto-morini-x-cape-1200-2025",
+  "brand": "Moto Morini",
+  "model": "X-Cape 1200",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "X-Cape 1200",
+  "pages": [
+   "https://motomorini.eu/model/x-cape-1200/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php",
+  "images": [
+   {
+    "url": "https://motomorini.eu/wp-content/uploads/2024/10/X-Cape-1200-right-profile_white1-1280x890.png",
+    "page": "https://motomorini.eu/"
+   }
+  ]
+ },
+ {
+  "id": "a4ca63e9-c190-4da1-8e46-f6c744049e63",
+  "slug": "moto-morini-x-cape-649-2022",
+  "brand": "Moto Morini",
+  "model": "X-Cape 649",
+  "year": 2022,
+  "category": "Trail routier",
+  "search_model": "X-Cape 649",
+  "pages": [
+   "https://motomorini.eu/model/x-cape/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php"
+ },
+ {
+  "id": "c5c6c032-0157-4277-b1e8-ccaca7bc9eed",
+  "slug": "moto-morini-x-cape-700-2025",
+  "brand": "Moto Morini",
+  "model": "X-Cape 700",
+  "year": 2025,
+  "category": "Trail routier",
+  "search_model": "X-Cape 700",
+  "pages": [
+   "https://motomorini.eu/model/x-cape-700/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/35/2025/morini.php",
+  "images": [
+   {
+    "url": "https://motomorini.eu/wp-content/uploads/2024/10/X-Cape-700-right-profile_red-passion-3-1280x890.png",
+    "page": "https://motomorini.eu/"
+   }
+  ]
+ },
+ {
+  "id": "a8656f4f-8f18-44c8-8e42-5ba2d628f383",
+  "slug": "niu-rqi-sport-2024",
+  "brand": "NIU",
+  "model": "RQI Sport",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "RQi",
+  "pages": []
+ },
+ {
+  "id": "e5aa8a72-524b-4b98-b888-285ccb7f8885",
+  "slug": "qj-motor-srk-600-rs-2025",
+  "brand": "QJ Motor",
+  "model": "SRK 600 RS",
+  "year": 2025,
+  "category": "Sportive",
+  "search_model": "SRK 600 RS",
+  "pages": [
+   "https://qjmotor.fr/product/srk-600-rs/"
+  ]
+ },
+ {
+  "id": "f3a475f4-bb7f-472e-bb52-36fbdbf2ce6b",
+  "slug": "qj-motor-srt-800-sx-2024",
+  "brand": "QJ Motor",
+  "model": "SRT 800 SX",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "SRT 800 SX",
+  "pages": [
+   "https://qjmotor.fr/product/srt-800-sx/",
+   "https://qjmotor.fr/product/srt-800-sx-touring/"
+  ]
+ },
+ {
+  "id": "44ec219c-4fe3-411d-bdd8-ed164d92851a",
+  "slug": "swm-440-gran-turismo-2016",
+  "brand": "SWM",
+  "model": "440 Gran Turismo",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "Gran Turismo 440",
+  "pages": []
+ },
+ {
+  "id": "7c9dcb7f-0a20-43cc-98ec-2d9757a6bc98",
+  "slug": "voge-525-acx-2023",
+  "brand": "Voge",
+  "model": "525 ACX",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "525 ACX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "9321d043-7210-40d6-af60-0b8b2f5bb260",
+  "slug": "voge-525-dsx-2023",
+  "brand": "Voge",
+  "model": "525 DSX",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "525 DSX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "2116a923-2041-4202-bc6b-3ca1a0490b4d",
+  "slug": "voge-525-r-2023",
+  "brand": "Voge",
+  "model": "525 R",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "525 R",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "dd771831-b5cb-4c0c-954f-9d087ee87a28",
+  "slug": "voge-ds-800x-rally-2025",
+  "brand": "Voge",
+  "model": "DS 800X Rally",
+  "year": 2025,
+  "category": "Trail",
+  "search_model": "800 DSX Rally",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "ac1195d6-6637-4cb3-905b-2cf815b2c61f",
+  "slug": "voge-ds900x-2024",
+  "brand": "Voge",
+  "model": "DS900X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "900 DSX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "1cb5c74e-d7fb-4f31-8529-3a0a61d9ca66",
+  "slug": "voge-sr4-max-2023",
+  "brand": "Voge",
+  "model": "SR4 Max",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "SR4 Max",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php"
+ },
+ {
+  "id": "a5366ec0-bc56-46df-91de-2e546f3f409a",
+  "slug": "zontes-125-gk-2023",
+  "brand": "Zontes",
+  "model": "125 GK",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "125 GK",
+  "pages": [
+   "https://www.zontes.fr/moto-125cc/125-gk/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/107/2025/zontes.php"
+ },
+ {
+  "id": "d59127c8-c483-44a6-834a-87e702d73613",
+  "slug": "zontes-310-v-2019",
+  "brand": "Zontes",
+  "model": "310 V",
+  "year": 2019,
+  "category": "Custom",
+  "search_model": "310 V",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/107/2025/zontes.php"
+ },
+ {
+  "id": "a81cd90e-47a9-4012-a2a9-078ea8119e22",
+  "slug": "zontes-350-e-2023",
+  "brand": "Zontes",
+  "model": "350 E",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "350 E",
+  "pages": [
+   "https://www.zontes.fr/scooter-350cc/350-e/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/107/2025/zontes.php"
+ },
+ {
+  "id": "a304ac6e-7c82-49a6-8f40-f92337be4f4a",
+  "slug": "zxmoto-500rr-2026",
+  "brand": "ZXMOTO",
+  "model": "500RR",
+  "year": 2026,
+  "category": "Sportive",
+  "search_model": "500RR",
+  "pages": []
+ }
+]

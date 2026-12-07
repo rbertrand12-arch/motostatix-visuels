@@ -1,0 +1,502 @@
+[
+ {
+  "id": "b6649142-953a-4a4c-ad49-ac2934cb1c3e",
+  "slug": "aprilia-tuareg-660-2022",
+  "brand": "Aprilia",
+  "model": "Tuareg 660",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tuareg 660",
+  "pages": []
+ },
+ {
+  "id": "8d69efcd-de79-4a98-aa23-749bd46a8a1a",
+  "slug": "bmw-m-1000-xr-2024",
+  "brand": "BMW",
+  "model": "M 1000 XR",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "M 1000 XR",
+  "pages": []
+ },
+ {
+  "id": "af0cbab7-ca2b-4fd3-8fb6-f5f0c6334c23",
+  "slug": "ducati-streetfighter-v4-2025",
+  "brand": "Ducati",
+  "model": "Streetfighter V4",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Streetfighter V4",
+  "pages": []
+ },
+ {
+  "id": "56f0c45c-ce64-43ee-9042-750eb951a008",
+  "slug": "harley-davidson-pan-america-1250-2021",
+  "brand": "Harley-Davidson",
+  "model": "Pan America 1250",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Pan America 1250",
+  "pages": []
+ },
+ {
+  "id": "4cb5f258-325d-41f4-b711-7d1d90098231",
+  "slug": "honda-cb-500-f-x-et-r-2024",
+  "brand": "Honda",
+  "model": "CB 500 F, X et R",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "CB500F",
+  "pages": []
+ },
+ {
+  "id": "cf391baa-902c-4e38-ae36-ac90bafd9d35",
+  "slug": "kawasaki-z900-se-2022",
+  "brand": "Kawasaki",
+  "model": "Z900 SE",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Z900 SE",
+  "pages": []
+ },
+ {
+  "id": "bbb773b2-dfab-4c07-a8ce-00efee09b9a9",
+  "slug": "ktm-brabus-1300-r-2022",
+  "brand": "KTM",
+  "model": "BRABUS 1300 R",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brabus 1300 R",
+  "pages": []
+ },
+ {
+  "id": "b9f5dfb1-0f0d-44de-8876-7d470e86fd66",
+  "slug": "suzuki-gsx-800-2023",
+  "brand": "Suzuki",
+  "model": "GSX 800",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "GSX-8S",
+  "pages": []
+ },
+ {
+  "id": "562eb77a-5e0d-42ce-88be-3b0857eb77ce",
+  "slug": "triumph-bonneville-t120-elvis-presley-2024",
+  "brand": "Triumph",
+  "model": "BONNEVILLE T120 ELVIS PRESLEY",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "Bonneville T120 Elvis Presley",
+  "pages": []
+ },
+ {
+  "id": "54e1cfae-c5b7-4baf-bbbd-82ebe876e51f",
+  "slug": "yamaha-mt-09-y-amt-2025",
+  "brand": "Yamaha",
+  "model": "MT-09 Y-AMT",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "MT-09 Y-AMT",
+  "pages": []
+ },
+ {
+  "id": "4039cfb9-ad74-4dfd-80f5-56a8106828f1",
+  "slug": "aprilia-tuono-660-factory-2022",
+  "brand": "Aprilia",
+  "model": "TUONO 660 FACTORY",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Tuono 660 Factory",
+  "pages": []
+ },
+ {
+  "id": "bfdaf327-bb4c-4439-a6b6-d0c25ebbd96d",
+  "slug": "bmw-r-1300-gs-2024",
+  "brand": "BMW",
+  "model": "R 1300 GS",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "R 1300 GS",
+  "pages": []
+ },
+ {
+  "id": "ad05e5e3-4e0d-4486-be24-500c02a8a418",
+  "slug": "ducati-streetfighter-v4-s-2025",
+  "brand": "Ducati",
+  "model": "Streetfighter V4 S",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Streetfighter V4 S",
+  "pages": []
+ },
+ {
+  "id": "8f92b9fb-8bfe-41a9-bdaa-ecf8e0ed360d",
+  "slug": "harley-davidson-softail-slim-2021",
+  "brand": "Harley-Davidson",
+  "model": "Softail Slim",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Softail Slim",
+  "pages": []
+ },
+ {
+  "id": "329a8154-eb45-46bf-884f-e30702b9a514",
+  "slug": "honda-cb500-hornet-2024",
+  "brand": "Honda",
+  "model": "CB500 Hornet",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "CB500 Hornet",
+  "pages": []
+ },
+ {
+  "id": "6a97308c-ddbc-44f2-a49d-5f1c8200fe4b",
+  "slug": "kawasaki-ninja-zx-10rr-2021",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-10RR",
+  "year": 2021,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-10RR",
+  "pages": []
+ },
+ {
+  "id": "31efe4cb-7ea6-4a61-a56f-9d94e8f2211b",
+  "slug": "ktm-1290-super-adventure-s-2021",
+  "brand": "KTM",
+  "model": "1290 Super Adventure S",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "1290 Super Adventure S",
+  "pages": []
+ },
+ {
+  "id": "f53249ed-8029-47bf-865f-2c1a8041b487",
+  "slug": "suzuki-gsx-8s-2023",
+  "brand": "Suzuki",
+  "model": "GSX-8S",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "GSX-8S",
+  "pages": []
+ },
+ {
+  "id": "3cefffc8-dfa3-4b63-91e6-6b301f26ef0f",
+  "slug": "triumph-rocket-3-storm-2024",
+  "brand": "Triumph",
+  "model": "Rocket 3 Storm",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Rocket 3 Storm",
+  "pages": []
+ },
+ {
+  "id": "52220285-fedb-42d1-8827-d2b0352fbfa3",
+  "slug": "yamaha-mtn690-su-2025",
+  "brand": "Yamaha",
+  "model": "MTN690-SU",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "MT-07",
+  "pages": []
+ },
+ {
+  "id": "17a41c77-9268-4667-b8bf-806ab69e195a",
+  "slug": "aprilia-rs-660-35-kw-2021",
+  "brand": "Aprilia",
+  "model": "RS 660 (35 KW)",
+  "year": 2021,
+  "category": "Sportive",
+  "search_model": "RS 660",
+  "pages": []
+ },
+ {
+  "id": "0b622680-044e-4e53-995b-c701926c3de6",
+  "slug": "bmw-r12-2024",
+  "brand": "BMW",
+  "model": "R12",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "R 12",
+  "pages": []
+ },
+ {
+  "id": "a4a08555-726b-4310-bd45-f3b09ca2b235",
+  "slug": "ducati-xdiavel-v4-2025",
+  "brand": "Ducati",
+  "model": "XDiavel V4",
+  "year": 2025,
+  "category": "Custom",
+  "search_model": "XDiavel V4",
+  "pages": []
+ },
+ {
+  "id": "c3fed8c4-6f59-4da2-b0b2-3de709dc079e",
+  "slug": "harley-davidson-softail-standard-2021",
+  "brand": "Harley-Davidson",
+  "model": "Softail Standard",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Softail Standard",
+  "pages": []
+ },
+ {
+  "id": "ea30ecaf-9fd6-4bc1-9fed-a1f8d538c364",
+  "slug": "honda-cb650rac-2024",
+  "brand": "Honda",
+  "model": "CB650RAC",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "CB650R E-Clutch",
+  "pages": []
+ },
+ {
+  "id": "02103c9e-6baa-44b0-b9df-f1ea7941d5b9",
+  "slug": "kawasaki-z-650-rs-2021",
+  "brand": "Kawasaki",
+  "model": "Z 650 RS",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Z650RS",
+  "pages": []
+ },
+ {
+  "id": "6410eeda-24b3-40cf-b534-164afe9d1dee",
+  "slug": "ktm-890-adventure-2021",
+  "brand": "KTM",
+  "model": "890 Adventure",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure",
+  "pages": []
+ },
+ {
+  "id": "12d4f195-4f7a-4b0c-856c-32bf809fba85",
+  "slug": "suzuki-v-strom-1050-de-2023",
+  "brand": "Suzuki",
+  "model": "V-Strom 1050 DE",
+  "year": 2023,
+  "category": "Trail routier",
+  "search_model": "V-Strom 1050 DE",
+  "pages": []
+ },
+ {
+  "id": "0aac6233-551c-42b2-be39-94db3f012ebd",
+  "slug": "triumph-rocket-3-storm-gt-2024",
+  "brand": "Triumph",
+  "model": "ROCKET 3 STORM GT",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Rocket 3 Storm GT",
+  "pages": []
+ },
+ {
+  "id": "19c6156d-f3a4-4948-a63e-5c553f5a8864",
+  "slug": "yamaha-mtn890-su-2025",
+  "brand": "Yamaha",
+  "model": "MTN890-SU",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "MT-09",
+  "pages": []
+ },
+ {
+  "id": "c5838b29-204c-4721-9e9c-9f945c6dbf72",
+  "slug": "aprilia-tuono-660-2021",
+  "brand": "Aprilia",
+  "model": "Tuono 660",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Tuono 660",
+  "pages": []
+ },
+ {
+  "id": "9bebeb13-7cfb-4008-a05d-2ac49e8cc088",
+  "slug": "bmw-m-1000-r-2023",
+  "brand": "BMW",
+  "model": "M 1000 R",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "M 1000 R",
+  "pages": []
+ },
+ {
+  "id": "e6d0eb80-3cab-471a-93fa-b91d91f3e0d8",
+  "slug": "ducati-desertx-discovery-2024",
+  "brand": "Ducati",
+  "model": "DesertX Discovery",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "DesertX Discovery",
+  "pages": []
+ },
+ {
+  "id": "a1d702e3-c314-4173-bafb-66e22d2b8f3c",
+  "slug": "harley-davidson-sportster-s-2021",
+  "brand": "Harley-Davidson",
+  "model": "Sportster S",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Sportster S",
+  "pages": []
+ },
+ {
+  "id": "078467a4-44e1-4f6b-b79d-436dd93de2ab",
+  "slug": "honda-cbr-600-rr-2024",
+  "brand": "Honda",
+  "model": "CBR 600 RR",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "CBR600RR",
+  "pages": []
+ },
+ {
+  "id": "ab618557-b5b3-40e2-905e-0f52d66c3d83",
+  "slug": "kawasaki-ninja-1000-sx-2020",
+  "brand": "Kawasaki",
+  "model": "Ninja 1000 SX",
+  "year": 2020,
+  "category": "Sport-GT",
+  "search_model": "Ninja 1000 SX",
+  "pages": []
+ },
+ {
+  "id": "cf01f58d-ed88-4099-bc14-5975b6b4529d",
+  "slug": "ktm-890-adventure-r-2021",
+  "brand": "KTM",
+  "model": "890 Adventure R",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure R",
+  "pages": []
+ },
+ {
+  "id": "35a1b699-dbb4-4bc0-b2ec-ed452aa03f8a",
+  "slug": "suzuki-v-strom-800-de-2023",
+  "brand": "Suzuki",
+  "model": "V-Strom 800 DE",
+  "year": 2023,
+  "category": "Trail routier",
+  "search_model": "V-Strom 800 DE",
+  "pages": []
+ },
+ {
+  "id": "333732e4-96e5-4ea2-b59d-58f52033939c",
+  "slug": "triumph-rocket-3-storm-r-2024",
+  "brand": "Triumph",
+  "model": "ROCKET 3 STORM R",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Rocket 3 Storm R",
+  "pages": []
+ },
+ {
+  "id": "0bbbdfd5-00ea-4337-8cef-8dca473ad1da",
+  "slug": "yamaha-mtt690d-u-2025",
+  "brand": "Yamaha",
+  "model": "MTT690D-U",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Tracer 7 GT",
+  "pages": []
+ },
+ {
+  "id": "604c3884-8b4a-4e13-8c33-cd34d130c9ec",
+  "slug": "aprilia-tuono-v4-factory-2021",
+  "brand": "Aprilia",
+  "model": "TUONO V4 FACTORY",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Tuono V4 Factory",
+  "pages": []
+ },
+ {
+  "id": "4466ccbc-59bf-4b97-b1a5-b91183d8565d",
+  "slug": "bmw-r-18-roctane-2023",
+  "brand": "BMW",
+  "model": "R 18 Roctane",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "R 18 Roctane",
+  "pages": []
+ },
+ {
+  "id": "784a54aa-f9f8-47f6-8de4-051922907481",
+  "slug": "ducati-desertx-rally-2024",
+  "brand": "Ducati",
+  "model": "DesertX Rally",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "DesertX Rally",
+  "pages": []
+ },
+ {
+  "id": "b4b6143e-0200-4a24-8abe-24782b81a35c",
+  "slug": "harley-davidson-street-bob-2021",
+  "brand": "Harley-Davidson",
+  "model": "Street Bob",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Street Bob",
+  "pages": []
+ },
+ {
+  "id": "9afd117f-f038-4b1a-b457-270b723dcfd9",
+  "slug": "honda-cbr1000rr-r-fireblade-2024",
+  "brand": "Honda",
+  "model": "CBR1000RR-R Fireblade",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "CBR1000RR-R Fireblade",
+  "pages": []
+ },
+ {
+  "id": "5829a14d-d90e-4830-afd3-9973a1387d8d",
+  "slug": "kawasaki-z-h2-2020",
+  "brand": "Kawasaki",
+  "model": "Z H2",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Z H2",
+  "pages": []
+ },
+ {
+  "id": "beb188b7-e689-450d-88bd-665985e9ae97",
+  "slug": "ktm-390-adventure-2020",
+  "brand": "KTM",
+  "model": "390 Adventure",
+  "year": 2020,
+  "category": "Trail routier",
+  "search_model": "390 Adventure",
+  "pages": []
+ },
+ {
+  "id": "ba81e33b-5d85-4b1e-a4d7-679c627891c1",
+  "slug": "suzuki-gsx-s-1000-gt-2022",
+  "brand": "Suzuki",
+  "model": "GSX-S 1000 GT",
+  "year": 2022,
+  "category": "Sport-GT",
+  "search_model": "GSX-S 1000 GT",
+  "pages": []
+ },
+ {
+  "id": "fae771a2-d68e-4570-91d5-c882ce06cec5",
+  "slug": "triumph-scrambler-1200-x-2024",
+  "brand": "Triumph",
+  "model": "Scrambler 1200 X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "Scrambler 1200 X",
+  "pages": []
+ },
+ {
+  "id": "f4b9f0d2-b0fc-46f2-84da-b39030aa680f",
+  "slug": "yamaha-mtt690pe-2025",
+  "brand": "Yamaha",
+  "model": "MTT690PE",
+  "year": 2025,
+  "category": "Roadster",
+  "search_model": "Tracer 7",
+  "pages": []
+ }
+]

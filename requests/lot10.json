@@ -1,0 +1,626 @@
+[
+ {
+  "id": "10d39b94-ae9b-41af-8a91-11cb6dae1e95",
+  "slug": "aprilia-shiver-750-2014",
+  "brand": "Aprilia",
+  "model": "Shiver 750",
+  "year": 2014,
+  "category": "Roadster",
+  "search_model": "Shiver 750",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-aprilia-shiver-750",
+   "https://www.totalmotorcycle.com/motorcycles/2015/2015-aprilia-shiver-750"
+  ]
+ },
+ {
+  "id": "5b6f361b-f612-44e2-8701-68b6ce0583b8",
+  "slug": "bmw-c-400-gt-2019",
+  "brand": "BMW",
+  "model": "C 400 GT",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "C 400 GT",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-bmw-c-400-gt",
+   "https://www.totalmotorcycle.com/motorcycles/2020/2020-bmw-c-400-gt"
+  ]
+ },
+ {
+  "id": "1f2644b6-1e15-4a74-abe4-eda3098850dc",
+  "slug": "ducati-panigale-v4-r-2023",
+  "brand": "Ducati",
+  "model": "Panigale V4 R",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "Panigale V4 R",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-ducati-panigale-v4-r",
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-ducati-panigale-v4-r"
+  ]
+ },
+ {
+  "id": "677467c9-8320-4a09-aade-f6259afa1b4a",
+  "slug": "harley-davidson-road-king-2017",
+  "brand": "Harley-Davidson",
+  "model": "Road King",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "Road King",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-harley-davidson-road-king",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-harley-davidson-road-king"
+  ]
+ },
+ {
+  "id": "daf1211c-a486-4619-bf3b-e5442ebc3af2",
+  "slug": "indian-scout-sixty-2016",
+  "brand": "Indian",
+  "model": "Scout Sixty",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Scout Sixty",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-indian-scout-sixty",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-indian-scout-sixty"
+  ]
+ },
+ {
+  "id": "215a259f-8d20-4895-8639-98b8614ff93e",
+  "slug": "moto-guzzi-v7-iii-2017",
+  "brand": "Moto Guzzi",
+  "model": "V7 III",
+  "year": 2017,
+  "category": "Roadster",
+  "search_model": "V7 III Stone",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-moto-guzzi-v7-iii-stone",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-moto-guzzi-v7-iii-stone"
+  ]
+ },
+ {
+  "id": "ca4c678f-95ec-4b4c-a4af-20ed4d677634",
+  "slug": "royal-enfield-himalayan-2018",
+  "brand": "Royal Enfield",
+  "model": "Himalayan",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "Himalayan",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-royal-enfield-himalayan",
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-royal-enfield-himalayan"
+  ]
+ },
+ {
+  "id": "afb1f526-15a1-404a-bc71-ec625e553728",
+  "slug": "yamaha-rayzr-2024",
+  "brand": "Yamaha",
+  "model": "RayZR",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "RayZR",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-yamaha-rayzr",
+   "https://www.totalmotorcycle.com/motorcycles/2025/2025-yamaha-rayzr"
+  ]
+ },
+ {
+  "id": "c8904404-e6ef-4805-96ab-efea17d9ae83",
+  "slug": "aprilia-dorsoduro-1200-2013",
+  "brand": "Aprilia",
+  "model": "Dorsoduro 1200",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "Dorsoduro 1200",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2013/2013-aprilia-dorsoduro-1200",
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-aprilia-dorsoduro-1200"
+  ]
+ },
+ {
+  "id": "abde9a95-32a1-41b5-8c5a-136f1477cfbc",
+  "slug": "bmw-f-850-gs-adventure-2019",
+  "brand": "BMW",
+  "model": "F 850 GS ADVENTURE",
+  "year": 2019,
+  "category": "Trail",
+  "search_model": "F 850 GS Adventure",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-bmw-f-850-gs-adventure",
+   "https://www.totalmotorcycle.com/motorcycles/2020/2020-bmw-f-850-gs-adventure"
+  ]
+ },
+ {
+  "id": "fc83a3e9-0991-4b5f-a001-9ceadff433d3",
+  "slug": "ducati-scrambler-icon-2023",
+  "brand": "Ducati",
+  "model": "Scrambler Icon",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler Icon",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-ducati-scrambler-icon",
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-ducati-scrambler-icon"
+  ]
+ },
+ {
+  "id": "56d4e928-49e8-404e-9dc4-d6976438cefb",
+  "slug": "harley-davidson-street-glide-cvo-2017",
+  "brand": "Harley-Davidson",
+  "model": "Street Glide CVO",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "CVO Street Glide",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-harley-davidson-cvo-street-glide",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-harley-davidson-cvo-street-glide"
+  ]
+ },
+ {
+  "id": "9f5d1539-0347-40fe-b111-85df9091d6d0",
+  "slug": "honda-cmx1100-touring-2023",
+  "brand": "Honda",
+  "model": "CMX1100 Touring",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Rebel 1100T",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-honda-rebel-1100t",
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-honda-rebel-1100t"
+  ]
+ },
+ {
+  "id": "cac5180f-95c0-40a9-a981-1968bd9de74a",
+  "slug": "indian-springfield-2016",
+  "brand": "Indian",
+  "model": "Springfield",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Springfield",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-indian-springfield",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-indian-springfield"
+  ]
+ },
+ {
+  "id": "982e7837-162d-4ac5-b442-4889f46e5f3c",
+  "slug": "ktm-1190-adventure-2016",
+  "brand": "KTM",
+  "model": "1190 Adventure",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "1190 Adventure",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-ktm-1190-adventure",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-ktm-1190-adventure"
+  ]
+ },
+ {
+  "id": "4c2b18e5-988b-4dbb-9759-3f89dfb704d3",
+  "slug": "moto-guzzi-v9-2016",
+  "brand": "Moto Guzzi",
+  "model": "V9",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "V9 Roamer",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-moto-guzzi-v9-roamer",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-moto-guzzi-v9-roamer"
+  ]
+ },
+ {
+  "id": "ee68d85d-9557-468e-8115-12070e0ded38",
+  "slug": "suzuki-gsx-s750u-2019",
+  "brand": "Suzuki",
+  "model": "GSX-S750U",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "GSX-S750",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-suzuki-gsx-s750",
+   "https://www.totalmotorcycle.com/motorcycles/2020/2020-suzuki-gsx-s750"
+  ]
+ },
+ {
+  "id": "f968a67f-1675-4155-a44b-d0f4177f5694",
+  "slug": "triumph-tiger-900-rally-aragon-ed-2023",
+  "brand": "Triumph",
+  "model": "TIGER 900 RALLY ARAGON ED",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Tiger 900 Rally Pro",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-triumph-tiger-900-rally-pro",
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-triumph-tiger-900-rally-pro"
+  ]
+ },
+ {
+  "id": "e2da3cde-879a-4cd5-a2ed-09e7b112d00c",
+  "slug": "yamaha-xsr-900-gp-2024",
+  "brand": "Yamaha",
+  "model": "XSR 900 GP",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "XSR900 GP",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-yamaha-xsr900-gp",
+   "https://www.totalmotorcycle.com/motorcycles/2025/2025-yamaha-xsr900-gp"
+  ]
+ },
+ {
+  "id": "1b4e9ef2-251c-4e51-9bda-ea15ed612078",
+  "slug": "aprilia-dorsoduro-750-2013",
+  "brand": "Aprilia",
+  "model": "Dorsoduro 750",
+  "year": 2013,
+  "category": "Supermotard",
+  "search_model": "Dorsoduro 750",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2013/2013-aprilia-dorsoduro-750",
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-aprilia-dorsoduro-750"
+  ]
+ },
+ {
+  "id": "90e3c202-2441-490e-8241-aba1e749e60f",
+  "slug": "bmw-r-1250-r-2019",
+  "brand": "BMW",
+  "model": "R 1250 R",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "R 1250 R",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-bmw-r-1250-r",
+   "https://www.totalmotorcycle.com/motorcycles/2020/2020-bmw-r-1250-r"
+  ]
+ },
+ {
+  "id": "b1e9e18c-4981-43ac-8979-47f1ec213619",
+  "slug": "ducati-streetfighter-v4-sp2-2023",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER V4 SP2",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "Streetfighter V4 SP2",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-ducati-streetfighter-v4-sp2",
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-ducati-streetfighter-v4-sp2"
+  ]
+ },
+ {
+  "id": "83029103-439c-453c-a8a9-74a4f930681e",
+  "slug": "harley-davidson-street-rod-2017",
+  "brand": "Harley-Davidson",
+  "model": "Street Rod",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "Street Rod",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-harley-davidson-street-rod",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-harley-davidson-street-rod"
+  ]
+ },
+ {
+  "id": "8dbb6525-7e09-4762-b7c9-56c4c51ed964",
+  "slug": "indian-chieftain-2014",
+  "brand": "Indian",
+  "model": "Chieftain",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Chieftain",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-indian-chieftain",
+   "https://www.totalmotorcycle.com/motorcycles/2015/2015-indian-chieftain"
+  ]
+ },
+ {
+  "id": "ef9caa8d-4530-4b60-b3f8-61942f9ed20a",
+  "slug": "kawasaki-ninja-650-2017",
+  "brand": "Kawasaki",
+  "model": "Ninja 650",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "Ninja 650",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-kawasaki-ninja-650",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-kawasaki-ninja-650"
+  ]
+ },
+ {
+  "id": "53317c0a-69e0-4845-8c54-1c50e4bf5a8d",
+  "slug": "ktm-1190-adventure-r-2016",
+  "brand": "KTM",
+  "model": "1190 Adventure R",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "1190 Adventure R",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-ktm-1190-adventure-r",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-ktm-1190-adventure-r"
+  ]
+ },
+ {
+  "id": "b6d32090-c157-46da-9015-3dbb7886f4e1",
+  "slug": "royal-enfield-classic-2016",
+  "brand": "Royal Enfield",
+  "model": "Classic",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "Classic 500",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-royal-enfield-classic-500",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-royal-enfield-classic-500"
+  ]
+ },
+ {
+  "id": "70ac7183-f16d-4e24-b19c-642b269f6f16",
+  "slug": "suzuki-katana-2019",
+  "brand": "Suzuki",
+  "model": "Katana",
+  "year": 2019,
+  "category": "Néo-rétro",
+  "search_model": "Katana",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-suzuki-katana",
+   "https://www.totalmotorcycle.com/motorcycles/2020/2020-suzuki-katana"
+  ]
+ },
+ {
+  "id": "021c23cf-b663-4c9c-bc1a-9bd54c0a706c",
+  "slug": "yamaha-yzf-r1m-2024",
+  "brand": "Yamaha",
+  "model": "YZF-R1M",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "YZF-R1M",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-yamaha-yzf-r1m",
+   "https://www.totalmotorcycle.com/motorcycles/2025/2025-yamaha-yzf-r1m"
+  ]
+ },
+ {
+  "id": "b8a1ec47-7ad2-49ae-81ff-cd56d916d1b6",
+  "slug": "aprilia-shiver-750-2013",
+  "brand": "Aprilia",
+  "model": "Shiver 750",
+  "year": 2013,
+  "category": "Roadster",
+  "search_model": "Shiver 750",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2013/2013-aprilia-shiver-750",
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-aprilia-shiver-750"
+  ]
+ },
+ {
+  "id": "5e23762a-380c-4d51-845d-654becfc7e2c",
+  "slug": "bmw-r-1250-rs-2019",
+  "brand": "BMW",
+  "model": "R 1250 RS",
+  "year": 2019,
+  "category": "Roadster",
+  "search_model": "R 1250 RS",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-bmw-r-1250-rs",
+   "https://www.totalmotorcycle.com/motorcycles/2020/2020-bmw-r-1250-rs"
+  ]
+ },
+ {
+  "id": "ab28ca0c-16c2-4060-b005-d3e9b326feb6",
+  "slug": "ducati-streetfighter-v4-streetfighter-v4s-ducati-street-2023",
+  "brand": "Ducati",
+  "model": "STREETFIGHTER V4, STREETFIGHTER V4S, DUCATI STREET",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "Streetfighter V4",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-ducati-streetfighter-v4",
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-ducati-streetfighter-v4"
+  ]
+ },
+ {
+  "id": "3b15347b-aae5-4a2b-8f88-c96afeb5080d",
+  "slug": "harley-davidson-ultra-limited-low-2017",
+  "brand": "Harley-Davidson",
+  "model": "Ultra Limited Low",
+  "year": 2017,
+  "category": "Custom",
+  "search_model": "Ultra Limited Low",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-harley-davidson-ultra-limited-low",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-harley-davidson-ultra-limited-low"
+  ]
+ },
+ {
+  "id": "59e10f6c-a5b8-4f3c-8f7c-62222645ca2b",
+  "slug": "indian-roadmaster-2014",
+  "brand": "Indian",
+  "model": "Roadmaster",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Roadmaster",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-indian-roadmaster",
+   "https://www.totalmotorcycle.com/motorcycles/2015/2015-indian-roadmaster"
+  ]
+ },
+ {
+  "id": "d401ed83-8fd9-4873-9a2f-2863bbd04f21",
+  "slug": "kawasaki-ninja-zx-10rr-2017",
+  "brand": "Kawasaki",
+  "model": "NINJA ZX-10RR",
+  "year": 2017,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-10RR",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-kawasaki-ninja-zx-10rr",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-kawasaki-ninja-zx-10rr"
+  ]
+ },
+ {
+  "id": "05221c45-8af5-46d1-b8d1-1c86e2039217",
+  "slug": "ktm-125-duke-2016",
+  "brand": "KTM",
+  "model": "125 Duke",
+  "year": 2016,
+  "category": "Roadster",
+  "search_model": "125 Duke",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-ktm-125-duke",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-ktm-125-duke"
+  ]
+ },
+ {
+  "id": "a4d146a8-519e-4370-ae7a-12e6c7a5b70a",
+  "slug": "royal-enfield-continental-gt-2016",
+  "brand": "Royal Enfield",
+  "model": "Continental GT",
+  "year": 2016,
+  "category": "Néo-rétro",
+  "search_model": "Continental GT 535",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-royal-enfield-continental-gt-535",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-royal-enfield-continental-gt-535"
+  ]
+ },
+ {
+  "id": "732760ea-5b66-4816-a5d8-d8272e027b33",
+  "slug": "suzuki-sv-650-x-2018",
+  "brand": "Suzuki",
+  "model": "SV 650 X",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "SV650X",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-suzuki-sv650x",
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-suzuki-sv650x"
+  ]
+ },
+ {
+  "id": "fd48e44f-5e25-4ad6-96f7-3fd424b61ec1",
+  "slug": "triumph-speed-triple-1200-rr-2022",
+  "brand": "Triumph",
+  "model": "Speed Triple 1200 RR",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Speed Triple 1200 RR",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2022/2022-triumph-speed-triple-1200-rr",
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-triumph-speed-triple-1200-rr"
+  ]
+ },
+ {
+  "id": "45cbc826-95d4-4117-ad81-a8bc684b5c0d",
+  "slug": "aprilia-dorsoduro-1200-2012",
+  "brand": "Aprilia",
+  "model": "Dorsoduro 1200",
+  "year": 2012,
+  "category": "Supermotard",
+  "search_model": "Dorsoduro 1200",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2012/2012-aprilia-dorsoduro-1200",
+   "https://www.totalmotorcycle.com/motorcycles/2013/2013-aprilia-dorsoduro-1200"
+  ]
+ },
+ {
+  "id": "a325c170-1743-44b7-b89a-def539e8270f",
+  "slug": "bmw-r-1250-rt-2019",
+  "brand": "BMW",
+  "model": "R 1250 RT",
+  "year": 2019,
+  "category": "Touring",
+  "search_model": "R 1250 RT",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2019/2019-bmw-r-1250-rt",
+   "https://www.totalmotorcycle.com/motorcycles/2020/2020-bmw-r-1250-rt"
+  ]
+ },
+ {
+  "id": "614ce3c4-4c7a-425c-8636-7528d7aeeb97",
+  "slug": "ducati-desertx-2022",
+  "brand": "Ducati",
+  "model": "DesertX",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "DesertX",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2022/2022-ducati-desertx",
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-ducati-desertx"
+  ]
+ },
+ {
+  "id": "ef3ed826-edcc-4037-afa3-b0f9f071798d",
+  "slug": "harley-davidson-low-rider-s-2016",
+  "brand": "Harley-Davidson",
+  "model": "Low Rider S",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Low Rider S",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-harley-davidson-low-rider-s",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-harley-davidson-low-rider-s"
+  ]
+ },
+ {
+  "id": "17ff2798-ccfd-46c1-aaa7-abc22b4c14ac",
+  "slug": "honda-st125-dax-2023",
+  "brand": "Honda",
+  "model": "ST125 Dax",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "Dax 125",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2023/2023-honda-dax-125",
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-honda-dax-125"
+  ]
+ },
+ {
+  "id": "92a4d271-406a-40ce-a99d-7edd39c3851f",
+  "slug": "indian-scout-2014",
+  "brand": "Indian",
+  "model": "Scout",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "Scout",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2014/2014-indian-scout",
+   "https://www.totalmotorcycle.com/motorcycles/2015/2015-indian-scout"
+  ]
+ },
+ {
+  "id": "00686b7c-e85d-4efd-8ccf-53cf9364ec86",
+  "slug": "kawasaki-versys-x-300-2017",
+  "brand": "Kawasaki",
+  "model": "Versys-X 300",
+  "year": 2017,
+  "category": "Trail routier",
+  "search_model": "Versys-X 300",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-kawasaki-versys-x-300",
+   "https://www.totalmotorcycle.com/motorcycles/2018/2018-kawasaki-versys-x-300"
+  ]
+ },
+ {
+  "id": "cdc43894-5111-426b-8577-3c584dd84096",
+  "slug": "ktm-1290-super-adventure-2016",
+  "brand": "KTM",
+  "model": "1290 Super Adventure",
+  "year": 2016,
+  "category": "Trail",
+  "search_model": "1290 Super Adventure",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-ktm-1290-super-adventure",
+   "https://www.totalmotorcycle.com/motorcycles/2017/2017-ktm-1290-super-adventure"
+  ]
+ },
+ {
+  "id": "dc45956a-49e8-4f45-a10e-8c7e5eaf40bf",
+  "slug": "royal-enfield-bullet-standard-2015",
+  "brand": "Royal Enfield",
+  "model": "Bullet Standard",
+  "year": 2015,
+  "category": "Custom",
+  "search_model": "Bullet 500",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2015/2015-royal-enfield-bullet-500",
+   "https://www.totalmotorcycle.com/motorcycles/2016/2016-royal-enfield-bullet-500"
+  ]
+ }
+]
