@@ -1,0 +1,28 @@
+{
+ "id": "2c1c4581-93d1-4248-91fb-6d990c577b9f",
+ "slug": "honda-xl1000v-varadero-2004-2c1c",
+ "label": "Honda XL1000V Varadero (2004)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/e/e3/Honda-varadero-2008-2008-2.jpg/240px-Honda-varadero-2008-2008-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+   "ratio": 0.99,
+   "score": 4.2
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/5/58/Honda-varadero-2008-2008-3.jpg/240px-Honda-varadero-2008-2008-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+   "ratio": 0.98,
+   "score": 4.193
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/4/4c/Honda-varadero-2008-2008-0.jpg/240px-Honda-varadero-2008-2008-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+   "ratio": 1.0,
+   "score": 3.395
+  }
+ ]
+}

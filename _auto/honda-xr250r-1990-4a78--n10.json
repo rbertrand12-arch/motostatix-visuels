@@ -1,0 +1,57 @@
+{
+ "moto_id": "4a78ae78-5680-47c1-adb9-e69b3125ad27",
+ "slug": "honda-xr250r-1990-4a78",
+ "file": "honda-xr250r-1990-4a78--n10.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "27b7f01e6143bb4866e1564bc3f60b5817dc3bc361ccc881a2e198480a9dfb3f",
+ "bytes": 132796,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 676.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 223.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 309.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 694.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 697.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8125,
+  "front_fit": 0.93125,
+  "rear_R": 247.1553802816901,
+  "front_R": 247.1553802816901
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xr250r-1990-4a78-10.png",
+ "n": 10,
+ "label": "Honda XR250R (1990)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery/honda-xr250r-91-01.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_xr250r_91.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.962,
+ "ratio": 1.0
+}

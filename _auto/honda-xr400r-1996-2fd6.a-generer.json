@@ -1,0 +1,28 @@
+{
+ "id": "2fd61fe9-8918-4310-b7b1-52400113a63b",
+ "slug": "honda-xr400r-1996-2fd6",
+ "label": "Honda XR400R (1996)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/1/17/Honda-XR-400R-2006-Dall%27Ara.jpg/120px-Honda-XR-400R-2006-Dall%27Ara.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XR400R",
+   "ratio": 0.8,
+   "score": 3.074
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/thumb/1/17/Honda-XR-400R-2006-Dall%27Ara.jpg/240px-Honda-XR-400R-2006-Dall%27Ara.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XR400R",
+   "ratio": 0.8,
+   "score": 3.074
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/d/db/Honda-XR-400R-2006-Dall%27ara-%28E-start%29.jpg/120px-Honda-XR-400R-2006-Dall%27ara-%28E-start%29.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XR400R",
+   "ratio": 0.47,
+   "score": 2.645
+  }
+ ]
+}

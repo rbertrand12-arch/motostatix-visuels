@@ -1,0 +1,57 @@
+{
+ "moto_id": "ce2db9a5-baa1-49c1-af25-dbd8ccb70299",
+ "slug": "honda-vtr1000-sp-1-2000-ce2d",
+ "file": "honda-vtr1000-sp-1-2000-ce2d--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "59e829d2a99c3883839a3c1063c0b18ae5cbf57d3904c4559ba59221da8147f7",
+ "bytes": 144694,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 740.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 287.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 387.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 753.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 768.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.22205775401065,
+  "front_R": 176.88148877005344
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vtr1000-sp-1-2000-ce2d-03.png",
+ "n": 3,
+ "label": "Honda VTR1000 SP-1 (2000)",
+ "source_url": "https://farm5.staticflickr.com/4287/34327508084_6529187111_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/517/VTR-SP-1-RC-51-2000/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.177,
+ "ratio": 0.93
+}
