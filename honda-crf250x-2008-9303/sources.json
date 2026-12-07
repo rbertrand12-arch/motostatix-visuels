@@ -1,0 +1,35 @@
+{
+ "slug": "honda-crf250x-2008-9303",
+ "id": "93038235-00dd-4b74-b27f-95412650354d",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Honda_CRF250X",
+  "https://bikez.com/motorcycles/honda_crf250x_2008.php",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x_08.html",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x%2008.htm",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x_07.html",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x%2007.htm",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x_09.html",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x%2009.htm",
+  "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/2008-honda-CRF250X/"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/honda_crf250x-10.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x%2007.htm",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcyclespecs.co.za/Gallery%20B/Honda%20CRF%20250X%2009.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x%2009.htm",
+   "rights": "site_tiers_a_verifier",
+   "w": 720,
+   "h": 442
+  }
+ ]
+}

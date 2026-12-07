@@ -1,0 +1,35 @@
+{
+ "slug": "honda-crf450x-2007-80e3",
+ "id": "80e35cc5-82a9-475c-b6c2-d0dd3aac3b6b",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Honda_CRF450X",
+  "https://bikez.com/motorcycles/honda_crf450x_2007.php",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x_07.html",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x%2007.htm",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x_06.html",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x%2006.htm",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x_08.html",
+  "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x%2008.htm",
+  "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/2007-honda-CRF450X/"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motorcyclespecs.co.za/Gallery%20B/Honda%20CRF450X%201.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x%2007.htm",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcyclespecs.co.za/Gallery%20B/Honda%20CRF450X.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x%2007.htm",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 983
+  }
+ ]
+}

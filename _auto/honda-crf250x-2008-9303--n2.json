@@ -1,0 +1,57 @@
+{
+ "moto_id": "93038235-00dd-4b74-b27f-95412650354d",
+ "slug": "honda-crf250x-2008-9303",
+ "file": "honda-crf250x-2008-9303--n2.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a6028df8375cb0508b01672c9ffa4049f0e98796d9ed91cb0a497a2655de10a4",
+ "bytes": 119008,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 694.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 241.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 325.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 720.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 709.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 940.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7681159420289855,
+  "front_fit": 0.991869918699187,
+  "rear_R": 224.64789470967736,
+  "front_R": 231.59576774193542
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf250x-2008-9303-02.png",
+ "n": 2,
+ "label": "Honda CRF250X (2008)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery%20B/Honda%20CRF%20250X%2009.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_crf250x%2009.htm",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.866,
+ "ratio": 0.97
+}

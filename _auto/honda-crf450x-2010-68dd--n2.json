@@ -1,0 +1,57 @@
+{
+ "moto_id": "68dd56d3-cbf4-4ff9-8025-9a45c032790b",
+ "slug": "honda-crf450x-2010-68dd",
+ "file": "honda-crf450x-2010-68dd--n2.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a2ab9258b6f7bd8daad8348488f654a5b2380fc70d8a5a7c4f0696479ab61cb6",
+ "bytes": 130488,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 705.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 252.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 329.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 731.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 719.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7407407407407407,
+  "front_fit": 1.0,
+  "rear_R": 213.10508453922313,
+  "front_R": 219.69596344249805
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-crf450x-2010-68dd-02.png",
+ "n": 2,
+ "label": "Honda CRF450X (2010)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery%20B/honda-crf450x-2010.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_crf450x%2009.htm",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.802,
+ "ratio": 0.97
+}

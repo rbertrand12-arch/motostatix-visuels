@@ -1,0 +1,57 @@
+{
+ "moto_id": "19bc434e-9ea1-4e03-88a3-55f9857b139c",
+ "slug": "honda-ctx700n-2014-19bc",
+ "file": "honda-ctx700n-2014-19bc--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1072c15a16db814079ccd9603757ee2db697757edd419321d735869f5fc737a2",
+ "bytes": 108092,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 761.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 328.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 499.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 757.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 784.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.36800953516087,
+  "front_R": 160.44700834326576
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-ctx700n-2014-19bc-08.png",
+ "n": 8,
+ "label": "Honda CTX700N (2014)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/c/c6/Honda-CTX700-DCT-16_01.jpg/240px-Honda-CTX700-DCT-16_01.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CTX700N",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.049,
+ "ratio": 0.88
+}

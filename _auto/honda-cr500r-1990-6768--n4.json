@@ -1,0 +1,57 @@
+{
+ "moto_id": "67680e3e-7e66-457e-b11f-51fe441c8302",
+ "slug": "honda-cr500r-1990-6768",
+ "file": "honda-cr500r-1990-6768--n4.webp",
+ "category": "Cross",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "41f8f4686a3858e99e27f75b4a817a375452a2eceee374fe1b50c947c67d6bc6",
+ "bytes": 174454,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 856.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 403.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 553.1
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 876.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 876.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8333333333333334,
+  "front_fit": 0.8939393939393939,
+  "rear_R": 68.80400715563505,
+  "front_R": 68.80400715563505
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cr500r-1990-6768-04.png",
+ "n": 4,
+ "label": "Honda CR500R (1990)",
+ "source_url": "https://www.motorcyclespecs.co.za/Classic/honda-cr500r-91-01.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_cr500r_90.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.021,
+ "ratio": 1.0
+}
