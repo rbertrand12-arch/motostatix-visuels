@@ -1,0 +1,28 @@
+{
+ "id": "af02df66-ecda-421f-88e6-97789f0731f0",
+ "slug": "ducati-monster-1200-s-2014-af02",
+ "label": "Ducati MONSTER 1200 S (2014)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/ducati/zoom-700px/Ducati-1200-Monster-S-2014-700px.webp",
+   "page": "https://www.motoplanete.com/ducati/4952/1200-Monster-S-2014/contact.html",
+   "ratio": 0.85,
+   "score": 2.826
+  },
+  {
+   "n": 8,
+   "url": "https://farm5.staticflickr.com/4252/34912177416_3415ab8fba_b.jpg",
+   "page": "https://www.motoplanete.com/ducati/4952/1200-Monster-S-2014/contact.html",
+   "ratio": 0.97,
+   "score": 2.605
+  },
+  {
+   "n": 9,
+   "url": "https://farm5.staticflickr.com/4272/34142228673_8f1600f086_b.jpg",
+   "page": "https://www.motoplanete.com/ducati/4952/1200-Monster-S-2014/contact.html",
+   "ratio": 0.97,
+   "score": 2.333
+  }
+ ]
+}

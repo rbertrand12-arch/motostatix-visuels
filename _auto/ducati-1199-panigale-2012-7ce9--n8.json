@@ -1,0 +1,57 @@
+{
+ "moto_id": "7ce9aa07-8748-47f1-9d21-e4f219e55733",
+ "slug": "ducati-1199-panigale-2012-7ce9",
+ "file": "ducati-1199-panigale-2012-7ce9--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1c6445adec2f1bb8ae9946c9916fa799dc698b74da95ccfcb76510f6d8792883",
+ "bytes": 117802,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 747.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 294.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 750.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 785.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.71723667377395,
+  "front_R": 159.91430277185498
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-1199-panigale-2012-7ce9-08.png",
+ "n": 8,
+ "label": "Ducati 1199 PANIGALE (2012)",
+ "source_url": "https://farm5.staticflickr.com/4251/34967518375_7361f89626_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/3653/1199-Panigale-2012/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.019,
+ "ratio": 0.83
+}

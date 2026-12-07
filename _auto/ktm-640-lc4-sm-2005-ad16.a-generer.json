@@ -1,0 +1,28 @@
+{
+ "id": "ad16af0b-6f0e-4e6d-a8e1-99b90c328198",
+ "slug": "ktm-640-lc4-sm-2005-ad16",
+ "label": "KTM 640 LC4 SM (2005)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/ktm/2511/640-SUPERMOTO-2005/contact.html",
+   "ratio": 0.63,
+   "score": 2.408
+  },
+  {
+   "n": 3,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/ktm/2511/640-SUPERMOTO-2005/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  },
+  {
+   "n": 10,
+   "url": "https://farm5.staticflickr.com/4358/36474334144_66b9539a16_b.jpg",
+   "page": "https://www.motoplanete.com/ktm/2511/640-SUPERMOTO-2005/contact.html",
+   "ratio": 1.0,
+   "score": 1.617
+  }
+ ]
+}
