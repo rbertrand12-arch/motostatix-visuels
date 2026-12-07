@@ -1,0 +1,57 @@
+{
+ "moto_id": "c1e0af7c-8055-4eba-83ce-5ea950719cc9",
+ "slug": "kawasaki-vn900-custom-2007-c1e0",
+ "file": "kawasaki-vn900-custom-2007-c1e0--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b19eda71b2756224b6e29510867ae867643e3e687a3be75de17c1ecebcb64574",
+ "bytes": 108758,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 756.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 323.3
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 533.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 774.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 756.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 940.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.22407655502388,
+  "front_R": 184.02602870813394
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn900-custom-2007-c1e0-01.png",
+ "n": 1,
+ "label": "Kawasaki VN900 Custom (2007)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/3f/Kawasaki-VN900-Custom-Special-Edition--1.jpg/120px-Kawasaki-VN900-Custom-Special-Edition--1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Vulcan_900_Custom",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.125,
+ "ratio": 0.93
+}

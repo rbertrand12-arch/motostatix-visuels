@@ -1,0 +1,28 @@
+{
+ "id": "8db7a2e7-477b-411a-923c-fba424476b92",
+ "slug": "yamaha-xt660-2004-8db7",
+ "label": "Yamaha XT660 (2004)",
+ "refs": [
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/1/11/Yamaha-XT660X-04--4.jpg/120px-Yamaha-XT660X-04--4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XT660R",
+   "ratio": 0.98,
+   "score": 4.203
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/thumb/9/97/Yamaha-XT660R-04--3.jpg/120px-Yamaha-XT660R-04--3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XT660R",
+   "ratio": 0.93,
+   "score": 4.174
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/a/a2/Yamaha-XT660X-04--1.jpg/120px-Yamaha-XT660X-04--1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XT660R",
+   "ratio": 0.93,
+   "score": 4.158
+  }
+ ]
+}

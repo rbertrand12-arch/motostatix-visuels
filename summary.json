@@ -1,52 +1,52 @@
 [
  {
-  "slug": "aprilia-dorsoduro-1200-2016-aad1",
-  "pages": 20,
+  "slug": "yamaha-xt660-2004-8db7",
+  "pages": 9,
   "images": 10
  },
  {
-  "slug": "honda-cb500fa-2013-08df",
-  "pages": 7,
+  "slug": "suzuki-gsxr-750-t-1997-f36c",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-yzf-10-rj-1997-7c8e",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-rj09-2004-158a",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "ducati-sport-1000-2005-af12",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "mv-agusta-f4-1000-s-2004-333d",
+  "pages": 21,
   "images": 0
  },
  {
-  "slug": "yamaha-xj-6-s-diversion-2009-642c",
+  "slug": "ducati-sport-1000-biposto-2007-c121",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "mv-agusta-f3-800-2013-037b",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "kawasaki-vn900-custom-2007-c1e0",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "husqvarna-hqv-450-rally-factory-replica-2019-0054",
   "pages": 19,
-  "images": 0
- },
- {
-  "slug": "suzuki-gsx-r600x-2005-849c",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "ducati-monster-1100s-2008-b147",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "ktm-duke-ii-1999-3dc8",
-  "pages": 22,
-  "images": 9
- },
- {
-  "slug": "ducati-916-1994-a2ee",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "suzuki-gsx-r-750-w-1992-9023",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "honda-cbf125m-2009-dcba",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "honda-nc750j-2015-c05f",
-  "pages": 7,
   "images": 0
  }
 ]

@@ -1,0 +1,28 @@
+{
+ "id": "f36cc678-4417-4de5-8a66-9630f93bbbb6",
+ "slug": "suzuki-gsxr-750-t-1997-f36c",
+ "label": "Suzuki GSXR 750 T (1997)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/thumb/8/86/Suzuki-GSXR-750-88.jpg/120px-Suzuki-GSXR-750-88.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "ratio": 0.81,
+   "score": 3.745
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/b/b6/Suzuki-GSXR750-89-LE.jpg/120px-Suzuki-GSXR750-89-LE.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "ratio": 0.88,
+   "score": 3.701
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/4/4b/Suzuki-GSXR750-88--3.jpg/120px-Suzuki-GSXR750-88--3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "ratio": 0.87,
+   "score": 3.67
+  }
+ ]
+}
