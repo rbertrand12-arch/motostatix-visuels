@@ -1,0 +1,28 @@
+{
+ "id": "78576d23-7dce-4b56-8396-01aec2c265b0",
+ "slug": "honda-vtx1800-2001-7857",
+ "label": "Honda VTX1800 (2001)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://www.cyclechaos.com/images/0/0f/Honda-vtx1800-2003-2003-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_VTX1800",
+   "ratio": 0.98,
+   "score": 4.254
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/8/8f/Honda-vtx1800-2003-2003-2.jpg/1200px-Honda-vtx1800-2003-2003-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_VTX1800",
+   "ratio": 0.94,
+   "score": 4.19
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/d/d1/Honda-vtx1800-2002-2002-4.jpg/1200px-Honda-vtx1800-2002-2002-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_VTX1800",
+   "ratio": 1.0,
+   "score": 4.182
+  }
+ ]
+}

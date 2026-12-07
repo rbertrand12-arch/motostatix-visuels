@@ -1,0 +1,57 @@
+{
+ "moto_id": "dc3bf243-9617-4278-be73-9acce87974f3",
+ "slug": "kawasaki-vn2000-2004-dc3b",
+ "file": "kawasaki-vn2000-2004-dc3b--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8f33deb8d3be148b0b831a34591f5ff4db9ec052f7f08b76a4e3e2c2ad885598",
+ "bytes": 100774,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 765.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 333.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 557.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 761.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 789.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.7536578108395,
+  "front_R": 155.3171859723698
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-vn2000-2004-dc3b-01.png",
+ "n": 1,
+ "label": "Kawasaki VN2000 (2004)",
+ "source_url": "https://www.cyclechaos.com/images/a/a0/2006_kawasaki_vn2000a_blacksilver.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Vulcan_2000",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.07,
+ "ratio": 0.91
+}

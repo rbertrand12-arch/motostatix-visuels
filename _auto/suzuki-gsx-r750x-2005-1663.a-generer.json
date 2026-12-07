@@ -1,0 +1,28 @@
+{
+ "id": "1663ebb1-8b87-4b9b-a94b-530594e050fd",
+ "slug": "suzuki-gsx-r750x-2005-1663",
+ "label": "Suzuki GSX-R750X (2005)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/thumb/8/86/Suzuki-GSXR-750-88.jpg/120px-Suzuki-GSXR-750-88.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "ratio": 0.81,
+   "score": 3.745
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/b/b6/Suzuki-GSXR750-89-LE.jpg/120px-Suzuki-GSXR750-89-LE.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "ratio": 0.88,
+   "score": 3.701
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/4/4b/Suzuki-GSXR750-88--3.jpg/120px-Suzuki-GSXR750-88--3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "ratio": 0.87,
+   "score": 3.67
+  }
+ ]
+}

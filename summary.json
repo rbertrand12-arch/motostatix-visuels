@@ -1,52 +1,52 @@
 [
  {
-  "slug": "ducati-1199-panigale-2012-7ce9",
-  "pages": 20,
-  "images": 10
- },
- {
-  "slug": "suzuki-gt-750-1975-c71e",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "ducati-750-gt-1972-ccb3",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "triumph-thruxton-tfc-2019-6f06",
-  "pages": 20,
-  "images": 10
- },
- {
-  "slug": "ducati-monster-1200-s-2014-af02",
-  "pages": 20,
-  "images": 10
- },
- {
-  "slug": "ktm-640-lc4-sm-2005-ad16",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "harley-davidson-road-glide-ultra-2016-bb0c",
-  "pages": 20,
-  "images": 0
- },
- {
-  "slug": "yamaha-xvs950cu-2013-ee0a",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "honda-cb500xa-2013-ee70",
-  "pages": 7,
-  "images": 0
- },
- {
-  "slug": "husqvarna-tr-650-terra-2013-0768",
+  "slug": "yamaha-xvz-13-da-1990-68e7",
   "pages": 21,
   "images": 0
+ },
+ {
+  "slug": "suzuki-gsx-r750x-2005-1663",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "bmw-g-650-xmoto-2007-316e",
+  "pages": 21,
+  "images": 1
+ },
+ {
+  "slug": "honda-vtx1800-2001-7857",
+  "pages": 10,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-mt-09-2017-dfc5",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-z1000-r-edition-2017-f4d3",
+  "pages": 20,
+  "images": 10
+ },
+ {
+  "slug": "honda-vtx-1300-2003-f727",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-vn2000-2004-dc3b",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "ktm-1190-rc8-2008-b40d",
+  "pages": 20,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-zx-10-1990-b8c2",
+  "pages": 16,
+  "images": 10
  }
 ]

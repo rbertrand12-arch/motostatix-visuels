@@ -1,0 +1,57 @@
+{
+ "moto_id": "b8c22db8-470b-40f2-bda8-74a26ab4626f",
+ "slug": "kawasaki-zx-10-1990-b8c2",
+ "file": "kawasaki-zx-10-1990-b8c2--n9.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "42fae9cf8ee950108d19e83dbd6e88a311812a386c259e336229c08855f7752f",
+ "bytes": 139990,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 715.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 262.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 734.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 938.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 208.80260586319213,
+  "front_R": 204.62655374592828
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-zx-10-1990-b8c2-09.png",
+ "n": 9,
+ "label": "Kawasaki ZX 10 (1990)",
+ "source_url": "https://farm5.staticflickr.com/4216/35460402645_3282118aee_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/3065/ZX-10-1000-TOMCAT-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.252,
+ "ratio": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "id": "dfc535fa-c888-4f2e-9829-8e54641752b4",
+ "slug": "yamaha-mt-09-2017-dfc5",
+ "label": "Yamaha MT-09 (2017)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/yamaha/zoom-700px/Yamaha-850-MT-09-2017-700px-2.webp",
+   "page": "https://www.motoplanete.com/yamaha/6252/MT-09-850-2017/contact.html",
+   "ratio": 0.94,
+   "score": 2.42
+  },
+  {
+   "n": 9,
+   "url": "https://farm5.staticflickr.com/4198/34166865684_a5b1b40c3a_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/6252/MT-09-850-2017/contact.html",
+   "ratio": 1.0,
+   "score": 2.412
+  },
+  {
+   "n": 10,
+   "url": "https://farm5.staticflickr.com/4245/35010805825_1bc98b7453_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/6252/MT-09-850-2017/contact.html",
+   "ratio": 0.97,
+   "score": 2.363
+  }
+ ]
+}
