@@ -1,0 +1,28 @@
+{
+ "id": "1c0cd113-60bc-481b-8cbf-6737962fe68e",
+ "slug": "yamaha-rj05-2002-1c0c",
+ "label": "Yamaha RJ05 (2002)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/thumb/3/3b/Yamaha-R6-99.jpg/120px-Yamaha-R6-99.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "ratio": 0.97,
+   "score": 4.226
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/3/37/Yamaha-R6-99--3.jpg/120px-Yamaha-R6-99--3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "ratio": 0.85,
+   "score": 3.579
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/f/f4/Yamaha-R6-99--6.jpg/120px-Yamaha-R6-99--6.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+   "ratio": 0.83,
+   "score": 3.532
+  }
+ ]
+}

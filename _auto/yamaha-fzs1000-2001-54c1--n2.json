@@ -1,0 +1,57 @@
+{
+ "moto_id": "54c18ed1-26e6-4869-b909-571a472b0205",
+ "slug": "yamaha-fzs1000-2001-54c1",
+ "file": "yamaha-fzs1000-2001-54c1--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "31bf0734396a9f5718e1ca7934582ca7bf8651868d4a330145309b689efe8fd2",
+ "bytes": 126544,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 698.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 245.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 711.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 936.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.7543859649122807,
+  "rear_R": 219.11365818181812,
+  "front_R": 225.8903692596063
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-fzs1000-2001-54c1-02.png",
+ "n": 2,
+ "label": "Yamaha FZS1000 (2001)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/a/a9/Yamaha-FZ1-Naked-06--4.jpg/120px-Yamaha-FZ1-Naked-06--4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_FZS1000_Fazer",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.811,
+ "ratio": 0.97
+}
