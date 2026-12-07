@@ -1,0 +1,57 @@
+{
+ "moto_id": "8d48af44-7545-4555-841d-d002ac9e6e17",
+ "slug": "kawasaki-en500-1994-8d48",
+ "file": "kawasaki-en500-1994-8d48--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f08cf8f35c754c65c382a529503f44388399815319e725b1e2afead3f20cc99b",
+ "bytes": 117870,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 706.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 274.3
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 494.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 691.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.835820895522388,
+  "front_fit": 1.0,
+  "rear_R": 253.36369762419,
+  "front_R": 203.52165874730017
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-en500-1994-8d48-04.png",
+ "n": 4,
+ "label": "Kawasaki EN500 (1994)",
+ "source_url": "https://farm5.staticflickr.com/4263/34544830254_dd3edf8c7a_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/5238/EN-500-1994/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.147,
+ "ratio": 0.8
+}

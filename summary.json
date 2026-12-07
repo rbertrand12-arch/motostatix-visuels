@@ -1,52 +1,52 @@
 [
  {
-  "slug": "husqvarna-te-511-2011-8e61",
-  "pages": 21,
-  "images": 4
- },
- {
-  "slug": "husqvarna-wr-125-1995-b192",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "husqvarna-wr-300-2009-7b9d",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "husqvarna-wr-360-1992-baf6",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "kawasaki-w650-1999-f2af",
+  "slug": "kawasaki-en500-1994-8d48",
   "pages": 10,
   "images": 10
  },
  {
-  "slug": "kawasaki-el250-eliminator-1991-cfa6",
-  "pages": 21,
+  "slug": "kawasaki-er-5-1997-6387",
+  "pages": 16,
   "images": 10
  },
  {
-  "slug": "kawasaki-el250-eliminator-1995-6b34",
-  "pages": 21,
+  "slug": "suzuki-gsx-r750-1997-ee36",
+  "pages": 16,
   "images": 10
  },
  {
-  "slug": "kawasaki-el252-eliminator-1996-3d8d",
+  "slug": "suzuki-gsx-r400r-1990-980f",
+  "pages": 16,
+  "images": 9
+ },
+ {
+  "slug": "suzuki-gz250-marauder-1999-506a",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "kawasaki-zl600-eliminator-1995-3d4d",
-  "pages": 21,
-  "images": 0
+  "slug": "suzuki-vl1500-intruder-lc-1998-29a5",
+  "pages": 22,
+  "images": 10
  },
  {
-  "slug": "kawasaki-en500-1990-915a",
-  "pages": 10,
+  "slug": "suzuki-rmx450z-2010-79a4",
+  "pages": 9,
   "images": 10
+ },
+ {
+  "slug": "suzuki-sv1000s-2003-3fff",
+  "pages": 9,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-sv1000-2003-ce9e",
+  "pages": 9,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-tl1000s-1997-6c8e",
+  "pages": 9,
+  "images": 7
  }
 ]

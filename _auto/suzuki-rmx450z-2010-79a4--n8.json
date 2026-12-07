@@ -1,0 +1,57 @@
+{
+ "moto_id": "79a4ba8a-8345-43ec-9bab-77708aa130ff",
+ "slug": "suzuki-rmx450z-2010-79a4",
+ "file": "suzuki-rmx450z-2010-79a4--n8.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3064ed03eaa0cb2f9a3b613c49be4c3a1bcc58baad5770762b1b7b0c7f77e8a7",
+ "bytes": 120902,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 739.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 287.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 437.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 787.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 733.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9529411764705882,
+  "front_fit": 1.0,
+  "rear_R": 155.92475675675672,
+  "front_R": 211.89774636174633
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-rmx450z-2010-79a4-08.png",
+ "n": 8,
+ "label": "Suzuki RMX450Z (2010)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/3f/Suzuki-rmx450-2017-2.jpg/120px-Suzuki-rmx450-2017-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_RMX450Z",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.806,
+ "ratio": 0.74
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "506a3bea-976b-4413-a09e-e2bed58845b6",
+ "slug": "suzuki-gz250-marauder-1999-506a",
+ "file": "suzuki-gz250-marauder-1999-506a--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb6b2f205278ffc6f8ee8984fb7190f9af6a12bfed7daedbb9ff080f6a942ec4",
+ "bytes": 169108,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 729.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 296.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 491.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 740.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 737.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.4071643249847,
+  "front_R": 206.75667196090404
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gz250-marauder-1999-506a-01.png",
+ "n": 1,
+ "label": "Suzuki GZ250 Marauder (1999)",
+ "source_url": "https://www.cyclechaos.com/images/1/1d/Suzuki-gz250-2001-2001-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GZ250_Marauder",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.259,
+ "ratio": 0.99
+}

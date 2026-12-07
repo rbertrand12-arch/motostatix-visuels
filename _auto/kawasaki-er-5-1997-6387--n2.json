@@ -1,0 +1,57 @@
+{
+ "moto_id": "63879158-ef41-4b90-9b57-f7ef6c3a4ea5",
+ "slug": "kawasaki-er-5-1997-6387",
+ "file": "kawasaki-er-5-1997-6387--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1b37ebc091bd3e783eab32108456efb02a9c460fb7d53bc10a600ea537b0180e",
+ "bytes": 123058,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 723.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 270.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 745.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 740.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.99002739726023,
+  "front_R": 204.1617534246575
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-er-5-1997-6387-02.png",
+ "n": 2,
+ "label": "Kawasaki ER-5 (1997)",
+ "source_url": "https://www.cyclechaos.com/images/d/d8/Kawasaki-er-5-2004-2004-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_ER-5",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.111,
+ "ratio": 0.94
+}
