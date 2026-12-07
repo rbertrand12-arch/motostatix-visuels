@@ -1,0 +1,28 @@
+{
+ "id": "f9bccb6f-2612-4fb5-a286-db4ca738e9ad",
+ "slug": "yamaha-xs400-1990-f9bc",
+ "label": "Yamaha XS400 (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/5/58/1977-Yamaha-XS400-Red-8179-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XS400",
+   "ratio": 0.86,
+   "score": 3.665
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/2/2d/Yamaha-XS400-83.jpg/238px-Yamaha-XS400-83.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XS400",
+   "ratio": 0.97,
+   "score": 3.223
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/2/2d/Yamaha-XS400-83.jpg/475px-Yamaha-XS400-83.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XS400",
+   "ratio": 0.97,
+   "score": 3.223
+  }
+ ]
+}

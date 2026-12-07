@@ -1,0 +1,57 @@
+{
+ "moto_id": "2ec65df7-5b6c-4fde-9cc2-c8201e197213",
+ "slug": "yamaha-xj900s-diversion-1994-2ec6",
+ "file": "yamaha-xj900s-diversion-1994-2ec6--n10.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6baa62a9d087aac8d45765ca1b77a65e083ec662bf30bb5740de556383f4bc7b",
+ "bytes": 142030,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 730.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 938.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8954545454545455,
+  "front_fit": 1.0,
+  "rear_R": 214.7484087102177,
+  "front_R": 199.71602010050245
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xj900s-diversion-1994-2ec6-10.png",
+ "n": 10,
+ "label": "Yamaha XJ900S Diversion (1994)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/a/ad/Yamaha-xj-900-s-diversion-2-1994-1998-3.jpg/240px-Yamaha-xj-900-s-diversion-2-1994-1998-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XJ900S_Diversion",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.962,
+ "ratio": 0.93
+}

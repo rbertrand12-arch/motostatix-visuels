@@ -1,0 +1,28 @@
+{
+ "id": "d17216e2-10cb-4775-970b-5ad5a81eb45a",
+ "slug": "yamaha-xt600-1990-d172",
+ "label": "Yamaha XT600 (1990)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/3/32/Yamaha-xt600-1999-2003-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XT600",
+   "ratio": 0.9,
+   "score": 3.656
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/3/36/Yamaha-xt600-1982-1988-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XT600",
+   "ratio": 0.88,
+   "score": 3.398
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/3/36/Yamaha-xt600-1982-1988-2.jpg/1200px-Yamaha-xt600-1982-1988-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XT600",
+   "ratio": 0.83,
+   "score": 3.328
+  }
+ ]
+}
