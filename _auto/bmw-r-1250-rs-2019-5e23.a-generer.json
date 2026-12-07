@@ -1,0 +1,28 @@
+{
+ "id": "5e23762a-380c-4d51-845d-654becfc7e2c",
+ "slug": "bmw-r-1250-rs-2019-5e23",
+ "label": "BMW R 1250 RS (2019)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/bmw/zoom-700px/BMW-R-1250-RS-2019-700px.webp",
+   "page": "https://www.motoplanete.com/bmw/7358/R-1250-RS-2019/contact.html",
+   "ratio": 0.81,
+   "score": 3.469
+  },
+  {
+   "n": 8,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/bmw/7358/R-1250-RS-2019/contact.html",
+   "ratio": 0.63,
+   "score": 2.408
+  },
+  {
+   "n": 4,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/bmw/7358/R-1250-RS-2019/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  }
+ ]
+}

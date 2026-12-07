@@ -1,0 +1,57 @@
+{
+ "moto_id": "f059a819-170b-447d-bb51-0a837a16679c",
+ "slug": "yamaha-yzf-r6-r-07-2007-f059",
+ "file": "yamaha-yzf-r6-r-07-2007-f059--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "60d40802853804266a5700ebbf8b5470fb3c631edc24b8356c442f7301bd7453",
+ "bytes": 175418,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 691.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 238.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 378.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 722.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 700.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 222.5041983471074,
+  "front_R": 241.57598677685948
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r6-r-07-2007-f059-08.png",
+ "n": 8,
+ "label": "Yamaha YZF R6 R 07 (2007)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/31/Yamaha-yzf-r6-worldgp-50th-anniversary-edition-2012-2012-2.jpg/120px-Yamaha-yzf-r6-worldgp-50th-anniversary-edition-2012-2012-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.114,
+ "ratio": 0.92
+}

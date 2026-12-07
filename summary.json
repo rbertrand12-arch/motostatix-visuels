@@ -1,52 +1,52 @@
 [
  {
-  "slug": "norton-f1-1990-9772",
+  "slug": "yamaha-mt-07-2014-87d7",
+  "pages": 14,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-tracer-700-2016-a2c2",
+  "pages": 20,
+  "images": 0
+ },
+ {
+  "slug": "yamaha-yzf-r1-1999-862d",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "mv-agusta-f3-675-2013-d27e",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "bsa-rocket-3-750-1971-45b6",
+  "pages": 21,
+  "images": 1
+ },
+ {
+  "slug": "suzuki-gs500e-1990-197e",
   "pages": 9,
   "images": 2
  },
  {
-  "slug": "suzuki-sv1000s-2003-011a",
-  "pages": 9,
+  "slug": "bmw-r-1250-rs-2019-5e23",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "honda-cb-500-1993-33ef",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "husqvarna-fs-450-2015-4a4b",
-  "pages": 21,
+  "slug": "honda-vt1100-c2-1995-efcc",
+  "pages": 22,
   "images": 0
  },
  {
-  "slug": "suzuki-vx-800-1990-63d9",
-  "pages": 9,
-  "images": 6
- },
- {
-  "slug": "ducati-panigale-v4-s-2017-b0f4",
-  "pages": 20,
+  "slug": "triumph-legend-tt-1998-8cd5",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "yamaha-ybr125-2005-ca8d",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "kawasaki-zephyr-550-1990-91e7",
+  "slug": "yamaha-yzf-r6-r-07-2007-f059",
   "pages": 21,
-  "images": 0
- },
- {
-  "slug": "harley-davidson-xlh-883-sportster-1990-5d9c",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "kawasaki-zr750j-2004-f907",
-  "pages": 10,
   "images": 10
  }
 ]
