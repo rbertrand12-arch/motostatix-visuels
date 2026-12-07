@@ -1,52 +1,52 @@
 [
  {
-  "slug": "husqvarna-fe-501-2016-16ed",
-  "pages": 20,
-  "images": 0
- },
- {
-  "slug": "honda-xrv750-africa-twin-1990-951c",
-  "pages": 23,
+  "slug": "kawasaki-kle500-1991-7cf8",
+  "pages": 10,
   "images": 10
  },
  {
-  "slug": "bmw-r-1200-rt-2004-f8a1",
-  "pages": 22,
-  "images": 10
+  "slug": "aprilia-futura-2001-e4e8",
+  "pages": 10,
+  "images": 9
  },
  {
-  "slug": "honda-rvf750-r-1994-fff0",
-  "pages": 9,
-  "images": 10
- },
- {
-  "slug": "yamaha-xvs650-1997-596e",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "suzuki-gsf600-bandit-s-1995-996c",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "yamaha-yzf-r125-2014-012c",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "kawasaki-zzr1100-1990-0a29",
+  "slug": "bmw-k75rt-1990-f8f0",
   "pages": 9,
   "images": 2
  },
  {
-  "slug": "suzuki-gsx-r750-2008-0524",
-  "pages": 16,
+  "slug": "ducati-h3-748-biposto-2000-1ab5",
+  "pages": 21,
+  "images": 2
+ },
+ {
+  "slug": "kawasaki-zzr-1400-2006-0b8a",
+  "pages": 21,
   "images": 10
  },
  {
-  "slug": "suzuki-gsx-r1000uf-2012-4be8",
-  "pages": 14,
+  "slug": "ducati-streetfighter-s-2009-0402",
+  "pages": 22,
+  "images": 4
+ },
+ {
+  "slug": "kawasaki-vulcan-1700-voyager-2015-a4d4",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "triumph-bonneville-865-2009-756f",
+  "pages": 20,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-xj-900-1991-8f6f",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "aprilia-rs-250-1995-21ad",
+  "pages": 22,
   "images": 10
  }
 ]

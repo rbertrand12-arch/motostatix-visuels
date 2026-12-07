@@ -1,0 +1,21 @@
+{
+ "id": "f8f012cb-45a2-444c-829e-fca2bc436022",
+ "slug": "bmw-k75rt-1990-f8f0",
+ "label": "BMW K75RT (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/b/b9/Bmw-k75rt-1995-1995-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_K75RT",
+   "ratio": 0.57,
+   "score": 2.469
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/b/b2/Bmw-k75rt-1995-1995-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_K75RT",
+   "ratio": 0.97,
+   "score": 1.902
+  }
+ ]
+}

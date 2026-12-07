@@ -1,0 +1,21 @@
+{
+ "id": "1ab519c9-4b39-424b-becf-8ed28fe96b3c",
+ "slug": "ducati-h3-748-biposto-2000-1ab5",
+ "label": "Ducati H3 748 Biposto (2000)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/3/37/Ducati-748-1995-1999-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_748",
+   "ratio": 0.97,
+   "score": 2.945
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/1/19/Ducati-748-1995-1999-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_748",
+   "ratio": 0.97,
+   "score": 0.503
+  }
+ ]
+}

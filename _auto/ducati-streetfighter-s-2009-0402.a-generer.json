@@ -1,0 +1,28 @@
+{
+ "id": "04023821-593f-4246-adeb-279533e2608f",
+ "slug": "ducati-streetfighter-s-2009-0402",
+ "label": "Ducati Streetfighter S (2009)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/6/6b/Ducati-Streetfighter-09--1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_Streetfighter_S",
+   "ratio": 0.68,
+   "score": 3.4
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/4/40/Ducati-Streetfighter-09--2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_Streetfighter_S",
+   "ratio": 0.34,
+   "score": 1.757
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/e/e1/Ducati-Streetfighter-09.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_Streetfighter_S",
+   "ratio": 0.81,
+   "score": 1.749
+  }
+ ]
+}
