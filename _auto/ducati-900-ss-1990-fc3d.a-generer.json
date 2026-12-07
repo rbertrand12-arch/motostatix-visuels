@@ -1,0 +1,28 @@
+{
+ "id": "fc3d270d-dc9b-471f-9724-3616609dede2",
+ "slug": "ducati-900-ss-1990-fc3d",
+ "label": "Ducati 900 SS (1990)",
+ "refs": [
+  {
+   "n": 9,
+   "url": "https://www.cyclechaos.com/images/1/11/Ducati-900ss-1979-1979-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_900SS",
+   "ratio": 0.81,
+   "score": 3.823
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/3/3d/Ducati-900ss-1977-1977-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_900SS",
+   "ratio": 0.97,
+   "score": 3.699
+  },
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/a/a2/Ducati-900ss-1978-1978-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_900SS",
+   "ratio": 0.97,
+   "score": 2.756
+  }
+ ]
+}

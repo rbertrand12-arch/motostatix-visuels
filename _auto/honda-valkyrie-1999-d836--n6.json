@@ -1,0 +1,57 @@
+{
+ "moto_id": "d8367cff-38e4-4e53-8538-f8839e09d3b6",
+ "slug": "honda-valkyrie-1999-d836",
+ "file": "honda-valkyrie-1999-d836--n6.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "741897de9dd17ccc010cf262e1fc49b5840832955c4ef0f7d5d91350c1b781b0",
+ "bytes": 129026,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 742.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 310.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 527.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 755.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.2009964412811,
+  "front_R": 195.04466903914587
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-valkyrie-1999-d836-06.png",
+ "n": 6,
+ "label": "Honda Valkyrie (1999)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/9/98/Honda-Valkyrie-97--1.jpg/480px-Honda-Valkyrie-97--1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_Valkyrie",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.636,
+ "ratio": 0.96
+}

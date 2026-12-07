@@ -1,0 +1,28 @@
+{
+ "id": "987de888-5b86-4fc1-90f3-b80e2030d545",
+ "slug": "honda-africa-twin-1990-987d",
+ "label": "Honda Africa Twin (1990)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://www.cyclechaos.com/images/thumb/b/b2/Honda-XRV650.jpg/120px-Honda-XRV650.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XRV650_Africa_Twin",
+   "ratio": 0.97,
+   "score": 4.218
+  },
+  {
+   "n": 10,
+   "url": "https://www.cyclechaos.com/images/thumb/b/b2/Honda-XRV650.jpg/240px-Honda-XRV650.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XRV650_Africa_Twin",
+   "ratio": 0.97,
+   "score": 4.218
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/f/f6/Honda-AfricaTwin-Marathon-650--2.jpg/120px-Honda-AfricaTwin-Marathon-650--2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XRV650_Africa_Twin",
+   "ratio": 0.96,
+   "score": 3.244
+  }
+ ]
+}
