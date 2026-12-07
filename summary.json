@@ -1,52 +1,52 @@
 [
  {
-  "slug": "honda-cmx450c-rebel-1990-842b",
+  "slug": "honda-dax-1994-76ab",
+  "pages": 9,
+  "images": 0
+ },
+ {
+  "slug": "honda-gl1200-gold-wing-interstate-1990-1743",
+  "pages": 21,
+  "images": 6
+ },
+ {
+  "slug": "honda-gl1500-gold-wing-1997-9ccb",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "honda-gl1500se-gold-wing-1997-4866",
+  "pages": 21,
+  "images": 2
+ },
+ {
+  "slug": "honda-gl1500se-gold-wing-1998-7c5d",
+  "pages": 21,
+  "images": 2
+ },
+ {
+  "slug": "honda-gl1500se-gold-wing-1999-ea81",
+  "pages": 21,
+  "images": 2
+ },
+ {
+  "slug": "honda-vt600c-shadow-1996-bf2f",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "honda-vt700c-shadow-1990-ce99",
   "pages": 21,
   "images": 0
  },
  {
-  "slug": "honda-cr250r-1990-124f",
-  "pages": 9,
-  "images": 0
+  "slug": "honda-vt800c-shadow-1990-ee7c",
+  "pages": 21,
+  "images": 1
  },
  {
-  "slug": "honda-cr500r-1990-6768",
-  "pages": 9,
-  "images": 7
- },
- {
-  "slug": "honda-crf250x-2008-9303",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "honda-crf450x-2010-68dd",
-  "pages": 9,
-  "images": 4
- },
- {
-  "slug": "honda-crf450x-2013-d6ef",
-  "pages": 9,
-  "images": 3
- },
- {
-  "slug": "honda-crf450x-2007-80e3",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "honda-ct110-1993-7dac",
-  "pages": 9,
-  "images": 5
- },
- {
-  "slug": "honda-ctx1300-2014-a45a",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "honda-ctx700n-2014-19bc",
-  "pages": 10,
+  "slug": "honda-vt600c-shadow-1990-a3ff",
+  "pages": 21,
   "images": 10
  }
 ]

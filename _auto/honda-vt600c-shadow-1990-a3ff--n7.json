@@ -1,0 +1,57 @@
+{
+ "moto_id": "a3fff5ee-f31c-4b4c-b0b3-d9ee9c66c9ff",
+ "slug": "honda-vt600c-shadow-1990-a3ff",
+ "file": "honda-vt600c-shadow-1990-a3ff--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fb436124f648dc602f3934ff1f3f1ba94d0eee02b983f2ceb95bc8720b0dd3f4",
+ "bytes": 107458,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 766.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 333.3
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 530.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 784.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 766.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 938.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 154.170329113924,
+  "front_R": 178.5130126582278
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vt600c-shadow-1990-a3ff-07.png",
+ "n": 7,
+ "label": "Honda VT600C Shadow (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/78/Honda-shadow-600-2001-2001-1.jpg/120px-Honda-shadow-600-2001-2001-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.046,
+ "ratio": 0.86
+}

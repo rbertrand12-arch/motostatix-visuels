@@ -1,0 +1,57 @@
+{
+ "moto_id": "bf2f8ad8-87b6-4837-9153-b38b3bda8fc6",
+ "slug": "honda-vt600c-shadow-1996-bf2f",
+ "file": "honda-vt600c-shadow-1996-bf2f--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "88feee5628f81b53086fbfb5da46dd012986ad968cd2a7b396ab5cb447348fce",
+ "bytes": 120218,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 750.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 318.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 534.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 764.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 756.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.10644108761326,
+  "front_R": 188.8212688821752
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vt600c-shadow-1996-bf2f-05.png",
+ "n": 5,
+ "label": "Honda VT600C Shadow (1996)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/36/Honda-shadow-600-1995-1.jpg/120px-Honda-shadow-600-1995-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_VT600C_Shadow",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.215,
+ "ratio": 0.95
+}
