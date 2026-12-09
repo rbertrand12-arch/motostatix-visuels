@@ -35,7 +35,7 @@ for _p in _g.glob(os.path.join(src, "*", "*.jpg")):
         except OSError:
             pass
 subprocess.run([sys.executable, os.path.join(HERE, "auto_pick.py"), src, picks], check=False,
-               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+               stderr=subprocess.DEVNULL)
 
 
 def ok(m):

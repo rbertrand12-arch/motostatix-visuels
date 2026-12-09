@@ -56,6 +56,7 @@ for slug in slugs:
     if os.path.exists(pj):
         continue
     meta = json.load(open(os.path.join(src, slug, "sources.json")))
+    print("auto_pick", slug, flush=True)
     res = []
     for im in meta["images"]:
         p = os.path.join(src, slug, im["file"])

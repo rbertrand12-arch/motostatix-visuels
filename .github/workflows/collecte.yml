@@ -40,7 +40,7 @@ jobs:
             for start in $(seq 0 10 $((n-1))); do
               timeout 1200 python3 fetch_sources.py "$f" "$out" "$start" 10 || true
               # Détourage, classement et cadrage sur le runner (candidats finaux dans _auto/)
-              OMP_NUM_THREADS=2 timeout 1500 /usr/bin/time -f "runner_build maxRSS=%MkB t=%es" python3 runner_build.py "$f" "$out" "$RUNNER_TEMP/work/$lot" "$out/_auto" 6 || true
+              OMP_NUM_THREADS=2 timeout 1500 sudo -E systemd-run --quiet --scope -p MemoryMax=5G -p MemorySwapMax=2G --uid=$(id -u) --gid=$(id -g) /usr/bin/time -f "runner_build maxRSS=%MkB t=%es" $(which python3) runner_build.py "$f" "$out" "$RUNNER_TEMP/work/$lot" "$out/_auto" 6 || true
               free -m | head -2; df -h / | tail -1
               cd "$out"
               [ -d .git ] || git init -q -b "visuels-sources/$lot"
