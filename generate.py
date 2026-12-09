@@ -23,7 +23,11 @@ print(len(todo), "modèles à générer", flush=True)
 if not todo:
     sys.exit(0)
 
-client = Client(SPACE, hf_token=os.environ.get("HF_TOKEN") or None, verbose=False)
+tok = os.environ.get("HF_TOKEN") or None
+try:
+    client = Client(SPACE, token=tok, verbose=False)
+except TypeError:
+    client = Client(SPACE, hf_token=tok, verbose=False)
 
 
 def out_path(res):
