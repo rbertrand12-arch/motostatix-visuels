@@ -54,6 +54,9 @@ for f in sorted(os.listdir(picks)):
             m.update({"slug": slug, "n": r["n"], "label": f"{it['brand']} {it['model']} ({it['year']})",
                       "source_url": r["url"], "source_page": r["page"], "rights": r["rights"], "mirrored": bool(left),
                       "score": r.get("score"), "ratio": r.get("ratio")})
+            if r.get("generated"):
+                m["generated"] = True
+                m["label"] += " — visuel généré"
             json.dump(m, open(os.path.join(out, tag + ".json"), "w"), ensure_ascii=False, indent=1)
     # Aucune vraie vue de profil exploitable : on note le modèle pour une génération IA
     # ultérieure (le redressement géométrique des vues 3/4 est abandonné).

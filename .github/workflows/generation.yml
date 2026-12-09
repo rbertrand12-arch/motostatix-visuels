@@ -1,0 +1,62 @@
+name: Visuels - génération IA des vues de profil
+
+# Pour les modèles sans vraie photo de profil (fichiers _auto/<slug>.a-generer.json
+# des branches visuels-sources/<lot>), génère une vue de profil à partir de la photo
+# source avec le Space Hugging Face gratuit Qwen-Image-Edit-Angles.
+# Le quota GPU gratuit étant journalier, le travail reprend chaque nuit là où il s'est arrêté.
+on:
+  workflow_dispatch:
+    inputs:
+      lots:
+        description: "Lots à traiter (ex. lot55 lot56), vide = tous"
+        required: false
+        default: ""
+  schedule:
+    - cron: '17 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Mémoire d'appoint (swap 6 Go)
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 6G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 && sudo swapon /swapfile2
+          free -m
+      - run: pip install requests pillow numpy opencv-python-headless "rembg[cpu]" gradio_client
+      - name: Génération par lot
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          LOTS: ${{ github.event.inputs.lots }}
+        run: |
+          set -e
+          if [ -z "$HF_TOKEN" ]; then echo "::warning::Jeton HF_TOKEN absent : quota anonyme très réduit"; fi
+          git config --global user.name "motostatix-bot"
+          git config --global user.email "motostatix-bot@users.noreply.github.com"
+          remote="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          [ -n "$LOTS" ] || LOTS=$(git ls-remote --heads "$remote" 'visuels-sources/*' | sed 's#.*refs/heads/visuels-sources/##' | sort)
+          for lot in $LOTS; do
+            [ -f "requests/$lot.json" ] || continue
+            d="$RUNNER_TEMP/src/$lot"
+            git clone -q --depth 1 -b "visuels-sources/$lot" "$remote" "$d" || continue
+            ls "$d"/_auto/*.a-generer.json >/dev/null 2>&1 || continue
+            python3 generate.py "$d" "$d/_gen_src" 2>&1 | tee "$RUNNER_TEMP/gen-$lot.log"
+            OMP_NUM_THREADS=2 python3 runner_build.py "requests/$lot.json" "$d/_gen_src" "$RUNNER_TEMP/work/$lot" "$d/_gen" 2 || true
+            cd "$d"
+            git add -A && git commit -q -m "Vues de profil générées $lot" || true
+            git push -q "$remote" "HEAD:visuels-sources/$lot"
+            cd "$GITHUB_WORKSPACE"
+            if grep -q "Quota GPU du jour atteint" "$RUNNER_TEMP/gen-$lot.log"; then echo "Quota atteint, reprise demain"; break; fi
+          done
