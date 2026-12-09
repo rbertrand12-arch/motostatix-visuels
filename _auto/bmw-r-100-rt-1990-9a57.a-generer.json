@@ -1,0 +1,28 @@
+{
+ "id": "9a57de80-8736-4b4a-b3ab-9e04d55340e7",
+ "slug": "bmw-r-100-rt-1990-9a57",
+ "label": "BMW R 100 RT (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/2/2f/Bmw-r100rt-1983-1983-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R100RT",
+   "ratio": 0.89,
+   "score": 2.797
+  },
+  {
+   "n": 3,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/bmw/1990-bmw-R100RT/",
+   "ratio": 1.0,
+   "score": 1.602
+  },
+  {
+   "n": 2,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/bmw/1990-bmw-R100RT/",
+   "ratio": 1.0,
+   "score": -0.434
+  }
+ ]
+}
