@@ -55,7 +55,7 @@ for g in todo[:MAX]:
         try:
             res = client.predict(image=handle_file(srcimg), azimuth=az, elevation=0, distance=1.4, seed=0,
                                  randomize_seed=True, guidance_scale=1.0, num_inference_steps=4,
-                                 height=768, width=1344, api_name="/infer_camera_edit")
+                                 height=1024, width=1024, api_name="/infer_camera_edit")
         except Exception as e:
             msg = repr(e)
             print(slug, az, "ÉCHEC", msg[:400], flush=True)
