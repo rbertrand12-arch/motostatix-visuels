@@ -1,52 +1,52 @@
 [
  {
-  "slug": "bmw-g-650-gs-sertao-2012-db7a",
+  "slug": "honda-cx-500-turbo-1981-35fd",
+  "pages": 21,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-wr-450-2006-508f",
+  "pages": 9,
+  "images": 6
+ },
+ {
+  "slug": "suzuki-vlr1800-2008-0709",
+  "pages": 9,
+  "images": 10
+ },
+ {
+  "slug": "bmw-r1100rs-1993-6e99",
+  "pages": 10,
+  "images": 10
+ },
+ {
+  "slug": "honda-cbr1000rr-2006-900b",
+  "pages": 9,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-gsx1300ru2-2007-94a7",
+  "pages": 9,
+  "images": 10
+ },
+ {
+  "slug": "bmw-r1200-c-montauk-2003-9ab4",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "triumph-tiger-800-2010-d4d7",
   "pages": 20,
   "images": 10
  },
  {
-  "slug": "suzuki-sv650sa-2007-e15b",
+  "slug": "triumph-tiger-sport-1050-2014-50c1",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-zrx-1100-1997-d3a0",
   "pages": 9,
-  "images": 10
- },
- {
-  "slug": "yamaha-mt125a-2015-5702",
-  "pages": 7,
-  "images": 0
- },
- {
-  "slug": "bmw-g-650-gs-2008-5f2a",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "bmw-r1150-r-rockster-2003-b6d7",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "bmw-k-100-1990-cb1d",
-  "pages": 9,
-  "images": 5
- },
- {
-  "slug": "kawasaki-er-6f-2006-4e04",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "mv-agusta-f4-1000-r-2010-cb79",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "ktm-rc-390-2014-d475",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "ducati-999-r-2003-735c",
-  "pages": 22,
-  "images": 10
+  "images": 2
  }
 ]
