@@ -53,7 +53,7 @@ for g in todo[:MAX]:
     # la retourne en miroir si l'avant n'est pas à droite.
     for k, az in enumerate((90,), 1):
         try:
-            res = client.predict(image=handle_file(srcimg), azimuth=az, elevation=0, distance=1.8, seed=0,
+            res = client.predict(image=handle_file(srcimg), azimuth=az, elevation=0, distance=1.4, seed=0,
                                  randomize_seed=True, guidance_scale=1.0, num_inference_steps=4,
                                  height=768, width=1344, api_name="/infer_camera_edit")
         except Exception as e:
