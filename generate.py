@@ -9,7 +9,7 @@ import glob, json, os, shutil, sys
 
 from gradio_client import Client, handle_file
 
-SPACE = os.environ.get("HF_SPACE", "linoyts/Qwen-Image-Edit-Angles")
+SPACE = os.environ.get("HF_SPACE", "multimodalart/qwen-image-multiple-angles-3d-camera")
 src, gen = sys.argv[1:3]
 MAX = int(sys.argv[3]) if len(sys.argv) > 3 else 10**6
 os.makedirs(gen, exist_ok=True)
@@ -38,6 +38,7 @@ def out_path(res):
 
 
 done = 0
+fails = 0
 for g in todo[:MAX]:
     slug = g["slug"]
     ref = g["refs"][0]
@@ -47,20 +48,21 @@ for g in todo[:MAX]:
     d = os.path.join(gen, slug)
     os.makedirs(d, exist_ok=True)
     got, stop = [], False
-    # Le sens de la vue 3/4 est inconnu : on tourne la caméra dans les deux sens,
-    # le contrôle géométrique de runner_build.py ne garde que la vraie vue de profil.
-    for k, deg in enumerate((45, -45), 1):
+    # Qwen-Image-Edit-2511 + LoRA « Multiple Angles » (fal) : azimut 90 = « right side view »,
+    # plan large pour garder la moto entière. Une vue de profil suffit : runner_build.py
+    # la retourne en miroir si l'avant n'est pas à droite.
+    for k, az in enumerate((90,), 1):
         try:
-            res = client.predict(image=handle_file(srcimg), rotate_deg=deg, move_forward=0, vertical_tilt=0,
-                                 wideangle=False, seed=0, randomize_seed=True, true_guidance_scale=1.0,
-                                 num_inference_steps=4, height=None, width=None, prev_output=None,
-                                 api_name="/infer_edit_camera_angles")
+            res = client.predict(image=handle_file(srcimg), azimuth=az, elevation=0, distance=1.8, seed=0,
+                                 randomize_seed=True, guidance_scale=1.0, num_inference_steps=4,
+                                 height=768, width=1344, api_name="/infer_camera_edit")
         except Exception as e:
-            msg = str(e)
-            print(slug, deg, "ÉCHEC", msg[:200], flush=True)
+            msg = repr(e)
+            print(slug, az, "ÉCHEC", msg[:400], flush=True)
             if "quota" in msg.lower() or "exceeded" in msg.lower():
                 stop = True
                 break
+            fails += 1
             continue
         p = out_path(res)
         if p and os.path.exists(p):
@@ -69,7 +71,7 @@ for g in todo[:MAX]:
             Image.open(p).convert("RGB").save(os.path.join(d, fn), quality=95)
             got.append({"n": k, "file": fn, "url": ref["url"], "page": ref["page"],
                         "rights": "visuel généré (IA) à partir de la photo source", "generated": True,
-                        "rotate_deg": deg})
+                        "azimuth": az, "space": SPACE})
     if got and not stop:
         json.dump({"slug": slug, "id": g["id"], "pages": [ref["page"]], "images": got, "generated": True},
                   open(os.path.join(d, "sources.json"), "w"), ensure_ascii=False, indent=1)
@@ -77,6 +79,9 @@ for g in todo[:MAX]:
         print(slug, "ok", len(got), "images", flush=True)
     elif not got:
         shutil.rmtree(d, ignore_errors=True)
+    if fails >= 4 and not done:
+        print("Le service ne répond pas correctement : arrêt.", flush=True)
+        break
     if stop:
         shutil.rmtree(d, ignore_errors=True)
         print("Quota GPU du jour atteint : reprise au prochain passage.", flush=True)
