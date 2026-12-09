@@ -17,6 +17,23 @@ os.makedirs(picks, exist_ok=True)
 os.makedirs(out, exist_ok=True)
 items = {r["slug"]: r for r in json.load(open(req))}
 
+# Les très grandes photos font tomber le runner (mémoire) : on les réduit avant le détourage.
+from PIL import Image as _I  # noqa: E402
+import glob as _g  # noqa: E402
+for _p in _g.glob(os.path.join(src, "*", "*.jpg")):
+    try:
+        with _I.open(_p) as _im:
+            if max(_im.size) <= 2400:
+                continue
+            _im.draft("RGB", (2400, 2400))
+            _im = _im.convert("RGB")
+            _im.thumbnail((2400, 2400))
+            _im.save(_p, quality=92)
+    except Exception:
+        try:
+            os.remove(_p)
+        except OSError:
+            pass
 subprocess.run([sys.executable, os.path.join(HERE, "auto_pick.py"), src, picks], check=False,
                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
