@@ -1,52 +1,52 @@
 [
  {
-  "slug": "suzuki-gr650-tempter-1990-ec63",
-  "pages": 22,
-  "images": 1
- },
- {
-  "slug": "yamaha-mt07a-2017-7c69",
-  "pages": 14,
-  "images": 10
- },
- {
-  "slug": "kawasaki-ex-500-1990-fe43",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "yamaha-yzf-r1-09-2009-3c1e",
+  "slug": "bmw-g-650-gs-sertao-2012-db7a",
   "pages": 20,
   "images": 10
  },
  {
-  "slug": "kawasaki-klx250-2009-440c",
-  "pages": 10,
+  "slug": "suzuki-sv650sa-2007-e15b",
+  "pages": 9,
   "images": 10
  },
  {
-  "slug": "suzuki-dl-1000-2002-30b4",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "indian-ftr-1200-2019-e3d0",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "ktm-990-adventure-efi-2006-0605",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "honda-gl1800b-2013-4e83",
+  "slug": "yamaha-mt125a-2015-5702",
   "pages": 7,
   "images": 0
  },
  {
-  "slug": "bmw-r100r-1992-7b55",
+  "slug": "bmw-g-650-gs-2008-5f2a",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "bmw-r1150-r-rockster-2003-b6d7",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "bmw-k-100-1990-cb1d",
   "pages": 9,
-  "images": 6
+  "images": 5
+ },
+ {
+  "slug": "kawasaki-er-6f-2006-4e04",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "mv-agusta-f4-1000-r-2010-cb79",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "ktm-rc-390-2014-d475",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "ducati-999-r-2003-735c",
+  "pages": 22,
+  "images": 10
  }
 ]
