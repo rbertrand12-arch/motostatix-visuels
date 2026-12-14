@@ -1,0 +1,667 @@
+[
+ {
+  "id": "7df4a687-e02c-4980-88e3-186c5d09c088",
+  "slug": "bmw-f-900-gs-adventure-2024",
+  "brand": "BMW",
+  "model": "F 900 GS Adventure",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "F 900 GS Adventure",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "afb1f526-15a1-404a-bc71-ec625e553728",
+  "slug": "yamaha-rayzr-2024",
+  "brand": "Yamaha",
+  "model": "RayZR",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "RayZR",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-yamaha-rayzr",
+   "https://www.totalmotorcycle.com/motorcycles/2025/2025-yamaha-rayzr"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0aac6233-551c-42b2-be39-94db3f012ebd",
+  "slug": "triumph-rocket-3-storm-gt-2024",
+  "brand": "Triumph",
+  "model": "ROCKET 3 STORM GT",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Rocket 3 Storm GT",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "f6c79373-656c-48a4-9f6a-81c035f51d97",
+  "slug": "can-am-spyder-rt-limited-2024-f6c7",
+  "brand": "Can-Am",
+  "model": "Spyder RT Limited",
+  "year": 2024,
+  "category": "3-roues",
+  "search_model": "Spyder RT Limited",
+  "pages": [],
+  "bw_brand": "can-am",
+  "spec_sites": true
+ },
+ {
+  "id": "817852e1-d481-4d4a-98f0-f5f08408650d",
+  "slug": "fantic-caballero-125-scrambler-2024-8178",
+  "brand": "Fantic",
+  "model": "Caballero 125 Scrambler",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 125 Scrambler",
+  "pages": [],
+  "bw_brand": "fantic",
+  "spec_sites": true
+ },
+ {
+  "id": "824989c7-4396-49ff-b8f4-10c544ff050a",
+  "slug": "indian-super-chief-limited-2024-8249",
+  "brand": "Indian",
+  "model": "Super Chief Limited",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Super Chief Limited",
+  "pages": [
+   "https://www.bikewale.com/indian-bikes/super-chief-limited/images/",
+   "https://www.bikewale.com/indian-bikes/super-chief/images/"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5c7140c1-d947-4e02-a4c8-8016f87a1aed",
+  "slug": "lambretta-g350-2024-5c71",
+  "brand": "Lambretta",
+  "model": "G350",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "G350",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/lambretta_g350_2024.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b206d79b-121b-47bd-97c6-a764fbb863f2",
+  "slug": "fantic-caballero-250-2024-b206",
+  "brand": "Fantic",
+  "model": "Caballero 250",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 250",
+  "pages": [],
+  "bw_brand": "fantic",
+  "spec_sites": true
+ },
+ {
+  "id": "e9495400-e41e-49f7-bada-631a7e9e632f",
+  "slug": "yamaha-lcg125-2024",
+  "brand": "Yamaha",
+  "model": "LCG125",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "LCG125",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "05ec9a42-398b-4aca-8e12-db48495bfe71",
+  "slug": "can-am-spyder-f3-limited-2024-05ec",
+  "brand": "Can-Am",
+  "model": "Spyder F3 Limited",
+  "year": 2024,
+  "category": "3-roues",
+  "search_model": "Spyder F3 Limited",
+  "pages": [],
+  "bw_brand": "can-am",
+  "spec_sites": true
+ },
+ {
+  "id": "26c574df-12fb-4ccb-8167-53f50edc3cfd",
+  "slug": "ducati-multistrada-v4-s-grand-tour-2024",
+  "brand": "Ducati",
+  "model": "Multistrada V4 S Grand Tour",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "Multistrada V4 S Grand Tour",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-ducati-multistrada-v4-s-grand-tour"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c76b954a-a987-4c3f-a6f7-7f1a12e68198",
+  "slug": "indian-challenger-2024",
+  "brand": "Indian",
+  "model": "Challenger",
+  "year": 2024,
+  "category": "Custom",
+  "search_model": "Challenger",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2024/2024-indian-challenger"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f2817605-6cea-454d-84d1-4c7214021eb1",
+  "slug": "kawasaki-ninja-zx-4r-2024-f281",
+  "brand": "Kawasaki",
+  "model": "Ninja ZX-4R",
+  "year": 2024,
+  "category": "Sportive",
+  "search_model": "Ninja ZX-4R",
+  "pages": [],
+  "bw_brand": "kawasaki",
+  "spec_sites": true
+ },
+ {
+  "id": "cda3783a-39d6-4de5-903a-6d54c9860c89",
+  "slug": "kymco-downtown-gt-125-2024",
+  "brand": "Kymco",
+  "model": "Downtown GT 125",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "Downtown GT 125",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "db28e45e-72cb-43bf-a832-9e1c161ca93a",
+  "slug": "kymco-downtown-gt-350-2024",
+  "brand": "Kymco",
+  "model": "Downtown GT 350",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "Downtown GT 350",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "479b0bc0-7c07-4dd0-8894-0e4df0aaa300",
+  "slug": "kymco-skytown-125-2024-479b",
+  "brand": "Kymco",
+  "model": "SkyTown 125",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "SkyTown 125",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/kymco_skytown_125_2024.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4fdbf71d-d408-49f0-b8de-912f0ddc4e0d",
+  "slug": "kymco-xciting-vs-400-2024-4fdb",
+  "brand": "Kymco",
+  "model": "Xciting VS 400",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "Xciting VS 400",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/kymco_xciting_vs_400_2024.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cea76fa1-efb0-49a1-be3c-c392197d9d0f",
+  "slug": "lambretta-x125-2024-cea7",
+  "brand": "Lambretta",
+  "model": "X125",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "X125",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/lambretta_x125_2024.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "46338c6c-f6d6-46d5-9370-8795407b30fc",
+  "slug": "lambretta-x300-2024-4633",
+  "brand": "Lambretta",
+  "model": "X300",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "X300",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/lambretta_x300_2024.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4b86dfb3-659d-4f7a-af85-91654a7b6d81",
+  "slug": "moto-guzzi-v85-strada-2024",
+  "brand": "Moto Guzzi",
+  "model": "V85 Strada",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "V85 Strada",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "9fe8fb13-ba10-4a20-8f48-4a12c4999cb2",
+  "slug": "mv-agusta-superveloce-1000-serie-oro-2024",
+  "brand": "MV Agusta",
+  "model": "Superveloce 1000 Serie Oro",
+  "year": 2024,
+  "category": "Hypersport",
+  "search_model": "Superveloce 1000 Serie Oro",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "a8656f4f-8f18-44c8-8e42-5ba2d628f383",
+  "slug": "niu-rqi-sport-2024",
+  "brand": "NIU",
+  "model": "RQI Sport",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "RQi",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "4b65ddeb-8ee0-45c5-ae72-524f9f70d665",
+  "slug": "qj-motor-srk-550-2024",
+  "brand": "QJ Motor",
+  "model": "SRK 550",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "SRK 550",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "f3a475f4-bb7f-472e-bb52-36fbdbf2ce6b",
+  "slug": "qj-motor-srt-800-sx-2024",
+  "brand": "QJ Motor",
+  "model": "SRT 800 SX",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "SRT 800 SX",
+  "pages": [
+   "https://qjmotor.fr/product/srt-800-sx/",
+   "https://qjmotor.fr/product/srt-800-sx-touring/"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "59221a85-9cb8-4e1f-9855-b5737c4fc664",
+  "slug": "sym-maxsym-gt-2024-5922",
+  "brand": "SYM",
+  "model": "Maxsym GT",
+  "year": 2024,
+  "category": "Scooter",
+  "search_model": "Maxsym GT",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/sym_maxsym_gt_2024.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ac1195d6-6637-4cb3-905b-2cf815b2c61f",
+  "slug": "voge-ds900x-2024",
+  "brand": "Voge",
+  "model": "DS900X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "900 DSX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php",
+  "spec_sites": true
+ },
+ {
+  "id": "157f47db-096e-4bc3-9eae-943cb718f582",
+  "slug": "triumph-scrambler-400x-2024",
+  "brand": "Triumph",
+  "model": "Scrambler 400X",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "Scrambler 400 X",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "295115e1-4afc-498a-9d94-aba97b0ed458",
+  "slug": "mv-agusta-lxp-orioli-2024",
+  "brand": "MV Agusta",
+  "model": "LXP Orioli",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "LXP Orioli",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "4178c4bf-a504-48e9-a711-318a735d943d",
+  "slug": "suzuki-gsx-s1000x-2024",
+  "brand": "Suzuki",
+  "model": "GSX-S1000X",
+  "year": 2024,
+  "category": "Trail routier",
+  "search_model": "GSX-S1000GX",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "99475f57-49f8-47e8-8fca-f27e2877b6f7",
+  "slug": "fantic-caballero-500-2024-9947",
+  "brand": "Fantic",
+  "model": "Caballero 500",
+  "year": 2024,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 500",
+  "pages": [],
+  "bw_brand": "fantic",
+  "spec_sites": true
+ },
+ {
+  "id": "a3840073-1c1c-440b-914f-c8b1efe0815b",
+  "slug": "benelli-tornado-500-2024",
+  "brand": "Benelli",
+  "model": "Tornado 500",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "TNT 500",
+  "pages": [
+   "https://www.benelli.com/fr-fr/products/tornado-naked-twin-500",
+   "https://www.benelli.com/fr-fr/products/tnt-500"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/19/2025/benelli.php",
+  "spec_sites": true
+ },
+ {
+  "id": "b8c468b2-7fa5-44eb-bf35-924ab3187951",
+  "slug": "zero-motorcycles-dsr-2024-b8c4",
+  "brand": "Zero Motorcycles",
+  "model": "DSR",
+  "year": 2024,
+  "category": "Trail",
+  "search_model": "DSR",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "be7f6197-4cf6-4b8d-9d92-db0921450672",
+  "slug": "zero-motorcycles-sr-2024",
+  "brand": "Zero Motorcycles",
+  "model": "SR",
+  "year": 2024,
+  "category": "Roadster",
+  "search_model": "SR",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "9321d043-7210-40d6-af60-0b8b2f5bb260",
+  "slug": "voge-525-dsx-2023",
+  "brand": "Voge",
+  "model": "525 DSX",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "525 DSX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php",
+  "spec_sites": true
+ },
+ {
+  "id": "e7d6f40f-7e7e-4576-b0c3-f1f9e1e6fbd3",
+  "slug": "yamaha-booster-2023-e7d6",
+  "brand": "Yamaha",
+  "model": "Booster",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Booster",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_booster_2023.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f769747e-f92d-4f55-a518-d7632c06d184",
+  "slug": "norton-commando-961-2023-f769",
+  "brand": "Norton",
+  "model": "Commando 961",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Commando 961",
+  "pages": [],
+  "bw_brand": "norton",
+  "spec_sites": true
+ },
+ {
+  "id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+  "slug": "norton-v4-sv-2023-6486",
+  "brand": "Norton",
+  "model": "V4 SV",
+  "year": 2023,
+  "category": "Sportive",
+  "search_model": "V4 SV",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "cf371856-a54e-4c11-b587-66bc0120eb1d",
+  "slug": "bolide-e-trail-2023-cf37",
+  "brand": "Bolide",
+  "model": "e-Trail",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "e-Trail",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/bolide_e_trail_2023.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "99953a4a-8cd9-49b0-89d5-a03e608b0c3c",
+  "slug": "rieju-aventura-500-2023-9995",
+  "brand": "Rieju",
+  "model": "Aventura 500",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Aventura 500",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "fc83a3e9-0991-4b5f-a001-9ceadff433d3",
+  "slug": "ducati-scrambler-icon-2023-fc83",
+  "brand": "Ducati",
+  "model": "Scrambler Icon",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler Icon",
+  "pages": [],
+  "bw_brand": "ducati",
+  "spec_sites": true
+ },
+ {
+  "id": "f2f42ead-cd44-4229-845d-b8f8b20843dd",
+  "slug": "macbor-rockster-125-et-evo-2023",
+  "brand": "Macbor",
+  "model": "Rockster 125 et EVO",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Rockster 125",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "33c30ace-c489-4090-8b02-9739780a1262",
+  "slug": "suzuki-address-125-2023",
+  "brand": "Suzuki",
+  "model": "Address 125",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Address 125",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "6e39f0d9-2e09-40bb-bb3d-ab60d8fc9085",
+  "slug": "suzuki-avenis-125-2023",
+  "brand": "Suzuki",
+  "model": "Avenis 125",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Avenis 125",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "3f9f3845-f2d2-43eb-a7c6-97adaea3dd1b",
+  "slug": "suzuki-burgman-street-125ex-2023",
+  "brand": "Suzuki",
+  "model": "Burgman Street 125EX",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Burgman Street 125EX",
+  "pages": [
+   "https://www.suzuki.fr/moto/scooters/burgman-street-125ex"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7c9dcb7f-0a20-43cc-98ec-2d9757a6bc98",
+  "slug": "voge-525-acx-2023",
+  "brand": "Voge",
+  "model": "525 ACX",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "525 ACX",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php",
+  "spec_sites": true
+ },
+ {
+  "id": "69ea86d6-783f-4063-a0bc-7d758b4f53c3",
+  "slug": "yamaha-xmax-300-2023-69ea",
+  "brand": "Yamaha",
+  "model": "XMAX 300",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "XMAX 300",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_xmax_300_2023.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0d621d4a-2e0f-4fdb-9d10-b37c89e75b56",
+  "slug": "fantic-caballero-700-scrambler-2023-0d62",
+  "brand": "Fantic",
+  "model": "Caballero 700 Scrambler",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "Caballero 700 Scrambler",
+  "pages": [],
+  "bw_brand": "fantic",
+  "spec_sites": true
+ },
+ {
+  "id": "6aa5b51e-7fef-4348-ba97-67ad81172e43",
+  "slug": "yamaha-tracer-9-gt-2023-6aa5",
+  "brand": "Yamaha",
+  "model": "Tracer 9 GT",
+  "year": 2023,
+  "category": "Trail routier",
+  "search_model": "Tracer 9 GT",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "4466ccbc-59bf-4b97-b1a5-b91183d8565d",
+  "slug": "bmw-r-18-roctane-2023",
+  "brand": "BMW",
+  "model": "R 18 Roctane",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "R 18 Roctane",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "9f5d1539-0347-40fe-b111-85df9091d6d0",
+  "slug": "honda-cmx1100-touring-2023",
+  "brand": "Honda",
+  "model": "CMX1100 Touring",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel Touring",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "15444a2f-4454-48a0-a3d1-119e3f0e9c99",
+  "slug": "mbp-c1002v-2023",
+  "brand": "MBP",
+  "model": "C1002V",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "C1002V",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "d0089d09-8533-40d8-85da-23bea9d65c71",
+  "slug": "mbp-t1002v-2023",
+  "brand": "MBP",
+  "model": "T1002V",
+  "year": 2023,
+  "category": "Trail routier",
+  "search_model": "T1002V",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "8f063c9d-7175-4754-939a-a49b5ba2b334",
+  "slug": "mv-agusta-lucky-explorer-5-5-2023-8f06",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 5.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 5.5",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+  "slug": "mv-agusta-lucky-explorer-9-5-2023-ae4f",
+  "brand": "MV Agusta",
+  "model": "Lucky Explorer 9.5",
+  "year": 2023,
+  "category": "Trail",
+  "search_model": "Lucky Explorer 9.5",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "a2a4fdce-154b-4f83-8904-eb5ce6ec42d9",
+  "slug": "peugeot-pm-01-125-2023-a2a4",
+  "brand": "Peugeot",
+  "model": "PM-01 125",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "PM-01 125",
+  "pages": [],
+  "spec_sites": true
+ }
+]
