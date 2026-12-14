@@ -1,52 +1,52 @@
 [
  {
-  "slug": "honda-forza-750-2021",
+  "slug": "honda-sh350i-2021-da43",
+  "pages": 8,
+  "images": 0
+ },
+ {
+  "slug": "kymco-cv3-2021-97b9",
+  "pages": 8,
+  "images": 0
+ },
+ {
+  "slug": "ktm-890-adventure-2021-6410",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "mv-agusta-dragster-800-rosso-2021-173c",
-  "pages": 19,
-  "images": 0
- },
- {
-  "slug": "mv-agusta-dragster-800-rr-2021-85ad",
-  "pages": 19,
-  "images": 0
- },
- {
-  "slug": "triumph-street-scrambler-sandstorm-2021-4113",
-  "pages": 20,
+  "slug": "ktm-890-adventure-r-2021-cf01",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "suzuki-gsx-s-1000-2021",
-  "pages": 21,
-  "images": 10
- },
- {
-  "slug": "honda-msx125-grom-2021-db7e",
+  "slug": "livewire-one-2021-8101",
   "pages": 7,
   "images": 0
  },
  {
-  "slug": "bmw-ce-04-2021",
-  "pages": 20,
-  "images": 0
- },
- {
-  "slug": "yamaha-xmax-300-2021-372d",
+  "slug": "ducati-supersport-950-s-2021-796b",
   "pages": 21,
   "images": 10
  },
  {
-  "slug": "honda-forza-350-2021",
-  "pages": 21,
+  "slug": "honda-cmx1100-rebel-dct-2021-95a3",
+  "pages": 19,
   "images": 0
  },
  {
-  "slug": "brough-superior-lawrence-2021-6fd8",
-  "pages": 7,
+  "slug": "honda-crf300-rally-2021-7b45",
+  "pages": 20,
+  "images": 8
+ },
+ {
+  "slug": "honda-forza-350-2021-a150",
+  "pages": 20,
+  "images": 0
+ },
+ {
+  "slug": "honda-sh350a-2021",
+  "pages": 9,
   "images": 0
  }
 ]
