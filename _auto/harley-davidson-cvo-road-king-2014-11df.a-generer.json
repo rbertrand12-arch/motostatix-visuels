@@ -1,0 +1,28 @@
+{
+ "id": "11df4dde-a001-455a-8a9f-b6b80b03dcc5",
+ "slug": "harley-davidson-cvo-road-king-2014-11df",
+ "label": "Harley-Davidson CVO Road King (2014)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/harley-davidson/zoom-700px/Harley-CVO-1800-Road-King-2014-700px.webp",
+   "page": "https://www.motoplanete.com/harley-davidson/4708/CVO-1800-ROAD-KING-FLHRSE-2014/contact.html",
+   "ratio": 0.79,
+   "score": 3.155
+  },
+  {
+   "n": 8,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/harley-davidson/4708/CVO-1800-ROAD-KING-FLHRSE-2014/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  },
+  {
+   "n": 4,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Livewire-faillite-index-news-6b1b746d2ef22.webp",
+   "page": "https://www.motoplanete.com/harley-davidson/4708/CVO-1800-ROAD-KING-FLHRSE-2014/contact.html",
+   "ratio": 0.97,
+   "score": 1.792
+  }
+ ]
+}
