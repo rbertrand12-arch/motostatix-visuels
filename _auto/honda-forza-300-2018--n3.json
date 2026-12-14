@@ -1,0 +1,57 @@
+{
+ "moto_id": "254a7732-7679-4881-bea3-41e03230f684",
+ "slug": "honda-forza-300-2018",
+ "file": "honda-forza-300-2018--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b4e4131838e44c3bf2a6d669262e63e6bc9e44517aa92f78274ff847ad6d0347",
+ "bytes": 123358,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 692.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 249.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 366.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 715.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 745.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 229.32715502555362,
+  "front_R": 196.56613287904597
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-forza-300-2018-03.png",
+ "n": 3,
+ "label": "Honda Forza 300 (2018)",
+ "source_url": "https://farm5.staticflickr.com/4689/27162546979_dc361cb5af_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/6866/CB-300-R-2018/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.022,
+ "ratio": 0.86
+}

@@ -1,0 +1,28 @@
+{
+ "id": "f7b484c6-4a5a-4536-9b3e-8b37164e5f1a",
+ "slug": "kawasaki-j300-2017",
+ "label": "Kawasaki J300 (2017)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/thumb/4/49/Kawasaki-j300-2016-0.jpg/1200px-Kawasaki-j300-2016-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Kawasaki_J300",
+   "ratio": 0.98,
+   "score": 4.233
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/c/ca/Kawasaki-j300-2016-4.jpg/1200px-Kawasaki-j300-2016-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Kawasaki_J300",
+   "ratio": 1.0,
+   "score": 2.875
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/c/ca/Kawasaki-j300-2016-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Kawasaki_J300",
+   "ratio": 0.88,
+   "score": 2.721
+  }
+ ]
+}
