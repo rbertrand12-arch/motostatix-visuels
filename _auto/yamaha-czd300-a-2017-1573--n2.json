@@ -1,0 +1,57 @@
+{
+ "moto_id": "15734bc3-7c29-42aa-9ab7-fe4da5e38b94",
+ "slug": "yamaha-czd300-a-2017-1573",
+ "file": "yamaha-czd300-a-2017-1573--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d6a4358673632f4d265cf0ca6016c5c20b5aa49944840d0145430012e1502004",
+ "bytes": 124658,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 739.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 296.8
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 452.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 777.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 777.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.43164179104474,
+  "front_R": 167.43164179104474
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-czd300-a-2017-1573-02.png",
+ "n": 2,
+ "label": "Yamaha CZD300-A (2017)",
+ "source_url": "https://farm5.staticflickr.com/4276/34478642710_9e44953dd0_b.jpg",
+ "source_page": "https://www.motoplanete.com/yamaha/6623/FJR-1300-A-2017/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.249,
+ "ratio": 1.0
+}
