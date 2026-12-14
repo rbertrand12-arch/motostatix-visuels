@@ -1,0 +1,57 @@
+{
+ "moto_id": "ed4144eb-f873-4848-a228-8b98c3b4efcc",
+ "slug": "honda-vfr-750-r-1990",
+ "file": "honda-vfr-750-r-1990--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0988b8aadb4e9fe13cc30a8931a03f0e143b07c9b0316ca78ffd066bac1cd9e3",
+ "bytes": 115966,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 415.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 733.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 208.52587951807223,
+  "front_R": 208.52587951807223
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-vfr-750-r-1990-04.png",
+ "n": 4,
+ "label": "Honda VFR 750 R (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/d/d3/Honda-RC30.jpg/120px-Honda-RC30.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_RC30",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.242,
+ "ratio": 0.98
+}
