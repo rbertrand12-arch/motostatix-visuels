@@ -1,0 +1,28 @@
+{
+ "id": "e429db77-866a-4a18-be70-73c476123b63",
+ "slug": "ural-ranger-2015-e429",
+ "label": "Ural Ranger (2015)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/3/38/Ural-ranger-2001-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ural_Ranger",
+   "ratio": 1.0,
+   "score": 2.761
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/1/12/Ural-ranger-2001-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ural_Ranger",
+   "ratio": 0.73,
+   "score": 1.748
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/7/75/Ural-ranger-2001-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ural_Ranger",
+   "ratio": 0.25,
+   "score": -1.298
+  }
+ ]
+}

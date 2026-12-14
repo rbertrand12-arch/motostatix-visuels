@@ -1,52 +1,27 @@
 [
  {
-  "slug": "mv-agusta-brutale-800-dragster-rr-2015-9628",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "victory-magnum-2015-c29c",
+  "slug": "ural-ranger-2015-e429",
   "pages": 9,
-  "images": 10
+  "images": 3
  },
  {
-  "slug": "kawasaki-vulcan-900-custom-2015-1a24",
-  "pages": 20,
-  "images": 10
- },
- {
-  "slug": "can-am-spyder-f3-s-2015-6665",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "mv-agusta-turismo-veloce-800-2015-80ad",
-  "pages": 21,
-  "images": 6
- },
- {
-  "slug": "kawasaki-vulcan-1700-nomad-2015-f03d",
-  "pages": 20,
-  "images": 10
- },
- {
-  "slug": "yamaha-yzf-r3a-2015-0b39",
-  "pages": 14,
-  "images": 10
- },
- {
-  "slug": "triumph-tiger-800-xcx-2015-3157",
+  "slug": "triumph-tiger-800-xrx-2015-8158",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "kawasaki-versys-1000-2015-4d99",
-  "pages": 22,
-  "images": 10
+  "slug": "bimota-bb3-2014-5f49",
+  "pages": 9,
+  "images": 0
  },
  {
-  "slug": "husqvarna-701-enduro-49-kw-2015-7745",
-  "pages": 21,
+  "slug": "vespa-gts-300ie-2014",
+  "pages": 19,
   "images": 0
+ },
+ {
+  "slug": "ducati-multistrada-1200-s-touring-2014-96b3",
+  "pages": 22,
+  "images": 10
  }
 ]
