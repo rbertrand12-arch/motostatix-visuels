@@ -1,0 +1,28 @@
+{
+ "id": "581ff1af-425a-480d-acd7-4c8a5557c320",
+ "slug": "honda-forza-750-2021",
+ "label": "Honda Forza 750 (2021)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/honda/zoom-700px/Honda-NC-750-X-2021-700px.webp",
+   "page": "https://www.motoplanete.com/honda/8587/NC-750-X-2021/contact.html",
+   "ratio": 1.0,
+   "score": 2.446
+  },
+  {
+   "n": 9,
+   "url": "https://live.staticflickr.com/65535/52550624662_29a0977941_c.jpg",
+   "page": "https://www.motoplanete.com/honda/8587/NC-750-X-2021/contact.html",
+   "ratio": 0.97,
+   "score": 2.274
+  },
+  {
+   "n": 6,
+   "url": "https://live.staticflickr.com/65535/52551079911_461b0738c5_b.jpg",
+   "page": "https://www.motoplanete.com/honda/8587/NC-750-X-2021/contact.html",
+   "ratio": 0.67,
+   "score": 2.001
+  }
+ ]
+}
