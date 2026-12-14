@@ -1,0 +1,28 @@
+{
+ "id": "d3e81b82-13d8-40b3-88c8-1b4599166cb5",
+ "slug": "honda-gl1800-2001",
+ "label": "Honda GL1800 (2001)",
+ "refs": [
+  {
+   "n": 9,
+   "url": "https://www.cyclechaos.com/images/thumb/9/93/Honda-gl1800-gold-wing-2007-2007-2.jpg/120px-Honda-gl1800-gold-wing-2007-2007-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_GL1800_Gold_Wing",
+   "ratio": 0.99,
+   "score": 4.266
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/5/53/Honda-gl1800-gold-wing-2007-2007-4.jpg/120px-Honda-gl1800-gold-wing-2007-2007-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_GL1800_Gold_Wing",
+   "ratio": 1.0,
+   "score": 4.257
+  },
+  {
+   "n": 10,
+   "url": "https://www.cyclechaos.com/images/thumb/c/c7/Honda-gl1800-gold-wing-2007-2007-0.jpg/120px-Honda-gl1800-gold-wing-2007-2007-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_GL1800_Gold_Wing",
+   "ratio": 0.99,
+   "score": 4.248
+  }
+ ]
+}
