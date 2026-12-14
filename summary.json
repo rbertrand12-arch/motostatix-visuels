@@ -1,52 +1,27 @@
 [
  {
-  "slug": "bmw-r-100-g-s-1990",
-  "pages": 10,
+  "slug": "suzuki-gsx-r750r-1990-3743",
+  "pages": 16,
   "images": 9
  },
  {
-  "slug": "honda-ntv-650-1990",
-  "pages": 23,
+  "slug": "yamaha-rd-350-lcf-1990-defd",
+  "pages": 10,
   "images": 10
  },
  {
-  "slug": "honda-vf500c-magna-1990-a349",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "honda-vf700c-magna-1990-2aa5",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "honda-vf1000f-1990-ecd3",
-  "pages": 9,
-  "images": 1
- },
- {
-  "slug": "kawasaki-zzr400-1990-8e23",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "kawasaki-zxr400-1990-a6a0",
-  "pages": 9,
+  "slug": "kawasaki-vn-1500-a-1990",
+  "pages": 22,
   "images": 0
  },
  {
-  "slug": "kawasaki-zl600-eliminator-1990-6396",
+  "slug": "honda-ns400r-1990-1909",
+  "pages": 9,
+  "images": 9
+ },
+ {
+  "slug": "bmw-r-80-rt-1990-afb6",
   "pages": 21,
-  "images": 0
- },
- {
-  "slug": "kawasaki-zzr250-1990-fcb9",
-  "pages": 9,
-  "images": 4
- },
- {
-  "slug": "suzuki-gn250-1990-bb3e",
-  "pages": 9,
   "images": 0
  }
 ]
