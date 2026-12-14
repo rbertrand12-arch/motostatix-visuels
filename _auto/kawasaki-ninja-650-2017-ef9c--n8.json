@@ -1,0 +1,57 @@
+{
+ "moto_id": "ef9caa8d-4530-4b60-b3f8-61942f9ed20a",
+ "slug": "kawasaki-ninja-650-2017-ef9c",
+ "file": "kawasaki-ninja-650-2017-ef9c--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8ffc02eb481039c294cb029800d2ff3399d204d7d51e38074a89f6303689f755",
+ "bytes": 120434,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 729.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 277.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 482.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 754.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 745.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.5799276236429,
+  "front_R": 199.4984221954161
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-ninja-650-2017-ef9c-08.png",
+ "n": 8,
+ "label": "Kawasaki Ninja 650 (2017)",
+ "source_url": "https://farm5.staticflickr.com/4210/35212645651_0fd788e31e_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/6445/Ninja-650-2017/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.121,
+ "ratio": 0.93
+}
