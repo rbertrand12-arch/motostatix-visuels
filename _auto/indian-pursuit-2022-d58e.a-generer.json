@@ -1,0 +1,28 @@
+{
+ "id": "d58e07e8-9e0a-4e43-948b-4ae370a2cbe3",
+ "slug": "indian-pursuit-2022-d58e",
+ "label": "Indian Pursuit (2022)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://media.zigcdn.com/media/model/2026/Jan/indian-pursuit-limited-02-right-side-view.jpg",
+   "page": "https://media.zigcdn.com/media/model/2026/Jan/indian-pursuit-limited-02-right-side-view.jpg",
+   "ratio": 1.0,
+   "score": 4.258
+  },
+  {
+   "n": 2,
+   "url": "https://media.zigcdn.com/media/model/2026/Jan/indian-pursuit-dark-horse-02-right-side-view.jpg",
+   "page": "https://media.zigcdn.com/media/model/2026/Jan/indian-pursuit-dark-horse-02-right-side-view.jpg",
+   "ratio": 0.98,
+   "score": 4.24
+  },
+  {
+   "n": 9,
+   "url": "https://live.staticflickr.com/65535/52538564561_382597a843_b.jpg",
+   "page": "https://www.motoplanete.com/indian/9294/1770-Pursuit-Dark-Horse-2022/contact.html",
+   "ratio": 0.97,
+   "score": 4.22
+  }
+ ]
+}

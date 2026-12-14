@@ -1,0 +1,57 @@
+{
+ "moto_id": "7db5d5a0-e0e0-48b1-bdc0-7aea3e8bed38",
+ "slug": "suzuki-gsx-s1000t-2022",
+ "file": "suzuki-gsx-s1000t-2022--n2.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "94927d8744c2479772a6137483582d4076208bed3003626a6630aef1643311d2",
+ "bytes": 124368,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 728.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 276.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 752.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 745.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.30719999999997,
+  "front_R": 198.04771343283576
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-s1000t-2022-02.png",
+ "n": 2,
+ "label": "Suzuki GSX-S1000T (2022)",
+ "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-GSX-S-1000-GT/2027-1-noir.webp",
+ "source_page": "https://www.motoplanete.com/suzuki/8932/GSX-S-1000-GT-2022/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 0.97
+}
