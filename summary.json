@@ -1,52 +1,52 @@
 [
  {
-  "slug": "yamaha-r1-z-1990-17d9",
-  "pages": 15,
-  "images": 3
+  "slug": "suzuki-gsx-r750-1990-92fc",
+  "pages": 16,
+  "images": 10
  },
  {
-  "slug": "bmw-k-100-rt-1990-f482",
-  "pages": 9,
-  "images": 1
- },
- {
-  "slug": "yamaha-tdr250-1990-a597",
-  "pages": 9,
-  "images": 1
- },
- {
-  "slug": "honda-vf1100c-magna-1990-eab4",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "bmw-k-100-lt-1990-d10f",
-  "pages": 9,
-  "images": 8
- },
- {
-  "slug": "ducati-900-ss-1990-8dac",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "honda-tlr200-1990-022f",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "honda-nx250-1990-36d6",
-  "pages": 9,
-  "images": 6
- },
- {
-  "slug": "honda-nx650-dominator-1990-8673",
+  "slug": "kawasaki-klr650-tengai-1990-a6b1",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "honda-vf700c-magna-1990-916a",
-  "pages": 21,
+  "slug": "kawasaki-klr-650-1990",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-z1000r-1990-0646",
+  "pages": 9,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-dr-800-s-1990",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-gs450l-1990-fe24",
+  "pages": 9,
   "images": 1
+ },
+ {
+  "slug": "honda-gl1500se-gold-wing-1990-b7bb",
+  "pages": 21,
+  "images": 2
+ },
+ {
+  "slug": "honda-ntv650-revere-1990-f79c",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "kawasaki-ltd-450-1990-c426",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "kawasaki-vn1500-vulcan-1990-a2f7",
+  "pages": 21,
+  "images": 0
  }
 ]
