@@ -1,0 +1,772 @@
+[
+ {
+  "id": "4cd282d9-7a59-438e-a20e-66dfca752b6a",
+  "slug": "sym-ttlbt-2026-4cd2",
+  "brand": "SYM",
+  "model": "TTLBT",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "TTLBT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/SYM_TTLBT",
+   "https://bikez.com/motorcycles/sym_ttlbt_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "bc01407b-30d6-46ff-a26f-46298a0cd56a",
+  "slug": "rieju-mr-300i-2026-bc01",
+  "brand": "Rieju",
+  "model": "MR 300i",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "MR 300i",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Rieju_MR_300i",
+   "https://bikez.com/motorcycles/rieju_mr_300i_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e0a0c821-143f-4455-8cc7-a28f3d3a90b6",
+  "slug": "italjet-roadster-400-2026-e0a0",
+  "brand": "Italjet",
+  "model": "Roadster 400",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "Roadster 400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Italjet_Roadster_400",
+   "https://bikez.com/motorcycles/italjet_roadster_400_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0aeb88b1-df27-41c4-b4e8-09a424f90d07",
+  "slug": "maeving-rm2-2026-0aeb",
+  "brand": "Maeving",
+  "model": "RM2",
+  "year": 2026,
+  "category": "Roadster",
+  "search_model": "RM2",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Maeving_RM2",
+   "https://bikez.com/motorcycles/maeving_rm2_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4600bc68-b475-48c3-8176-b551a529be42",
+  "slug": "peugeot-pulsion-evo-125-2026-4600",
+  "brand": "Peugeot",
+  "model": "Pulsion EVO 125",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "Pulsion EVO 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Peugeot_Pulsion_EVO_125",
+   "https://bikez.com/motorcycles/peugeot_pulsion_evo_125_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0e8b3408-3328-4306-97aa-2d3c30db60b8",
+  "slug": "rieju-aventura-rally-307-2026-0e8b",
+  "brand": "Rieju",
+  "model": "Aventura Rally 307",
+  "year": 2026,
+  "category": "Trail",
+  "search_model": "Aventura Rally 307",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Rieju_Aventura_Rally_307",
+   "https://bikez.com/motorcycles/rieju_aventura_rally_307_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "265a9d69-1d6e-4387-bddb-df2db4f89b68",
+  "slug": "rieju-x-over-357-2026-265a",
+  "brand": "Rieju",
+  "model": "X-Over 357",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "X-Over 357",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Rieju_X-Over_357",
+   "https://bikez.com/motorcycles/rieju_x_over_357_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4fcec4fa-6029-4214-afaf-3ea631566709",
+  "slug": "sym-cruisym-400-2026-4fce",
+  "brand": "SYM",
+  "model": "Cruisym 400",
+  "year": 2026,
+  "category": "Scooter",
+  "search_model": "Cruisym 400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/SYM_Cruisym_400",
+   "https://bikez.com/motorcycles/sym_cruisym_400_2026.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e159957b-04a8-4d92-afd3-8885dcdd9822",
+  "slug": "sym-adxtg-400-2025-e159",
+  "brand": "SYM",
+  "model": "Adxtg 400",
+  "year": 2025,
+  "category": "Scooter",
+  "search_model": "Adxtg 400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/SYM_Adxtg_400",
+   "https://bikez.com/motorcycles/sym_adxtg_400_2025.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5bab4278-2e29-457a-9aea-f4522beae0a0",
+  "slug": "next-mojito-2023-5bab",
+  "brand": "Next",
+  "model": "Mojito",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "Mojito",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Next_Mojito",
+   "https://bikez.com/motorcycles/next_mojito_2023.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4a181539-b94a-4b2c-b7e2-9e429b79eb66",
+  "slug": "rgnt-scrambler-1-5-2022-4a18",
+  "brand": "RGNT",
+  "model": "Scrambler 1.5",
+  "year": 2022,
+  "category": "Néo-rétro",
+  "search_model": "Scrambler 1.5",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/RGNT_Scrambler_1.5",
+   "https://bikez.com/motorcycles/rgnt_scrambler_1_5_2022.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4c3cb534-d6e3-4583-a917-498e75503d3e",
+  "slug": "yamaha-yp-125ra-sp-2021-4c3c",
+  "brand": "Yamaha",
+  "model": "YP 125RA SP",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "YP 125RA SP",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_YP_125RA_SP",
+   "https://bikez.com/motorcycles/yamaha_yp_125ra_sp_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f4639d49-fe5d-4e83-8cc6-e38f1556e86f",
+  "slug": "silence-s02-2021-f463",
+  "brand": "Silence",
+  "model": "S02",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "S02",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Silence_S02",
+   "https://bikez.com/motorcycles/silence_s02_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "49abcb99-104d-49e1-ab9e-86216539f6b7",
+  "slug": "honda-nsc110-2021-49ab",
+  "brand": "Honda",
+  "model": "NSC110",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "NSC110",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NSC110",
+   "https://bikez.com/motorcycles/honda_nsc110_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9b84910b-c5e6-4b62-adbc-9d3033342260",
+  "slug": "mv-agusta-brutale-1000-serie-oro-2020-9b84",
+  "brand": "MV Agusta",
+  "model": "Brutale 1000 Serie Oro",
+  "year": 2020,
+  "category": "Roadster",
+  "search_model": "Brutale 1000 Serie Oro",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/MV_Agusta_Brutale_1000_Serie_Oro",
+   "https://bikez.com/motorcycles/mv_agusta_brutale_1000_serie_oro_2020.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3164a7ee-7ccb-47bd-9626-0cf397f822b1",
+  "slug": "rider-5000-w-2020-3164",
+  "brand": "Rider",
+  "model": "5000 W",
+  "year": 2020,
+  "category": "Scooter",
+  "search_model": "5000 W",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Rider_5000_W",
+   "https://bikez.com/motorcycles/rider_5000_w_2020.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "85bc4a14-79ab-4ae4-ac21-3dfe909d94b8",
+  "slug": "lightning-strike-2020-85bc",
+  "brand": "Lightning",
+  "model": "Strike",
+  "year": 2020,
+  "category": "Sportive",
+  "search_model": "Strike",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Lightning_Strike",
+   "https://bikez.com/motorcycles/lightning_strike_2020.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "18986556-735d-4c72-b9f0-1a9329ab9f35",
+  "slug": "yamaha-x-max-iron-max-125-2019-1898",
+  "brand": "Yamaha",
+  "model": "X-MAX Iron Max 125",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "X-MAX Iron Max 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_X-MAX_Iron_Max_125",
+   "https://bikez.com/motorcycles/yamaha_x_max_iron_max_125_2019.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1ba69a54-2064-419c-97b4-1a9aaaca195c",
+  "slug": "yamaha-x-max-iron-max-400-2019-1ba6",
+  "brand": "Yamaha",
+  "model": "X-MAX Iron Max 400",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "X-MAX Iron Max 400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_X-MAX_Iron_Max_400",
+   "https://bikez.com/motorcycles/yamaha_x_max_iron_max_400_2019.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9c77bd97-e4a6-4286-aebd-7b48d7932eef",
+  "slug": "paton-s1-r-lightweight-2019-9c77",
+  "brand": "Paton",
+  "model": "S1-R Lightweight",
+  "year": 2019,
+  "category": "Sportive",
+  "search_model": "S1-R Lightweight",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Paton_S1-R_Lightweight",
+   "https://bikez.com/motorcycles/paton_s1_r_lightweight_2019.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8286aea3-886f-40b0-9806-7ddff1631b86",
+  "slug": "piaggio-mp3-300-hpe-2019-8286",
+  "brand": "Piaggio",
+  "model": "MP3 300 HPE",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "MP3 300 HPE",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Piaggio_MP3_300_HPE",
+   "https://bikez.com/motorcycles/piaggio_mp3_300_hpe_2019.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e256f85f-5ded-4a2f-b215-dcb9c944fa90",
+  "slug": "yamaha-nmax-155-2019-e256",
+  "brand": "Yamaha",
+  "model": "NMAX 155",
+  "year": 2019,
+  "category": "Scooter",
+  "search_model": "NMAX 155",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_NMAX_155",
+   "https://bikez.com/motorcycles/yamaha_nmax_155_2019.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "462a27e7-4c24-475f-81fd-b5eda8f847f3",
+  "slug": "niu-n1-s-2018-462a",
+  "brand": "NIU",
+  "model": "N1-S",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "N1-S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/NIU_N1-S",
+   "https://bikez.com/motorcycles/niu_n1_s_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "22de72d7-05d6-48dd-970f-02b423245798",
+  "slug": "bultaco-albero-2018-22de",
+  "brand": "Bultaco",
+  "model": "Albero",
+  "year": 2018,
+  "category": "Cyclomoteur",
+  "search_model": "Albero",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Bultaco_Albero",
+   "https://bikez.com/motorcycles/bultaco_albero_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0faaf54e-b42f-4b22-9e46-22dfe13bda63",
+  "slug": "carberry-double-barrel-2018-0faa",
+  "brand": "Carberry",
+  "model": "Double Barrel",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Double Barrel",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Carberry_Double_Barrel",
+   "https://bikez.com/motorcycles/carberry_double_barrel_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ec6a2d7c-4d5a-491b-8953-cc72b428b645",
+  "slug": "lambretta-v-special-125-2018-ec6a",
+  "brand": "Lambretta",
+  "model": "V-Special 125",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "V-Special 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Lambretta_V-Special_125",
+   "https://bikez.com/motorcycles/lambretta_v_special_125_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1c5bc468-d0ec-41a2-8031-05b49604a40c",
+  "slug": "niu-m1-2018-1c5b",
+  "brand": "NIU",
+  "model": "M1",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "M1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/NIU_M1",
+   "https://bikez.com/motorcycles/niu_m1_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9ff988ef-02f9-41b0-a939-548cbe2f12fe",
+  "slug": "bakker-bmw-k1600-gs-mammoth-2018-9ff9",
+  "brand": "Bakker",
+  "model": "BMW K1600 GS Mammoth",
+  "year": 2018,
+  "category": "Trail",
+  "search_model": "BMW K1600 GS Mammoth",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Bakker_BMW_K1600_GS_Mammoth",
+   "https://bikez.com/motorcycles/bakker_bmw_k1600_gs_mammoth_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "100f42c9-5451-4371-b85a-af500c918b3a",
+  "slug": "kymco-xciting-s-400i-2018-100f",
+  "brand": "Kymco",
+  "model": "Xciting S 400i",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "Xciting S 400i",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kymco_Xciting_S_400i",
+   "https://bikez.com/motorcycles/kymco_xciting_s_400i_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0f7a8d7c-3ead-4599-9db4-c62b42197560",
+  "slug": "piaggio-mp3-350-2018-0f7a",
+  "brand": "Piaggio",
+  "model": "MP3 350",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "MP3 350",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Piaggio_MP3_350",
+   "https://bikez.com/motorcycles/piaggio_mp3_350_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "37b76492-3312-4cc3-a3fc-571469e26038",
+  "slug": "quadro-qooder-2018-37b7",
+  "brand": "Quadro",
+  "model": "Qooder",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "Qooder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Quadro_Qooder",
+   "https://bikez.com/motorcycles/quadro_qooder_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "adeb324d-e083-4fd4-b3c2-63af2c2e50ea",
+  "slug": "honda-ww125a-2018-adeb",
+  "brand": "Honda",
+  "model": "WW125A",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "WW125A",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_WW125A",
+   "https://bikez.com/motorcycles/honda_ww125a_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "85d93b19-5f7c-465b-bba7-0aa071d54cce",
+  "slug": "yamaha-nmax-2018-85d9",
+  "brand": "Yamaha",
+  "model": "NMAX",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "NMAX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_NMAX",
+   "https://bikez.com/motorcycles/yamaha_nmax_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "442ad41e-44a0-46ea-93f2-da5ecd4deb67",
+  "slug": "piaggio-mp3-500-hpe-2018-442a",
+  "brand": "Piaggio",
+  "model": "MP3 500 HPE",
+  "year": 2018,
+  "category": "Scooter",
+  "search_model": "MP3 500 HPE",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Piaggio_MP3_500_HPE",
+   "https://bikez.com/motorcycles/piaggio_mp3_500_hpe_2018.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "15734bc3-7c29-42aa-9ab7-fe4da5e38b94",
+  "slug": "yamaha-czd300-a-2017-1573",
+  "brand": "Yamaha",
+  "model": "CZD300-A",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "CZD300-A",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_CZD300-A",
+   "https://bikez.com/motorcycles/yamaha_czd300_a_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c01847d9-ca93-4d08-b28a-2e0a92faa69e",
+  "slug": "nard-ultra-6-2017-c018",
+  "brand": "Nard",
+  "model": "Ultra 6",
+  "year": 2017,
+  "category": "Hypersport",
+  "search_model": "Ultra 6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Nard_Ultra_6",
+   "https://bikez.com/motorcycles/nard_ultra_6_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f0bf8c57-aff2-4e3d-87bf-3370dd958c1b",
+  "slug": "yamaha-x-max-300-2017-f0bf",
+  "brand": "Yamaha",
+  "model": "X-Max 300",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "X-Max 300",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_X-Max_300",
+   "https://bikez.com/motorcycles/yamaha_x_max_300_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "88892fa2-67e9-4ce3-89d1-e569c0a2d5b8",
+  "slug": "yamaha-lts125-c-2017-8889",
+  "brand": "Yamaha",
+  "model": "LTS125-C",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "LTS125-C",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_LTS125-C",
+   "https://bikez.com/motorcycles/yamaha_lts125_c_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f3d5c51c-f09b-4bef-9978-2a37718cb573",
+  "slug": "honda-vision-110-2017-f3d5",
+  "brand": "Honda",
+  "model": "Vision 110",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "Vision 110",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_Vision_110",
+   "https://bikez.com/motorcycles/honda_vision_110_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9160db5a-eae4-40a6-b961-b211caa3a1c2",
+  "slug": "the-fredder-2017-9160",
+  "brand": "The",
+  "model": "Fredder",
+  "year": 2017,
+  "category": "Non renseignée",
+  "search_model": "Fredder",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/The_Fredder",
+   "https://bikez.com/motorcycles/the_fredder_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7ecbbd5e-ae41-46f3-a3c8-95c7c0829fe2",
+  "slug": "piaggio-beverly-350ie-2017-7ecb",
+  "brand": "Piaggio",
+  "model": "Beverly 350ie",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "Beverly 350ie",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Piaggio_Beverly_350ie",
+   "https://bikez.com/motorcycles/piaggio_beverly_350ie_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "839f4784-0915-4fd2-81d4-f8def6f00588",
+  "slug": "honda-sh-125i-2017-839f",
+  "brand": "Honda",
+  "model": "SH 125i",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "SH 125i",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_SH_125i",
+   "https://bikez.com/motorcycles/honda_sh_125i_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "00fb10df-cac2-4b22-93bf-be732211e337",
+  "slug": "peugeot-belville-2017-00fb",
+  "brand": "Peugeot",
+  "model": "Belville",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "Belville",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Peugeot_Belville",
+   "https://bikez.com/motorcycles/peugeot_belville_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7fd6143c-ea32-4c44-a132-1c005b100bf7",
+  "slug": "peugeot-metropolis-2017-7fd6",
+  "brand": "Peugeot",
+  "model": "Metropolis",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "Metropolis",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Peugeot_Metropolis",
+   "https://bikez.com/motorcycles/peugeot_metropolis_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4a6d8523-2c1e-4928-8828-8be3de2131fb",
+  "slug": "yamaha-tmax-2017-4a6d",
+  "brand": "Yamaha",
+  "model": "TMax",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "TMax",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TMax",
+   "https://bikez.com/motorcycles/yamaha_tmax_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fd8a240c-a752-4d42-9e22-1b21a5df0fdc",
+  "slug": "yamaha-tmax-sx-2017-fd8a",
+  "brand": "Yamaha",
+  "model": "TMAX SX",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "TMAX SX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TMAX_SX",
+   "https://bikez.com/motorcycles/yamaha_tmax_sx_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "783977a6-a77e-45a0-9733-9169b692da6c",
+  "slug": "yamaha-tmax-dx-2017-7839",
+  "brand": "Yamaha",
+  "model": "TMAX DX",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "TMAX DX",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TMAX_DX",
+   "https://bikez.com/motorcycles/yamaha_tmax_dx_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "75e61467-f5b4-4f54-a508-fc0e4e81bf99",
+  "slug": "kymco-ak-550-2017-75e6",
+  "brand": "Kymco",
+  "model": "AK 550",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "AK 550",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kymco_AK_550",
+   "https://bikez.com/motorcycles/kymco_ak_550_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fb004bdb-b677-4345-a8a6-c9b9d89881ce",
+  "slug": "kymco-like-125-2017-fb00",
+  "brand": "Kymco",
+  "model": "Like 125",
+  "year": 2017,
+  "category": "Scooter",
+  "search_model": "Like 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kymco_Like_125",
+   "https://bikez.com/motorcycles/kymco_like_125_2017.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "aa055a52-0596-4293-be64-ffb91ec4d8b5",
+  "slug": "yamaha-xp500a-2016-aa05",
+  "brand": "Yamaha",
+  "model": "XP500A",
+  "year": 2016,
+  "category": "Scooter",
+  "search_model": "XP500A",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XP500A",
+   "https://bikez.com/motorcycles/yamaha_xp500a_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "33a55c3b-2c00-4bfc-8e0b-3c294f8b6449",
+  "slug": "zero-engineering-engineering-type-6-2016-33a5",
+  "brand": "Zero Engineering",
+  "model": "Engineering Type 6",
+  "year": 2016,
+  "category": "Custom",
+  "search_model": "Engineering Type 6",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Zero_Engineering_Engineering_Type_6",
+   "https://bikez.com/motorcycles/zero_engineering_engineering_type_6_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0ceed6c9-7ca4-4f35-ae70-fed3ba4f6de2",
+  "slug": "bmw-c650-sport-et-gt-2016-0cee",
+  "brand": "BMW",
+  "model": "C650 Sport et GT",
+  "year": 2016,
+  "category": "Scooter",
+  "search_model": "C650 Sport et GT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_C650_Sport_et_GT",
+   "https://bikez.com/motorcycles/bmw_c650_sport_et_gt_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8504b353-e5b1-4825-ac8c-e3712ff2530f",
+  "slug": "kawasaki-j125-2016-8504",
+  "brand": "Kawasaki",
+  "model": "J125",
+  "year": 2016,
+  "category": "Scooter",
+  "search_model": "J125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_J125",
+   "https://bikez.com/motorcycles/kawasaki_j125_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "24db4649-c5c3-454e-a325-b589cc9fe48b",
+  "slug": "kymco-x-town-125i-2016-24db",
+  "brand": "Kymco",
+  "model": "X.Town 125i",
+  "year": 2016,
+  "category": "Scooter",
+  "search_model": "X.Town 125i",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kymco_X.Town_125i",
+   "https://bikez.com/motorcycles/kymco_x_town_125i_2016.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "15cf0faa-e2b8-4317-b70f-8e7cd11c69cc",
+  "slug": "piaggio-medley-125-2016-15cf",
+  "brand": "Piaggio",
+  "model": "Medley 125",
+  "year": 2016,
+  "category": "Scooter",
+  "search_model": "Medley 125",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Piaggio_Medley_125",
+   "https://bikez.com/motorcycles/piaggio_medley_125_2016.php"
+  ],
+  "spec_sites": true
+ }
+]
