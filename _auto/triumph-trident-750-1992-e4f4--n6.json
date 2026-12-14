@@ -1,0 +1,57 @@
+{
+ "moto_id": "e4f4f975-9cf0-41f5-b2fb-c13512ee2600",
+ "slug": "triumph-trident-750-1992-e4f4",
+ "file": "triumph-trident-750-1992-e4f4--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2137fa0bd683a6f77cb3f9e8b8be33b94ec6778aa44f1c46c5126e6b23021aa9",
+ "bytes": 120302,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 748.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 295.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 429.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 751.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 785.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 935.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.8028873038516,
+  "front_R": 159.1129472182596
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-trident-750-1992-e4f4-06.png",
+ "n": 6,
+ "label": "Triumph Trident 750 (1992)",
+ "source_url": "https://live.staticflickr.com/65535/52686023718_0d22f6b9e0_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/7500/900-Trident-1991/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.027,
+ "ratio": 0.87
+}

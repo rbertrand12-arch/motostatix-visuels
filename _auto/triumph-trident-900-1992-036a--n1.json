@@ -1,0 +1,57 @@
+{
+ "moto_id": "036a9bb8-959c-490f-9e08-bfe69fb7ba65",
+ "slug": "triumph-trident-900-1992-036a",
+ "file": "triumph-trident-900-1992-036a--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9f54cd36522442715acc084e0218526a2172ce7730fa7b4af5552b667bd8539a",
+ "bytes": 107864,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 831.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 378.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 528.6
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 851.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 851.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5757575757575758,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 93.35300970873786,
+  "front_R": 93.35300970873786
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-trident-900-1992-036a-01.png",
+ "n": 1,
+ "label": "Triumph Trident 900 (1992)",
+ "source_url": "https://www.cyclechaos.com/images/5/53/Triumph-trident-900-1992-1992-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Triumph_Trident_900",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.056,
+ "ratio": 1.0
+}

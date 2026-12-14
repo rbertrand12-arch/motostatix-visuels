@@ -1,0 +1,28 @@
+{
+ "id": "eebf9096-189d-485e-adfd-dc196317126d",
+ "slug": "ducati-900-superlight-1992-eebf",
+ "label": "Ducati 900 Superlight (1992)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/ducati/zoom-700px/11500-900-Monster-1993-1000px.webp",
+   "page": "https://www.motoplanete.com/ducati/11500/900-Monster-1993/contact.html",
+   "ratio": 0.92,
+   "score": 3.433
+  },
+  {
+   "n": 5,
+   "url": "https://www.motoplanete.com/ducati/galerie/Ducati-900-monster-1993/14.webp",
+   "page": "https://www.motoplanete.com/ducati/11500/900-Monster-1993/contact.html",
+   "ratio": 0.86,
+   "score": 3.249
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/ducati/galerie/Ducati-900-monster-1993/13.webp",
+   "page": "https://www.motoplanete.com/ducati/11500/900-Monster-1993/contact.html",
+   "ratio": 0.49,
+   "score": 2.658
+  }
+ ]
+}
