@@ -1,0 +1,57 @@
+{
+ "moto_id": "5f2a63aa-acf1-4e2a-b549-36112d56cac2",
+ "slug": "bmw-g-650-gs-2008-5f2a",
+ "file": "bmw-g-650-gs-2008-5f2a--n7.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bc3b17a78c5a9eab9bdadbedbb7825abbcd52faaabf9ba4e01733aee95e44e73",
+ "bytes": 123908,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 753.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 300.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 460.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 772.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 774.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.49399739243802,
+  "front_R": 170.49399739243802
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-g-650-gs-2008-5f2a-07.png",
+ "n": 7,
+ "label": "BMW G 650 GS (2008)",
+ "source_url": "https://farm5.staticflickr.com/4233/35141681176_76e49b1ab1_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/1802/F-650-GS-2008/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.23,
+ "ratio": 1.0
+}
