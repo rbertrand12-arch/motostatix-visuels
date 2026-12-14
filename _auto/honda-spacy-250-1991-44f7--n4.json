@@ -1,0 +1,57 @@
+{
+ "moto_id": "44f71eba-3eb7-426c-a701-df133f90edf9",
+ "slug": "honda-spacy-250-1991-44f7",
+ "file": "honda-spacy-250-1991-44f7--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6fdb91c861197ecff0bd5323b3629ade2c82aae83273f90740ddfcbe8bf985f1",
+ "bytes": 139538,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 687.6
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 245.3
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 363.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 729.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 722.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 940.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 215.16889510489506,
+  "front_R": 218.15735198135192
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-spacy-250-1991-44f7-04.png",
+ "n": 4,
+ "label": "Honda Spacy 250 (1991)",
+ "source_url": "https://www.motoplanete.com/honda/galerie/Honda-CBR-250-RR-MC22-1990/7.webp",
+ "source_page": "https://www.motoplanete.com/honda/11343/CBR-250-RR-1991/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.237,
+ "ratio": 0.99
+}

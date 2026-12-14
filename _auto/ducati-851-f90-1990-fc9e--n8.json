@@ -1,0 +1,57 @@
+{
+ "moto_id": "fc9e66e9-58fd-492f-a15b-ee9ca72d275f",
+ "slug": "ducati-851-f90-1990-fc9e",
+ "file": "ducati-851-f90-1990-fc9e--n8.webp",
+ "category": "Course",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "610ce90fdb9e85b6c80b8b31ce1653488b0bebe417b354c05aaaa5b7e1b07f59",
+ "bytes": 135932,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 725.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 272.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 733.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 758.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 207.13130306230198,
+  "front_R": 186.82431256599787
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-851-f90-1990-fc9e-08.png",
+ "n": 8,
+ "label": "Ducati 851 F90 (1990)",
+ "source_url": "https://farm5.staticflickr.com/4287/35220927702_1ab19c433f_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/2466/851-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.205,
+ "ratio": 0.96
+}
