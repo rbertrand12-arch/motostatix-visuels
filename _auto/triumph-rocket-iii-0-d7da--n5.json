@@ -1,0 +1,57 @@
+{
+ "moto_id": "d7da6e5c-7da2-427a-bb2e-05f7b80166f1",
+ "slug": "triumph-rocket-iii-0-d7da",
+ "file": "triumph-rocket-iii-0-d7da--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9ac869e775d0259a707fea7703b6d715cc08be308a294d9dea2e3ec7bfed8189",
+ "bytes": 94810,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 778.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 346.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 502.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 788.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 788.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 156.57579958246345,
+  "front_R": 156.57579958246345
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-rocket-iii-0-d7da-05.png",
+ "n": 5,
+ "label": "Triumph Rocket III (0)",
+ "source_url": "https://www.motoplanete.com/triumph/images-wysiwyg/Triumph-2500-Rocket-3-R-Storm-2024-fiche-2.webp",
+ "source_page": "https://www.motoplanete.com/triumph/12260/2500-Rocket-III-R-Storm-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.292,
+ "ratio": 1.0
+}
