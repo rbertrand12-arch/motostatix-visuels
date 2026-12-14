@@ -1,0 +1,57 @@
+{
+ "moto_id": "a4d146a8-519e-4370-ae7a-12e6c7a5b70a",
+ "slug": "royal-enfield-continental-gt-2016-a4d1",
+ "file": "royal-enfield-continental-gt-2016-a4d1--n6.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "58748339b1633a750947aee97ab2febb6de91ccad839e5027d7ac54a93db77e4",
+ "bytes": 152344,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 697.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 245.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 371.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 724.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 711.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 220.70071953578332,
+  "front_R": 233.0996363636363
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "royal-enfield-continental-gt-2016-a4d1-06.png",
+ "n": 6,
+ "label": "Royal Enfield Continental GT (2016)",
+ "source_url": "https://www.motoplanete.com/royal-enfield/galerie/Royal-Enfield_Continental_GT_750/Royal-Enfield_Continental_GT_750_roadster_2.webp",
+ "source_page": "https://www.motoplanete.com/royal-enfield/12583/Continental-GT-750-roadster-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.205,
+ "ratio": 0.95
+}
