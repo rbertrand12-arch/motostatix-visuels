@@ -1,0 +1,28 @@
+{
+ "id": "8372ea37-cf9c-4488-8497-351b41975ff0",
+ "slug": "triumph-tiger-1200-alpine-2020-8372",
+ "label": "Triumph Tiger 1200 Alpine (2020)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/triumph/zoom-700px/Triumph-Tiger-1200-Alpine-Edition-2020-700px.webp",
+   "page": "https://www.motoplanete.com/triumph/8307/Tiger-1200-Alpine-Edition-2020/contact.html",
+   "ratio": 0.72,
+   "score": 2.887
+  },
+  {
+   "n": 9,
+   "url": "https://live.staticflickr.com/65535/49421458942_5248757dce_b.jpg",
+   "page": "https://www.motoplanete.com/triumph/8307/Tiger-1200-Alpine-Edition-2020/contact.html",
+   "ratio": 0.97,
+   "score": 2.507
+  },
+  {
+   "n": 5,
+   "url": "https://live.staticflickr.com/65535/49420771193_a365b4523d_b.jpg",
+   "page": "https://www.motoplanete.com/triumph/8307/Tiger-1200-Alpine-Edition-2020/contact.html",
+   "ratio": 0.74,
+   "score": 2.489
+  }
+ ]
+}
