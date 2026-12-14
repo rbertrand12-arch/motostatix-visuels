@@ -1,0 +1,28 @@
+{
+ "id": "1393ed44-b8ca-4313-b3d6-bf6429212330",
+ "slug": "yamaha-yzf-r7-1999-1393",
+ "label": "Yamaha YZF-R7 (1999)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/d/da/Yamaha-r7.png/120px-Yamaha-r7.png",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R7",
+   "ratio": 0.95,
+   "score": 4.084
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/d/da/Yamaha-r7.png/240px-Yamaha-r7.png",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R7",
+   "ratio": 0.95,
+   "score": 4.084
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/yamaha/zoom-700px/YZF-750-R7-OW-02-700px.webp",
+   "page": "https://www.motoplanete.com/yamaha/263/YZF-750-R7-OW-02-1999/contact.html",
+   "ratio": 0.83,
+   "score": 3.56
+  }
+ ]
+}
