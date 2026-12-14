@@ -1,0 +1,28 @@
+{
+ "id": "368bf038-2d91-40da-8d73-3164a2f6ad66",
+ "slug": "ducati-multistrada-1000-ds-2003-368b",
+ "label": "Ducati Multistrada 1000 DS (2003)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/ducati/zoom-700px/1390-1000-ds-MULTISTRADA-2003-700px.webp",
+   "page": "https://www.motoplanete.com/ducati/1390/1000-ds-MULTISTRADA-2003/contact.html",
+   "ratio": 0.61,
+   "score": 2.993
+  },
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/ducati/zoom-700px/1390-1000-ds-MULTISTRADA-2003-1000px.webp",
+   "page": "https://www.motoplanete.com/ducati/1390/1000-ds-MULTISTRADA-2003/contact.html",
+   "ratio": 0.65,
+   "score": 2.779
+  },
+  {
+   "n": 6,
+   "url": "https://farm5.staticflickr.com/4221/34329512044_7e35861636_b.jpg",
+   "page": "https://www.motoplanete.com/ducati/1390/1000-ds-MULTISTRADA-2003/contact.html",
+   "ratio": 0.97,
+   "score": 2.299
+  }
+ ]
+}

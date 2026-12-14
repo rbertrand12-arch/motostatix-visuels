@@ -1,0 +1,28 @@
+{
+ "id": "fe7bb134-7ab5-4c93-a70b-27623ea5aa2c",
+ "slug": "bmw-r-1150-gs-2003-fe7b",
+ "label": "BMW R 1150 GS (2003)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/0/00/Bmw-r1150gs-2005-2005-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1150GS",
+   "ratio": 1.0,
+   "score": 4.237
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/8/8f/Bmw-r1150gs-2003-2003-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1150GS",
+   "ratio": 0.98,
+   "score": 4.218
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/8/83/Bmw-r1150gs-2000-2000-0.jpg/1200px-Bmw-r1150gs-2000-2000-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R1150GS",
+   "ratio": 0.97,
+   "score": 4.193
+  }
+ ]
+}
