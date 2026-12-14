@@ -1,0 +1,57 @@
+{
+ "moto_id": "21217804-300a-41ad-9d07-952362e9ebcd",
+ "slug": "yamaha-majesty-250-yp250-1995-2121",
+ "file": "yamaha-majesty-250-yp250-1995-2121--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f9c557bbb4f820e181f116a6026a18414d2948aa909b00bb9d741e040799a4df",
+ "bytes": 95226,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 757.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 314.9
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 486.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 799.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 792.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 145.84766238532106,
+  "front_R": 150.55242568807336
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-majesty-250-yp250-1995-2121-02.png",
+ "n": 2,
+ "label": "Yamaha Majesty 250 YP250 (1995)",
+ "source_url": "https://www.motoplanete.com/yamaha/galerie/Yamaha_YP_250_Majesty/Yamaha_YP_250_Majesty_95_2.webp",
+ "source_page": "https://www.motoplanete.com/yamaha/12455/YP-250-Majesty-1995/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.627,
+ "ratio": 0.97
+}

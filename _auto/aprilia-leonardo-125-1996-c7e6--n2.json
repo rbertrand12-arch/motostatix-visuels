@@ -1,0 +1,57 @@
+{
+ "moto_id": "c7e6a579-638e-4a6a-b0d3-6b6f6002c4ae",
+ "slug": "aprilia-leonardo-125-1996-c7e6",
+ "file": "aprilia-leonardo-125-1996-c7e6--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "793ddc8ff5ce77165b0ebc0d2739989ed3e41863619a212f6ca24d552d7abc33",
+ "bytes": 107230,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 724.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 281.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 466.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 770.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 754.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 172.860404494382,
+  "front_R": 190.1464449438202
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "aprilia-leonardo-125-1996-c7e6-02.png",
+ "n": 2,
+ "label": "Aprilia Leonardo 125 (1996)",
+ "source_url": "https://farm5.staticflickr.com/4245/34545176214_f8a58fd49f_b.jpg",
+ "source_page": "https://www.motoplanete.com/aprilia/3771/125-Classic-1996/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.135,
+ "ratio": 0.91
+}
