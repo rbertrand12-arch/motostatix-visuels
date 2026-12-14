@@ -1,0 +1,28 @@
+{
+ "id": "aa560aab-d68e-4d33-9013-4e800a72f850",
+ "slug": "ktm-gs-125-1998-aa56",
+ "label": "KTM GS 125 (1998)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/ktm/zoom-700px/ktm-125-sting-duke-700px.webp",
+   "page": "https://www.motoplanete.com/ktm/4116/125-STING-DUKE-1998/contact.html",
+   "ratio": 0.93,
+   "score": 3.968
+  },
+  {
+   "n": 7,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/ktm/4116/125-STING-DUKE-1998/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  },
+  {
+   "n": 3,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Livewire-faillite-index-news-6b1b746d2ef22.webp",
+   "page": "https://www.motoplanete.com/ktm/4116/125-STING-DUKE-1998/contact.html",
+   "ratio": 0.97,
+   "score": 1.792
+  }
+ ]
+}
