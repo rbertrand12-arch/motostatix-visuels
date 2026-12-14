@@ -1,0 +1,57 @@
+{
+ "moto_id": "7621e94d-693b-49aa-880f-9c6287b5d404",
+ "slug": "honda-nrx-rune-2004-7621",
+ "file": "honda-nrx-rune-2004-7621--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9944639c91c9968636bd9ffaecce080b4aa3549e3284f92a12c12a2b472ae1aa",
+ "bytes": 122520,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 756.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 324.0
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 531.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 762.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.6401182682154,
+  "front_R": 174.6401182682154
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nrx-rune-2004-7621-01.png",
+ "n": 1,
+ "label": "Honda Nrx Rune (2004)",
+ "source_url": "https://www.motoplanete.com/honda/zoom-700px/Honda-NRX-1800-Rune-Valkyrie-2004-700px.webp",
+ "source_page": "https://www.motoplanete.com/honda/526/NRX-1800-RUNE-VALKYRIE-2004/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 1.0
+}
