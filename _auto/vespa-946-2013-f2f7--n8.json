@@ -1,0 +1,57 @@
+{
+ "moto_id": "f2f74eb9-adf9-49e3-bd17-25789a4449d8",
+ "slug": "vespa-946-2013-f2f7",
+ "file": "vespa-946-2013-f2f7--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c1f101ac73a0fc537c08dae17d4890bd420369a78ef2791f1fa8fd5d62952dd6",
+ "bytes": 118092,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 734.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 292.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 755.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 791.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 937.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9627329192546584,
+  "front_fit": 1.0,
+  "rear_R": 189.83672210953344,
+  "front_R": 145.62817038539552
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "vespa-946-2013-f2f7-08.png",
+ "n": 8,
+ "label": "Vespa 946 (2013)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/9/90/Vespa-946-2014-2014-3.jpg/1200px-Vespa-946-2014-2014-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Vespa_946",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.803,
+ "ratio": 0.77
+}
