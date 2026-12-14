@@ -1,0 +1,57 @@
+{
+ "moto_id": "fc5a9427-e55e-4fa8-baa9-378478e53cfb",
+ "slug": "mv-agusta-brutale-1000-2024",
+ "file": "mv-agusta-brutale-1000-2024--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ffeda92581fcf793c47c18bbd42afded01bb1540864df43e4aded9049091c80e",
+ "bytes": 129226,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 716.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 263.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 381.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 739.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 734.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.04342857142854,
+  "front_R": 210.0834957983193
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-brutale-1000-2024-01.png",
+ "n": 1,
+ "label": "MV Agusta BRUTALE 1000 (2024)",
+ "source_url": "https://www.mvagusta.com/media/d1717fb1-4d34-49dd-b5ca-1b976d5673a3/conversions/main-m.png",
+ "source_page": "https://www.mvagusta.com/product/brutale/brutale-1000-rs",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.163,
+ "ratio": 0.98
+}
