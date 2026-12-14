@@ -1,0 +1,57 @@
+{
+ "moto_id": "53675ef4-090a-486d-bc4b-3495fd10e042",
+ "slug": "yamaha-rn04-yzf-r1-2000-5367",
+ "file": "yamaha-rn04-yzf-r1-2000-5367--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2f74c275bfeb06fdac26b59283fa85aa14d7d7dd958df49c6e58222ed6f1609f",
+ "bytes": 129244,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 695.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 242.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 397.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 717.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 714.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 938.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 221.53789439999994,
+  "front_R": 230.76863999999995
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-rn04-yzf-r1-2000-5367-07.png",
+ "n": 7,
+ "label": "Yamaha RN04 YZF-R1 (2000)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/35/Yamaha-yzf-r1-sp-2007-2007-0.jpg/120px-Yamaha-yzf-r1-sp-2007-2007-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R1",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.193,
+ "ratio": 0.96
+}

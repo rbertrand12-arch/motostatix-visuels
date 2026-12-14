@@ -1,0 +1,28 @@
+{
+ "id": "42e87923-760a-4f68-bc6c-2d3b75afb8ca",
+ "slug": "honda-nt700v-2006-42e8",
+ "label": "Honda NT700V (2006)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://www.cyclechaos.com/images/thumb/5/50/Honda-nt700-2010-2010-2.jpg/1200px-Honda-nt700-2010-2010-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_NT700V_Deauville",
+   "ratio": 0.99,
+   "score": 4.239
+  },
+  {
+   "n": 10,
+   "url": "https://www.cyclechaos.com/images/thumb/1/13/Honda-nt700-2011-2011-0.jpg/1200px-Honda-nt700-2011-2011-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_NT700V_Deauville",
+   "ratio": 0.95,
+   "score": 4.197
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/1/1b/2010_Honda_NT700V_in_red.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_NT700V_Deauville",
+   "ratio": 0.95,
+   "score": 4.195
+  }
+ ]
+}
