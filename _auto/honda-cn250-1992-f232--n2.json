@@ -1,0 +1,57 @@
+{
+ "moto_id": "f23221ad-0fee-4b06-88eb-21ab5c3dce04",
+ "slug": "honda-cn250-1992-f232",
+ "file": "honda-cn250-1992-f232--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e7cc5d2afefb408015b7e00cd18351cddea1e9a13794443636e67462217f361a",
+ "bytes": 81204,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 763.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 321.4
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 456.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 808.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 795.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 136.56598260869563,
+  "front_R": 147.7142260869565
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cn250-1992-f232-02.png",
+ "n": 2,
+ "label": "Honda CN250 (1992)",
+ "source_url": "https://www.cyclechaos.com/images/4/44/Honda-helix-1985-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CN250",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.165,
+ "ratio": 0.92
+}
