@@ -1,0 +1,28 @@
+{
+ "id": "a5366ec0-bc56-46df-91de-2e546f3f409a",
+ "slug": "zontes-125-gk-2023",
+ "label": "Zontes 125 GK (2023)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/Zontes/zoom-700px/12320-125-Hyper-Trail-2023-1000px.webp",
+   "page": "https://www.motoplanete.com/zontes/12320/125-Hyper-Trail-2023/contact.html",
+   "ratio": 0.94,
+   "score": 3.312
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/Zontes/galerie/zontes_125_trail/zontes_125_hyper_trail_2025_g11.webp",
+   "page": "https://www.motoplanete.com/zontes/12320/125-Hyper-Trail-2023/contact.html",
+   "ratio": 0.97,
+   "score": 2.357
+  },
+  {
+   "n": 7,
+   "url": "https://www.motoplanete.com/Zontes/galerie/zontes_125_trail/zontes_125_hyper_trail_2025_g6.webp",
+   "page": "https://www.motoplanete.com/zontes/12320/125-Hyper-Trail-2023/contact.html",
+   "ratio": 1.0,
+   "score": 2.055
+  }
+ ]
+}
