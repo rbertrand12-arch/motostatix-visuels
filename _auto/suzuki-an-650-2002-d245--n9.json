@@ -1,0 +1,57 @@
+{
+ "moto_id": "d2456316-fa2a-4e85-9f63-d12fcdef2621",
+ "slug": "suzuki-an-650-2002-d245",
+ "file": "suzuki-an-650-2002-d245--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c8a9d0f1cf896b3acee4072aa780827a3b638ff1d56e479d0aa8e46fffdf4dae",
+ "bytes": 98812,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 742.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 299.8
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 434.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 777.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 784.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 160.74310030395134,
+  "front_R": 160.74310030395134
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-an-650-2002-d245-09.png",
+ "n": 9,
+ "label": "Suzuki AN 650 (2002)",
+ "source_url": "https://www.motoplanete.com/suzuki/galerie/Suzuki_AN_650_Burgman/Suzuki_AN_650_Burgman_8.webp",
+ "source_page": "https://www.motoplanete.com/suzuki/12463/AN-650-Burgman-2002/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.241,
+ "ratio": 1.0
+}
