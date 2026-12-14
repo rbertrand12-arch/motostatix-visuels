@@ -1,0 +1,28 @@
+{
+ "id": "2a96da40-666b-4a05-9d0c-8997bd3db372",
+ "slug": "honda-xr125l-2004",
+ "label": "Honda XR125L (2004)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/Honda%20XR125L%2003%20%203.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_xr125l_03.html",
+   "ratio": 0.97,
+   "score": 1.981
+  },
+  {
+   "n": 4,
+   "url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/Honda%20XR125L%2003%20%204.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_xr125l_03.html",
+   "ratio": 1.0,
+   "score": 1.634
+  },
+  {
+   "n": 1,
+   "url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/Honda%20XR125L%2003%20%202.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_xr125l_03.html",
+   "ratio": 0.71,
+   "score": 0.906
+  }
+ ]
+}
