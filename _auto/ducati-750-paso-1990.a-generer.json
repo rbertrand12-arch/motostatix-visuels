@@ -1,0 +1,28 @@
+{
+ "id": "30c128bc-d944-4721-bea3-f8f1a60d4f31",
+ "slug": "ducati-750-paso-1990",
+ "label": "Ducati 750 Paso (1990)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/4/46/Ducati-750-paso-1990-1990-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_750_Paso",
+   "ratio": 0.9,
+   "score": 3.965
+  },
+  {
+   "n": 3,
+   "url": "https://farm5.staticflickr.com/4816/45471398235_2b765b140c_b.jpg",
+   "page": "https://www.motoplanete.com/ducati/7537/Paso-906-1990/contact.html",
+   "ratio": 0.94,
+   "score": 3.674
+  },
+  {
+   "n": 9,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/ducati/7537/Paso-906-1990/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  }
+ ]
+}

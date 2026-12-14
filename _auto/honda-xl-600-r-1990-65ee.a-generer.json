@@ -1,0 +1,28 @@
+{
+ "id": "65ee710e-e56d-483c-917c-66dac6b7909f",
+ "slug": "honda-xl-600-r-1990-65ee",
+ "label": "Honda XL 600 R (1990)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/0/09/Honda-XL600-3.jpg/120px-Honda-XL600-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL600R",
+   "ratio": 0.97,
+   "score": 1.135
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/0/09/Honda-XL600-3.jpg/240px-Honda-XL600-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL600R",
+   "ratio": 0.97,
+   "score": 1.135
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/thumb/b/bf/Honda-XL600LM-85--3.jpg/226px-Honda-XL600LM-85--3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL600R",
+   "ratio": 0.56,
+   "score": 1.063
+  }
+ ]
+}

@@ -1,52 +1,52 @@
 [
  {
-  "slug": "suzuki-dr350s-1991-9bf0",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "yamaha-fzr600-1991-fcd8",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "honda-gl-1500-1991",
-  "pages": 22,
-  "images": 8
- },
- {
-  "slug": "bmw-k-75-1991-7d98",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "ducati-888-sp-1991-55b6",
-  "pages": 9,
-  "images": 1
- },
- {
-  "slug": "honda-vf700c-magna-1991-5f52",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "honda-vf1000r-1991-1e6f",
+  "slug": "yamaha-tzr250-1991-5183",
   "pages": 9,
   "images": 2
  },
  {
-  "slug": "kawasaki-kdx250-1991-2d1b",
-  "pages": 9,
+  "slug": "kawasaki-zl250-eliminator-1991-80e3",
+  "pages": 21,
   "images": 0
  },
  {
-  "slug": "suzuki-gsx1100g-1991-e618",
-  "pages": 10,
+  "slug": "aprilia-af1-125-1990-9166",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "yamaha-xtz-660-1991",
+  "slug": "ducati-750-paso-1990",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "honda-xl-600-r-1990-65ee",
+  "pages": 9,
+  "images": 6
+ },
+ {
+  "slug": "ducati-750-indiana-1990-058c",
+  "pages": 21,
+  "images": 1
+ },
+ {
+  "slug": "honda-xrv650-africa-twin-1990-7941",
   "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "honda-gl1500-gold-wing-1990-bca3",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "honda-gl1500-gold-wing-aspencade-1990-108c",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "honda-gl1500se-gold-wing-1990-5cd6",
+  "pages": 21,
   "images": 0
  }
 ]
