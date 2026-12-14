@@ -1,52 +1,27 @@
 [
  {
-  "slug": "ducati-multistrada-1200-s-sport-2010-840b",
+  "slug": "bmw-s-1000-rr-2009",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "gilera-rsa-250-2009-e067",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "bmw-k-1300-gt-2009-67f9",
   "pages": 20,
   "images": 10
  },
  {
-  "slug": "honda-cbf1000f-2010-6c16",
-  "pages": 8,
+  "slug": "ktm-990-supermoto-t-85kw-2009-1576",
+  "pages": 20,
   "images": 10
  },
  {
-  "slug": "honda-pcx-125-2010",
-  "pages": 9,
-  "images": 10
- },
- {
-  "slug": "harley-davidson-electra-glide-ultra-classic-2010-8005",
+  "slug": "ktm-990-adventure-2009-4406",
   "pages": 22,
-  "images": 10
- },
- {
-  "slug": "yamaha-wr125r-2010-445e",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "ducati-multistrada-1200-s-touring-2010-327e",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "yamaha-xvs950a-2009-c2e3",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "kawasaki-vn1700-vulcan-classic-tourer-2009-b431",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "kawasaki-vn1700-voyager-2009-75ee",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "mv-agusta-brutale-989-r-2009-8b33",
-  "pages": 21,
-  "images": 0
+  "images": 2
  }
 ]

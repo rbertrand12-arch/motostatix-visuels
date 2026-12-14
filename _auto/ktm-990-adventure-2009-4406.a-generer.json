@@ -1,0 +1,21 @@
+{
+ "id": "44067f44-00a6-4143-a491-c0eec208b220",
+ "slug": "ktm-990-adventure-2009-4406",
+ "label": "KTM 990 Adventure (2009)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/e/e5/KTM-990-Adventure-06--3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/KTM_990_Adventure",
+   "ratio": 0.95,
+   "score": 4.208
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/a/a1/KTM-990-Adventure-06--2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/KTM_990_Adventure",
+   "ratio": 0.67,
+   "score": 1.657
+  }
+ ]
+}

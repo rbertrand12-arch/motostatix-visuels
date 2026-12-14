@@ -1,0 +1,57 @@
+{
+ "moto_id": "57addf0c-024b-44f2-8f21-a4ee317e7f5a",
+ "slug": "bmw-s-1000-rr-2009",
+ "file": "bmw-s-1000-rr-2009--n10.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cf065c7b46aef4d719816321e2851f7e047dad4202e43ae2ad16e7d2f503b0a5",
+ "bytes": 121378,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 724.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 271.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 392.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 743.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 745.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.32487677208283,
+  "front_R": 197.13060850599777
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-s-1000-rr-2009-10.png",
+ "n": 10,
+ "label": "BMW S 1000 RR (2009)",
+ "source_url": "https://farm5.staticflickr.com/4223/34371998993_30e1b01a82_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/371/S-1000-RR-2009/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 0.98
+}
