@@ -1,52 +1,27 @@
 [
  {
-  "slug": "bmw-r-1100-rt-1995",
-  "pages": 10,
-  "images": 2
- },
- {
-  "slug": "yamaha-gts1000-1995-cecc",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "kawasaki-ninja-zx-6r-1995-ab7d",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "suzuki-gs500e-1995-e2a4",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "kawasaki-kdx125-1995-8a5d",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "yamaha-fzr600r-1994-5e00",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "bmw-r-100-r-mystic-1994-a32a",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "kawasaki-ninja-zx-9r-1994-0845",
+  "slug": "kawasaki-ninja-zx-9r-1994-4dbb",
   "pages": 22,
   "images": 9
  },
  {
-  "slug": "ktm-duke-620-1994-a331",
+  "slug": "ducati-600-ss-1994-716e",
+  "pages": 22,
+  "images": 0
+ },
+ {
+  "slug": "ducati-600-super-sport-1994",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "harley-davidson-vr-1000-1994-382b",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "honda-rvf400-1994-d928",
-  "pages": 9,
-  "images": 3
+  "slug": "honda-cb500-1994-4f51",
+  "pages": 10,
+  "images": 10
  }
 ]
