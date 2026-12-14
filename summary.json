@@ -1,52 +1,27 @@
 [
  {
-  "slug": "yamaha-tzr250-1991-5183",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "kawasaki-zl250-eliminator-1991-80e3",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "aprilia-af1-125-1990-9166",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "ducati-750-paso-1990",
+  "slug": "honda-nx650-dominator-1990",
   "pages": 23,
   "images": 10
  },
  {
-  "slug": "honda-xl-600-r-1990-65ee",
-  "pages": 9,
-  "images": 6
- },
- {
-  "slug": "ducati-750-indiana-1990-058c",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "honda-xrv650-africa-twin-1990-7941",
+  "slug": "honda-transalp-600-v-1990",
   "pages": 22,
-  "images": 10
+  "images": 0
  },
  {
-  "slug": "honda-gl1500-gold-wing-1990-bca3",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "honda-gl1500-gold-wing-aspencade-1990-108c",
+  "slug": "honda-vf1100s-sabre-1990-20d1",
   "pages": 21,
   "images": 0
  },
  {
-  "slug": "honda-gl1500se-gold-wing-1990-5cd6",
+  "slug": "yamaha-xv-535-virago-1990",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "honda-nt650-hawk-gt-1990-2b73",
   "pages": 21,
-  "images": 0
+  "images": 10
  }
 ]
