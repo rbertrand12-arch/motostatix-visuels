@@ -1,0 +1,57 @@
+{
+ "moto_id": "1f3044b5-21fa-4afc-8f73-9153e1c2289a",
+ "slug": "royal-enfield-classic-650-2025",
+ "file": "royal-enfield-classic-650-2025--n5.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6775af329be76cd4ecbfdb3ad7053c940170e319d7d73c47b46efb6501f6eed3",
+ "bytes": 128886,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 399.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 747.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 721.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8905109489051095,
+  "front_fit": 1.0,
+  "rear_R": 189.85742675159233,
+  "front_R": 223.54180891719741
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-classic-650-2025-05.png",
+ "n": 5,
+ "label": "Royal Enfield Classic 650 (2025)",
+ "source_url": "https://www.motoplanete.com/royal-enfield/galerie/Royal-Enfield-Classic-650/14.webp",
+ "source_page": "https://www.motoplanete.com/royal-enfield/10997/Classic-650-2025/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.85,
+ "ratio": 0.85
+}

@@ -1,0 +1,28 @@
+{
+ "id": "d08997b2-6664-492f-9fd7-6fa35b285294",
+ "slug": "moto-morini-corsaro-sport-2025",
+ "label": "Moto Morini Corsaro Sport (2025)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/morini/zoom-700px/10680-750-Corsaro-Sport-2025-700px.webp",
+   "page": "https://www.motoplanete.com/morini/10680/750-Corsaro-Sport-2026/contact.html",
+   "ratio": 0.94,
+   "score": 3.513
+  },
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/morini/zoom-700px/10680-750-Corsaro-Sport-2025-1000px.webp",
+   "page": "https://www.motoplanete.com/morini/10680/750-Corsaro-Sport-2026/contact.html",
+   "ratio": 0.59,
+   "score": 2.771
+  },
+  {
+   "n": 4,
+   "url": "https://live.staticflickr.com/65535/53857103403_80a3077971_b.jpg",
+   "page": "https://www.motoplanete.com/morini/10680/750-Corsaro-Sport-2026/contact.html",
+   "ratio": 1.0,
+   "score": 2.03
+  }
+ ]
+}

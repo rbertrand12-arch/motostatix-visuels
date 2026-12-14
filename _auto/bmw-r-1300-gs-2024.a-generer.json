@@ -1,0 +1,28 @@
+{
+ "id": "bfdaf327-bb4c-4439-a6b6-d0c25ebbd96d",
+ "slug": "bmw-r-1300-gs-2024",
+ "label": "BMW R 1300 GS (2024)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.motoplanete.com/bmw/images-wysiwyg/BMW-R-1250-GS-vs-R-1300-GS.webp",
+   "page": "https://www.motoplanete.com/bmw/10049/R-1300-GS-2024/contact.html",
+   "ratio": 1.0,
+   "score": 3.23
+  },
+  {
+   "n": 6,
+   "url": "https://www.motoplanete.com/bmw/images-wysiwyg/BMW-R-80-GS-vs-R-1300-GS.webp",
+   "page": "https://www.motoplanete.com/bmw/10049/R-1300-GS-2024/contact.html",
+   "ratio": 0.91,
+   "score": 2.365
+  },
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/bmw/images-wysiwyg/BMW-R-1300-GS-fiche-1.webp",
+   "page": "https://www.motoplanete.com/bmw/10049/R-1300-GS-2024/contact.html",
+   "ratio": 1.0,
+   "score": 2.036
+  }
+ ]
+}

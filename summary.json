@@ -1,51 +1,51 @@
 [
  {
-  "slug": "morbidelli-t1002v-2025",
+  "slug": "piaggio-mp3-310-2025",
+  "pages": 20,
+  "images": 0
+ },
+ {
+  "slug": "royal-enfield-classic-650-2025",
+  "pages": 20,
+  "images": 10
+ },
+ {
+  "slug": "italjet-dragster-700-twin-2025-93a0",
+  "pages": 20,
+  "images": 0
+ },
+ {
+  "slug": "morbidelli-t1002vx-2025",
   "pages": 7,
   "images": 0
  },
  {
-  "slug": "moto-morini-corsaro-2025",
-  "pages": 9,
-  "images": 10
- },
- {
-  "slug": "moto-morini-x-cape-1200-2025",
+  "slug": "moto-morini-corsaro-sport-2025",
   "pages": 21,
   "images": 10
  },
  {
-  "slug": "moto-morini-x-cape-700-2025",
-  "pages": 21,
-  "images": 10
- },
- {
-  "slug": "qj-motor-srk-600-rs-2025",
-  "pages": 20,
-  "images": 0
- },
- {
-  "slug": "rieju-xplora-557-2025-dc11",
+  "slug": "voge-ds-800x-rally-2025",
   "pages": 19,
   "images": 0
  },
  {
-  "slug": "rieju-xplora-707-2025-97f0",
-  "pages": 19,
-  "images": 0
- },
- {
-  "slug": "ultraviolette-f77-superstreet-2025-9c64",
-  "pages": 20,
-  "images": 0
- },
- {
-  "slug": "honda-cb1000sp-2025",
+  "slug": "yamaha-tenere-700-rally-2025",
   "pages": 20,
   "images": 10
  },
  {
-  "slug": "yamaha-xmax-125-2025",
+  "slug": "bmw-r-1300-gs-2024",
+  "pages": 20,
+  "images": 10
+ },
+ {
+  "slug": "honda-crf1100l-africa-twin-2024",
+  "pages": 20,
+  "images": 10
+ },
+ {
+  "slug": "ducati-ducati-diavel-for-bentley-2024",
   "pages": 20,
   "images": 10
  }
