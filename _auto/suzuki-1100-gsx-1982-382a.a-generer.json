@@ -1,0 +1,28 @@
+{
+ "id": "382a14b1-0454-4f17-9ccd-f3c7f299da23",
+ "slug": "suzuki-1100-gsx-1982-382a",
+ "label": "Suzuki 1100 GSX (1982)",
+ "refs": [
+  {
+   "n": 10,
+   "url": "https://farm5.staticflickr.com/4201/35150528586_cc9bd1f5bc_b.jpg",
+   "page": "https://www.motoplanete.com/suzuki/12685/GSX-S125-2027/contact.html",
+   "ratio": 0.98,
+   "score": 4.231
+  },
+  {
+   "n": 3,
+   "url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-125-GSX-S/2027-2-noir.webp",
+   "page": "https://www.motoplanete.com/suzuki/12685/GSX-S125-2027/contact.html",
+   "ratio": 1.0,
+   "score": 4.212
+  },
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-125-GSX-S/2027-1-bleu.webp",
+   "page": "https://www.motoplanete.com/suzuki/12685/GSX-S125-2027/contact.html",
+   "ratio": 0.97,
+   "score": 4.168
+  }
+ ]
+}
