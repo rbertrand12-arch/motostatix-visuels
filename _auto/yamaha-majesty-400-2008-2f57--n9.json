@@ -1,0 +1,57 @@
+{
+ "moto_id": "2f574eca-36fe-4087-ae52-4db32f9f3734",
+ "slug": "yamaha-majesty-400-2008-2f57",
+ "file": "yamaha-majesty-400-2008-2f57--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9fae618a9d4f8dbf1b84e3daadf17f3c72c00dc5b1a7c85e17f4b33435952b75",
+ "bytes": 110782,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 742.6
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 300.3
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 482.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 779.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 782.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 162.8801806888763,
+  "front_R": 162.8801806888763
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-majesty-400-2008-2f57-09.png",
+ "n": 9,
+ "label": "Yamaha Majesty 400 (2008)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/e/eb/Yamaha-majesty-400-2010-2010-0.jpg/120px-Yamaha-majesty-400-2010-2010-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_Majesty_400",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.262,
+ "ratio": 0.99
+}
