@@ -10,6 +10,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import process as P  # noqa: E402
 
+ONE = None
+if "--one" in sys.argv:
+    i = sys.argv.index("--one"); ONE = sys.argv[i + 1]; del sys.argv[i:i + 2]
 req, src, work, out = sys.argv[1:5]
 K = int(sys.argv[5]) if len(sys.argv) > 5 else 6
 picks = os.path.join(work, "picks")
@@ -17,25 +20,26 @@ os.makedirs(picks, exist_ok=True)
 os.makedirs(out, exist_ok=True)
 items = {r["slug"]: r for r in json.load(open(req))}
 
-# Les très grandes photos font tomber le runner (mémoire) : on les réduit avant le détourage.
-from PIL import Image as _I  # noqa: E402
-import glob as _g  # noqa: E402
-for _p in _g.glob(os.path.join(src, "*", "*.jpg")):
-    try:
-        with _I.open(_p) as _im:
-            if max(_im.size) <= 2400:
-                continue
-            _im.draft("RGB", (2400, 2400))
-            _im = _im.convert("RGB")
-            _im.thumbnail((2400, 2400))
-            _im.save(_p, quality=92)
-    except Exception:
-        try:
-            os.remove(_p)
-        except OSError:
-            pass
-subprocess.run([sys.executable, os.path.join(HERE, "auto_pick.py"), src, picks], check=False,
-               stderr=subprocess.DEVNULL)
+if ONE is None:
+  # Les très grandes photos font tomber le runner (mémoire) : on les réduit avant le détourage.
+  from PIL import Image as _I  # noqa: E402
+  import glob as _g  # noqa: E402
+  for _p in _g.glob(os.path.join(src, "*", "*.jpg")):
+      try:
+          with _I.open(_p) as _im:
+              if max(_im.size) <= 2400:
+                  continue
+              _im.draft("RGB", (2400, 2400))
+              _im = _im.convert("RGB")
+              _im.thumbnail((2400, 2400))
+              _im.save(_p, quality=92)
+      except Exception:
+          try:
+              os.remove(_p)
+          except OSError:
+              pass
+  subprocess.run([sys.executable, os.path.join(HERE, "auto_pick.py"), src, picks], check=False,
+                 stderr=subprocess.DEVNULL)
 
 
 def ok(m):
@@ -51,6 +55,23 @@ for f in sorted(os.listdir(picks)):
         continue
     slug = f[:-5]
     if slug not in items or os.path.exists(os.path.join(done_mark, slug)):
+        continue
+    if ONE is None:
+        # Chaque modèle est traité dans un processus séparé, limité en mémoire et en temps :
+        # une photo qui fait exploser la mémoire ne fait plus tomber tout le lot.
+        import resource
+        def _lim():
+            resource.setrlimit(resource.RLIMIT_AS, (6 << 30, 6 << 30))
+        try:
+            rc = subprocess.run([sys.executable, os.path.abspath(__file__), req, src, work, out, str(K), "--one", slug],
+                                timeout=300, preexec_fn=_lim).returncode
+        except subprocess.TimeoutExpired:
+            rc = "timeout"
+        if rc != 0:
+            print("modèle ignoré (", rc, ")", slug, flush=True)
+            open(os.path.join(done_mark, slug), "w").close()
+        continue
+    if slug != ONE:
         continue
     it = items[slug]
     ranked = json.load(open(os.path.join(picks, f)))["ranked"][:K]
