@@ -1,0 +1,28 @@
+{
+ "id": "2ae791db-0b7a-4f4f-8b29-ad01f63ca7f1",
+ "slug": "bmw-r18-b-2022",
+ "label": "BMW R18 B (2022)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/bmw/zoom-700px/BMW-1800-R-18-B-2022-700px.webp",
+   "page": "https://www.motoplanete.com/bmw/8840/1800-R-18-B-2022/contact.html",
+   "ratio": 0.88,
+   "score": 3.039
+  },
+  {
+   "n": 2,
+   "url": "https://live.staticflickr.com/65535/52789249158_2f22b96aa6_b.jpg",
+   "page": "https://www.motoplanete.com/bmw/8840/1800-R-18-B-2022/contact.html",
+   "ratio": 0.53,
+   "score": 2.118
+  },
+  {
+   "n": 7,
+   "url": "https://live.staticflickr.com/65535/52789028669_01e9654642_c.jpg",
+   "page": "https://www.motoplanete.com/bmw/8840/1800-R-18-B-2022/contact.html",
+   "ratio": 0.97,
+   "score": 2.114
+  }
+ ]
+}
