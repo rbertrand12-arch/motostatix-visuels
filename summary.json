@@ -1,52 +1,52 @@
 [
  {
-  "slug": "kawasaki-klx650-1993-97e5",
+  "slug": "ducati-400-ss-1992-b2a8",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "honda-st1100-p-european-abs-tcs-1992-6f2e",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-gt750-1992-6967",
+  "pages": 9,
+  "images": 2
+ },
+ {
+  "slug": "kawasaki-kdx125-1992-ecd9",
+  "pages": 10,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-gsx-r600-1992-17f3",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "triumph-trophy-1200-1992",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-zxr750r-1991-c5d6",
   "pages": 9,
   "images": 0
  },
  {
-  "slug": "suzuki-dr650rse-1993-24df",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "triumph-daytona-1200-1993-2638",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "triumph-trident-750-1992-e4f4",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "triumph-trident-900-1992-036a",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "honda-cb400f-1992-426b",
+  "slug": "kawasaki-kx250-1991-373d",
   "pages": 9,
   "images": 1
  },
  {
-  "slug": "honda-gl1200-gold-wing-interstate-1992-8624",
+  "slug": "gilera-cx-125-1991-255d",
   "pages": 21,
-  "images": 6
+  "images": 4
  },
  {
-  "slug": "yamaha-gts-1000-1992-a7bf",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "kawasaki-kdx250-1992-5d01",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "ducati-900-superlight-1992-eebf",
-  "pages": 22,
-  "images": 10
+  "slug": "yamaha-fzx250-zeal-1991-70fc",
+  "pages": 21,
+  "images": 1
  }
 ]

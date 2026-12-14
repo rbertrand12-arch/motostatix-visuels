@@ -1,0 +1,28 @@
+{
+ "id": "255d9201-686b-4725-8c6a-d960925bf2ff",
+ "slug": "gilera-cx-125-1991-255d",
+ "label": "Gilera CX 125 (1991)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/5/53/GIlera-CX125-91--2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Gilera_CX_125",
+   "ratio": 0.79,
+   "score": 3.597
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/9/95/GIlera-CX125-91--5.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Gilera_CX_125",
+   "ratio": 0.81,
+   "score": 3.59
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/d/d6/Gilera-CX125-91--4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Gilera_CX_125",
+   "ratio": 0.93,
+   "score": 3.377
+  }
+ ]
+}
