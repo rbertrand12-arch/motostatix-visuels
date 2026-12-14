@@ -1,0 +1,28 @@
+{
+ "id": "b5b0a3ad-125d-4ce7-8e32-16d2a5ecde01",
+ "slug": "yamaha-wr250f-2015-b5b0",
+ "label": "Yamaha WR250F (2015)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/thumb/f/f4/Yamaha-wr250-2011-2011-0_ShkoSFn.jpg/1200px-Yamaha-wr250-2011-2011-0_ShkoSFn.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_WR250F",
+   "ratio": 0.35,
+   "score": 3.036
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/0/0c/Yamaha-wr250-2008-2008-4_ZkjQs0v.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_WR250F",
+   "ratio": 0.64,
+   "score": 2.821
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/1/13/Yamaha-wr250-2011-2011-1_vaLnSQf.jpg/1200px-Yamaha-wr250-2011-2011-1_vaLnSQf.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_WR250F",
+   "ratio": 0.61,
+   "score": 1.581
+  }
+ ]
+}
