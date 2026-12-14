@@ -1,0 +1,28 @@
+{
+ "id": "c5c6c032-0157-4277-b1e8-ccaca7bc9eed",
+ "slug": "moto-morini-x-cape-700-2025",
+ "label": "Moto Morini X-Cape 700 (2025)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/morini/zoom-700px/11148-650-X-Cape-2025-700px.webp",
+   "page": "https://www.motoplanete.com/morini/11148/650-X-Cape-2025/contact.html",
+   "ratio": 0.92,
+   "score": 3.458
+  },
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/morini/zoom-700px/11148-650-X-Cape-2025-1000px.webp",
+   "page": "https://www.motoplanete.com/morini/11148/650-X-Cape-2025/contact.html",
+   "ratio": 0.92,
+   "score": 3.456
+  },
+  {
+   "n": 6,
+   "url": "https://live.staticflickr.com/65535/54048838215_435017aa80_b.jpg",
+   "page": "https://www.motoplanete.com/morini/11148/650-X-Cape-2025/contact.html",
+   "ratio": 0.39,
+   "score": 2.766
+  }
+ ]
+}

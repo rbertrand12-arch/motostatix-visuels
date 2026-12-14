@@ -1,0 +1,28 @@
+{
+ "id": "d4a52c3b-17f2-4903-a1ef-95d00b0d57b8",
+ "slug": "moto-morini-corsaro-2025",
+ "label": "Moto Morini Corsaro (2025)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/morini/zoom-700px/10669-750-Corsaro-2025-700px.webp",
+   "page": "https://www.motoplanete.com/morini/10669/750-Corsaro-2026/contact.html",
+   "ratio": 0.86,
+   "score": 3.585
+  },
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/morini/zoom-700px/10669-750-Corsaro-2025-1000px.webp",
+   "page": "https://www.motoplanete.com/morini/10669/750-Corsaro-2026/contact.html",
+   "ratio": 0.86,
+   "score": 3.573
+  },
+  {
+   "n": 9,
+   "url": "https://live.staticflickr.com/65535/53841026037_985bcc99af_b.jpg",
+   "page": "https://www.motoplanete.com/morini/10669/750-Corsaro-2026/contact.html",
+   "ratio": 1.0,
+   "score": 2.006
+  }
+ ]
+}
