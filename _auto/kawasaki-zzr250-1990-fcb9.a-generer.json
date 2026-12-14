@@ -1,0 +1,28 @@
+{
+ "id": "fcb96111-b737-493d-9070-21b427e7f2ac",
+ "slug": "kawasaki-zzr250-1990-fcb9",
+ "label": "Kawasaki ZZR250 (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/thumb/2/2a/Kawasaki-zzr-250-2-1990-2005-1.jpg/120px-Kawasaki-zzr-250-2-1990-2005-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Kawasaki_ZZR250",
+   "ratio": 0.71,
+   "score": 3.047
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/2/2a/Kawasaki-zzr-250-2-1990-2005-1.jpg/240px-Kawasaki-zzr-250-2-1990-2005-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Kawasaki_ZZR250",
+   "ratio": 0.71,
+   "score": 3.047
+  },
+  {
+   "n": 4,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/kawasaki/1990-kawasaki-ZZR250/",
+   "ratio": 1.0,
+   "score": 1.602
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "a2d59d9e-b9fd-423d-91f0-f8e8676595df",
+ "slug": "bmw-r-100-g-s-1990",
+ "label": "BMW R 100 G/S (1990)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/4/40/Bmw-r100gs-1996-1996-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R100GS",
+   "ratio": 1.0,
+   "score": 3.569
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/6/63/Bmw-r100gs-1996-1996-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R100GS",
+   "ratio": 0.61,
+   "score": 3.444
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/c/c6/Bmw-r100gs-1996-1996-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R100GS",
+   "ratio": 0.73,
+   "score": 3.203
+  }
+ ]
+}
