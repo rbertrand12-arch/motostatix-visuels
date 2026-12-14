@@ -1,0 +1,57 @@
+{
+ "moto_id": "93863266-a524-47a8-a260-7bc1f23343db",
+ "slug": "honda-cb1100-2014-9386",
+ "file": "honda-cb1100-2014-9386--n9.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e161509f78a624b5b9b2aae5948ff4fc846e2b9d0178e50a245976689fe16bd4",
+ "bytes": 91348,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 732.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 279.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 743.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 762.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 935.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.91441828958506,
+  "front_R": 172.6042607959356
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cb1100-2014-9386-09.png",
+ "n": 9,
+ "label": "Honda CB1100 (2014)",
+ "source_url": "https://www.cyclechaos.com/images/9/91/Honda-cb1100-1998-1998-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CB1100",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.003,
+ "ratio": 0.85
+}

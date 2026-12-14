@@ -1,0 +1,57 @@
+{
+ "moto_id": "b529ceff-581c-4634-9997-f4e4ee25298b",
+ "slug": "kawasaki-kx450f-2014-b529",
+ "file": "kawasaki-kx450f-2014-b529--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6e1cd9a606551ffd143645186edcf0d2796085dd256464322eeba0a26137d3c9",
+ "bytes": 116960,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 792.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 339.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 489.2
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 786.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 837.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8214285714285714,
+  "front_fit": 0.8701298701298701,
+  "rear_R": 156.5469624900239,
+  "front_R": 107.43418994413406
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-kx450f-2014-b529-04.png",
+ "n": 4,
+ "label": "Kawasaki KX450F (2014)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/b/bb/Kawasaki-kx450f-leo-vince-limited-edition-2012-2012-2.jpg/300px-Kawasaki-kx450f-leo-vince-limited-edition-2012-2012-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KX450F",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.54,
+ "ratio": 0.69
+}

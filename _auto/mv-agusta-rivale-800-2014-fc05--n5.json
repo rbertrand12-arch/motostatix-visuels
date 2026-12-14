@@ -1,0 +1,57 @@
+{
+ "moto_id": "fc05325b-93ee-4f25-8417-21e91a90b993",
+ "slug": "mv-agusta-rivale-800-2014-fc05",
+ "file": "mv-agusta-rivale-800-2014-fc05--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "046629d67a1193401bbec099618fc4ffbbabcfc5b8ac8a33cacf608288785ab7",
+ "bytes": 92330,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 690.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 237.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 427.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 753.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 668.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9333333333333333,
+  "rear_R": 192.02481057268722,
+  "front_R": 271.0938502202643
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-rivale-800-2014-fc05-05.png",
+ "n": 5,
+ "label": "MV Agusta Rivale 800 (2014)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/4/42/Mv-agusta-rivale-800-2-2016-0.jpg/720px-Mv-agusta-rivale-800-2-2016-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/MV_Agusta_Rivale_800",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.63,
+ "ratio": 0.71
+}
