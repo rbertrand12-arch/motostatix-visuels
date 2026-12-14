@@ -1,0 +1,28 @@
+{
+ "id": "cbb04981-85f4-4e6e-bba0-7569c6ba836d",
+ "slug": "honda-integra-750-2016",
+ "label": "Honda Integra 750 (2016)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/honda-integra-14-04.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_integra_17.html",
+   "ratio": 0.9,
+   "score": 4.069
+  },
+  {
+   "n": 4,
+   "url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/honda-integra-14-02.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_integra_17.html",
+   "ratio": 0.89,
+   "score": 4.065
+  },
+  {
+   "n": 2,
+   "url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/honda-integra-14-03.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/Honda/honda_integra_17.html",
+   "ratio": 0.85,
+   "score": 2.459
+  }
+ ]
+}
