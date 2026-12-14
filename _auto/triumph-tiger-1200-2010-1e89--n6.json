@@ -1,0 +1,57 @@
+{
+ "moto_id": "1e8943e8-a395-4cf3-9319-1cf9a6a9808f",
+ "slug": "triumph-tiger-1200-2010-1e89",
+ "file": "triumph-tiger-1200-2010-1e89--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0388eea7fb8802fda66fa750bdcde720ea21d939b16f5682c24bc8be29db37a2",
+ "bytes": 121764,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 726.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 273.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 398.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 748.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 744.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.89004772234267,
+  "front_R": 200.23309327548802
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-tiger-1200-2010-1e89-06.png",
+ "n": 6,
+ "label": "Triumph Tiger 1200 (2010)",
+ "source_url": "https://farm5.staticflickr.com/4206/35274505061_4fc1aab7bd_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/1524/1050-Tiger-2010/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.165,
+ "ratio": 0.94
+}

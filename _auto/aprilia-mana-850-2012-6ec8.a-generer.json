@@ -1,0 +1,28 @@
+{
+ "id": "6ec804c1-d6a6-4b2b-9bf6-a23dd888a8f4",
+ "slug": "aprilia-mana-850-2012-6ec8",
+ "label": "Aprilia Mana 850 (2012)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://www.cyclechaos.com/images/thumb/6/68/Aprilia-mana-850-2009-2009-0_YNNSkTT.jpg/1200px-Aprilia-mana-850-2009-2009-0_YNNSkTT.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Aprilia_Mana_850",
+   "ratio": 0.95,
+   "score": 4.151
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/4/41/Aprilia-mana-850-2008-2008-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Aprilia_Mana_850",
+   "ratio": 0.93,
+   "score": 4.026
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/b/b1/Aprilia-mana-850-2008-2008-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Aprilia_Mana_850",
+   "ratio": 0.83,
+   "score": 3.881
+  }
+ ]
+}
