@@ -1,0 +1,21 @@
+{
+ "id": "fb53d3e7-755b-4ad5-a0f2-5cb601b42789",
+ "slug": "honda-sh300-2007-fb53",
+ "label": "Honda SH300 (2007)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/3/3d/Honda-sh300-2017-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_SH300",
+   "ratio": 0.97,
+   "score": -0.714
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/f/fb/Honda-sh300-2017-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_SH300",
+   "ratio": 0.28,
+   "score": -1.509
+  }
+ ]
+}

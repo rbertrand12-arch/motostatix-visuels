@@ -1,0 +1,28 @@
+{
+ "id": "e2c1a53b-44d8-4c3e-b5c2-b7f896cf2bc8",
+ "slug": "honda-scv100-2006-e2c1",
+ "label": "Honda SCV100 (2006)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/1/19/Honda-scv100-2006-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_SCV100",
+   "ratio": 0.81,
+   "score": 3.279
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/b/bf/Honda-scv100-2006-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_SCV100",
+   "ratio": 0.75,
+   "score": 1.94
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/7/73/Honda-scv100-2006-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_SCV100",
+   "ratio": 0.68,
+   "score": 1.82
+  }
+ ]
+}
