@@ -1,0 +1,57 @@
+{
+ "moto_id": "06bc974b-ed18-43da-a77b-c95935e476ff",
+ "slug": "ducati-999-f03-2003-06bc",
+ "file": "ducati-999-f03-2003-06bc--n7.webp",
+ "category": "Course",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9edbe8e2f30b50ea2b86cf9207c02b3118776e61c387f0c69033c0f944a07085",
+ "bytes": 136184,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 732.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 279.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 419.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8555555555555555,
+  "front_fit": 1.0,
+  "rear_R": 176.38915436241606,
+  "front_R": 206.50437583892614
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-999-f03-2003-06bc-07.png",
+ "n": 7,
+ "label": "Ducati 999 F03 (2003)",
+ "source_url": "https://farm5.staticflickr.com/4287/35174443235_762d11093a_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/581/999-2003/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.828,
+ "ratio": 0.85
+}
