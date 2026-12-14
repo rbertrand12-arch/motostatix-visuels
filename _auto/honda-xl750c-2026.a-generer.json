@@ -1,0 +1,28 @@
+{
+ "id": "05498c58-5c1a-4509-b928-8f4d37bbec49",
+ "slug": "honda-xl750c-2026",
+ "label": "Honda XL750C (2026)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://www.motoplanete.com/honda/galerie/Honda-XL-750-Transalp-2025/28.webp",
+   "page": "https://www.motoplanete.com/honda/10943/XL-750-Transalp-2025/contact.html",
+   "ratio": 0.87,
+   "score": 3.552
+  },
+  {
+   "n": 8,
+   "url": "https://www.motoplanete.com/honda/galerie/Honda-XL-750-Transalp-2025/23.webp",
+   "page": "https://www.motoplanete.com/honda/10943/XL-750-Transalp-2025/contact.html",
+   "ratio": 0.82,
+   "score": 3.476
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/honda/galerie/Honda-XL-750-Transalp-2025/7.webp",
+   "page": "https://www.motoplanete.com/honda/10943/XL-750-Transalp-2025/contact.html",
+   "ratio": 0.97,
+   "score": 2.245
+  }
+ ]
+}

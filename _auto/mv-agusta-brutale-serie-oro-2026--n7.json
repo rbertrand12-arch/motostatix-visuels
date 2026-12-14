@@ -1,0 +1,57 @@
+{
+ "moto_id": "b0b73a4e-4fd4-46cb-8ed3-fbf1d034b008",
+ "slug": "mv-agusta-brutale-serie-oro-2026",
+ "file": "mv-agusta-brutale-serie-oro-2026--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9863f2099c209bbd1a9192f08c93d3728640aa54d24dad006d0092f0f62caf51",
+ "bytes": 121836,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 712.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 259.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 386.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 728.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 736.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 216.07550561797748,
+  "front_R": 208.2182145045965
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-brutale-serie-oro-2026-07.png",
+ "n": 7,
+ "label": "MV Agusta Brutale Serie Oro (2026)",
+ "source_url": "https://www.mvagusta.com/media/3b06fc2c-2b61-4e01-b3c7-2969bf36ef35/conversions/main-m.png",
+ "source_page": "https://www.mvagusta.com/product/brutale/brutale-serie-oro",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.145,
+ "ratio": 0.96
+}
