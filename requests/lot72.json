@@ -1,0 +1,683 @@
+[
+ {
+  "id": "56942d30-c2cd-420a-8fd9-60bc2239da3b",
+  "slug": "peugeot-xp400-2023-5694",
+  "brand": "Peugeot",
+  "model": "XP400",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "XP400",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/peugeot_xp400_2023.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1cb5c74e-d7fb-4f31-8529-3a0a61d9ca66",
+  "slug": "voge-sr4-max-2023",
+  "brand": "Voge",
+  "model": "SR4 Max",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "SR4 Max",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php",
+  "spec_sites": true
+ },
+ {
+  "id": "f6e34694-af5b-4fc3-ab68-fa8797ea90b1",
+  "slug": "voge-sr1-2023-f6e3",
+  "brand": "Voge",
+  "model": "SR1",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "SR1",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/voge_sr1_2023.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a81cd90e-47a9-4012-a2a9-078ea8119e22",
+  "slug": "zontes-350-e-2023",
+  "brand": "Zontes",
+  "model": "350 E",
+  "year": 2023,
+  "category": "Scooter",
+  "search_model": "350 E",
+  "pages": [
+   "https://www.zontes.fr/scooter-350cc/350-e/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/107/2025/zontes.php",
+  "spec_sites": true
+ },
+ {
+  "id": "2116a923-2041-4202-bc6b-3ca1a0490b4d",
+  "slug": "voge-525-r-2023",
+  "brand": "Voge",
+  "model": "525 R",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "525 R",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/7444/2025/voge.php",
+  "spec_sites": true
+ },
+ {
+  "id": "115126ec-316c-4a75-b705-c2a01ec78e85",
+  "slug": "benelli-tornado-naked-twin-500-2023-1151",
+  "brand": "Benelli",
+  "model": "Tornado Naked Twin 500",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "Tornado Naked Twin 500",
+  "pages": [],
+  "bw_brand": "benelli",
+  "spec_sites": true
+ },
+ {
+  "id": "da02c2b7-a55b-424f-b975-fbdd64c5e6b4",
+  "slug": "royal-enfield-bullet-350-2023",
+  "brand": "Royal Enfield",
+  "model": "Bullet 350",
+  "year": 2023,
+  "category": "Custom",
+  "search_model": "Bullet 350",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "a5366ec0-bc56-46df-91de-2e546f3f409a",
+  "slug": "zontes-125-gk-2023",
+  "brand": "Zontes",
+  "model": "125 GK",
+  "year": 2023,
+  "category": "Néo-rétro",
+  "search_model": "125 GK",
+  "pages": [
+   "https://www.zontes.fr/moto-125cc/125-gk/"
+  ],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/107/2025/zontes.php",
+  "spec_sites": true
+ },
+ {
+  "id": "5ee369af-bfba-47c2-b89c-c77b2d1a3e5e",
+  "slug": "brixton-cromwell-1200-2022",
+  "brand": "Brixton",
+  "model": "Cromwell 1200",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Cromwell 1200",
+  "pages": [
+   "https://www.brixton-motorcycles.com/fr/cromwell-1200"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "98a5f544-e600-4b93-82a0-43286e6f2b33",
+  "slug": "ducati-panigale-v4-sp2-2022-98a5",
+  "brand": "Ducati",
+  "model": "Panigale V4 SP2",
+  "year": 2022,
+  "category": "Sportive",
+  "search_model": "Panigale V4 SP2",
+  "pages": [],
+  "bw_brand": "ducati",
+  "spec_sites": true
+ },
+ {
+  "id": "bbb773b2-dfab-4c07-a8ce-00efee09b9a9",
+  "slug": "ktm-brabus-1300-r-2022",
+  "brand": "KTM",
+  "model": "BRABUS 1300 R",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brabus 1300 R",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "24881833-a816-455c-8606-15103e80516e",
+  "slug": "mv-agusta-turismo-veloce-rosso-2022-2488",
+  "brand": "MV Agusta",
+  "model": "Turismo Veloce Rosso",
+  "year": 2022,
+  "category": "Trail routier",
+  "search_model": "Turismo Veloce Rosso",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "2c6a13e8-7140-45b3-8714-31b8bebaa92d",
+  "slug": "zero-motorcycles-fxe-2022-2c6a",
+  "brand": "Zero Motorcycles",
+  "model": "FXE",
+  "year": 2022,
+  "category": "Supermotard",
+  "search_model": "FXE",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "ba81e33b-5d85-4b1e-a4d7-679c627891c1",
+  "slug": "suzuki-gsx-s-1000-gt-2022",
+  "brand": "Suzuki",
+  "model": "GSX-S 1000 GT",
+  "year": 2022,
+  "category": "Sport-GT",
+  "search_model": "GSX-S1000GT",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "d453049a-85ff-4c8a-ab8e-d93c3785f96b",
+  "slug": "mv-agusta-brutale-1000-rs-2022-d453",
+  "brand": "MV Agusta",
+  "model": "Brutale 1000 RS",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "Brutale 1000 RS",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "89f287a4-06a7-472f-af80-3b3cfd568b02",
+  "slug": "honda-cb-500-x-2022",
+  "brand": "Honda",
+  "model": "CB 500 X",
+  "year": 2022,
+  "category": "Roadster",
+  "search_model": "CB500X",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "477df923-e292-4e28-a7a0-dfa0df392ee0",
+  "slug": "piaggio-1-2022",
+  "brand": "Piaggio",
+  "model": "1",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "1",
+  "pages": [
+   "https://www.piaggio.com/en_EN/models/piaggio-1/"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b10d87b3-08db-4f57-99cd-45c35af7489c",
+  "slug": "yamaha-neo-s-2022-b10d",
+  "brand": "Yamaha",
+  "model": "NEO's",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "NEO's",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_neo_s_2022.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "2ae791db-0b7a-4f4f-8b29-ad01f63ca7f1",
+  "slug": "bmw-r18-b-2022",
+  "brand": "BMW",
+  "model": "R18 B",
+  "year": 2022,
+  "category": "Custom",
+  "search_model": "R 18 B",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "504bf189-e867-478a-ad91-877701a8b102",
+  "slug": "mash-six-hundred-650-2022",
+  "brand": "Mash",
+  "model": "Six Hundred 650",
+  "year": 2022,
+  "category": "Néo-rétro",
+  "search_model": "Six Hundred",
+  "pages": [],
+  "mp_base": "https://www.motoplanete.com/constructeurs/constructeur/74/2025/mash.php",
+  "spec_sites": true
+ },
+ {
+  "id": "964c9466-e440-4d7a-9b31-fb4dbbcb8fcf",
+  "slug": "peugeot-pulsion-125-2022-964c",
+  "brand": "Peugeot",
+  "model": "Pulsion 125",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "Pulsion 125",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/peugeot_pulsion_125_2022.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cdc46fe4-6f43-4944-bfc9-83bbc880c240",
+  "slug": "piaggio-mp3-530-hpe-2022",
+  "brand": "Piaggio",
+  "model": "MP3 530 HPE",
+  "year": 2022,
+  "category": "Scooter",
+  "search_model": "MP3 530 HPE",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "d9e7e1db-f6f4-4276-b232-c12c47b5a2e9",
+  "slug": "yamaha-yzf320-a-2022",
+  "brand": "Yamaha",
+  "model": "YZF320-A",
+  "year": 2022,
+  "category": "Sportive",
+  "search_model": "YZF-R3",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "626bf91b-2580-4241-beef-0ffa1286e244",
+  "slug": "triumph-tiger-900-bond-edition-2022",
+  "brand": "Triumph",
+  "model": "TIGER 900 - BOND EDITION",
+  "year": 2022,
+  "category": "Trail",
+  "search_model": "Tiger 900 Bond Edition",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "d58e07e8-9e0a-4e43-948b-4ae370a2cbe3",
+  "slug": "indian-pursuit-2022-d58e",
+  "brand": "Indian",
+  "model": "Pursuit",
+  "year": 2022,
+  "category": "Touring",
+  "search_model": "Pursuit",
+  "pages": [],
+  "bw_brand": "indian",
+  "spec_sites": true
+ },
+ {
+  "id": "7db5d5a0-e0e0-48b1-bdc0-7aea3e8bed38",
+  "slug": "suzuki-gsx-s1000t-2022",
+  "brand": "Suzuki",
+  "model": "GSX-S1000T",
+  "year": 2022,
+  "category": "Sport-GT",
+  "search_model": "GSX-S1000GT",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "9bbe82d6-5a28-40e5-bb76-c6306f762c05",
+  "slug": "piaggio-mp3-400-hpe-2021",
+  "brand": "Piaggio",
+  "model": "MP3 400 HPE",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "MP3 400 HPE",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "baaae822-d9e9-495d-8fa5-d7e3c3e39f04",
+  "slug": "yamaha-tracer-7-2021",
+  "brand": "Yamaha",
+  "model": "Tracer 7",
+  "year": 2021,
+  "category": "Trail",
+  "search_model": "Tracer 7",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2021/2021-yamaha-tracer-7",
+   "https://www.totalmotorcycle.com/motorcycles/2022/2022-yamaha-tracer-7"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "216941f6-32f2-464a-959a-4a194bff3ff9",
+  "slug": "mv-agusta-brutale-800-rosso-2021-2169",
+  "brand": "MV Agusta",
+  "model": "Brutale 800 Rosso",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale 800 Rosso",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "77a0a3f6-536c-4a91-9054-0d476130328c",
+  "slug": "mv-agusta-brutale-800-rr-2021-77a0",
+  "brand": "MV Agusta",
+  "model": "Brutale 800 RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Brutale 800 RR",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "581ff1af-425a-480d-acd7-4c8a5557c320",
+  "slug": "honda-forza-750-2021",
+  "brand": "Honda",
+  "model": "Forza 750",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "Forza 750",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2021/2021-honda-forza-750",
+   "https://www.totalmotorcycle.com/motorcycles/2022/2022-honda-forza-750"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "173cedfb-13c6-41ad-8c53-3eda3316cffa",
+  "slug": "mv-agusta-dragster-800-rosso-2021-173c",
+  "brand": "MV Agusta",
+  "model": "Dragster 800 Rosso",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster 800 Rosso",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "85adc5ca-8d6b-428d-92c8-f4915b8ec984",
+  "slug": "mv-agusta-dragster-800-rr-2021-85ad",
+  "brand": "MV Agusta",
+  "model": "Dragster 800 RR",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Dragster 800 RR",
+  "pages": [],
+  "bw_brand": "mv-agusta",
+  "spec_sites": true
+ },
+ {
+  "id": "4113a99a-b0c1-4c24-af82-9a57c18e5e39",
+  "slug": "triumph-street-scrambler-sandstorm-2021-4113",
+  "brand": "Triumph",
+  "model": "Street Scrambler Sandstorm",
+  "year": 2021,
+  "category": "Trail",
+  "search_model": "Street Scrambler Sandstorm",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "d7adb007-a95f-4d3f-b8a9-408dad9c68e7",
+  "slug": "suzuki-gsx-s-1000-2021",
+  "brand": "Suzuki",
+  "model": "GSX-S 1000",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "GSX-S 1000",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2021/2021-suzuki-gsx-s-1000"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "db7ef220-1235-4841-a270-61843ab53268",
+  "slug": "honda-msx125-grom-2021-db7e",
+  "brand": "Honda",
+  "model": "MSX125 Grom",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Grom",
+  "pages": [],
+  "bw_brand": "honda",
+  "spec_sites": true
+ },
+ {
+  "id": "e9f972f8-a1fb-43c4-8583-cfa2622d7593",
+  "slug": "bmw-ce-04-2021",
+  "brand": "BMW",
+  "model": "CE 04",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "CE 04",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2021/2021-bmw-ce-04"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "372de664-87e5-4c9e-ac22-9edc6611af6e",
+  "slug": "yamaha-xmax-300-2021-372d",
+  "brand": "Yamaha",
+  "model": "XMAX 300",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "XMAX 300",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/yamaha_xmax_300_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5e92c856-0925-4127-9af3-d1f08e707123",
+  "slug": "honda-forza-350-2021",
+  "brand": "Honda",
+  "model": "Forza 350",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "Forza 350",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2021/2021-honda-forza-350",
+   "https://www.totalmotorcycle.com/motorcycles/2022/2022-honda-forza-350"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6fd8c2e6-5745-406c-9cee-35dec0c7e3f1",
+  "slug": "brough-superior-lawrence-2021-6fd8",
+  "brand": "Brough Superior",
+  "model": "Lawrence",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "Lawrence",
+  "pages": [],
+  "bw_brand": "brough-superior",
+  "spec_sites": true
+ },
+ {
+  "id": "da438e56-02e1-4416-97e6-752862d649e8",
+  "slug": "honda-sh350i-2021-da43",
+  "brand": "Honda",
+  "model": "SH350i",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "SH350i",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/honda_sh350i_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "97b96d86-040c-4f80-a050-619bfe87a255",
+  "slug": "kymco-cv3-2021-97b9",
+  "brand": "Kymco",
+  "model": "CV3",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "CV3",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/kymco_cv3_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "6410eeda-24b3-40cf-b534-164afe9d1dee",
+  "slug": "ktm-890-adventure-2021-6410",
+  "brand": "KTM",
+  "model": "890 Adventure",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure",
+  "pages": [],
+  "bw_brand": "ktm",
+  "spec_sites": true
+ },
+ {
+  "id": "cf01f58d-ed88-4099-bc14-5975b6b4529d",
+  "slug": "ktm-890-adventure-r-2021-cf01",
+  "brand": "KTM",
+  "model": "890 Adventure R",
+  "year": 2021,
+  "category": "Trail routier",
+  "search_model": "890 Adventure R",
+  "pages": [],
+  "bw_brand": "ktm",
+  "spec_sites": true
+ },
+ {
+  "id": "8101ebc3-c3b9-4b1b-9344-533280e28768",
+  "slug": "livewire-one-2021-8101",
+  "brand": "LiveWire",
+  "model": "One",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "One",
+  "pages": [],
+  "bw_brand": "livewire",
+  "spec_sites": true
+ },
+ {
+  "id": "796bcdbd-a2a6-4b6c-aa0f-e71100e93b6a",
+  "slug": "ducati-supersport-950-s-2021-796b",
+  "brand": "Ducati",
+  "model": "Supersport 950 S",
+  "year": 2021,
+  "category": "Sportive",
+  "search_model": "Supersport 950 S",
+  "pages": [],
+  "bw_brand": "ducati",
+  "spec_sites": true
+ },
+ {
+  "id": "95a3598c-eca4-419e-81f9-1b2eb53c8b1e",
+  "slug": "honda-cmx1100-rebel-dct-2021-95a3",
+  "brand": "Honda",
+  "model": "CMX1100 Rebel DCT",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "CMX1100 Rebel DCT",
+  "pages": [],
+  "bw_brand": "honda",
+  "spec_sites": true
+ },
+ {
+  "id": "7b450913-da55-4c03-908e-783235ed86fd",
+  "slug": "honda-crf300-rally-2021-7b45",
+  "brand": "Honda",
+  "model": "CRF300 Rally",
+  "year": 2021,
+  "category": "Enduro",
+  "search_model": "CRF300 Rally",
+  "pages": [],
+  "bw_brand": "honda",
+  "spec_sites": true
+ },
+ {
+  "id": "a150ca1e-b57e-4743-8bdb-1e6eecae4f98",
+  "slug": "honda-forza-350-2021-a150",
+  "brand": "Honda",
+  "model": "Forza 350",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "Forza 350",
+  "search": true,
+  "pages": [
+   "https://bikez.com/motorcycles/honda_forza_350_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0ee8e399-b3dc-49fe-a497-9914f238550f",
+  "slug": "honda-sh350a-2021",
+  "brand": "Honda",
+  "model": "SH350A",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "SH350i",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_SH350i",
+   "https://bikez.com/motorcycles/honda_sh350i_2021.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a33cec63-44dd-422e-b34f-529ebcb86da5",
+  "slug": "suzuki-gsx-s950w-2021",
+  "brand": "Suzuki",
+  "model": "GSX-S950W",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "GSX-S950",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "2055b361-8438-4b51-a399-3321a939f73e",
+  "slug": "honda-pcx-125-2021",
+  "brand": "Honda",
+  "model": "PCX 125",
+  "year": 2021,
+  "category": "Scooter",
+  "search_model": "PCX125",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2021/2021-honda-pcx125",
+   "https://www.totalmotorcycle.com/motorcycles/2022/2022-honda-pcx125"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fe1b94bd-e029-4f2f-bb49-53fed2f0990e",
+  "slug": "ducati-diavel-1260-lamborghini-2021-fe1b",
+  "brand": "Ducati",
+  "model": "Diavel 1260 Lamborghini",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Diavel 1260 Lamborghini",
+  "pages": [],
+  "bw_brand": "ducati",
+  "spec_sites": true
+ },
+ {
+  "id": "6beb63f3-0cee-462c-b5ac-8c0477f5a681",
+  "slug": "royal-enfield-meteor-350-2021-6beb",
+  "brand": "Royal Enfield",
+  "model": "Meteor 350",
+  "year": 2021,
+  "category": "Custom",
+  "search_model": "Meteor 350",
+  "pages": [],
+  "spec_sites": true
+ },
+ {
+  "id": "110b1f88-e60e-4f2c-913b-dadcc96049c6",
+  "slug": "suzuki-gsx-s-950-2021",
+  "brand": "Suzuki",
+  "model": "GSX-S 950",
+  "year": 2021,
+  "category": "Roadster",
+  "search_model": "GSX-S 950",
+  "pages": [
+   "https://www.totalmotorcycle.com/motorcycles/2021/2021-suzuki-gsx-s-950"
+  ],
+  "spec_sites": true
+ }
+]
