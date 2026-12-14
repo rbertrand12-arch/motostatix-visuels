@@ -1,0 +1,57 @@
+{
+ "moto_id": "a3312564-a15c-43b3-b516-91c183859672",
+ "slug": "ktm-duke-620-1994-a331",
+ "file": "ktm-duke-620-1994-a331--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "215422c292ebf33a95a9da8fe4e160cb11a62cc57aab72bf29144c79208a9829",
+ "bytes": 133218,
+ "pixel_points": {
+  "peg": {
+   "x": 630.4,
+   "y": 739.3
+  },
+  "grip": {
+   "x": 937.3,
+   "y": 300.0
+  },
+  "seat": {
+   "x": 573.6,
+   "y": 381.0
+  },
+  "rearAxle": {
+   "x": 315.2,
+   "y": 758.9
+  },
+  "frontAxle": {
+   "x": 1247.9,
+   "y": 758.9
+  },
+  "rearGround": {
+   "x": 315.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1247.9,
+   "y": 939.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.12129453462396,
+  "front_R": 180.56543499627696
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-duke-620-1994-a331-07.png",
+ "n": 7,
+ "label": "KTM Duke 620 (1994)",
+ "source_url": "https://www.motoplanete.com/ktm/millesimes/390-duke/2027-2-gris-noir.webp",
+ "source_page": "https://www.motoplanete.com/ktm/12637/390-Duke-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.214,
+ "ratio": 0.97
+}

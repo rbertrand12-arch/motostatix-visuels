@@ -1,0 +1,28 @@
+{
+ "id": "d9280804-e647-4fb4-854c-b29186841655",
+ "slug": "honda-rvf400-1994-d928",
+ "label": "Honda RVF400 (1994)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/7/71/Honda-RVF400NC35-94-4.jpg/120px-Honda-RVF400NC35-94-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_RVF400",
+   "ratio": 0.79,
+   "score": 3.023
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/7/71/Honda-RVF400NC35-94-4.jpg/240px-Honda-RVF400NC35-94-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_RVF400",
+   "ratio": 0.79,
+   "score": 3.023
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/d/d4/1994_Honda_RVF400.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_RVF400",
+   "ratio": 0.97,
+   "score": -3.902
+  }
+ ]
+}
