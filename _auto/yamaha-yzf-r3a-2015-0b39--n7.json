@@ -1,0 +1,57 @@
+{
+ "moto_id": "0b39ddd3-6fce-4231-a6e4-3acc4b44af6d",
+ "slug": "yamaha-yzf-r3a-2015-0b39",
+ "file": "yamaha-yzf-r3a-2015-0b39--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "452f446c20b19fbf4ebff24f79454650d6691bac9a69d69afbb06eaf02da8f2a",
+ "bytes": 122094,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 379.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 720.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 748.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 221.97501442841283,
+  "front_R": 196.36251276359596
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r3a-2015-0b39-07.png",
+ "n": 7,
+ "label": "Yamaha YZF-R3A (2015)",
+ "source_url": "https://farm5.staticflickr.com/4251/34120236933_882dfd4134_b.jpg",
+ "source_page": "https://www.motoplanete.com/yamaha/5192/YZF-R1M-1000-2015/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.094,
+ "ratio": 0.88
+}
