@@ -1,4 +1,4 @@
-name: Visuels - génération IA des vues de profil
+name: Visuels - cadrage des vues de profil générées
 
 # Pour les modèles sans vraie photo de profil (fichiers _auto/<slug>.a-generer.json
 # des branches visuels-sources/<lot>), génère une vue de profil à partir de la photo
@@ -12,7 +12,7 @@ on:
         required: false
         default: ""
   schedule:
-    - cron: '17 2 * * *'
+    - cron: '17 */6 * * *'
 
 permissions:
   contents: write
@@ -51,8 +51,10 @@ jobs:
             [ -f "requests/$lot.json" ] || continue
             d="$RUNNER_TEMP/src/$lot"
             git clone -q --depth 1 -b "visuels-sources/$lot" "$remote" "$d" || continue
-            ls "$d"/_auto/*.a-generer.json >/dev/null 2>&1 || continue
-            python3 generate.py "$d" "$d/_gen_src" 2>&1 | tee "$RUNNER_TEMP/gen-$lot.log"
+                        # Génération Hugging Face désactivée (quota gratuit inutilisable) : les vues sont produites
+            # par le notebook Kaggle (kaggle/generer_profils.ipynb) ; ici on ne fait que le cadrage.
+            : > "$RUNNER_TEMP/gen-$lot.log"
+            [ -d "$d/_gen_src" ] || continue
             OMP_NUM_THREADS=2 python3 runner_build.py "requests/$lot.json" "$d/_gen_src" "$RUNNER_TEMP/work/$lot" "$d/_gen" 2 || true
             cd "$d"
             git add -A && git commit -q -m "Vues de profil générées $lot" || true
