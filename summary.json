@@ -1,52 +1,52 @@
 [
  {
-  "slug": "ducati-400-ss-1992-b2a8",
+  "slug": "suzuki-dr350s-1991-9bf0",
+  "pages": 9,
+  "images": 0
+ },
+ {
+  "slug": "yamaha-fzr600-1991-fcd8",
+  "pages": 9,
+  "images": 0
+ },
+ {
+  "slug": "honda-gl-1500-1991",
+  "pages": 22,
+  "images": 8
+ },
+ {
+  "slug": "bmw-k-75-1991-7d98",
   "pages": 21,
   "images": 0
  },
  {
-  "slug": "honda-st1100-p-european-abs-tcs-1992-6f2e",
-  "pages": 22,
-  "images": 10
+  "slug": "ducati-888-sp-1991-55b6",
+  "pages": 9,
+  "images": 1
  },
  {
-  "slug": "kawasaki-gt750-1992-6967",
+  "slug": "honda-vf700c-magna-1991-5f52",
+  "pages": 21,
+  "images": 1
+ },
+ {
+  "slug": "honda-vf1000r-1991-1e6f",
   "pages": 9,
   "images": 2
  },
  {
-  "slug": "kawasaki-kdx125-1992-ecd9",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "suzuki-gsx-r600-1992-17f3",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "triumph-trophy-1200-1992",
-  "pages": 23,
-  "images": 10
- },
- {
-  "slug": "kawasaki-zxr750r-1991-c5d6",
+  "slug": "kawasaki-kdx250-1991-2d1b",
   "pages": 9,
   "images": 0
  },
  {
-  "slug": "kawasaki-kx250-1991-373d",
-  "pages": 9,
-  "images": 1
+  "slug": "suzuki-gsx1100g-1991-e618",
+  "pages": 10,
+  "images": 10
  },
  {
-  "slug": "gilera-cx-125-1991-255d",
-  "pages": 21,
-  "images": 4
- },
- {
-  "slug": "yamaha-fzx250-zeal-1991-70fc",
-  "pages": 21,
-  "images": 1
+  "slug": "yamaha-xtz-660-1991",
+  "pages": 22,
+  "images": 0
  }
 ]

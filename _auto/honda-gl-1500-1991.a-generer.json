@@ -1,0 +1,28 @@
+{
+ "id": "cf8e9e9d-911d-4ca9-9b1a-8af0473ec650",
+ "slug": "honda-gl-1500-1991",
+ "label": "Honda GL 1500 (1991)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/thumb/c/c6/Honda-gl1500-gold-wing-2000-2000-0.jpg/120px-Honda-gl1500-gold-wing-2000-2000-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_Gold_Wing_GL1500",
+   "ratio": 0.97,
+   "score": 4.244
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/c/c6/Honda-gl1500-gold-wing-2000-2000-0.jpg/240px-Honda-gl1500-gold-wing-2000-2000-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_Gold_Wing_GL1500",
+   "ratio": 0.97,
+   "score": 4.244
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/thumb/3/37/Honda-glx-1500-gold-wing-1994-2000-2.jpg/120px-Honda-glx-1500-gold-wing-1994-2000-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_Gold_Wing_GL1500",
+   "ratio": 0.92,
+   "score": 4.09
+  }
+ ]
+}
