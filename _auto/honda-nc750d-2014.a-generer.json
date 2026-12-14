@@ -1,0 +1,28 @@
+{
+ "id": "e2d83820-9570-4ce9-a831-c535f1a50337",
+ "slug": "honda-nc750d-2014",
+ "label": "Honda NC750D (2014)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/6/64/Honda-integra-14-04.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_NC750D_Integra",
+   "ratio": 0.9,
+   "score": 4.069
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/1/14/Honda-integra-14-02.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_NC750D_Integra",
+   "ratio": 0.89,
+   "score": 4.065
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/4/43/Honda-integra-14-03.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_NC750D_Integra",
+   "ratio": 0.85,
+   "score": 2.459
+  }
+ ]
+}
