@@ -1,0 +1,57 @@
+{
+ "moto_id": "8504b353-e5b1-4825-ac8c-e3712ff2530f",
+ "slug": "kawasaki-j125-2016-8504",
+ "file": "kawasaki-j125-2016-8504--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "433a04b4767060a1be89f6cb930303eb4b1ad733fa6d325424aab90acd2261af",
+ "bytes": 109996,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 739.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 297.2
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 472.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 779.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 776.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 165.352480565371,
+  "front_R": 167.6175830388692
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-j125-2016-8504-08.png",
+ "n": 8,
+ "label": "Kawasaki J125 (2016)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/9/97/Kawasaki-j125-special-edition-2-2016-0.jpg/240px-Kawasaki-j125-special-edition-2-2016-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_J125",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.225,
+ "ratio": 0.99
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "8504b353-e5b1-4825-ac8c-e3712ff2530f",
+ "slug": "kawasaki-j125-2016-8504",
+ "file": "kawasaki-j125-2016-8504--n10.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0f239bad66065060c222842fd25def0e7e51beaf436f6ea13ae324069cde6c42",
+ "bytes": 109850,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 726.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 283.7
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 471.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 752.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 776.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.67472266831373,
+  "front_R": 168.66968746139588
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-j125-2016-8504-10.png",
+ "n": 10,
+ "label": "Kawasaki J125 (2016)",
+ "source_url": "https://www.motoplanete.com/kawasaki/galerie/Kawasaki_J_125/Kawasaki_J125_13.webp",
+ "source_page": "https://www.motoplanete.com/kawasaki/12426/J125-2016/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.108,
+ "ratio": 0.9
+}
