@@ -1,0 +1,57 @@
+{
+ "moto_id": "0b0a1b64-fc40-41be-b40d-cf9daba55ef3",
+ "slug": "kawasaki-z1000-2003-0b0a",
+ "file": "kawasaki-z1000-2003-0b0a--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1d21b2b6d189c7b724dec62cd4a46d85f69ca5daf1de4c604976e326d8ea3042",
+ "bytes": 147062,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 719.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 266.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 408.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 734.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 743.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 210.40852131938854,
+  "front_R": 201.1257924376508
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-z1000-2003-0b0a-04.png",
+ "n": 4,
+ "label": "Kawasaki Z1000 (2003)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/e/e4/Kawasaki_Z1000R_17_5.jpg/120px-Kawasaki_Z1000R_17_5.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Z1000",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.193,
+ "ratio": 0.96
+}
