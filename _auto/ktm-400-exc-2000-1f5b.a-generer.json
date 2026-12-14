@@ -1,0 +1,21 @@
+{
+ "id": "1f5be631-9477-4e34-afeb-b7b75c20fce1",
+ "slug": "ktm-400-exc-2000-1f5b",
+ "label": "KTM 400 EXC (2000)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/2/24/Ktm_400exc_00_02.jpg",
+   "page": "https://www.cyclechaos.com/wiki/KTM_400_EXC",
+   "ratio": 0.88,
+   "score": 1.306
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/9/9a/Ktm_400exc_00_03.jpg",
+   "page": "https://www.cyclechaos.com/wiki/KTM_400_EXC",
+   "ratio": 0.62,
+   "score": -0.206
+  }
+ ]
+}

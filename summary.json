@@ -1,52 +1,27 @@
 [
  {
-  "slug": "yamaha-yzf-r7-ow02-2000",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "aprilia-rsv-mille-2000-6d65",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "laverda-750-sfc-2000-2d09",
+  "slug": "ktm-400-exc-2000-1f5b",
   "pages": 21,
-  "images": 3
- },
- {
-  "slug": "ducati-m750-2000-4a26",
-  "pages": 9,
   "images": 2
  },
  {
-  "slug": "ktm-300-exc-2000-6642",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "honda-vt750dc-shadow-spirit-2000-8abd",
-  "pages": 22,
-  "images": 0
- },
- {
-  "slug": "ktm-520-exc-2000-396f",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "kawasaki-zrx1100-2000-468d",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "triumph-tt-600-2000-f3e7",
+  "slug": "bmw-f-650-gs-dakar-2000-351a",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "yamaha-yz426f-2000-9b32",
-  "pages": 9,
+  "slug": "ktm-250-exc-2000-c34f",
+  "pages": 21,
   "images": 1
+ },
+ {
+  "slug": "aprilia-rs-250-1999-7e81",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-fz400-1999-d562",
+  "pages": 9,
+  "images": 0
  }
 ]
