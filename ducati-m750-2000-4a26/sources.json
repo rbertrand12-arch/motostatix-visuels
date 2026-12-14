@@ -1,0 +1,35 @@
+{
+ "slug": "ducati-m750-2000-4a26",
+ "id": "4a26f54c-b5a8-48bb-ab88-f11ae9f4c9a3",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Ducati_Monster_750",
+  "https://bikez.com/motorcycles/ducati_monster_750_2000.php",
+  "https://www.motorcyclespecs.co.za/model/Ducati/ducati_m750_00.html",
+  "https://www.motorcyclespecs.co.za/model/Ducati/ducati_m750%2000.htm",
+  "https://www.motorcyclespecs.co.za/model/Ducati/ducati_m750_99.html",
+  "https://www.motorcyclespecs.co.za/model/Ducati/ducati_m750%2099.htm",
+  "https://www.motorcyclespecs.co.za/model/Ducati/ducati_m750_01.html",
+  "https://www.motorcyclespecs.co.za/model/Ducati/ducati_m750%2001.htm",
+  "https://www.totalmotorcycle.com/motorcyclespecshandbook/ducati/2000-ducati-M750/"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/b/bc/2001-Ducati-Monster-750-Red-9588-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_Monster_750",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 568
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.cyclechaos.com/images/2/23/Ducati-monster-750-1996-1996-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_Monster_750",
+   "rights": "site_tiers_a_verifier",
+   "w": 750,
+   "h": 530
+  }
+ ]
+}

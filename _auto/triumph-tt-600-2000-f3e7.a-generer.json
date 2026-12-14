@@ -1,0 +1,28 @@
+{
+ "id": "f3e7c186-f905-4d11-8f8f-83971d4dcb22",
+ "slug": "triumph-tt-600-2000-f3e7",
+ "label": "Triumph TT 600 (2000)",
+ "refs": [
+  {
+   "n": 10,
+   "url": "https://www.cyclechaos.com/images/thumb/c/c7/Triumph-tt600-2002-2002-0.jpg/1200px-Triumph-tt600-2002-2002-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_TT600",
+   "ratio": 0.92,
+   "score": 4.091
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/1/12/Triumph-tt600-2000-2003-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_TT600",
+   "ratio": 1.0,
+   "score": 4.075
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/1/1a/Triumph-tt600-2002-2002-2.jpg/1200px-Triumph-tt600-2002-2002-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_TT600",
+   "ratio": 0.97,
+   "score": 3.719
+  }
+ ]
+}

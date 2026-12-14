@@ -1,0 +1,21 @@
+{
+ "id": "4a26f54c-b5a8-48bb-ab88-f11ae9f4c9a3",
+ "slug": "ducati-m750-2000-4a26",
+ "label": "Ducati M750 (2000)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/2/23/Ducati-monster-750-1996-1996-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_Monster_750",
+   "ratio": 0.97,
+   "score": 3.269
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/b/bc/2001-Ducati-Monster-750-Red-9588-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_Monster_750",
+   "ratio": 0.97,
+   "score": 2.967
+  }
+ ]
+}

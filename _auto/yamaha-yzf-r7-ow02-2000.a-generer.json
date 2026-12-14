@@ -1,0 +1,28 @@
+{
+ "id": "755f5c97-dd85-439a-9488-eb19028a3d49",
+ "slug": "yamaha-yzf-r7-ow02-2000",
+ "label": "Yamaha YZF-R7 OW02 (2000)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/d/da/Yamaha-r7.png/120px-Yamaha-r7.png",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R7",
+   "ratio": 0.95,
+   "score": 4.084
+  },
+  {
+   "n": 8,
+   "url": "https://www.cyclechaos.com/images/thumb/d/da/Yamaha-r7.png/240px-Yamaha-r7.png",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R7",
+   "ratio": 0.95,
+   "score": 4.084
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/yamaha/zoom-700px/YZF-750-R7-OW-02-700px.webp",
+   "page": "https://www.motoplanete.com/yamaha/264/YZF-750-R7-OW-02-2000/contact.html",
+   "ratio": 0.83,
+   "score": 3.56
+  }
+ ]
+}
