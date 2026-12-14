@@ -1,0 +1,57 @@
+{
+ "moto_id": "50c19b23-ab0f-43ee-ba91-06e891a975ca",
+ "slug": "triumph-tiger-sport-1050-2014-50c1",
+ "file": "triumph-tiger-sport-1050-2014-50c1--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "97d882bca46515e6df84f9e528492212096a7a137b301047891a8611b5b26325",
+ "bytes": 129570,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 732.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 279.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 419.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 750.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 755.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.71377474402726,
+  "front_R": 188.15038907849825
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-tiger-sport-1050-2014-50c1-06.png",
+ "n": 6,
+ "label": "Triumph Tiger Sport 1050 (2014)",
+ "source_url": "https://www.totalmotorcycle.com/motorcycles/2015/2015-Triumph-Tiger-Sport3.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2015/2015-triumph-tiger-sport",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.157,
+ "ratio": 0.96
+}
