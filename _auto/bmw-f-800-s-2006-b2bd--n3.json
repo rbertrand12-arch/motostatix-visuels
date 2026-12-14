@@ -1,0 +1,57 @@
+{
+ "moto_id": "b2bd118e-bb0e-47f0-bb9a-a3f3f09c6903",
+ "slug": "bmw-f-800-s-2006-b2bd",
+ "file": "bmw-f-800-s-2006-b2bd--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b200320d0b06f9acc8398b21c02b13471a902e2cff1e3045b6d3311a3a48c5e1",
+ "bytes": 123906,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 732.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 279.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 401.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 751.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.1417018181818,
+  "front_R": 191.1417018181818
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-f-800-s-2006-b2bd-03.png",
+ "n": 3,
+ "label": "BMW F 800 S (2006)",
+ "source_url": "https://farm5.staticflickr.com/4215/34601682833_d077ed1f50_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/903/F-800-S-2006/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.238,
+ "ratio": 1.0
+}
