@@ -1,0 +1,57 @@
+{
+ "moto_id": "4a6d8523-2c1e-4928-8828-8be3de2131fb",
+ "slug": "yamaha-tmax-2017-4a6d",
+ "file": "yamaha-tmax-2017-4a6d--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f803f70c0fd1fad90b21cb8aebfcba5f85fd65131e9326f2a7d18ba090839236",
+ "bytes": 129582,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 728.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 286.2
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 466.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 756.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 777.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 938.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.76780368098156,
+  "front_R": 160.88165086447293
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tmax-2017-4a6d-08.png",
+ "n": 8,
+ "label": "Yamaha TMax (2017)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/1/12/Yamaha-TMax-500-04--1.jpg/120px-Yamaha-TMax-500-04--1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_TMax",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.005,
+ "ratio": 0.85
+}
