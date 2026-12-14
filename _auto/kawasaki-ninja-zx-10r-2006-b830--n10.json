@@ -1,0 +1,57 @@
+{
+ "moto_id": "b83009a1-c6b9-45f6-a98d-72e09ffa9074",
+ "slug": "kawasaki-ninja-zx-10r-2006-b830",
+ "file": "kawasaki-ninja-zx-10r-2006-b830--n10.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "24556901ba88b1c4bf319848b9ee8371dca9f641e5bcc57a0ef6697e03b7d742",
+ "bytes": 139922,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 728.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 275.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 399.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 745.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 751.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 199.28207253886006,
+  "front_R": 191.31078963730567
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-ninja-zx-10r-2006-b830-10.png",
+ "n": 10,
+ "label": "Kawasaki Ninja ZX-10R (2006)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/6/6b/Kawasaki-ninja-zx-10r-krt-replica-2-2018-0.jpg/120px-Kawasaki-ninja-zx-10r-krt-replica-2-2018-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-10R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.195,
+ "ratio": 0.96
+}

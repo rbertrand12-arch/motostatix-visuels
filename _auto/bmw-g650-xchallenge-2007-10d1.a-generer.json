@@ -1,0 +1,28 @@
+{
+ "id": "10d11804-0181-4b7f-a2b2-4bfa5ab76a8f",
+ "slug": "bmw-g650-xchallenge-2007-10d1",
+ "label": "BMW G650 Xchallenge (2007)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/thumb/5/53/Bmw-g-650-x-challenge-2008-2008-0.jpg/1200px-Bmw-g-650-x-challenge-2008-2008-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_G650_Xchallenge",
+   "ratio": 0.95,
+   "score": 4.157
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/c/c9/BMW-G650X-07--1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_G650_Xchallenge",
+   "ratio": 0.75,
+   "score": 1.166
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/f/f5/Bmw-g-650-x-challenge-2008-2008-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_G650_Xchallenge",
+   "ratio": 0.81,
+   "score": 0.995
+  }
+ ]
+}
