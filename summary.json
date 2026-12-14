@@ -1,52 +1,52 @@
 [
  {
-  "slug": "aprilia-mana-850-2012-6ec8",
-  "pages": 22,
+  "slug": "ducati-multistrada-1200-s-sport-2010-840b",
+  "pages": 20,
   "images": 10
  },
  {
-  "slug": "honda-nc700x-2012-ce91",
+  "slug": "honda-cbf1000f-2010-6c16",
   "pages": 8,
   "images": 10
  },
  {
-  "slug": "aprilia-tuono-v4-2012-b7e4",
+  "slug": "honda-pcx-125-2010",
+  "pages": 9,
+  "images": 10
+ },
+ {
+  "slug": "harley-davidson-electra-glide-ultra-classic-2010-8005",
   "pages": 22,
   "images": 10
  },
  {
-  "slug": "mv-agusta-brutale-675-2012-5543",
-  "pages": 21,
+  "slug": "yamaha-wr125r-2010-445e",
+  "pages": 10,
   "images": 10
  },
  {
-  "slug": "kawasaki-vn1700-vulcan-voyager-custom-2012-1112",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "honda-nc-700-d-2012",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "ducati-1098r-rs11-2011-b068",
-  "pages": 19,
-  "images": 0
- },
- {
-  "slug": "honda-cbr600fa-2011-b3c0",
-  "pages": 7,
-  "images": 0
- },
- {
-  "slug": "mv-agusta-brutale-1090-rr-2010-8d6e",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "triumph-tiger-1200-2010-1e89",
+  "slug": "ducati-multistrada-1200-s-touring-2010-327e",
   "pages": 22,
   "images": 10
+ },
+ {
+  "slug": "yamaha-xvs950a-2009-c2e3",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-vn1700-vulcan-classic-tourer-2009-b431",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "kawasaki-vn1700-voyager-2009-75ee",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "mv-agusta-brutale-989-r-2009-8b33",
+  "pages": 21,
+  "images": 0
  }
 ]
