@@ -1,0 +1,777 @@
+[
+ {
+  "id": "d463609c-2849-4dd3-a652-ed43df8ccdfc",
+  "slug": "suzuki-dr650rs-1990-d463",
+  "brand": "Suzuki",
+  "model": "DR650RS",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "DR650RS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_DR650RS",
+   "https://bikez.com/motorcycles/suzuki_dr650rs_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "43f74233-e696-44ef-ad96-e23a964fe9e8",
+  "slug": "ducati-906-paso-1990-43f7",
+  "brand": "Ducati",
+  "model": "906 Paso",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "Paso 906",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_Paso_906",
+   "https://bikez.com/motorcycles/ducati_paso_906_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8ecbf2e8-2206-4a31-9f25-30c8a537a06b",
+  "slug": "suzuki-gsx-r750-1990-8ecb",
+  "brand": "Suzuki",
+  "model": "GSX-R750",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "GSX-R750",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+   "https://bikez.com/motorcycles/suzuki_gsx_r750_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "75da9af2-7a4d-443d-b9ea-31d5222159b8",
+  "slug": "honda-vf700c-magna-1990-75da",
+  "brand": "Honda",
+  "model": "VF700C Magna",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VF700C Magna",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VF700C_Magna",
+   "https://bikez.com/motorcycles/honda_vf700c_magna_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "77231a1a-2b64-4549-b91a-240e488c0e26",
+  "slug": "suzuki-rgv250k-1990-7723",
+  "brand": "Suzuki",
+  "model": "RGV250K",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "RGV250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_RGV250",
+   "https://bikez.com/motorcycles/suzuki_rgv250_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a9510349-0dbe-4b8e-90a1-c5cd414fb4a6",
+  "slug": "kawasaki-gpz500s-1990-a951",
+  "brand": "Kawasaki",
+  "model": "GPZ500S",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "GPZ500S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_GPZ500S",
+   "https://bikez.com/motorcycles/kawasaki_gpz500s_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cc678db6-1ea5-432e-9637-82a0796114aa",
+  "slug": "yamaha-xv-750-virago-1990-cc67",
+  "brand": "Yamaha",
+  "model": "XV 750 Virago",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "XV750 Virago",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XV750_Virago",
+   "https://bikez.com/motorcycles/yamaha_xv750_virago_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ea6ee8e5-f221-4ad3-95be-c9909330b762",
+  "slug": "kawasaki-klr250-1990-ea6e",
+  "brand": "Kawasaki",
+  "model": "KLR250",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "KLR250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KLR250",
+   "https://bikez.com/motorcycles/kawasaki_klr250_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "be5103bd-c5f9-47de-b896-925effde723f",
+  "slug": "bmw-r-80-g-s-1990-be51",
+  "brand": "BMW",
+  "model": "R 80 G/S",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "R80GS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R80GS",
+   "https://bikez.com/motorcycles/bmw_r80gs_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "7a96f947-cbf3-48e7-8658-2fdda160d0e2",
+  "slug": "honda-v45-magna-1990-7a96",
+  "brand": "Honda",
+  "model": "V45 Magna",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "V45 Magna",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_V45_Magna",
+   "https://bikez.com/motorcycles/honda_v45_magna_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "00d8cf7b-7855-494c-8cb9-e22c24b16c67",
+  "slug": "suzuki-gs450e-1990-00d8",
+  "brand": "Suzuki",
+  "model": "GS450E",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "GS450E",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GS450E",
+   "https://bikez.com/motorcycles/suzuki_gs450e_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "2e601a89-4a2c-469e-8d79-770645c0c36c",
+  "slug": "yamaha-fz400r-1990-2e60",
+  "brand": "Yamaha",
+  "model": "FZ400R",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "FZ400R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZ400R",
+   "https://bikez.com/motorcycles/yamaha_fz400r_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "c346c44f-0b68-4e0f-9423-f7f591023137",
+  "slug": "honda-v65-magna-1990-c346",
+  "brand": "Honda",
+  "model": "V65 Magna",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "V65 Magna",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_V65_Magna",
+   "https://bikez.com/motorcycles/honda_v65_magna_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "894ddbcb-8fd1-4d1b-a7f5-dcf9f6d1b4d8",
+  "slug": "yamaha-fj600-1990-894d",
+  "brand": "Yamaha",
+  "model": "FJ600",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "FJ600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FJ600",
+   "https://bikez.com/motorcycles/yamaha_fj600_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f4b4ecb7-13d5-45e5-9a2d-a6a3a54df85f",
+  "slug": "bmw-r-65-gs-1990-f4b4",
+  "brand": "BMW",
+  "model": "R 65 GS",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "R 65 GS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R_65_GS",
+   "https://bikez.com/motorcycles/bmw_r_65_gs_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4bb0610b-45b4-422e-95bc-96e375dc3439",
+  "slug": "honda-vf-1000-f2-1990-4bb0",
+  "brand": "Honda",
+  "model": "VF 1000 F2",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "VF1000F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VF1000F",
+   "https://bikez.com/motorcycles/honda_vf1000f_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "181e835a-484a-4726-8d67-ffdb5183ca55",
+  "slug": "yamaha-srx600-1990-181e",
+  "brand": "Yamaha",
+  "model": "SRX600",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "SRX600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_SRX600",
+   "https://bikez.com/motorcycles/yamaha_srx600_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "50fe886c-6855-4713-a4fa-e75d0f1359c3",
+  "slug": "kawasaki-kz305-csr-1990-50fe",
+  "brand": "Kawasaki",
+  "model": "KZ305 CSR",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "KZ305 CSR",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KZ305_CSR",
+   "https://bikez.com/motorcycles/kawasaki_kz305_csr_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a90e8487-824b-4f4e-bb82-b8836dd0bb52",
+  "slug": "kawasaki-kl600-1990-a90e",
+  "brand": "Kawasaki",
+  "model": "KL600",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "KL600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KL600",
+   "https://bikez.com/motorcycles/kawasaki_kl600_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "4f8d0b74-e31f-49d1-92dd-9fef23fb9e0a",
+  "slug": "yamaha-tt350-1990-4f8d",
+  "brand": "Yamaha",
+  "model": "TT350",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "TT350",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_TT350",
+   "https://bikez.com/motorcycles/yamaha_tt350_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cd3a708a-6095-4a77-a6df-686bdf7e0c5c",
+  "slug": "kawasaki-klr650-tengai-1990-cd3a",
+  "brand": "Kawasaki",
+  "model": "KLR650 Tengai",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "KLR650 Tengai",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_KLR650_Tengai",
+   "https://bikez.com/motorcycles/kawasaki_klr650_tengai_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b8e9dee7-a92c-41f7-ba3e-40a456aed0a6",
+  "slug": "yamaha-fz600-1990-b8e9",
+  "brand": "Yamaha",
+  "model": "FZ600",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "FZ600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_FZ600",
+   "https://bikez.com/motorcycles/yamaha_fz600_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "e48aa40a-1044-4b37-b8a0-18601b0e203c",
+  "slug": "suzuki-gs450l-1990-e48a",
+  "brand": "Suzuki",
+  "model": "GS450L",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "GS450L",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GS450L",
+   "https://bikez.com/motorcycles/suzuki_gs450l_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a67c7bb1-cb37-490c-8fbf-28579042bc15",
+  "slug": "yamaha-srx600-1990-a67c",
+  "brand": "Yamaha",
+  "model": "SRX600",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "SRX600",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_SRX600",
+   "https://bikez.com/motorcycles/yamaha_srx600_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "266f2b3b-e061-4d1c-b537-954c9f9c0ccc",
+  "slug": "honda-mbx80-1990-266f",
+  "brand": "Honda",
+  "model": "MBX80",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "MBX80",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_MBX80",
+   "https://bikez.com/motorcycles/honda_mbx80_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "0a94a57e-c589-4fad-b1de-805a540a0e78",
+  "slug": "yamaha-xt600e-1990",
+  "brand": "Yamaha",
+  "model": "XT600E",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "XT 600 E",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_XT_600_E",
+   "https://bikez.com/motorcycles/yamaha_xt_600_e_1990.php",
+   "https://bikez.com/motorcycles/yamaha_xt_600_e_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "3a39d66f-447b-48ec-9d5d-ba0c5f29d89c",
+  "slug": "kawasaki-gpz550-1990-3a39",
+  "brand": "Kawasaki",
+  "model": "GPZ550",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "GPZ550",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_GPZ550",
+   "https://bikez.com/motorcycles/kawasaki_gpz550_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "5cb1eafd-ccaa-4ee9-a175-5941cd739c76",
+  "slug": "kawasaki-zl1000-eliminator-1990-5cb1",
+  "brand": "Kawasaki",
+  "model": "ZL1000 Eliminator",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "ZL1000 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZL1000_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_zl1000_eliminator_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "9401a6f9-2a70-48c4-aa08-2a0003415c4f",
+  "slug": "ducati-750-f1-1990-9401",
+  "brand": "Ducati",
+  "model": "750 F1",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "750 F1",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_750_F1",
+   "https://bikez.com/motorcycles/ducati_750_f1_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "af04a3d8-3f22-47fe-9b75-ce54c06d1cec",
+  "slug": "ducati-888-sp-1990-af04",
+  "brand": "Ducati",
+  "model": "888 SP",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "888 SP",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_888_SP",
+   "https://bikez.com/motorcycles/ducati_888_sp_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "b6f7d912-02b5-4889-b006-4ad4d3f03e33",
+  "slug": "honda-vf1000f-1990-b6f7",
+  "brand": "Honda",
+  "model": "VF1000F",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "VF1000F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VF1000F",
+   "https://bikez.com/motorcycles/honda_vf1000f_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1ae949c4-8d49-4f2c-bb08-24369fd56f4b",
+  "slug": "honda-cb450s-1990-1ae9",
+  "brand": "Honda",
+  "model": "CB450S",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "CB450S",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_CB450S",
+   "https://bikez.com/motorcycles/honda_cb450s_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "284a9e9c-1e90-48df-9574-bc3ff11fdd40",
+  "slug": "honda-gt650-hawk-1990-284a",
+  "brand": "Honda",
+  "model": "GT650 Hawk",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "GT650 Hawk",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_GT650_Hawk",
+   "https://bikez.com/motorcycles/honda_gt650_hawk_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "766b17a8-a7b8-4b94-9a3f-3c5bd10de505",
+  "slug": "honda-nsr250r-1990-766b",
+  "brand": "Honda",
+  "model": "NSR250R",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "NSR250R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NSR250R",
+   "https://bikez.com/motorcycles/honda_nsr250r_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ed4144eb-f873-4848-a228-8b98c3b4efcc",
+  "slug": "honda-vfr-750-r-1990",
+  "brand": "Honda",
+  "model": "VFR 750 R",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "RC30",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_RC30",
+   "https://bikez.com/motorcycles/honda_rc30_1990.php",
+   "https://bikez.com/motorcycles/honda_rc30_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "be824264-0401-49f1-aed1-b0f332c4c622",
+  "slug": "honda-vt500c-shadow-1990-be82",
+  "brand": "Honda",
+  "model": "VT500C Shadow",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VT500C Shadow",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT500C_Shadow",
+   "https://bikez.com/motorcycles/honda_vt500c_shadow_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "cd72ddb7-b728-43f2-8d4e-02427ebf436a",
+  "slug": "kawasaki-z550gt-1990-cd72",
+  "brand": "Kawasaki",
+  "model": "Z550GT",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "Z550GT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_Z550GT",
+   "https://bikez.com/motorcycles/kawasaki_z550gt_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "769a6359-3bcf-48e3-86d5-cf191c3f2545",
+  "slug": "suzuki-dr650r-1990-769a",
+  "brand": "Suzuki",
+  "model": "DR650R",
+  "year": 1990,
+  "category": "Enduro",
+  "search_model": "DR650R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_DR650R",
+   "https://bikez.com/motorcycles/suzuki_dr650r_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "f83ac781-6023-4671-b6ce-5b22de47840f",
+  "slug": "honda-vt500ft-ascot-1990-f83a",
+  "brand": "Honda",
+  "model": "VT500FT Ascot",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "VT500FT Ascot",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VT500FT_Ascot",
+   "https://bikez.com/motorcycles/honda_vt500ft_ascot_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "92554c74-cf57-4d4f-a0b3-3365721eb1b8",
+  "slug": "ducati-851-superbike-1990-9255",
+  "brand": "Ducati",
+  "model": "851 Superbike",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "851 Superbike",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Ducati_851_Superbike",
+   "https://bikez.com/motorcycles/ducati_851_superbike_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a2d59d9e-b9fd-423d-91f0-f8e8676595df",
+  "slug": "bmw-r-100-g-s-1990",
+  "brand": "BMW",
+  "model": "R 100 G/S",
+  "year": 1990,
+  "category": "Trail",
+  "search_model": "R100GS",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R100GS",
+   "https://bikez.com/motorcycles/bmw_r100gs_1990.php",
+   "https://bikez.com/motorcycles/bmw_r100gs_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "d6e8c7e8-2f54-4425-bb36-63fd5cc7901f",
+  "slug": "honda-ntv-650-1990",
+  "brand": "Honda",
+  "model": "NTV 650",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "NTV 650",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NTV_650",
+   "https://bikez.com/motorcycles/honda_ntv_650_1990.php",
+   "https://bikez.com/motorcycles/honda_ntv_650_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a349a3f4-b378-4730-b9ae-9ab06fdfb1da",
+  "slug": "honda-vf500c-magna-1990-a349",
+  "brand": "Honda",
+  "model": "VF500C Magna",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VF500C Magna",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VF500C_Magna",
+   "https://bikez.com/motorcycles/honda_vf500c_magna_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "2aa51a97-2699-434f-94dd-0f49967c4b83",
+  "slug": "honda-vf700c-magna-1990-2aa5",
+  "brand": "Honda",
+  "model": "VF700C Magna",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VF700C Magna",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VF700C_Magna",
+   "https://bikez.com/motorcycles/honda_vf700c_magna_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "ecd30056-c359-4a41-8d4e-8649560954d9",
+  "slug": "honda-vf1000f-1990-ecd3",
+  "brand": "Honda",
+  "model": "VF1000F",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "VF1000F",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_VF1000F",
+   "https://bikez.com/motorcycles/honda_vf1000f_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "8e236912-7d2a-4086-ba14-a83a82f385e8",
+  "slug": "kawasaki-zzr400-1990-8e23",
+  "brand": "Kawasaki",
+  "model": "ZZR400",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "ZZR400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZZR400",
+   "https://bikez.com/motorcycles/kawasaki_zzr400_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "a6a0d1b2-887d-48f3-858b-e2338f1af55b",
+  "slug": "kawasaki-zxr400-1990-a6a0",
+  "brand": "Kawasaki",
+  "model": "ZXR400",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "ZXR400",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZXR400",
+   "https://bikez.com/motorcycles/kawasaki_zxr400_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "63968cb2-f17a-4426-bfc2-b77023140192",
+  "slug": "kawasaki-zl600-eliminator-1990-6396",
+  "brand": "Kawasaki",
+  "model": "ZL600 Eliminator",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "ZL600 Eliminator",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZL600_Eliminator",
+   "https://bikez.com/motorcycles/kawasaki_zl600_eliminator_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "fcb96111-b737-493d-9070-21b427e7f2ac",
+  "slug": "kawasaki-zzr250-1990-fcb9",
+  "brand": "Kawasaki",
+  "model": "ZZR250",
+  "year": 1990,
+  "category": "Sport-GT",
+  "search_model": "ZZR250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_ZZR250",
+   "https://bikez.com/motorcycles/kawasaki_zzr250_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "bb3e28c4-49cb-483a-ab83-4d4044d8ee0a",
+  "slug": "suzuki-gn250-1990-bb3e",
+  "brand": "Suzuki",
+  "model": "GN250",
+  "year": 1990,
+  "category": "Roadster",
+  "search_model": "GN250",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GN250",
+   "https://bikez.com/motorcycles/suzuki_gn250_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "37430b07-c819-4247-a3f3-b532a91f82b2",
+  "slug": "suzuki-gsx-r750r-1990-3743",
+  "brand": "Suzuki",
+  "model": "GSX-R750R",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "GSX-R750R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750R",
+   "https://bikez.com/motorcycles/suzuki_gsx_r750r_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "defd8b71-64e6-4d0c-89ee-b3ee0a98a7b9",
+  "slug": "yamaha-rd-350-lcf-1990-defd",
+  "brand": "Yamaha",
+  "model": "RD 350 LCF",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "RD350LC",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Yamaha_RD350LC",
+   "https://bikez.com/motorcycles/yamaha_rd350lc_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "00952c87-51f5-4211-b736-697e4a8a8863",
+  "slug": "kawasaki-vn-1500-a-1990",
+  "brand": "Kawasaki",
+  "model": "VN 1500 A",
+  "year": 1990,
+  "category": "Custom",
+  "search_model": "VN 1500",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Kawasaki_VN_1500",
+   "https://bikez.com/motorcycles/kawasaki_vn_1500_1990.php",
+   "https://bikez.com/motorcycles/kawasaki_vn_1500_1991.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "1909d6d1-375a-4425-bea9-8bd67e797ea9",
+  "slug": "honda-ns400r-1990-1909",
+  "brand": "Honda",
+  "model": "NS400R",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "NS400R",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/Honda_NS400R",
+   "https://bikez.com/motorcycles/honda_ns400r_1990.php"
+  ],
+  "spec_sites": true
+ },
+ {
+  "id": "afb6ae3f-2a32-4492-a075-e97966e1d735",
+  "slug": "bmw-r-80-rt-1990-afb6",
+  "brand": "BMW",
+  "model": "R 80 RT",
+  "year": 1990,
+  "category": "Touring",
+  "search_model": "R 80 RT",
+  "pages": [
+   "https://www.cyclechaos.com/wiki/BMW_R_80_RT",
+   "https://bikez.com/motorcycles/bmw_r_80_rt_1990.php"
+  ],
+  "spec_sites": true
+ }
+]
