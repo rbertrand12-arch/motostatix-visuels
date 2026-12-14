@@ -1,0 +1,28 @@
+{
+ "id": "4280df83-1530-43e4-b722-0c701c1fab15",
+ "slug": "triumph-daytona-600i-2003-4280",
+ "label": "Triumph Daytona 600I (2003)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/7/70/Triumph-daytona-600-2005-2005-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_Daytona_600",
+   "ratio": 0.9,
+   "score": 3.512
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/casque-bell-motogp-2027-6b127f9f3ce21.webp",
+   "page": "https://www.motoplanete.com/triumph/2293/955i-DAYTONA-2003/contact.html",
+   "ratio": 0.97,
+   "score": 2.191
+  },
+  {
+   "n": 6,
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Livewire-faillite-index-news-6b1b746d2ef22.webp",
+   "page": "https://www.motoplanete.com/triumph/2293/955i-DAYTONA-2003/contact.html",
+   "ratio": 0.97,
+   "score": 1.792
+  }
+ ]
+}
