@@ -1,0 +1,57 @@
+{
+ "moto_id": "36e1faf8-48a9-47c4-af88-bcb633cae6c3",
+ "slug": "suzuki-gsf1200-bandit-s-1996-36e1",
+ "file": "suzuki-gsf1200-bandit-s-1996-36e1--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "527c0166b6e14da692d191e5c3e1c74fbb3621eab9f508e9e7a57625c72cdff4",
+ "bytes": 183348,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 719.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 266.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 739.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 739.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.77124438573313,
+  "front_R": 203.23085865257593
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsf1200-bandit-s-1996-36e1-03.png",
+ "n": 3,
+ "label": "Suzuki GSF1200 Bandit S (1996)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/5/5e/Suzuki-gsf1200-2001-2001-1.jpg/1200px-Suzuki-gsf1200-2001-2001-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSF1200S_Bandit",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.238,
+ "ratio": 0.99
+}
