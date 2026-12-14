@@ -1,52 +1,52 @@
 [
  {
-  "slug": "kawasaki-kmx125-1999-5c96",
-  "pages": 10,
-  "images": 10
- },
- {
-  "slug": "yamaha-tt600r-1998-d51f",
-  "pages": 9,
-  "images": 2
- },
- {
-  "slug": "honda-vfr800fi-1998-52b3",
-  "pages": 9,
-  "images": 3
- },
- {
-  "slug": "honda-nt650v-1998-e505",
-  "pages": 23,
-  "images": 10
- },
- {
-  "slug": "yamaha-xvs650a-1998-966a",
+  "slug": "honda-vt-1100-c3-1998-cd17",
   "pages": 22,
-  "images": 0
+  "images": 4
  },
  {
-  "slug": "yamaha-yzf-r1-1998-b534",
-  "pages": 16,
+  "slug": "kawasaki-ninja-zx-6r-1998-b01f",
+  "pages": 22,
   "images": 10
  },
  {
-  "slug": "kawasaki-klx300r-1998-e6c8",
+  "slug": "yamaha-wr400f-1998-bf75",
   "pages": 9,
+  "images": 1
+ },
+ {
+  "slug": "kawasaki-vn1500-vulcan-classic-tourer-1998-507e",
+  "pages": 21,
   "images": 2
  },
  {
-  "slug": "honda-vt1100c2-shadow-ace-1998-97fc",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "kawasaki-ninja-zx-9r-1998-e387",
+  "slug": "kawasaki-ninja-zx-9r-1998-207d",
   "pages": 22,
   "images": 9
  },
  {
-  "slug": "aprilia-rsv-mille-rsv-1000-1998-8072",
+  "slug": "kawasaki-ninja-zx-6r-1997-8fa6",
   "pages": 22,
   "images": 10
+ },
+ {
+  "slug": "suzuki-xf650-freewind-1997",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "bmw-f-650-st-1997-ed92",
+  "pages": 22,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-gsx-r-600-ad-1997-6d11",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "morbidelli-850-v8-1997-8d86",
+  "pages": 21,
+  "images": 0
  }
 ]

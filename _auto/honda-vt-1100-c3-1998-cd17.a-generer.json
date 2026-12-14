@@ -1,0 +1,28 @@
+{
+ "id": "cd17629b-dd8c-4531-82c5-d6f04734f848",
+ "slug": "honda-vt-1100-c3-1998-cd17",
+ "label": "Honda VT 1100 C3 (1998)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/1998-honda-VT1100C3ShadowAero/",
+   "ratio": 1.0,
+   "score": 1.602
+  },
+  {
+   "n": 3,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/1998-honda-VT1100C3ShadowAero/",
+   "ratio": 1.0,
+   "score": -0.434
+  },
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/thumb/0/03/Honda-VT1100C3-Shadow-Aero.jpg/120px-Honda-VT1100C3-Shadow-Aero.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_VT1100C3_Shadow_Aero",
+   "ratio": 0.97,
+   "score": -2.174
+  }
+ ]
+}
