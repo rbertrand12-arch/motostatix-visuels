@@ -1,52 +1,37 @@
 [
  {
-  "slug": "suzuki-gsx-r750-1990-92fc",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "kawasaki-klr650-tengai-1990-a6b1",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "kawasaki-klr-650-1990",
-  "pages": 23,
-  "images": 10
- },
- {
-  "slug": "kawasaki-z1000r-1990-0646",
+  "slug": "suzuki-gsx400x-1990-31cf",
   "pages": 9,
-  "images": 10
+  "images": 0
  },
  {
-  "slug": "suzuki-dr-800-s-1990",
-  "pages": 23,
-  "images": 10
- },
- {
-  "slug": "suzuki-gs450l-1990-fe24",
-  "pages": 9,
+  "slug": "gilera-saturno-500-1988-78b7",
+  "pages": 21,
   "images": 1
  },
  {
-  "slug": "honda-gl1500se-gold-wing-1990-b7bb",
-  "pages": 21,
-  "images": 2
- },
- {
-  "slug": "honda-ntv650-revere-1990-f79c",
-  "pages": 21,
+  "slug": "honda-cb1100r-t-rex-1983-924b",
+  "pages": 9,
   "images": 0
  },
  {
-  "slug": "kawasaki-ltd-450-1990-c426",
+  "slug": "honda-gl-1000-goldwing-1978-7b18",
   "pages": 21,
+  "images": 10
+ },
+ {
+  "slug": "bmw-r-90-s-1974-7c6b",
+  "pages": 10,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-900-z1-1974",
+  "pages": 22,
   "images": 0
  },
  {
-  "slug": "kawasaki-vn1500-vulcan-1990-a2f7",
-  "pages": 21,
-  "images": 0
+  "slug": "moto-guzzi-500-bicilindrica-1951-f5be",
+  "pages": 22,
+  "images": 10
  }
 ]

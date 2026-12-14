@@ -1,0 +1,28 @@
+{
+ "id": "f5beeb91-7a56-4243-aaec-f8fd4892c807",
+ "slug": "moto-guzzi-500-bicilindrica-1951-f5be",
+ "label": "Moto Guzzi 500 Bicilindrica (1951)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://www.motoplanete.com/moto-guzzi/galerie/Moto-Guzzi_500_The_Trip/Moto-Guzzi_The_Trip_500_2.webp",
+   "page": "https://www.motoplanete.com/moto-guzzi/12520/The-Trip-500-2027/contact.html",
+   "ratio": 0.98,
+   "score": 3.998
+  },
+  {
+   "n": 9,
+   "url": "https://www.motoplanete.com/moto-guzzi/galerie/Moto-Guzzi_500_The_Trip/Moto-Guzzi_The_Trip_500_5.webp",
+   "page": "https://www.motoplanete.com/moto-guzzi/12520/The-Trip-500-2027/contact.html",
+   "ratio": 0.91,
+   "score": 2.599
+  },
+  {
+   "n": 10,
+   "url": "https://www.motoplanete.com/moto-guzzi/galerie/Moto-Guzzi_500_The_Trip/Moto-Guzzi_The_Trip_500_1.webp",
+   "page": "https://www.motoplanete.com/moto-guzzi/12520/The-Trip-500-2027/contact.html",
+   "ratio": 0.81,
+   "score": 2.539
+  }
+ ]
+}
