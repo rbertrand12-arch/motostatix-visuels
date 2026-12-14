@@ -1,0 +1,57 @@
+{
+ "moto_id": "00b06c86-3818-4088-98a6-9e71dda5428c",
+ "slug": "ducati-750-ss-moreparts-1974-00b0",
+ "file": "ducati-750-ss-moreparts-1974-00b0--n3.webp",
+ "category": "Vintage",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "aed149aedaf419e8be04e046c6260c84174611136b84101deb3624052965507c",
+ "bytes": 131458,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 736.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 283.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 460.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 744.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 769.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.1901296493092,
+  "front_R": 175.7536578108395
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-750-ss-moreparts-1974-00b0-03.png",
+ "n": 3,
+ "label": "Ducati 750 SS Moreparts (1974)",
+ "source_url": "https://live.staticflickr.com/7888/46823485714_17980d8e54_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/7785/750-SS-1974/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.099,
+ "ratio": 0.9
+}
