@@ -1,0 +1,28 @@
+{
+ "id": "40cce8c6-539f-4e3a-837b-82aa54addba8",
+ "slug": "bmw-c-evolution-2014-40cc",
+ "label": "BMW C Evolution (2014)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/2/20/Bmw-c-evolution-2-2016-1.jpg/1200px-Bmw-c-evolution-2-2016-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_C_Evolution",
+   "ratio": 1.0,
+   "score": 1.128
+  },
+  {
+   "n": 4,
+   "url": "https://www.cyclechaos.com/images/thumb/2/27/Bmw-c-evolution-2-2016-2.jpg/1200px-Bmw-c-evolution-2-2016-2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_C_Evolution",
+   "ratio": 0.97,
+   "score": 0.248
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/3/38/Bmw-c-evolution-2-2016-3.jpg/1200px-Bmw-c-evolution-2-2016-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_C_Evolution",
+   "ratio": 0.97,
+   "score": -3.228
+  }
+ ]
+}
