@@ -1,0 +1,57 @@
+{
+ "moto_id": "0aa676ab-3e7b-4e7d-b7d5-97ac1a562dbf",
+ "slug": "ktm-exc-125-2018-0aa6",
+ "file": "ktm-exc-125-2018-0aa6--n2.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "112810cf1a0805c67eacd2ceb51781d82b077f64e31040a7742777115aa4ced2",
+ "bytes": 149702,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 721.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 268.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 418.9
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 748.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 735.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.49527180783815,
+  "front_R": 209.082417193426
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-exc-125-2018-0aa6-02.png",
+ "n": 2,
+ "label": "KTM EXC 125 (2018)",
+ "source_url": "https://farm5.staticflickr.com/4205/35285013605_3140b55a22_b.jpg",
+ "source_page": "https://www.motoplanete.com/ktm/6664/125-XC-W-2018/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.128,
+ "ratio": 0.93
+}

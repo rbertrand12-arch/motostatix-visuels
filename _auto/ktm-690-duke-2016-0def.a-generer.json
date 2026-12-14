@@ -1,0 +1,28 @@
+{
+ "id": "0defd254-bb20-4e17-82e1-707e5c838d2f",
+ "slug": "ktm-690-duke-2016-0def",
+ "label": "KTM 690 Duke (2016)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2016-KTM-690-Duke3-small.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcycles/2016/2016-ktm-690-duke",
+   "ratio": 0.97,
+   "score": 0.907
+  },
+  {
+   "n": 6,
+   "url": "https://www.totalmotorcycle.com/motorcycles/2016/2016-KTM-690-Duke3.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcycles/2016/2016-ktm-690-duke",
+   "ratio": 0.97,
+   "score": 0.841
+  },
+  {
+   "n": 5,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2016-KTM-690-Duke2-small.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcycles/2016/2016-ktm-690-duke",
+   "ratio": 1.0,
+   "score": 0.218
+  }
+ ]
+}
