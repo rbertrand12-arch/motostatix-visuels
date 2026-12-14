@@ -1,0 +1,57 @@
+{
+ "moto_id": "a33cec63-44dd-422e-b34f-529ebcb86da5",
+ "slug": "suzuki-gsx-s950w-2021",
+ "file": "suzuki-gsx-s950w-2021--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f35891bbadb3e17b026ae710041d4c006003f71589f78ab83c912ef178e68d6d",
+ "bytes": 108888,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 725.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 272.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 738.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 752.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.8514420168067,
+  "front_R": 190.69117310924366
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-s950w-2021-05.png",
+ "n": 5,
+ "label": "Suzuki GSX-S950W (2021)",
+ "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-900-GSX-S/2027-2-noir.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/8811/GSX-S-950-2021/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.163,
+ "ratio": 0.92
+}

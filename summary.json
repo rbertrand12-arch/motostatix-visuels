@@ -1,52 +1,27 @@
 [
  {
-  "slug": "honda-sh350i-2021-da43",
-  "pages": 8,
-  "images": 0
- },
- {
-  "slug": "kymco-cv3-2021-97b9",
-  "pages": 8,
-  "images": 0
- },
- {
-  "slug": "ktm-890-adventure-2021-6410",
-  "pages": 22,
+  "slug": "suzuki-gsx-s950w-2021",
+  "pages": 14,
   "images": 10
  },
  {
-  "slug": "ktm-890-adventure-r-2021-cf01",
-  "pages": 22,
+  "slug": "honda-pcx-125-2021",
+  "pages": 9,
   "images": 10
  },
  {
-  "slug": "livewire-one-2021-8101",
-  "pages": 7,
-  "images": 0
+  "slug": "ducati-diavel-1260-lamborghini-2021-fe1b",
+  "pages": 25,
+  "images": 10
  },
  {
-  "slug": "ducati-supersport-950-s-2021-796b",
+  "slug": "royal-enfield-meteor-350-2021-6beb",
+  "pages": 20,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-gsx-s-950-2021",
   "pages": 21,
   "images": 10
- },
- {
-  "slug": "honda-cmx1100-rebel-dct-2021-95a3",
-  "pages": 19,
-  "images": 0
- },
- {
-  "slug": "honda-crf300-rally-2021-7b45",
-  "pages": 20,
-  "images": 8
- },
- {
-  "slug": "honda-forza-350-2021-a150",
-  "pages": 20,
-  "images": 0
- },
- {
-  "slug": "honda-sh350a-2021",
-  "pages": 9,
-  "images": 0
  }
 ]
