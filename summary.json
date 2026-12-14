@@ -1,52 +1,52 @@
 [
  {
-  "slug": "mv-agusta-f4-750-serie-oro-1999-09e0",
-  "pages": 21,
-  "images": 0
- },
- {
-  "slug": "honda-transalp-xl600v-1999-75f5",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "yamaha-yzf-r7-1999-1393",
-  "pages": 16,
-  "images": 10
- },
- {
-  "slug": "honda-vt1100c2-shadow-sabre-1999-91ad",
-  "pages": 21,
-  "images": 2
- },
- {
-  "slug": "suzuki-tl1000r-1999",
-  "pages": 9,
-  "images": 0
- },
- {
-  "slug": "bmw-k2lt-1999-8646",
-  "pages": 9,
-  "images": 10
- },
- {
-  "slug": "bmw-r-850-c-1999-9cb6",
-  "pages": 22,
-  "images": 10
- },
- {
-  "slug": "aprilia-pegaso-650-1999-e238",
-  "pages": 21,
-  "images": 1
- },
- {
-  "slug": "kawasaki-w650-1999-7cdd",
+  "slug": "kawasaki-kmx125-1999-5c96",
   "pages": 10,
   "images": 10
  },
  {
-  "slug": "kawasaki-vn800c-1999-c596",
+  "slug": "yamaha-tt600r-1998-d51f",
   "pages": 9,
+  "images": 2
+ },
+ {
+  "slug": "honda-vfr800fi-1998-52b3",
+  "pages": 9,
+  "images": 3
+ },
+ {
+  "slug": "honda-nt650v-1998-e505",
+  "pages": 23,
+  "images": 10
+ },
+ {
+  "slug": "yamaha-xvs650a-1998-966a",
+  "pages": 22,
   "images": 0
+ },
+ {
+  "slug": "yamaha-yzf-r1-1998-b534",
+  "pages": 16,
+  "images": 10
+ },
+ {
+  "slug": "kawasaki-klx300r-1998-e6c8",
+  "pages": 9,
+  "images": 2
+ },
+ {
+  "slug": "honda-vt1100c2-shadow-ace-1998-97fc",
+  "pages": 21,
+  "images": 0
+ },
+ {
+  "slug": "kawasaki-ninja-zx-9r-1998-e387",
+  "pages": 22,
+  "images": 9
+ },
+ {
+  "slug": "aprilia-rsv-mille-rsv-1000-1998-8072",
+  "pages": 22,
+  "images": 10
  }
 ]

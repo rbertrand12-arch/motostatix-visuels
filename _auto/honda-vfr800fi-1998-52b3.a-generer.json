@@ -1,0 +1,28 @@
+{
+ "id": "52b3cc6b-ba18-4700-ab52-a7beda23df58",
+ "slug": "honda-vfr800fi-1998-52b3",
+ "label": "Honda VFR800FI (1998)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.cyclechaos.com/images/6/63/Honda-VFR800-98--2.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_VFR800FI",
+   "ratio": 0.9,
+   "score": 3.144
+  },
+  {
+   "n": 3,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/1998-honda-VFR800FI/",
+   "ratio": 1.0,
+   "score": 1.602
+  },
+  {
+   "n": 2,
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/1998-honda-VFR800FI/",
+   "ratio": 1.0,
+   "score": -0.434
+  }
+ ]
+}
