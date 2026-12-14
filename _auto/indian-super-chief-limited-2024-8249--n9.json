@@ -1,0 +1,57 @@
+{
+ "moto_id": "824989c7-4396-49ff-b8f4-10c544ff050a",
+ "slug": "indian-super-chief-limited-2024-8249",
+ "file": "indian-super-chief-limited-2024-8249--n9.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "272543c4642e5b75bf83f99ab18bc784fb3c839e6fda218974ae5805b0d5c7f6",
+ "bytes": 149228,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 746.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 314.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 525.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 771.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 740.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 937.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.22327938931295,
+  "front_R": 196.71118167938928
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-super-chief-limited-2024-8249-09.png",
+ "n": 9,
+ "label": "Indian Super Chief Limited (2024)",
+ "source_url": "https://live.staticflickr.com/65535/52629030283_b1a6290735_b.jpg",
+ "source_page": "https://www.motoplanete.com/indian/10138/1890-Super-Chief-Limited-2024/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.056,
+ "ratio": 0.88
+}

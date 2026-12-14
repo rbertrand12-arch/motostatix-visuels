@@ -1,0 +1,57 @@
+{
+ "moto_id": "0aac6233-551c-42b2-be39-94db3f012ebd",
+ "slug": "triumph-rocket-3-storm-gt-2024",
+ "file": "triumph-rocket-3-storm-gt-2024--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d8edb41758b408201a0b87050fd352eb5cfbfef656146e075046b61c1bdf7f25",
+ "bytes": 59218,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 865.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 433.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 633.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 873.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 877.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.696969696969697,
+  "front_fit": 0.7878787878787878,
+  "rear_R": 67.24027972027972,
+  "front_R": 67.24027972027972
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-rocket-3-storm-gt-2024-08.png",
+ "n": 8,
+ "label": "Triumph ROCKET 3 STORM GT (2024)",
+ "source_url": "https://live.staticflickr.com/65535/53607974132_cfa5de8dbe_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/10535/2500-Rocket-III-GT-Storm-2024/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.801,
+ "ratio": 1.0
+}

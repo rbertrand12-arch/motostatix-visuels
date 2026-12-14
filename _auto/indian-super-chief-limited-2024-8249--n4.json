@@ -1,0 +1,57 @@
+{
+ "moto_id": "824989c7-4396-49ff-b8f4-10c544ff050a",
+ "slug": "indian-super-chief-limited-2024-8249",
+ "file": "indian-super-chief-limited-2024-8249--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ee55e55c1bd801562f35d7a959e240ae50dc9db72269a14c56c54d6069cfd4a1",
+ "bytes": 123648,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 759.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 326.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 532.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 769.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 769.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.34052989449,
+  "front_R": 175.8494912075029
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-super-chief-limited-2024-8249-04.png",
+ "n": 4,
+ "label": "Indian Super Chief Limited (2024)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/101193/super-chief-limited-right-side-view.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/indian-bikes/super-chief-limited/images/super-chief-limited-right-side-view-547649/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.102,
+ "ratio": 0.97
+}
