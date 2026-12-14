@@ -1,0 +1,28 @@
+{
+ "id": "be5103bd-c5f9-47de-b896-925effde723f",
+ "slug": "bmw-r-80-g-s-1990-be51",
+ "label": "BMW R 80 G/S (1990)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.cyclechaos.com/images/c/cd/Bmw-r80gs-1997-1997-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R80GS",
+   "ratio": 0.83,
+   "score": 3.996
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/8/8f/Bmw-r80gs-1994-1994-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R80GS",
+   "ratio": 0.97,
+   "score": 3.662
+  },
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/e/e8/Bmw-r80gs-1994-1994-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/BMW_R80GS",
+   "ratio": 0.97,
+   "score": 3.12
+  }
+ ]
+}
