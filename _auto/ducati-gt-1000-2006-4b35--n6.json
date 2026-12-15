@@ -1,0 +1,57 @@
+{
+ "moto_id": "4b352da5-58bb-48e3-a52e-9daef5793f84",
+ "slug": "ducati-gt-1000-2006-4b35",
+ "file": "ducati-gt-1000-2006-4b35--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f48723865cec74f15f5b0e9397f10d8a0aad2e15ca1e9a134b71a44823663d1f",
+ "bytes": 170488,
+ "pixel_points": {
+  "peg": {
+   "x": 669.3,
+   "y": 737.2
+  },
+  "grip": {
+   "x": 976.1,
+   "y": 297.9
+  },
+  "seat": {
+   "x": 612.4,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 354.0,
+   "y": 774.4
+  },
+  "frontAxle": {
+   "x": 1286.7,
+   "y": 739.3
+  },
+  "rearGround": {
+   "x": 354.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1286.7,
+   "y": 940.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.6063606186953,
+  "front_R": 200.71336543375918
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-gt-1000-2006-4b35-06.png",
+ "n": 6,
+ "label": "Ducati GT 1000 (2006)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/6/65/Ducati-gt1000-2009-2009-3.jpg/1200px-Ducati-gt1000-2009-2009-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Ducati_GT1000",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.009,
+ "ratio": 0.84
+}

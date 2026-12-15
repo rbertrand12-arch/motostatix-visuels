@@ -1,0 +1,57 @@
+{
+ "moto_id": "e6ccadf8-03cc-430f-8c8d-0ccc25c89957",
+ "slug": "kawasaki-ninja-zx-10r-2004-e6cc",
+ "file": "kawasaki-ninja-zx-10r-2004-e6cc--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "20b2de8c3878da54d703398db827a90c3edeb2019ffa9db5176ee73955b9267c",
+ "bytes": 109432,
+ "pixel_points": {
+  "peg": {
+   "x": 546.9,
+   "y": 683.2
+  },
+  "grip": {
+   "x": 853.7,
+   "y": 243.9
+  },
+  "seat": {
+   "x": 490.0,
+   "y": 323.0
+  },
+  "rearAxle": {
+   "x": 231.6,
+   "y": 704.8
+  },
+  "frontAxle": {
+   "x": 1164.3,
+   "y": 700.8
+  },
+  "rearGround": {
+   "x": 231.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1164.3,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 240.17766180257505,
+  "front_R": 240.17766180257505
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-ninja-zx-10r-2004-e6cc-04.png",
+ "n": 4,
+ "label": "Kawasaki Ninja ZX-10R (2004)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/e/e1/Kawasaki-ninja-zx-10r-abs-krt-edition-2018-1.jpg/120px-Kawasaki-ninja-zx-10r-abs-krt-edition-2018-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-10R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.063,
+ "ratio": 1.0
+}

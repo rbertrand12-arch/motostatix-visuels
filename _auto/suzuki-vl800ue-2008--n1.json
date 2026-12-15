@@ -1,0 +1,57 @@
+{
+ "moto_id": "1cdf2959-abb9-4a30-b281-308662ec9789",
+ "slug": "suzuki-vl800ue-2008",
+ "file": "suzuki-vl800ue-2008--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5094b1dfbcb200c2661cf3f3972af6be562036d9b02819f3a136f1d0059080fd",
+ "bytes": 128714,
+ "pixel_points": {
+  "peg": {
+   "x": 939.9,
+   "y": 746.7
+  },
+  "grip": {
+   "x": 958.6,
+   "y": 327.0
+  },
+  "seat": {
+   "x": 613.5,
+   "y": 556.0
+  },
+  "rearAxle": {
+   "x": 361.6,
+   "y": 757.9
+  },
+  "frontAxle": {
+   "x": 1294.3,
+   "y": 754.1
+  },
+  "rearGround": {
+   "x": 361.6,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1294.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.76396746887963,
+  "front_R": 190.92407767634853
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vl800ue-2008-01.png",
+ "n": 1,
+ "label": "Suzuki VL800UE (2008)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/1/1e/Suzuki-boulevard-c50-2006-2006-1.jpg/1200px-Suzuki-boulevard-c50-2006-2006-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_Boulevard_C50",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.224,
+ "ratio": 0.97
+}

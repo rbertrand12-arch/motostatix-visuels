@@ -1,0 +1,57 @@
+{
+ "moto_id": "bbc11c3c-7d78-46ee-b076-cc6cbddc092a",
+ "slug": "yamaha-xv1900-2006-bbc1",
+ "file": "yamaha-xv1900-2006-bbc1--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e2d39eac01e1c4690b2a1d9ffb2ef673757568b1dd9ba7c0e380b6fc3a8a067f",
+ "bytes": 105940,
+ "pixel_points": {
+  "peg": {
+   "x": 935.5,
+   "y": 755.0
+  },
+  "grip": {
+   "x": 954.2,
+   "y": 335.3
+  },
+  "seat": {
+   "x": 609.1,
+   "y": 528.0
+  },
+  "rearAxle": {
+   "x": 357.3,
+   "y": 771.0
+  },
+  "frontAxle": {
+   "x": 1290.0,
+   "y": 757.6
+  },
+  "rearGround": {
+   "x": 357.3,
+   "y": 938.3
+  },
+  "frontGround": {
+   "x": 1290.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.29864035874436,
+  "front_R": 187.37447720179367
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xv1900-2006-bbc1-07.png",
+ "n": 7,
+ "label": "Yamaha XV1900 (2006)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/1/10/Yamaha-xv1900-midnight-star-2006-1.jpg/120px-Yamaha-xv1900-midnight-star-2006-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_Roadliner",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.073,
+ "ratio": 0.89
+}

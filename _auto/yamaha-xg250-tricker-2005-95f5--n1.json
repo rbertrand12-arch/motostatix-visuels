@@ -1,0 +1,57 @@
+{
+ "moto_id": "95f5d7fb-3c14-4449-8344-5c64c29f4b2c",
+ "slug": "yamaha-xg250-tricker-2005-95f5",
+ "file": "yamaha-xg250-tricker-2005-95f5--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "122a48df282683ec7ab19868daa710891aec0b2a708ba362541fbf5ad02d428d",
+ "bytes": 140312,
+ "pixel_points": {
+  "peg": {
+   "x": 620.7,
+   "y": 726.3
+  },
+  "grip": {
+   "x": 909.4,
+   "y": 312.9
+  },
+  "seat": {
+   "x": 567.1,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 324.1,
+   "y": 755.0
+  },
+  "frontAxle": {
+   "x": 1201.6,
+   "y": 734.4
+  },
+  "rearGround": {
+   "x": 324.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1201.6,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.96764942817876,
+  "front_R": 209.2397298049505
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xg250-tricker-2005-95f5-01.png",
+ "n": 1,
+ "label": "Yamaha XG250 Tricker (2005)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/c/c6/Yamaha-XG250-Tricker-_2.jpg/120px-Yamaha-XG250-Tricker-_2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XG250_Tricker",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.15,
+ "ratio": 0.92
+}

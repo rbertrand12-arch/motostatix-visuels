@@ -1,0 +1,57 @@
+{
+ "moto_id": "b0b57ba0-be25-4dfc-bb0b-d8136d4edee9",
+ "slug": "kawasaki-vn2000-classic-2008-b0b5",
+ "file": "kawasaki-vn2000-classic-2008-b0b5--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f8f437d0ba176e8ba86de8973ba86bd5e515fa2e1ae0dd1797e63ba7e486afde",
+ "bytes": 122734,
+ "pixel_points": {
+  "peg": {
+   "x": 931.0,
+   "y": 776.3
+  },
+  "grip": {
+   "x": 949.6,
+   "y": 356.6
+  },
+  "seat": {
+   "x": 604.5,
+   "y": 574.0
+  },
+  "rearAxle": {
+   "x": 352.7,
+   "y": 778.9
+  },
+  "frontAxle": {
+   "x": 1285.4,
+   "y": 792.4
+  },
+  "rearGround": {
+   "x": 352.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1285.4,
+   "y": 940.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.1108401444043,
+  "front_R": 148.15291148014438
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn2000-classic-2008-b0b5-03.png",
+ "n": 3,
+ "label": "Kawasaki VN2000 Classic (2008)",
+ "source_url": "https://farm5.staticflickr.com/4214/34511579103_67138fe5d4_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/2634/VN-2000-Classic-2008/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.072,
+ "ratio": 0.89
+}

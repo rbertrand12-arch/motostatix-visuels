@@ -1,0 +1,57 @@
+{
+ "moto_id": "fe9c576c-f003-4e4f-8424-44a3c6a61833",
+ "slug": "aprilia-tuono-1000-2006-fe9c",
+ "file": "aprilia-tuono-1000-2006-fe9c--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9150b62255eb9ad0994ced74eb07367a16cf48d7e5a11e71e35fc3634c814678",
+ "bytes": 70698,
+ "pixel_points": {
+  "peg": {
+   "x": 624.6,
+   "y": 773.9
+  },
+  "grip": {
+   "x": 931.5,
+   "y": 334.6
+  },
+  "seat": {
+   "x": 567.7,
+   "y": 401.0
+  },
+  "rearAxle": {
+   "x": 309.4,
+   "y": 788.3
+  },
+  "frontAxle": {
+   "x": 1242.1,
+   "y": 798.7
+  },
+  "rearGround": {
+   "x": 309.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1242.1,
+   "y": 942.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.963855421686747,
+  "front_fit": 0.987012987012987,
+  "rear_R": 156.65068269613258,
+  "front_R": 144.28352353591157
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-tuono-1000-2006-fe9c-04.png",
+ "n": 4,
+ "label": "Aprilia Tuono 1000 (2006)",
+ "source_url": "https://farm5.staticflickr.com/4198/34167929064_e66f42d824_b.jpg",
+ "source_page": "https://www.motoplanete.com/aprilia/2093/TUONO-1000-R-2006/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.093,
+ "ratio": 0.92
+}

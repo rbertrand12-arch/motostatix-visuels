@@ -1,0 +1,57 @@
+{
+ "moto_id": "76a4229d-f3f7-4dfc-aa8e-f85020bd72e1",
+ "slug": "honda-cbr1000rr-fireblade-2006-76a4",
+ "file": "honda-cbr1000rr-fireblade-2006-76a4--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ac9bd6715298b5ef8aaeb834c78c6163fb3feb815eb46996802ea827f0703e0c",
+ "bytes": 114424,
+ "pixel_points": {
+  "peg": {
+   "x": 632.3,
+   "y": 796.3
+  },
+  "grip": {
+   "x": 939.1,
+   "y": 357.0
+  },
+  "seat": {
+   "x": 575.4,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 317.0,
+   "y": 813.7
+  },
+  "frontAxle": {
+   "x": 1249.7,
+   "y": 818.0
+  },
+  "rearGround": {
+   "x": 317.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1249.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 131.27531223609532,
+  "front_R": 127.04062474460837
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr1000rr-fireblade-2006-76a4-01.png",
+ "n": 1,
+ "label": "Honda CBR1000RR Fireblade (2006)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/77/2007-Honda-CBR1000RR-in-Silver-right-side.jpg/705px-2007-Honda-CBR1000RR-in-Silver-right-side.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR1000RR_Fireblade",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.975,
+ "ratio": 0.97
+}

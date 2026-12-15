@@ -1,0 +1,57 @@
+{
+ "moto_id": "b2bd118e-bb0e-47f0-bb9a-a3f3f09c6903",
+ "slug": "bmw-f-800-s-2006-b2bd",
+ "file": "bmw-f-800-s-2006-b2bd--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "93564ff795aa1e047506ecfbd92e198cba1b52fbad338d5f9f62601140be0e16",
+ "bytes": 122398,
+ "pixel_points": {
+  "peg": {
+   "x": 664.8,
+   "y": 730.0
+  },
+  "grip": {
+   "x": 971.6,
+   "y": 290.7
+  },
+  "seat": {
+   "x": 607.9,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 349.5,
+   "y": 756.8
+  },
+  "frontAxle": {
+   "x": 1282.2,
+   "y": 742.2
+  },
+  "rearGround": {
+   "x": 349.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1282.2,
+   "y": 936.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.1600534260869,
+  "front_R": 194.64833113043474
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-f-800-s-2006-b2bd-01.png",
+ "n": 1,
+ "label": "BMW F 800 S (2006)",
+ "source_url": "https://www.cyclechaos.com/images/2/2e/Bmw-f800s-2006-2006-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_F800S",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.178,
+ "ratio": 0.98
+}

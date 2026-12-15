@@ -1,0 +1,57 @@
+{
+ "moto_id": "27c8905a-007f-49b3-90dc-962509a64f41",
+ "slug": "yamaha-wr250r-2008-27c8",
+ "file": "yamaha-wr250r-2008-27c8--n1.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "da9813613873dd73efc706b7a6df9d6ac9ba635cb782e47816a161b9633c6913",
+ "bytes": 120252,
+ "pixel_points": {
+  "peg": {
+   "x": 648.8,
+   "y": 738.4
+  },
+  "grip": {
+   "x": 928.9,
+   "y": 337.5
+  },
+  "seat": {
+   "x": 596.9,
+   "y": 470.3
+  },
+  "rearAxle": {
+   "x": 361.1,
+   "y": 758.9
+  },
+  "frontAxle": {
+   "x": 1212.3,
+   "y": 753.7
+  },
+  "rearGround": {
+   "x": 361.1,
+   "y": 943.3
+  },
+  "frontGround": {
+   "x": 1212.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 184.33408821195695,
+  "front_R": 191.29009154071002
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-wr250r-2008-27c8-01.png",
+ "n": 1,
+ "label": "Yamaha WR250R (2008)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/7c/Yamaha-wr-250r-2016-2016-3.jpg/120px-Yamaha-wr-250r-2016-2016-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_WR250R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.202,
+ "ratio": 0.96
+}

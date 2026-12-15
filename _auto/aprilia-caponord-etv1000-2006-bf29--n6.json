@@ -1,0 +1,57 @@
+{
+ "moto_id": "bf2999c3-fe4a-4894-81f3-1c711f25d242",
+ "slug": "aprilia-caponord-etv1000-2006-bf29",
+ "file": "aprilia-caponord-etv1000-2006-bf29--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "935f482200c709da7c9af77a2cc2e4e497260f6e6b6fd4a786490fdb700de3f0",
+ "bytes": 112084,
+ "pixel_points": {
+  "peg": {
+   "x": 645.4,
+   "y": 744.6
+  },
+  "grip": {
+   "x": 952.2,
+   "y": 305.3
+  },
+  "seat": {
+   "x": 588.5,
+   "y": 448.0
+  },
+  "rearAxle": {
+   "x": 330.1,
+   "y": 770.2
+  },
+  "frontAxle": {
+   "x": 1262.8,
+   "y": 758.1
+  },
+  "rearGround": {
+   "x": 330.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.75235973856203,
+  "front_R": 186.94438483660124
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-caponord-etv1000-2006-bf29-06.png",
+ "n": 6,
+ "label": "Aprilia Caponord ETV1000 (2006)",
+ "source_url": "https://farm5.staticflickr.com/4270/34475663174_2defd736b6_b.jpg",
+ "source_page": "https://www.motoplanete.com/aprilia/1125/CAPONORD-1000-ETV-2006/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.196,
+ "ratio": 0.93
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "c205ba7a-41c8-49df-b6ae-1e2d5e4b75f0",
+ "slug": "ktm-950-adventure-s-2003-c205",
+ "file": "ktm-950-adventure-s-2003-c205--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "20ad159bf3296be5e08e30ca6519de605ac1fbf29650223a0f1ee3fd25faa251",
+ "bytes": 135434,
+ "pixel_points": {
+  "peg": {
+   "x": 628.9,
+   "y": 727.1
+  },
+  "grip": {
+   "x": 917.6,
+   "y": 313.8
+  },
+  "seat": {
+   "x": 575.4,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 332.3,
+   "y": 744.8
+  },
+  "frontAxle": {
+   "x": 1209.8,
+   "y": 746.2
+  },
+  "rearGround": {
+   "x": 332.3,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1209.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.0741414815081,
+  "front_R": 198.79739344652904
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-950-adventure-s-2003-c205-03.png",
+ "n": 3,
+ "label": "KTM 950 Adventure S (2003)",
+ "source_url": "https://www.cyclechaos.com/images/e/e2/KTM-950-Adventure-S-03--4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/KTM_950_Adventure_S",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.226,
+ "ratio": 0.99
+}

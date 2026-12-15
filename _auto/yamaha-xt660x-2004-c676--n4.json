@@ -1,0 +1,57 @@
+{
+ "moto_id": "c67644d8-e6c0-4e22-88fc-0c244e671711",
+ "slug": "yamaha-xt660x-2004-c676",
+ "file": "yamaha-xt660x-2004-c676--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "49795d95605cf7f825c4e9851add72df752ca76461987e05dc74048850e54761",
+ "bytes": 131096,
+ "pixel_points": {
+  "peg": {
+   "x": 634.1,
+   "y": 729.0
+  },
+  "grip": {
+   "x": 941.0,
+   "y": 289.7
+  },
+  "seat": {
+   "x": 577.3,
+   "y": 400.0
+  },
+  "rearAxle": {
+   "x": 318.9,
+   "y": 750.1
+  },
+  "frontAxle": {
+   "x": 1251.6,
+   "y": 747.1
+  },
+  "rearGround": {
+   "x": 318.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1251.6,
+   "y": 939.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.93519228295816,
+  "front_R": 191.9361893247588
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt660x-2004-c676-04.png",
+ "n": 4,
+ "label": "Yamaha XT660X (2004)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/1/11/Yamaha-XT660X-04--4.jpg/120px-Yamaha-XT660X-04--4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XT660X",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.203,
+ "ratio": 0.98
+}

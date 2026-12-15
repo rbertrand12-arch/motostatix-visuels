@@ -1,0 +1,57 @@
+{
+ "moto_id": "428fb1fe-d5a4-4dc1-be35-5aa1e067739d",
+ "slug": "triumph-thruxton-2004-428f",
+ "file": "triumph-thruxton-2004-428f--n10.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "88fc5516c19d21440d0592aaf6660c80d1d5fd2d5f004acd6b66bea410c51ac3",
+ "bytes": 169254,
+ "pixel_points": {
+  "peg": {
+   "x": 599.4,
+   "y": 725.9
+  },
+  "grip": {
+   "x": 879.5,
+   "y": 325.0
+  },
+  "seat": {
+   "x": 547.5,
+   "y": 457.7
+  },
+  "rearAxle": {
+   "x": 311.7,
+   "y": 750.4
+  },
+  "frontAxle": {
+   "x": 1162.9,
+   "y": 737.1
+  },
+  "rearGround": {
+   "x": 311.7,
+   "y": 943.1
+  },
+  "frontGround": {
+   "x": 1162.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.73379034479092,
+  "front_R": 207.85016605810785
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-thruxton-2004-428f-10.png",
+ "n": 10,
+ "label": "Triumph Thruxton (2004)",
+ "source_url": "https://farm5.staticflickr.com/4201/35155032306_db6666c5a1_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/643/900-THRUXTON-2004/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.166,
+ "ratio": 0.93
+}

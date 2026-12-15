@@ -1,0 +1,57 @@
+{
+ "moto_id": "2891fcb8-75fc-405c-8d2b-1d94695ff8ba",
+ "slug": "triumph-tiger-955i-2006-2891",
+ "file": "triumph-tiger-955i-2006-2891--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3d13814458904bdcc692525e2dfc46c495155575a7804a3e0ce9652077ff56bc",
+ "bytes": 110576,
+ "pixel_points": {
+  "peg": {
+   "x": 642.7,
+   "y": 747.7
+  },
+  "grip": {
+   "x": 949.5,
+   "y": 308.4
+  },
+  "seat": {
+   "x": 585.8,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 327.4,
+   "y": 757.8
+  },
+  "frontAxle": {
+   "x": 1260.1,
+   "y": 776.8
+  },
+  "rearGround": {
+   "x": 327.4,
+   "y": 938.7
+  },
+  "frontGround": {
+   "x": 1260.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.8598266516347,
+  "front_R": 168.241699210823
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-tiger-955i-2006-2891-04.png",
+ "n": 4,
+ "label": "Triumph Tiger 955i (2006)",
+ "source_url": "https://farm5.staticflickr.com/4257/34784723120_a05a8b1345_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/3532/955i-Tiger-2006/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.068,
+ "ratio": 0.88
+}
