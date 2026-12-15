@@ -1,0 +1,57 @@
+{
+ "moto_id": "4d1f5e68-4f8c-4b23-bfd1-751720083814",
+ "slug": "honda-nc750s-2014-4d1f",
+ "file": "honda-nc750s-2014-4d1f--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9018dbcb7b9762052e17004c7b6a832713d51c74ab2e182e7279e0bdde51c039",
+ "bytes": 119032,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 730.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 277.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 440.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 742.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 758.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 199.2428695081967,
+  "front_R": 186.63256131147537
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nc750s-2014-4d1f-01.png",
+ "n": 1,
+ "label": "Honda NC750SD (2014)",
+ "source_url": "https://motonomics.com/img/bikes/Honda_NC750S_2020.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.581,
+ "ratio": 0.94
+}

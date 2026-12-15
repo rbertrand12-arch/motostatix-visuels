@@ -1,0 +1,25 @@
+{
+ "slug": "honda-gl1800da-2018-17d7",
+ "id": "17d76c6a-a402-484b-a935-69e981146124",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Honda_GL1800GoldWing_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1237,
+   "h": 664
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2020-honda-gl-1800-gold-wing-dct-03e4b2cd-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/honda/gl-1800-gold-wing-dct/2020",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}
