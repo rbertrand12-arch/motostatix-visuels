@@ -1,0 +1,57 @@
+{
+ "moto_id": "95a3598c-eca4-419e-81f9-1b2eb53c8b1e",
+ "slug": "honda-cmx1100-rebel-dct-2021-95a3",
+ "file": "honda-cmx1100-rebel-dct-2021-95a3--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b3b64dfccbe393b34bb5dd7db12868cf256070232e3b0bee5f2e5d65a30c2224",
+ "bytes": 88932,
+ "pixel_points": {
+  "peg": {
+   "x": 916.9,
+   "y": 759.2
+  },
+  "grip": {
+   "x": 935.5,
+   "y": 339.4
+  },
+  "seat": {
+   "x": 590.4,
+   "y": 514.0
+  },
+  "rearAxle": {
+   "x": 338.6,
+   "y": 762.2
+  },
+  "frontAxle": {
+   "x": 1271.3,
+   "y": 774.7
+  },
+  "rearGround": {
+   "x": 338.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1271.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.7821856644295,
+  "front_R": 170.2628578791946
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cmx1100-rebel-dct-2021-95a3-01.png",
+ "n": 1,
+ "label": "Honda CMX1100D (2021)",
+ "source_url": "https://motonomics.com/img/bikes/Honda_CMX1100Rebel_2021.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.597,
+ "ratio": 0.93
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "2a628761-9ab9-4c86-9c5a-d1eb02e34d25",
+ "slug": "honda-crf1100l-africa-twin-adventure-sports-2020-2a62",
+ "file": "honda-crf1100l-africa-twin-adventure-sports-2020-2a62--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a97d770af28253bc39838892521ebad01dcdebc83c9478b82e0eee3f47b205d8",
+ "bytes": 126372,
+ "pixel_points": {
+  "peg": {
+   "x": 638.0,
+   "y": 717.1
+  },
+  "grip": {
+   "x": 944.9,
+   "y": 277.8
+  },
+  "seat": {
+   "x": 581.1,
+   "y": 436.0
+  },
+  "rearAxle": {
+   "x": 322.8,
+   "y": 747.4
+  },
+  "frontAxle": {
+   "x": 1255.5,
+   "y": 726.0
+  },
+  "rearGround": {
+   "x": 322.8,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1255.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 195.22801133375873,
+  "front_R": 219.03630539885125
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf1100l-africa-twin-adventure-sports-2020-2a62-01.png",
+ "n": 1,
+ "label": "Honda CRF1100L Africa Twin Adventure Sports (2020)",
+ "source_url": "https://motonomics.com/img/bikes/Honda_CRF1100L_Africa-Twin-Adventure-Sports-2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.521,
+ "ratio": 0.89
+}

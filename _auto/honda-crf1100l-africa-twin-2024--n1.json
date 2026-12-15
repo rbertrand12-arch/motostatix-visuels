@@ -1,0 +1,57 @@
+{
+ "moto_id": "fa245a0d-712d-4cc6-8698-56d98ec4e935",
+ "slug": "honda-crf1100l-africa-twin-2024",
+ "file": "honda-crf1100l-africa-twin-2024--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "46fccafc83c6baf8d4e579cc1376f21add95e8b8f7cad9f3183f36a8e2f111cd",
+ "bytes": 97320,
+ "pixel_points": {
+  "peg": {
+   "x": 653.8,
+   "y": 748.2
+  },
+  "grip": {
+   "x": 942.5,
+   "y": 334.8
+  },
+  "seat": {
+   "x": 600.2,
+   "y": 471.0
+  },
+  "rearAxle": {
+   "x": 357.1,
+   "y": 782.8
+  },
+  "frontAxle": {
+   "x": 1234.7,
+   "y": 750.4
+  },
+  "rearGround": {
+   "x": 357.1,
+   "y": 941.4
+  },
+  "frontGround": {
+   "x": 1234.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 158.57490600423813,
+  "front_R": 194.61465736883773
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf1100l-africa-twin-2024-01.png",
+ "n": 1,
+ "label": "Honda CRF1100L Africa Twin (2024)",
+ "source_url": "https://www.motorcycle-specs.net/SpecImages/2024-honda-crf-1100l-africa-twin-2b009248-lg.webp",
+ "source_page": "https://www.motorcycle-specs.net/make/honda/crf-1100l-africa-twin/2024",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.974,
+ "ratio": 0.81
+}

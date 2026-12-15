@@ -1,0 +1,57 @@
+{
+ "moto_id": "89f287a4-06a7-472f-af80-3b3cfd568b02",
+ "slug": "honda-cb-500-x-2022",
+ "file": "honda-cb-500-x-2022--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6bb9001aa3430ee98b8606f3fc5d76a991a1369f7337ea26c070e5cfafe4f45c",
+ "bytes": 111380,
+ "pixel_points": {
+  "peg": {
+   "x": 639.7,
+   "y": 742.0
+  },
+  "grip": {
+   "x": 937.4,
+   "y": 315.9
+  },
+  "seat": {
+   "x": 584.5,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 333.9,
+   "y": 761.0
+  },
+  "frontAxle": {
+   "x": 1238.6,
+   "y": 761.0
+  },
+  "rearGround": {
+   "x": 333.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1238.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.96594215933143,
+  "front_R": 183.96594215933143
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cb-500-x-2022-01.png",
+ "n": 1,
+ "label": "Honda CB 500 X (2022)",
+ "source_url": "https://motonomics.com/img/bikes/Honda_CB500X_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.7,
+ "ratio": 1.0
+}

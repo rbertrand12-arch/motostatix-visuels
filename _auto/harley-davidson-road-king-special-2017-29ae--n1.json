@@ -1,0 +1,57 @@
+{
+ "moto_id": "29ae1c0e-001f-4583-9cb9-bd46cd4e7102",
+ "slug": "harley-davidson-road-king-special-2017-29ae",
+ "file": "harley-davidson-road-king-special-2017-29ae--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8110b71841459d0d6ef9df0240e03520b9aba14d464f3ef83e253614436f408e",
+ "bytes": 128518,
+ "pixel_points": {
+  "peg": {
+   "x": 935.7,
+   "y": 749.7
+  },
+  "grip": {
+   "x": 954.3,
+   "y": 330.0
+  },
+  "seat": {
+   "x": 609.2,
+   "y": 524.0
+  },
+  "rearAxle": {
+   "x": 357.4,
+   "y": 764.8
+  },
+  "frontAxle": {
+   "x": 1290.1,
+   "y": 753.3
+  },
+  "rearGround": {
+   "x": 357.4,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1290.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.87522932507738,
+  "front_R": 191.73563680495351
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-road-king-special-2017-29ae-01.png",
+ "n": 1,
+ "label": "Harley-Davidson Road King Special (2017)",
+ "source_url": "https://motonomics.com/img/bikes/HarleyDavidson_RoadKing_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.576,
+ "ratio": 0.93
+}

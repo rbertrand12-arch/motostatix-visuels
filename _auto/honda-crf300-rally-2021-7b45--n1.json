@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b450913-da55-4c03-908e-783235ed86fd",
+ "slug": "honda-crf300-rally-2021-7b45",
+ "file": "honda-crf300-rally-2021-7b45--n1.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7002ab49e794860c5293bade2f9627b3c0a008d86b7a15d4b2fa1a6be08ca00e",
+ "bytes": 128708,
+ "pixel_points": {
+  "peg": {
+   "x": 647.7,
+   "y": 711.4
+  },
+  "grip": {
+   "x": 945.4,
+   "y": 285.3
+  },
+  "seat": {
+   "x": 592.5,
+   "y": 379.0
+  },
+  "rearAxle": {
+   "x": 341.9,
+   "y": 743.4
+  },
+  "frontAxle": {
+   "x": 1246.6,
+   "y": 717.4
+  },
+  "rearGround": {
+   "x": 341.9,
+   "y": 938.8
+  },
+  "frontGround": {
+   "x": 1246.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9900990099009901,
+  "rear_R": 195.41224489295965,
+  "front_R": 227.56869025509224
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf300-rally-2021-7b45-01.png",
+ "n": 1,
+ "label": "Honda CRF300LRA (2021)",
+ "source_url": "https://motonomics.com/img/bikes/Honda_CRF300Rally_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.432,
+ "ratio": 0.86
+}
