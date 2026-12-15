@@ -1,0 +1,57 @@
+{
+ "moto_id": "bca37dbb-ff5c-4084-9be8-85df3eed8f7e",
+ "slug": "honda-gl1500-gold-wing-1990-bca3",
+ "file": "honda-gl1500-gold-wing-1990-bca3--n10.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b3b2ea8be738e1873d302ad41ea4b3ed8869df6448c94fb290dfb1d02939a5ea",
+ "bytes": 100028,
+ "pixel_points": {
+  "peg": {
+   "x": 700.7,
+   "y": 765.8
+  },
+  "grip": {
+   "x": 1007.5,
+   "y": 326.5
+  },
+  "seat": {
+   "x": 643.8,
+   "y": 510.0
+  },
+  "rearAxle": {
+   "x": 385.4,
+   "y": 786.5
+  },
+  "frontAxle": {
+   "x": 1318.1,
+   "y": 784.3
+  },
+  "rearGround": {
+   "x": 385.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1318.1,
+   "y": 942.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 158.4667339805825,
+  "front_R": 158.4667339805825
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl1500-gold-wing-1990-bca3-10.png",
+ "n": 10,
+ "label": "Honda GL1500 Gold Wing (1990)",
+ "source_url": "https://www.motoplanete.com/honda/millesimes/GL-1500-GOLDWING/1992_1.webp",
+ "source_page": "https://www.motoplanete.com/honda/678/GL-1500-GOLDWING-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.253,
+ "ratio": 1.0
+}

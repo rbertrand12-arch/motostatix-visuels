@@ -1,0 +1,57 @@
+{
+ "moto_id": "79413452-379e-4050-83c3-934459b9ed6c",
+ "slug": "honda-xrv650-africa-twin-1990-7941",
+ "file": "honda-xrv650-africa-twin-1990-7941--n9.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5c34bdbf9c34a43312fcc4a4e9dda132789e9b9f7242e276bfddee9d8fd7ad4f",
+ "bytes": 136954,
+ "pixel_points": {
+  "peg": {
+   "x": 622.1,
+   "y": 705.2
+  },
+  "grip": {
+   "x": 928.9,
+   "y": 265.9
+  },
+  "seat": {
+   "x": 565.2,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 306.8,
+   "y": 721.1
+  },
+  "frontAxle": {
+   "x": 1239.5,
+   "y": 728.5
+  },
+  "rearGround": {
+   "x": 306.8,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1239.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 222.42207949125591,
+  "front_R": 216.49082403815575
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-xrv650-africa-twin-1990-7941-09.png",
+ "n": 9,
+ "label": "Honda XRV650 Africa Twin (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/b/b2/Honda-XRV650.jpg/240px-Honda-XRV650.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_XRV650_Africa_Twin",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.218,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "8fd0a714-b571-4161-a3c5-d0da2f149ab3",
+ "slug": "kawasaki-klx250-1994-8fd0",
+ "file": "kawasaki-klx250-1994-8fd0--n7.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fe5e401a83142501354ed5763b285399086affb4237e519693a5945d2de5bf8d",
+ "bytes": 102616,
+ "pixel_points": {
+  "peg": {
+   "x": 636.3,
+   "y": 683.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 282.2
+  },
+  "seat": {
+   "x": 584.4,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 348.6,
+   "y": 712.5
+  },
+  "frontAxle": {
+   "x": 1199.8,
+   "y": 689.6
+  },
+  "rearGround": {
+   "x": 348.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1199.8,
+   "y": 942.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9032258064516129,
+  "front_fit": 0.9402985074626866,
+  "rear_R": 232.5341015216826,
+  "front_R": 253.29607487183284
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-klx250-1994-8fd0-07.png",
+ "n": 7,
+ "label": "Kawasaki KLX250 (1994)",
+ "source_url": "https://www.cyclechaos.com/images/a/a3/Kawasaki-klx250-2006-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KLX250",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.948,
+ "ratio": 0.92
+}

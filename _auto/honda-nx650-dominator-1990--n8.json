@@ -1,0 +1,57 @@
+{
+ "moto_id": "733c15ac-54bf-4355-9bca-07e877c5134f",
+ "slug": "honda-nx650-dominator-1990",
+ "file": "honda-nx650-dominator-1990--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "589dba32ef0d4db53cd75a213d3ff024547befad82bc11e745b3b7f779e45ed0",
+ "bytes": 118564,
+ "pixel_points": {
+  "peg": {
+   "x": 646.1,
+   "y": 738.7
+  },
+  "grip": {
+   "x": 934.9,
+   "y": 325.3
+  },
+  "seat": {
+   "x": 592.6,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 349.5,
+   "y": 768.3
+  },
+  "frontAxle": {
+   "x": 1227.1,
+   "y": 745.9
+  },
+  "rearGround": {
+   "x": 349.5,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1227.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.7010262328888,
+  "front_R": 199.07791361422213
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nx650-dominator-1990-08.png",
+ "n": 8,
+ "label": "Honda NX650 Dominator (1990)",
+ "source_url": "https://farm5.staticflickr.com/4216/34856802200_4f029a30f7_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/1940/NX-650-Dominator-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.088,
+ "ratio": 0.88
+}

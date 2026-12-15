@@ -1,0 +1,57 @@
+{
+ "moto_id": "18f3c32b-9a8c-4180-9e4e-07d7f8b1daef",
+ "slug": "kawasaki-klx250-1993-18f3",
+ "file": "kawasaki-klx250-1993-18f3--n4.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "56b9f93bd20bfd9e0a1d28283ac1f4d01249b06b8d26d931ffea3cf495a76539",
+ "bytes": 114936,
+ "pixel_points": {
+  "peg": {
+   "x": 647.4,
+   "y": 722.1
+  },
+  "grip": {
+   "x": 936.1,
+   "y": 308.8
+  },
+  "seat": {
+   "x": 593.9,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 350.8,
+   "y": 745.1
+  },
+  "frontAxle": {
+   "x": 1228.4,
+   "y": 736.0
+  },
+  "rearGround": {
+   "x": 350.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1228.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 199.89468306487655,
+  "front_R": 208.98080502237093
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-klx250-1993-18f3-04.png",
+ "n": 4,
+ "label": "Kawasaki KLX250 (1993)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/0/06/Kawasaki-KLX250S-Camo_18_02.jpg/120px-Kawasaki-KLX250S-Camo_18_02.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KLX250",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.196,
+ "ratio": 0.96
+}
