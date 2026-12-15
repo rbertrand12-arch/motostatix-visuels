@@ -1,0 +1,57 @@
+{
+ "moto_id": "abd3f1c4-bd52-4445-b623-de6bb79deaa5",
+ "slug": "zero-motorcycles-sr-f-2020-abd3",
+ "file": "zero-motorcycles-sr-f-2020-abd3--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "28ca5b20cbebf9c3fb1affb79c5e65e935ae3b704a0f86e12271fac04f0201b1",
+ "bytes": 111088,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 731.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 278.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 751.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 751.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.3815418994413,
+  "front_R": 193.3815418994413
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zero-motorcycles-sr-f-2020-abd3-01.png",
+ "n": 1,
+ "label": "Zero Motorcycles SR/F (2020)",
+ "source_url": "https://motonomics.com/img/bikes/Zero_SRF_2019.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.695,
+ "ratio": 1.0
+}
