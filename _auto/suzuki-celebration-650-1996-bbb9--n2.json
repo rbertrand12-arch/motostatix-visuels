@@ -1,0 +1,57 @@
+{
+ "moto_id": "bbb97210-615e-4603-96d0-5fa91f9ef628",
+ "slug": "suzuki-celebration-650-1996-bbb9",
+ "file": "suzuki-celebration-650-1996-bbb9--n2.webp",
+ "category": "Non renseignée",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8c6ea35e76a7d3118f864fccf14fe4c57c990e1fa02a332bfa2d0fa0c4619a67",
+ "bytes": 143860,
+ "pixel_points": {
+  "peg": {
+   "x": 639.3,
+   "y": 722.7
+  },
+  "grip": {
+   "x": 946.2,
+   "y": 283.4
+  },
+  "seat": {
+   "x": 582.4,
+   "y": 375.0
+  },
+  "rearAxle": {
+   "x": 324.1,
+   "y": 757.2
+  },
+  "frontAxle": {
+   "x": 1256.8,
+   "y": 727.3
+  },
+  "rearGround": {
+   "x": 324.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1256.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.81856512585804,
+  "front_R": 217.69879139588093
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-celebration-650-1996-bbb9-02.png",
+ "n": 2,
+ "label": "Suzuki Celebration 650 (1996)",
+ "source_url": "https://farm5.staticflickr.com/4219/35324796926_e3f572e254_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/713/DR-650-SE-1996/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.08,
+ "ratio": 0.86
+}
