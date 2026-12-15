@@ -1,0 +1,57 @@
+{
+ "moto_id": "8be239da-8875-4e0f-9588-d299e15b0ebc",
+ "slug": "suzuki-vl1500-intruder-lc-1998-8be2",
+ "file": "suzuki-vl1500-intruder-lc-1998-8be2--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "565568f99d28e43527d58ff6a813db7000996c2e5e87424165dc8f02f33099dd",
+ "bytes": 107354,
+ "pixel_points": {
+  "peg": {
+   "x": 927.3,
+   "y": 777.1
+  },
+  "grip": {
+   "x": 945.9,
+   "y": 357.4
+  },
+  "seat": {
+   "x": 600.8,
+   "y": 562.0
+  },
+  "rearAxle": {
+   "x": 349.0,
+   "y": 792.6
+  },
+  "frontAxle": {
+   "x": 1281.7,
+   "y": 780.3
+  },
+  "rearGround": {
+   "x": 349.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1281.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 152.35994278145694,
+  "front_R": 164.71345165562911
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vl1500-intruder-lc-1998-8be2-07.png",
+ "n": 7,
+ "label": "Suzuki VL1500 Intruder LC (1998)",
+ "source_url": "https://farm5.staticflickr.com/4274/34567318963_b1f38df3aa_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/2685/LC-1500-INTRUDER-1998/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.175,
+ "ratio": 0.93
+}

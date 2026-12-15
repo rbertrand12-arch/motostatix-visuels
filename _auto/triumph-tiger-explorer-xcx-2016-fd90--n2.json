@@ -1,0 +1,57 @@
+{
+ "moto_id": "fd90e394-88fe-4ee3-98ac-fb0f6e0142f6",
+ "slug": "triumph-tiger-explorer-xcx-2016-fd90",
+ "file": "triumph-tiger-explorer-xcx-2016-fd90--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "80a041cb3434f8f061d8428ed883c7c2365b17f5509d8ae2e1d2234bcb2a1219",
+ "bytes": 124074,
+ "pixel_points": {
+  "peg": {
+   "x": 635.1,
+   "y": 715.7
+  },
+  "grip": {
+   "x": 942.0,
+   "y": 276.4
+  },
+  "seat": {
+   "x": 578.2,
+   "y": 438.0
+  },
+  "rearAxle": {
+   "x": 319.9,
+   "y": 737.4
+  },
+  "frontAxle": {
+   "x": 1252.6,
+   "y": 733.2
+  },
+  "rearGround": {
+   "x": 319.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1252.6,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 207.57610249624057,
+  "front_R": 210.38118496240597
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-tiger-explorer-xcx-2016-fd90-02.png",
+ "n": 2,
+ "label": "Triumph Tiger Explorer XCX (2016)",
+ "source_url": "https://www.motoplanete.com/triumph/galerie/Triiump-Tiger-1200-Explorer-XCx-2016/2.webp",
+ "source_page": "https://www.motoplanete.com/triumph/11424/Tiger-1200-Explorer-XCx-2016/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.263,
+ "ratio": 0.99
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "1fb64f33-3447-41b1-87ee-34763b8fab61",
+ "slug": "triumph-tiger-explorer-xrt-2016-1fb6",
+ "file": "triumph-tiger-explorer-xrt-2016-1fb6--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3401472cd222bffea839a68978fba67807ea17871b6eb3897b40e423969e4c1c",
+ "bytes": 156230,
+ "pixel_points": {
+  "peg": {
+   "x": 636.9,
+   "y": 733.9
+  },
+  "grip": {
+   "x": 934.5,
+   "y": 307.8
+  },
+  "seat": {
+   "x": 581.7,
+   "y": 454.0
+  },
+  "rearAxle": {
+   "x": 331.1,
+   "y": 753.9
+  },
+  "frontAxle": {
+   "x": 1235.8,
+   "y": 751.9
+  },
+  "rearGround": {
+   "x": 331.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1235.8,
+   "y": 943.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.093697140594,
+  "front_R": 191.093697140594
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-explorer-xrt-2016-1fb6-01.png",
+ "n": 1,
+ "label": "Triumph Tiger Explorer XRT (2016)",
+ "source_url": "https://www.motoplanete.com/triumph/zoom-700px/triumph-1200-tiger-explorer-XRt-2016-700px.webp",
+ "source_page": "https://www.motoplanete.com/triumph/6414/Tiger-1200-Explorer-XRt-2016/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.272,
+ "ratio": 1.0
+}

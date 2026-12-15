@@ -1,0 +1,57 @@
+{
+ "moto_id": "6c8e7085-714a-48f7-955a-db77547b14ab",
+ "slug": "suzuki-tl1000s-1997-6c8e",
+ "file": "suzuki-tl1000s-1997-6c8e--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ac9ae0b517ac7a7ef525afba5dd7869378e6cae90e1938931c1264b2bcd46c51",
+ "bytes": 166562,
+ "pixel_points": {
+  "peg": {
+   "x": 653.8,
+   "y": 722.5
+  },
+  "grip": {
+   "x": 960.6,
+   "y": 283.2
+  },
+  "seat": {
+   "x": 596.9,
+   "y": 401.0
+  },
+  "rearAxle": {
+   "x": 338.5,
+   "y": 739.8
+  },
+  "frontAxle": {
+   "x": 1271.2,
+   "y": 744.3
+  },
+  "rearGround": {
+   "x": 338.5,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1271.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 203.71711374083125,
+  "front_R": 200.67655980440094
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-tl1000s-1997-6c8e-04.png",
+ "n": 4,
+ "label": "Suzuki TL1000S (1997)",
+ "source_url": "https://www.cyclechaos.com/images/1/10/Suzuki-tl1000-1998-2002-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_TL1000S",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.239,
+ "ratio": 0.99
+}
