@@ -1,0 +1,57 @@
+{
+ "moto_id": "85d93b19-5f7c-465b-bba7-0aa071d54cce",
+ "slug": "yamaha-nmax-2018-85d9",
+ "file": "yamaha-nmax-2018-85d9--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c61fa96aaa840414afcd0a66ce0ee28a1bf63e04f7cd0ce9c778c105f8902650",
+ "bytes": 95692,
+ "pixel_points": {
+  "peg": {
+   "x": 881.6,
+   "y": 751.9
+  },
+  "grip": {
+   "x": 937.5,
+   "y": 322.9
+  },
+  "seat": {
+   "x": 657.7,
+   "y": 426.0
+  },
+  "rearAxle": {
+   "x": 340.6,
+   "y": 789.2
+  },
+  "frontAxle": {
+   "x": 1273.3,
+   "y": 789.2
+  },
+  "rearGround": {
+   "x": 340.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1273.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 155.78118578158455,
+  "front_R": 155.78118578158455
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-nmax-2018-85d9-08.png",
+ "n": 8,
+ "label": "Yamaha NMAX (2018)",
+ "source_url": "https://www.cyclechaos.com/images/f/f2/Yamaha-nmax-2018-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_NMAX",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.215,
+ "ratio": 1.0
+}

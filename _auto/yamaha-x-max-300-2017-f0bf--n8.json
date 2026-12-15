@@ -1,0 +1,57 @@
+{
+ "moto_id": "f0bf8c57-aff2-4e3d-87bf-3370dd958c1b",
+ "slug": "yamaha-x-max-300-2017-f0bf",
+ "file": "yamaha-x-max-300-2017-f0bf--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ea1e0236f6a234a2f2fa8a4a1e50e295e75b04e308806de42547ce927a574ae7",
+ "bytes": 91570,
+ "pixel_points": {
+  "peg": {
+   "x": 866.4,
+   "y": 762.8
+  },
+  "grip": {
+   "x": 922.4,
+   "y": 333.7
+  },
+  "seat": {
+   "x": 642.6,
+   "y": 466.0
+  },
+  "rearAxle": {
+   "x": 325.4,
+   "y": 787.9
+  },
+  "frontAxle": {
+   "x": 1258.1,
+   "y": 812.2
+  },
+  "rearGround": {
+   "x": 325.4,
+   "y": 938.4
+  },
+  "frontGround": {
+   "x": 1258.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 150.46954818505338,
+  "front_R": 132.7672483985765
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-x-max-300-2017-f0bf-08.png",
+ "n": 8,
+ "label": "Yamaha X-Max 300 (2017)",
+ "source_url": "https://www.cyclechaos.com/images/b/b6/Yamaha-x-max-300-2017-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_X-Max_300",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.969,
+ "ratio": 0.88
+}
