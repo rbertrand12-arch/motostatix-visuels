@@ -1,0 +1,57 @@
+{
+ "moto_id": "72126a25-b17d-4a1c-b6b6-a1eac79ae00b",
+ "slug": "honda-sh150-2005-7212",
+ "file": "honda-sh150-2005-7212--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c5705012a13e3af3e7f7af129c614da83644668a0bd9eaa5b66231f0ef4aab7a",
+ "bytes": 119012,
+ "pixel_points": {
+  "peg": {
+   "x": 888.0,
+   "y": 707.6
+  },
+  "grip": {
+   "x": 942.3,
+   "y": 291.4
+  },
+  "seat": {
+   "x": 670.9,
+   "y": 409.0
+  },
+  "rearAxle": {
+   "x": 363.3,
+   "y": 734.2
+  },
+  "frontAxle": {
+   "x": 1268.0,
+   "y": 753.4
+  },
+  "rearGround": {
+   "x": 363.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1268.0,
+   "y": 944.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 210.82383095440727,
+  "front_R": 190.6580732109422
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-sh150-2005-7212-03.png",
+ "n": 3,
+ "label": "Honda SH150 (2005)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/1/1f/Honda-sh150-2010-2010-1.jpg/240px-Honda-sh150-2010-2010-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_SH150",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.134,
+ "ratio": 0.9
+}
