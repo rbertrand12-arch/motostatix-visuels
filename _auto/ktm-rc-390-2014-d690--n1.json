@@ -1,0 +1,57 @@
+{
+ "moto_id": "d690e2e0-cb5f-48b5-834d-d65be7d5a40d",
+ "slug": "ktm-rc-390-2014-d690",
+ "file": "ktm-rc-390-2014-d690--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "436dbb728941f1956bf26c0a80dff3e3d662097948ea1bf54c178b24d2323bfc",
+ "bytes": 138262,
+ "pixel_points": {
+  "peg": {
+   "x": 616.6,
+   "y": 741.9
+  },
+  "grip": {
+   "x": 923.4,
+   "y": 302.6
+  },
+  "seat": {
+   "x": 559.7,
+   "y": 374.0
+  },
+  "rearAxle": {
+   "x": 301.3,
+   "y": 759.4
+  },
+  "frontAxle": {
+   "x": 1234.0,
+   "y": 763.5
+  },
+  "rearGround": {
+   "x": 301.3,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1234.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 181.5257070152505,
+  "front_R": 181.5257070152505
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-rc-390-2014-d690-01.png",
+ "n": 1,
+ "label": "KTM RC 390 Cup (2014)",
+ "source_url": "https://motonomics.com/img/bikes/KTM_RC390_2023.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.674,
+ "ratio": 1.0
+}

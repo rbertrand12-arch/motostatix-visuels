@@ -1,0 +1,57 @@
+{
+ "moto_id": "ff441925-ffed-49e3-9bdc-fa6774fcc994",
+ "slug": "kawasaki-ninja-400-2018",
+ "file": "kawasaki-ninja-400-2018--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "60d88b2b77eb0d762412b6fe89c1efdd111a8b45fc20d365f1dee647467729cf",
+ "bytes": 138406,
+ "pixel_points": {
+  "peg": {
+   "x": 644.1,
+   "y": 752.1
+  },
+  "grip": {
+   "x": 932.8,
+   "y": 338.8
+  },
+  "seat": {
+   "x": 590.5,
+   "y": 440.0
+  },
+  "rearAxle": {
+   "x": 347.4,
+   "y": 770.5
+  },
+  "frontAxle": {
+   "x": 1225.0,
+   "y": 770.5
+  },
+  "rearGround": {
+   "x": 347.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1225.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.47196547114535,
+  "front_R": 174.47196547114535
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-ninja-400-2018-01.png",
+ "n": 1,
+ "label": "Kawasaki Ninja 400 (2018)",
+ "source_url": "https://motonomics.com/img/bikes/Kawasaki_Ninja400_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.7,
+ "ratio": 1.0
+}
