@@ -1,0 +1,57 @@
+{
+ "moto_id": "ba64c8bd-72d7-4059-82a1-2f9ac479e7bf",
+ "slug": "triumph-street-triple-rs-2017-ba64",
+ "file": "triumph-street-triple-rs-2017-ba64--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cc646583564c8a0b37ebce44e10848a45ef1d743acd8b52ceea4027ad3e6c890",
+ "bytes": 130704,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 736.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 283.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 369.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 777.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 208.6416445396145,
+  "front_R": 167.46237259100639
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-street-triple-rs-2017-ba64-01.png",
+ "n": 1,
+ "label": "Triumph Street Triple RS (2017)",
+ "source_url": "https://motonomics.com/img/bikes/Triumph_StreetTripleRS_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.404,
+ "ratio": 0.8
+}

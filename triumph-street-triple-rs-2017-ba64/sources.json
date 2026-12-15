@@ -1,0 +1,25 @@
+{
+ "slug": "triumph-street-triple-rs-2017-ba64",
+ "id": "ba64c8bd-72d7-4059-82a1-2f9ac479e7bf",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Triumph_StreetTripleRS_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1032,
+   "h": 585
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2023-triumph-street-triple-rs-d96cf677-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/triumph/street-triple-rs/2023",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}
