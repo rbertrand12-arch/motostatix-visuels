@@ -1,0 +1,57 @@
+{
+ "moto_id": "f7276b95-a379-4b74-91c4-9f124f73025f",
+ "slug": "honda-vtx-1300-2003-f727",
+ "file": "honda-vtx-1300-2003-f727--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "90d8ce39cd5d85d32e4146a54cf8367bfd8f2d34a3e2aea26082d3229f5c6853",
+ "bytes": 147876,
+ "pixel_points": {
+  "peg": {
+   "x": 946.1,
+   "y": 755.5
+  },
+  "grip": {
+   "x": 964.8,
+   "y": 335.8
+  },
+  "seat": {
+   "x": 619.7,
+   "y": 556.0
+  },
+  "rearAxle": {
+   "x": 367.8,
+   "y": 766.0
+  },
+  "frontAxle": {
+   "x": 1300.5,
+   "y": 763.6
+  },
+  "rearGround": {
+   "x": 367.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1300.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.95715986675543,
+  "front_R": 181.44267597601595
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vtx-1300-2003-f727-03.png",
+ "n": 3,
+ "label": "Honda VTX 1300 (2003)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/9/96/Honda-vtx1300-2003-2003-3.jpg/1200px-Honda-vtx1300-2003-2003-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_VTX1300",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.269,
+ "ratio": 0.99
+}

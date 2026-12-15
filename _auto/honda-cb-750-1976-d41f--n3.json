@@ -1,0 +1,57 @@
+{
+ "moto_id": "d41fa30b-2e66-4249-8c2a-4570e1426307",
+ "slug": "honda-cb-750-1976-d41f",
+ "file": "honda-cb-750-1976-d41f--n3.webp",
+ "category": "Vintage",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb011e30f1d4743a23c12735cfb89470f9ed865791787ae7d2dd45866bfeae31",
+ "bytes": 122460,
+ "pixel_points": {
+  "peg": {
+   "x": 650.3,
+   "y": 735.5
+  },
+  "grip": {
+   "x": 948.0,
+   "y": 309.4
+  },
+  "seat": {
+   "x": 595.1,
+   "y": 451.5
+  },
+  "rearAxle": {
+   "x": 344.5,
+   "y": 756.3
+  },
+  "frontAxle": {
+   "x": 1249.3,
+   "y": 752.7
+  },
+  "rearGround": {
+   "x": 344.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1249.3,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.72682605475876,
+  "front_R": 191.08591138044326
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-cb-750-1976-d41f-03.png",
+ "n": 3,
+ "label": "Honda CB 750 (1976)",
+ "source_url": "https://www.motoplanete.com/honda/galerie/Honda-CBR-500-R-Four-2027/Honda_CBR_500R_Four_2027_11.webp",
+ "source_page": "https://www.motoplanete.com/honda/12481/CBR-500-R-Four-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.26,
+ "ratio": 0.99
+}

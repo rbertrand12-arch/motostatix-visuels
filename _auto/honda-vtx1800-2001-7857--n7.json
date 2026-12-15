@@ -1,0 +1,57 @@
+{
+ "moto_id": "78576d23-7dce-4b56-8396-01aec2c265b0",
+ "slug": "honda-vtx1800-2001-7857",
+ "file": "honda-vtx1800-2001-7857--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "59f08f86fc300da40bf762668473206a59555fcf9ea05d1a34d7b44a0292dbf7",
+ "bytes": 167238,
+ "pixel_points": {
+  "peg": {
+   "x": 684.9,
+   "y": 748.8
+  },
+  "grip": {
+   "x": 991.7,
+   "y": 309.5
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 455.0
+  },
+  "rearAxle": {
+   "x": 369.6,
+   "y": 770.5
+  },
+  "frontAxle": {
+   "x": 1302.3,
+   "y": 766.2
+  },
+  "rearGround": {
+   "x": 369.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1302.3,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.4704448947778,
+  "front_R": 177.37828564302413
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vtx1800-2001-7857-07.png",
+ "n": 7,
+ "label": "Honda VTX1800 (2001)",
+ "source_url": "https://www.cyclechaos.com/images/0/0f/Honda-vtx1800-2003-2003-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_VTX1800",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.254,
+ "ratio": 0.98
+}
