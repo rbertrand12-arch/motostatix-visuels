@@ -1,0 +1,57 @@
+{
+ "moto_id": "a6d414b6-d273-4de4-99fc-b5c48d7ac1af",
+ "slug": "husqvarna-nuda-900r-2012-a6d4",
+ "file": "husqvarna-nuda-900r-2012-a6d4--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "964e4f86862de39bdde5f7b307916ea6f942fdf5205ae08c82031d05af675c2c",
+ "bytes": 159194,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 738.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 285.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 367.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 753.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 763.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.06650838709672,
+  "front_R": 181.14097548387093
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-nuda-900r-2012-a6d4-01.png",
+ "n": 1,
+ "label": "Husqvarna Nuda 900R (2012)",
+ "source_url": "https://motonomics.com/img/bikes/Husqvarna_Nuda900R_2013.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.622,
+ "ratio": 0.95
+}
