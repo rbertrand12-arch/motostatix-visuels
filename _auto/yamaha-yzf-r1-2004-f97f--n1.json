@@ -1,0 +1,57 @@
+{
+ "moto_id": "f97fe8d1-18ba-4295-a15a-37264a2c55f9",
+ "slug": "yamaha-yzf-r1-2004-f97f",
+ "file": "yamaha-yzf-r1-2004-f97f--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "41acce680dae3b9138824f0bb675bf390c182f83ae3848fd557defdeefc16e24",
+ "bytes": 120562,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 733.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 280.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 437.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 757.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.53048022079113,
+  "front_R": 191.06879116835324
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r1-2004-f97f-01.png",
+ "n": 1,
+ "label": "Yamaha RN11 (2004)",
+ "source_url": "https://www.motorcycle-specs.net/SpecImages/2005-yamaha-yzf-r1-43fe434e-lg.webp",
+ "source_page": "https://www.motorcycle-specs.net/make/yamaha/yzf-r1/2005",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.645,
+ "ratio": 0.98
+}

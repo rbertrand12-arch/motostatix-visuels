@@ -1,0 +1,57 @@
+{
+ "moto_id": "113e00c2-6e7d-46af-ae85-9b450149275e",
+ "slug": "yamaha-mt-07-2017-113e",
+ "file": "yamaha-mt-07-2017-113e--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0ae2d4e7fdbd8814391372e1711efd8eac19971ac1d99002a3f13df601118b81",
+ "bytes": 130768,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 724.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 271.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 400.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 763.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 725.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9943820224719101,
+  "rear_R": 181.3452836030964,
+  "front_R": 219.23832793807176
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-mt-07-2017-113e-01.png",
+ "n": 1,
+ "label": "Yamaha MT-07 (2017)",
+ "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-07_2017.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.432,
+ "ratio": 0.83
+}

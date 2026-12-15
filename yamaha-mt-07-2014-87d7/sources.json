@@ -1,0 +1,25 @@
+{
+ "slug": "yamaha-mt-07-2014-87d7",
+ "id": "87d7ccd5-58bd-415d-b049-ba17a5afbb55",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Yamaha_MT-07_2017.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1043,
+   "h": 640
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2019-yamaha-mt-07-d73365e5-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/yamaha/mt-07/2019",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}

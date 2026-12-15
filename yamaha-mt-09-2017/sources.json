@@ -1,0 +1,25 @@
+{
+ "slug": "yamaha-mt-09-2017",
+ "id": "dfc535fa-c888-4f2e-9829-8e54641752b4",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Yamaha_MT-09_2017.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1038,
+   "h": 669
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2018-yamaha-mt-09-9e6df264-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/yamaha/mt-09/2018",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "dfc535fa-c888-4f2e-9829-8e54641752b4",
+ "slug": "yamaha-mt-09-2017",
+ "file": "yamaha-mt-09-2017--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "38926dcd935025dbbd7c1b6266735382798c5d828846272225eee393b68aacb4",
+ "bytes": 139346,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 754.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 301.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 402.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 767.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 780.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.35144390915346,
+  "front_R": 164.11626152787335
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-mt-09-2017-01.png",
+ "n": 1,
+ "label": "Yamaha MT-09 (2017)",
+ "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-09_2017.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.588,
+ "ratio": 0.93
+}
