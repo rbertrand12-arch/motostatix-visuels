@@ -1,0 +1,57 @@
+{
+ "moto_id": "4d99c29e-7139-4112-838b-61fb5c031e3a",
+ "slug": "kawasaki-versys-1000-2015-4d99",
+ "file": "kawasaki-versys-1000-2015-4d99--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c71efeb0110db36e61944d9bd62a3f1ec0630bc7b713583f1cc9a677e6a0aac3",
+ "bytes": 135188,
+ "pixel_points": {
+  "peg": {
+   "x": 668.1,
+   "y": 739.0
+  },
+  "grip": {
+   "x": 956.8,
+   "y": 325.7
+  },
+  "seat": {
+   "x": 614.6,
+   "y": 461.0
+  },
+  "rearAxle": {
+   "x": 371.5,
+   "y": 766.7
+  },
+  "frontAxle": {
+   "x": 1249.0,
+   "y": 748.2
+  },
+  "rearGround": {
+   "x": 371.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1249.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9946524064171123,
+  "rear_R": 178.2921683932876,
+  "front_R": 196.81603004453825
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-versys-1000-2015-4d99-01.png",
+ "n": 1,
+ "label": "Kawasaki Versys 1000 (2015)",
+ "source_url": "https://motonomics.com/img/bikes/Kawasaki_Versys1000_2019.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.551,
+ "ratio": 0.91
+}

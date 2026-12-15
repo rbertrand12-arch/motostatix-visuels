@@ -1,0 +1,57 @@
+{
+ "moto_id": "e6ccadf8-03cc-430f-8c8d-0ccc25c89957",
+ "slug": "kawasaki-ninja-zx-10r-2004-e6cc",
+ "file": "kawasaki-ninja-zx-10r-2004-e6cc--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ec0c34221c5d1e3b13e2872f5b892738fb456a57457e10e09b09ebbe758b192c",
+ "bytes": 94434,
+ "pixel_points": {
+  "peg": {
+   "x": 651.1,
+   "y": 773.7
+  },
+  "grip": {
+   "x": 922.7,
+   "y": 384.8
+  },
+  "seat": {
+   "x": 600.7,
+   "y": 466.0
+  },
+  "rearAxle": {
+   "x": 372.0,
+   "y": 797.5
+  },
+  "frontAxle": {
+   "x": 1197.7,
+   "y": 784.7
+  },
+  "rearGround": {
+   "x": 372.0,
+   "y": 935.4
+  },
+  "frontGround": {
+   "x": 1197.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 137.88449804204046,
+  "front_R": 160.33081167679123
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-ninja-zx-10r-2004-e6cc-01.png",
+ "n": 1,
+ "label": "Kawasaki ZXT00C (2004)",
+ "source_url": "https://www.motorcycle-specs.net/SpecImages/2004-kawasaki-zx-10r-ninja-0861202f-lg.webp",
+ "source_page": "https://www.motorcycle-specs.net/make/kawasaki/zx-10r-ninja/2004",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.002,
+ "ratio": 0.86
+}

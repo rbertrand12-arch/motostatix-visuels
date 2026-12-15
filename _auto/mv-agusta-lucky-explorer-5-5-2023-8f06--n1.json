@@ -1,0 +1,57 @@
+{
+ "moto_id": "8f063c9d-7175-4754-939a-a49b5ba2b334",
+ "slug": "mv-agusta-lucky-explorer-5-5-2023-8f06",
+ "file": "mv-agusta-lucky-explorer-5-5-2023-8f06--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f4ea971e1ac402de4cb6f0f4ed9750c58a9333b108cc1cb9fe2f0d79d72f3213",
+ "bytes": 132510,
+ "pixel_points": {
+  "peg": {
+   "x": 644.8,
+   "y": 729.0
+  },
+  "grip": {
+   "x": 924.9,
+   "y": 328.1
+  },
+  "seat": {
+   "x": 592.9,
+   "y": 446.0
+  },
+  "rearAxle": {
+   "x": 357.1,
+   "y": 748.0
+  },
+  "frontAxle": {
+   "x": 1208.3,
+   "y": 745.8
+  },
+  "rearGround": {
+   "x": 357.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1208.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9842931937172775,
+  "front_fit": 0.9948186528497409,
+  "rear_R": 196.96265675528164,
+  "front_R": 199.22659533867568
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-lucky-explorer-5-5-2023-8f06-01.png",
+ "n": 1,
+ "label": "MV Agusta Lucky Explorer 5.5 (2023)",
+ "source_url": "https://motonomics.com/img/bikes/MV-Agusta_LuckyExplorer55_2023.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.659,
+ "ratio": 0.99
+}

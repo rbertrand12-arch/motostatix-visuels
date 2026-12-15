@@ -1,0 +1,57 @@
+{
+ "moto_id": "9b5b431a-df31-44bf-9e8b-4e37e08b7180",
+ "slug": "kawasaki-versys-650-2015-9b5b",
+ "file": "kawasaki-versys-650-2015-9b5b--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a23836b4239d59144fb74d8c113f82a0f59b8ab84e0be879d9749f4c77d8c9cd",
+ "bytes": 139504,
+ "pixel_points": {
+  "peg": {
+   "x": 676.3,
+   "y": 720.9
+  },
+  "grip": {
+   "x": 965.0,
+   "y": 307.6
+  },
+  "seat": {
+   "x": 622.8,
+   "y": 426.0
+  },
+  "rearAxle": {
+   "x": 379.7,
+   "y": 755.5
+  },
+  "frontAxle": {
+   "x": 1257.3,
+   "y": 723.1
+  },
+  "rearGround": {
+   "x": 379.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1257.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9336734693877551,
+  "rear_R": 189.47489737309087,
+  "front_R": 221.88507718690903
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-versys-650-2015-9b5b-01.png",
+ "n": 1,
+ "label": "Kawasaki Versys 650 (2015)",
+ "source_url": "https://motonomics.com/img/bikes/Kawasaki_Versys650_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.381,
+ "ratio": 0.85
+}

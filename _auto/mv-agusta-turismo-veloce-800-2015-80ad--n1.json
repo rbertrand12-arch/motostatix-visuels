@@ -1,0 +1,57 @@
+{
+ "moto_id": "80adaa8c-d37a-4171-bb49-709dbc18f48f",
+ "slug": "mv-agusta-turismo-veloce-800-2015-80ad",
+ "file": "mv-agusta-turismo-veloce-800-2015-80ad--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "dd9950e8654bcb374a9ecea07d1703115a2411686c2a098f65d6ba84c1791cd7",
+ "bytes": 106148,
+ "pixel_points": {
+  "peg": {
+   "x": 624.5,
+   "y": 715.3
+  },
+  "grip": {
+   "x": 922.1,
+   "y": 289.2
+  },
+  "seat": {
+   "x": 569.3,
+   "y": 385.0
+  },
+  "rearAxle": {
+   "x": 318.7,
+   "y": 730.7
+  },
+  "frontAxle": {
+   "x": 1223.4,
+   "y": 738.0
+  },
+  "rearGround": {
+   "x": 318.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1223.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9896373056994818,
+  "front_fit": 0.9786096256684492,
+  "rear_R": 214.30528013781958,
+  "front_R": 206.99941831493936
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-turismo-veloce-800-2015-80ad-01.png",
+ "n": 1,
+ "label": "MV Agusta Turismo Veloce 800 (2015)",
+ "source_url": "https://motonomics.com/img/bikes/MVAgusta_TurismoVeloce800_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.616,
+ "ratio": 0.97
+}
