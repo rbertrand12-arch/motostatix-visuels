@@ -1,0 +1,57 @@
+{
+ "moto_id": "fd5c01a4-27e8-4787-9e58-4c362f439a20",
+ "slug": "husqvarna-701-supermoto-2016-fd5c",
+ "file": "husqvarna-701-supermoto-2016-fd5c--n1.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b94b79a992674e15e1630dc635d4eef0bb6c4463ebcc03e6bea3cef5dfddd327",
+ "bytes": 116012,
+ "pixel_points": {
+  "peg": {
+   "x": 660.4,
+   "y": 739.7
+  },
+  "grip": {
+   "x": 949.1,
+   "y": 326.3
+  },
+  "seat": {
+   "x": 606.9,
+   "y": 399.0
+  },
+  "rearAxle": {
+   "x": 363.8,
+   "y": 746.9
+  },
+  "frontAxle": {
+   "x": 1241.4,
+   "y": 769.3
+  },
+  "rearGround": {
+   "x": 363.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1241.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 198.13035622399997,
+  "front_R": 175.70050457599996
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-701-supermoto-2016-fd5c-01.png",
+ "n": 1,
+ "label": "Husqvarna 701 Supermoto (2016)",
+ "source_url": "https://www.cyclechaos.com/images/1/12/Husqvarna-701-supermoto-2-2017-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Husqvarna_701_Supermoto",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.091,
+ "ratio": 0.89
+}

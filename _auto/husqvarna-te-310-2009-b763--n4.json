@@ -1,0 +1,57 @@
+{
+ "moto_id": "b7634998-0af7-49e0-a04b-3ddb2aeb9273",
+ "slug": "husqvarna-te-310-2009-b763",
+ "file": "husqvarna-te-310-2009-b763--n4.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "46278316aa3f3b377bed24fb22b9cdd360ae6297cef313100780c061112af614",
+ "bytes": 133258,
+ "pixel_points": {
+  "peg": {
+   "x": 622.8,
+   "y": 702.7
+  },
+  "grip": {
+   "x": 929.6,
+   "y": 263.4
+  },
+  "seat": {
+   "x": 565.9,
+   "y": 408.9
+  },
+  "rearAxle": {
+   "x": 307.5,
+   "y": 727.7
+  },
+  "frontAxle": {
+   "x": 1240.2,
+   "y": 716.8
+  },
+  "rearGround": {
+   "x": 307.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1240.2,
+   "y": 940.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6391752577319587,
+  "front_fit": 0.9269662921348315,
+  "rear_R": 217.2911697980726,
+  "front_R": 224.01151525574497
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "husqvarna-te-310-2009-b763-04.png",
+ "n": 4,
+ "label": "Husqvarna TE 310 (2009)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/8/8e/Husqvarna-te-310-2012-2012-3.jpg/1200px-Husqvarna-te-310-2012-2012-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Husqvarna_TE_310",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.668,
+ "ratio": 0.97
+}

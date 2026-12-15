@@ -1,0 +1,57 @@
+{
+ "moto_id": "17436740-ee67-4382-a84d-ff88e8d23c59",
+ "slug": "honda-gl1200-gold-wing-interstate-1990-1743",
+ "file": "honda-gl1200-gold-wing-interstate-1990-1743--n6.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8416eae2ab188208f5b3b023b2bbba8b2ba80c79b8aa268ba837cb05ad4fa2fb",
+ "bytes": 159246,
+ "pixel_points": {
+  "peg": {
+   "x": 698.6,
+   "y": 701.3
+  },
+  "grip": {
+   "x": 1005.5,
+   "y": 262.0
+  },
+  "seat": {
+   "x": 641.7,
+   "y": 488.5
+  },
+  "rearAxle": {
+   "x": 383.4,
+   "y": 723.8
+  },
+  "frontAxle": {
+   "x": 1316.1,
+   "y": 717.8
+  },
+  "rearGround": {
+   "x": 383.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1316.1,
+   "y": 939.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9504950495049505,
+  "front_fit": 0.9306930693069307,
+  "rear_R": 221.15327999999994,
+  "front_R": 221.15327999999994
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl1200-gold-wing-interstate-1990-1743-06.png",
+ "n": 6,
+ "label": "Honda GL1200 Gold Wing Interstate (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/7d/Honda-GL-1200-87.-inter.jpg/240px-Honda-GL-1200-87.-inter.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_GL1200_Gold_Wing_Interstate",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.553,
+ "ratio": 1.0
+}

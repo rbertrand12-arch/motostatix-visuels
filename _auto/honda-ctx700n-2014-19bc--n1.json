@@ -1,0 +1,57 @@
+{
+ "moto_id": "19bc434e-9ea1-4e03-88a3-55f9857b139c",
+ "slug": "honda-ctx700n-2014-19bc",
+ "file": "honda-ctx700n-2014-19bc--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3eb78462414650861862014ab4c3baaf109ac063a23ff402730b0caeaa95d933",
+ "bytes": 110364,
+ "pixel_points": {
+  "peg": {
+   "x": 922.4,
+   "y": 766.3
+  },
+  "grip": {
+   "x": 941.1,
+   "y": 346.6
+  },
+  "seat": {
+   "x": 596.0,
+   "y": 504.0
+  },
+  "rearAxle": {
+   "x": 344.2,
+   "y": 772.1
+  },
+  "frontAxle": {
+   "x": 1276.9,
+   "y": 779.2
+  },
+  "rearGround": {
+   "x": 344.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1276.9,
+   "y": 940.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 172.93034990881458,
+  "front_R": 161.59065483282674
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-ctx700n-2014-19bc-01.png",
+ "n": 1,
+ "label": "Honda CTX700N (2014)",
+ "source_url": "https://www.cyclechaos.com/images/4/43/Honda-CTX700N-14.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CTX700N",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.161,
+ "ratio": 0.93
+}

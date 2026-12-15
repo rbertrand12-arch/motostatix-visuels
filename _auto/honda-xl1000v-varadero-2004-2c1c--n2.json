@@ -1,0 +1,57 @@
+{
+ "moto_id": "2c1c4581-93d1-4248-91fb-6d990c577b9f",
+ "slug": "honda-xl1000v-varadero-2004-2c1c",
+ "file": "honda-xl1000v-varadero-2004-2c1c--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "73a75bd558521d062b9ef69bea72011dd2c94ee8062452027fcedc1e3eec5e18",
+ "bytes": 115766,
+ "pixel_points": {
+  "peg": {
+   "x": 648.5,
+   "y": 721.8
+  },
+  "grip": {
+   "x": 937.3,
+   "y": 308.5
+  },
+  "seat": {
+   "x": 595.0,
+   "y": 467.0
+  },
+  "rearAxle": {
+   "x": 351.9,
+   "y": 734.6
+  },
+  "frontAxle": {
+   "x": 1229.5,
+   "y": 745.9
+  },
+  "rearGround": {
+   "x": 351.9,
+   "y": 937.1
+  },
+  "frontGround": {
+   "x": 1229.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.996,
+  "rear_R": 202.58284916308054,
+  "front_R": 199.0900414188895
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xl1000v-varadero-2004-2c1c-02.png",
+ "n": 2,
+ "label": "Honda XL1000V Varadero (2004)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/5/58/Honda-varadero-2008-2008-3.jpg/240px-Honda-varadero-2008-2008-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.193,
+ "ratio": 0.98
+}
