@@ -1,0 +1,57 @@
+{
+ "moto_id": "372de664-87e5-4c9e-ac22-9edc6611af6e",
+ "slug": "yamaha-xmax-300-2021-372d",
+ "file": "yamaha-xmax-300-2021-372d--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e9c58cbb5cdc5febc3c09d99abfdf1c50f68dda6fdad1bb2751c37af0cf7fef7",
+ "bytes": 86204,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 750.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 307.7
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 460.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 793.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 783.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 146.19845614035086,
+  "front_R": 161.19316959064324
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xmax-300-2021-372d-02.png",
+ "n": 2,
+ "label": "Yamaha CZD300-A SP (2021)",
+ "source_url": "https://www.motorcycle-specs.net/SpecImages/2020-yamaha-x-max-300-ca27d286-lg.webp",
+ "source_page": "https://www.motorcycle-specs.net/make/yamaha/x-max-300/2020",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.103,
+ "ratio": 0.91
+}

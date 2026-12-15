@@ -1,0 +1,25 @@
+{
+ "slug": "yamaha-xmax-300-2023-69ea",
+ "id": "69ea86d6-783f-4063-a0bc-7d758b4f53c3",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Yamaha%20XMAX300_2022.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1093,
+   "h": 711
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2020-yamaha-x-max-300-ca27d286-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/yamaha/x-max-300/2020",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}
