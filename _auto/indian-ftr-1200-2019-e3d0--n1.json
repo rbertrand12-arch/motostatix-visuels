@@ -1,0 +1,57 @@
+{
+ "moto_id": "e3d00968-ef31-4121-a5c8-a197422ea5af",
+ "slug": "indian-ftr-1200-2019-e3d0",
+ "file": "indian-ftr-1200-2019-e3d0--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "941f4cad7a6b84a581d17110f63a4e65496af360d7a7cc8602f7843368feb394",
+ "bytes": 115860,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 696.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 243.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 707.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9565217391304348,
+  "rear_R": 219.56333858267715,
+  "front_R": 237.22935433070865
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-ftr-1200-2019-e3d0-01.png",
+ "n": 1,
+ "label": "Indian FTR 1200 (2019)",
+ "source_url": "https://motonomics.com/img/bikes/Indian_FTR1200_2019.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.523,
+ "ratio": 0.93
+}
