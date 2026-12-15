@@ -1,0 +1,57 @@
+{
+ "moto_id": "98d96513-8aaa-4bcd-a812-b17d84149e6f",
+ "slug": "mv-agusta-brutale-1000-rr-2020-98d9",
+ "file": "mv-agusta-brutale-1000-rr-2020-98d9--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fce7a335a4d736d739a681f3440f3446a97e5e253d9d7f399efa69f10bcd1898",
+ "bytes": 118938,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 730.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 277.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 383.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 748.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.82894605809128,
+  "front_R": 191.50924481327797
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-brutale-1000-rr-2020-98d9-01.png",
+ "n": 1,
+ "label": "MV Agusta Brutale 1000 RR (2020)",
+ "source_url": "https://motonomics.com/img/bikes/MVAgusta_Brutale1000RR_2020.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.659,
+ "ratio": 0.97
+}

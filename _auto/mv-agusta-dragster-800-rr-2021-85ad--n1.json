@@ -1,0 +1,57 @@
+{
+ "moto_id": "85adc5ca-8d6b-428d-92c8-f4915b8ec984",
+ "slug": "mv-agusta-dragster-800-rr-2021-85ad",
+ "file": "mv-agusta-dragster-800-rr-2021-85ad--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "98a339735a72612b635340bfa419e27c8a50a652e138d6ff14f5e2c1f6503053",
+ "bytes": 157094,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 721.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 268.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 374.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 724.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 758.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 216.76245086705197,
+  "front_R": 186.19338728323694
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-dragster-800-rr-2021-85ad-01.png",
+ "n": 1,
+ "label": "MV Agusta Dragster RR (2021)",
+ "source_url": "https://motonomics.com/img/bikes/MVAgusta_Dragster800RR_2017.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.462,
+ "ratio": 0.86
+}
