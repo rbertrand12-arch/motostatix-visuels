@@ -1,0 +1,57 @@
+{
+ "moto_id": "f2817605-6cea-454d-84d1-4c7214021eb1",
+ "slug": "kawasaki-ninja-zx-4r-2024-f281",
+ "file": "kawasaki-ninja-zx-4r-2024-f281--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b292ea44b48488b62bb6a7f107907d589afecf19a607e16cef217b1c3fd8060f",
+ "bytes": 124904,
+ "pixel_points": {
+  "peg": {
+   "x": 618.5,
+   "y": 737.0
+  },
+  "grip": {
+   "x": 925.3,
+   "y": 297.7
+  },
+  "seat": {
+   "x": 561.6,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 303.2,
+   "y": 750.4
+  },
+  "frontAxle": {
+   "x": 1235.9,
+   "y": 762.8
+  },
+  "rearGround": {
+   "x": 303.2,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1235.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.4716373806881,
+  "front_R": 182.19026184239732
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-ninja-zx-4r-2024-f281-04.png",
+ "n": 4,
+ "label": "Kawasaki Ninja ZX-4R (2024)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/157241/ninja-zx-4r-left-side-view.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/kawasaki-bikes/ninja-zx-4r/images/ninja-zx-4r-right-side-view-597983/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.093,
+ "ratio": 0.96
+}

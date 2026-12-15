@@ -1,0 +1,57 @@
+{
+ "moto_id": "f2817605-6cea-454d-84d1-4c7214021eb1",
+ "slug": "kawasaki-ninja-zx-4r-2024-f281",
+ "file": "kawasaki-ninja-zx-4r-2024-f281--n9.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6ae91cdcd71d01b15567b7c149010b72675e6cdb2c20d6a8a943d896a213016a",
+ "bytes": 129956,
+ "pixel_points": {
+  "peg": {
+   "x": 619.7,
+   "y": 721.9
+  },
+  "grip": {
+   "x": 926.5,
+   "y": 282.6
+  },
+  "seat": {
+   "x": 562.8,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 304.4,
+   "y": 738.7
+  },
+  "frontAxle": {
+   "x": 1237.1,
+   "y": 744.2
+  },
+  "rearGround": {
+   "x": 304.4,
+   "y": 942.2
+  },
+  "frontGround": {
+   "x": 1237.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 203.54667910313898,
+  "front_R": 200.75836843049325
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-ninja-zx-4r-2024-f281-09.png",
+ "n": 9,
+ "label": "Kawasaki Ninja ZX-4R (2024)",
+ "source_url": "https://www.motoplanete.com/kawasaki/millesimes/Kawasaki-Ninja-400-ZX-4R-2023/2027_1_noir_black.webp",
+ "source_page": "https://www.motoplanete.com/kawasaki/9754/Ninja-ZX-4R-400-2024/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.25,
+ "ratio": 0.99
+}

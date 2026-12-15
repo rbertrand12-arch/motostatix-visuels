@@ -1,0 +1,57 @@
+{
+ "moto_id": "6aa5b51e-7fef-4348-ba97-67ad81172e43",
+ "slug": "yamaha-tracer-9-gt-2023-6aa5",
+ "file": "yamaha-tracer-9-gt-2023-6aa5--n3.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fe5707793dce8bbc026e3e2a3c774742f1d0400d527a45e0f5ced61ea72be17f",
+ "bytes": 140638,
+ "pixel_points": {
+  "peg": {
+   "x": 644.7,
+   "y": 754.9
+  },
+  "grip": {
+   "x": 942.3,
+   "y": 328.8
+  },
+  "seat": {
+   "x": 589.5,
+   "y": 443.0
+  },
+  "rearAxle": {
+   "x": 338.9,
+   "y": 775.2
+  },
+  "frontAxle": {
+   "x": 1243.6,
+   "y": 772.5
+  },
+  "rearGround": {
+   "x": 338.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1243.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 169.7592881941921,
+  "front_R": 172.45388007029038
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-tracer-9-gt-2023-6aa5-03.png",
+ "n": 3,
+ "label": "Yamaha Tracer 9 GT (2023)",
+ "source_url": "https://live.staticflickr.com/65535/52789154963_51482261f6_b.jpg",
+ "source_page": "https://www.motoplanete.com/yamaha/9684/Tracer-9-GT-2023/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.293,
+ "ratio": 1.0
+}
