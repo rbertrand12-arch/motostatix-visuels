@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b450913-da55-4c03-908e-783235ed86fd",
+ "slug": "honda-crf300-rally-2021-7b45",
+ "file": "honda-crf300-rally-2021-7b45--n1.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "467d951a240b3233dc2c2f560129b920bce85a8b4d2f075feb35ed516d16b324",
+ "bytes": 146660,
+ "pixel_points": {
+  "peg": {
+   "x": 646.9,
+   "y": 705.2
+  },
+  "grip": {
+   "x": 944.5,
+   "y": 279.1
+  },
+  "seat": {
+   "x": 591.7,
+   "y": 379.0
+  },
+  "rearAxle": {
+   "x": 341.1,
+   "y": 731.1
+  },
+  "frontAxle": {
+   "x": 1245.8,
+   "y": 717.3
+  },
+  "rearGround": {
+   "x": 341.1,
+   "y": 938.1
+  },
+  "frontGround": {
+   "x": 1245.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.9878106539561,
+  "front_R": 227.68659171935172
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf300-rally-2021-7b45-01.png",
+ "n": 1,
+ "label": "Honda CRF300 Rally (2021)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/179253/crf300-rally-right-side-view.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/honda-bikes/crf300-rally/images/crf300-rally-right-side-view-604545/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.046,
+ "ratio": 0.91
+}

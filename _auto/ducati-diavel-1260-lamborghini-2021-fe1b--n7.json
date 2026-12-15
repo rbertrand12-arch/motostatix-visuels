@@ -1,0 +1,57 @@
+{
+ "moto_id": "fe1b94bd-e029-4f2f-bb49-53fed2f0990e",
+ "slug": "ducati-diavel-1260-lamborghini-2021-fe1b",
+ "file": "ducati-diavel-1260-lamborghini-2021-fe1b--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b602b2ea1a0614d19ae331a8df8924f6acc5961badf919146332278e9ee4d24d",
+ "bytes": 113164,
+ "pixel_points": {
+  "peg": {
+   "x": 850.3,
+   "y": 763.2
+  },
+  "grip": {
+   "x": 867.8,
+   "y": 368.3
+  },
+  "seat": {
+   "x": 543.1,
+   "y": 552.6
+  },
+  "rearAxle": {
+   "x": 306.2,
+   "y": 774.2
+  },
+  "frontAxle": {
+   "x": 1183.7,
+   "y": 769.7
+  },
+  "rearGround": {
+   "x": 306.2,
+   "y": 940.5
+  },
+  "frontGround": {
+   "x": 1183.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.29968753872467,
+  "front_R": 175.2888598381152
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-diavel-1260-lamborghini-2021-fe1b-07.png",
+ "n": 7,
+ "label": "Ducati Diavel 1260 Lamborghini (2021)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/50888/ducati-diavel-1260-right-side-view88.jpeg?wm=3&q=80",
+ "source_page": "https://www.bikewale.com/ducati-bikes/diavel-1260/images/diavel-1260-right-side-view-226259/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.087,
+ "ratio": 0.97
+}

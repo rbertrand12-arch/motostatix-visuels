@@ -1,0 +1,57 @@
+{
+ "moto_id": "504bf189-e867-478a-ad91-877701a8b102",
+ "slug": "mash-six-hundred-650-2022",
+ "file": "mash-six-hundred-650-2022--n9.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e2481ef408d15ab7ada5ff94bc50e77035a64418475f8095acffba1b1c36b878",
+ "bytes": 144192,
+ "pixel_points": {
+  "peg": {
+   "x": 640.3,
+   "y": 746.9
+  },
+  "grip": {
+   "x": 911.9,
+   "y": 358.0
+  },
+  "seat": {
+   "x": 589.9,
+   "y": 470.0
+  },
+  "rearAxle": {
+   "x": 361.2,
+   "y": 779.5
+  },
+  "frontAxle": {
+   "x": 1186.9,
+   "y": 748.9
+  },
+  "rearGround": {
+   "x": 361.2,
+   "y": 942.5
+  },
+  "frontGround": {
+   "x": 1186.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 162.9762082611269,
+  "front_R": 196.0807505641683
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mash-six-hundred-650-2022-09.png",
+ "n": 9,
+ "label": "Mash Six Hundred 650 (2022)",
+ "source_url": "https://live.staticflickr.com/65535/52789300903_29e530ddcc_b.jpg",
+ "source_page": "https://www.motoplanete.com/mash/9306/650-Six-Hundred-2022/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.02,
+ "ratio": 0.83
+}

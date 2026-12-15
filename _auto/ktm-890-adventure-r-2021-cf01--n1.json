@@ -1,0 +1,57 @@
+{
+ "moto_id": "cf01f58d-ed88-4099-bc14-5975b6b4529d",
+ "slug": "ktm-890-adventure-r-2021-cf01",
+ "file": "ktm-890-adventure-r-2021-cf01--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "014577a52b6438b39153e8706ddd96bd3ea9bf3dfc07517222dc1f68e7b51ab9",
+ "bytes": 117880,
+ "pixel_points": {
+  "peg": {
+   "x": 659.7,
+   "y": 745.0
+  },
+  "grip": {
+   "x": 939.7,
+   "y": 344.1
+  },
+  "seat": {
+   "x": 607.7,
+   "y": 449.0
+  },
+  "rearAxle": {
+   "x": 371.9,
+   "y": 776.9
+  },
+  "frontAxle": {
+   "x": 1223.2,
+   "y": 748.9
+  },
+  "rearGround": {
+   "x": 371.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1223.2,
+   "y": 938.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 168.069502732112,
+  "front_R": 189.8562901233117
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-890-adventure-r-2021-cf01-01.png",
+ "n": 1,
+ "label": "KTM 890 Adventure R (2021)",
+ "source_url": "https://media.zigcdn.com/media/model/2026/Sep/ktm-390-adventure-right-side-view.jpg",
+ "source_page": "https://media.zigcdn.com/media/model/2026/Sep/ktm-390-adventure-right-side-view.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.051,
+ "ratio": 0.89
+}

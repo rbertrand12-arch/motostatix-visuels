@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b450913-da55-4c03-908e-783235ed86fd",
+ "slug": "honda-crf300-rally-2021-7b45",
+ "file": "honda-crf300-rally-2021-7b45--n3.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "938170f17e794e297b3bc803a24015162565955b7007a768b402bc192d4c52ee",
+ "bytes": 132426,
+ "pixel_points": {
+  "peg": {
+   "x": 651.0,
+   "y": 702.8
+  },
+  "grip": {
+   "x": 939.7,
+   "y": 289.5
+  },
+  "seat": {
+   "x": 597.4,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 354.4,
+   "y": 728.0
+  },
+  "frontAxle": {
+   "x": 1231.9,
+   "y": 714.4
+  },
+  "rearGround": {
+   "x": 354.4,
+   "y": 938.2
+  },
+  "frontGround": {
+   "x": 1231.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 210.20944997476883,
+  "front_R": 230.5522999723271
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf300-rally-2021-7b45-03.png",
+ "n": 3,
+ "label": "Honda CRF300 Rally (2021)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/honda-crf300-rally-21-01.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_crf300_rally_21.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.095,
+ "ratio": 0.91
+}

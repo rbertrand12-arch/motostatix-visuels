@@ -1,0 +1,57 @@
+{
+ "moto_id": "a81cd90e-47a9-4012-a2a9-078ea8119e22",
+ "slug": "zontes-350-e-2023",
+ "file": "zontes-350-e-2023--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "95c71d90dbc6bb26c59b396d20b7e93fd8d33d0fd7a8ff84c976bc3c52f673c6",
+ "bytes": 149734,
+ "pixel_points": {
+  "peg": {
+   "x": 871.9,
+   "y": 706.0
+  },
+  "grip": {
+   "x": 922.9,
+   "y": 314.5
+  },
+  "seat": {
+   "x": 667.6,
+   "y": 392.5
+  },
+  "rearAxle": {
+   "x": 378.1,
+   "y": 747.0
+  },
+  "frontAxle": {
+   "x": 1229.4,
+   "y": 733.2
+  },
+  "rearGround": {
+   "x": 378.1,
+   "y": 936.7
+  },
+  "frontGround": {
+   "x": 1229.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.7758404121972,
+  "front_R": 211.77883640201716
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "zontes-350-e-2023-01.png",
+ "n": 1,
+ "label": "Zontes 350 E (2023)",
+ "source_url": "https://live.staticflickr.com/65535/53916957606_693c712570_b.jpg",
+ "source_page": "https://www.motoplanete.com/zontes/10737/350-T-2023/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.078,
+ "ratio": 0.9
+}

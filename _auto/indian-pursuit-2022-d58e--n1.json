@@ -1,0 +1,57 @@
+{
+ "moto_id": "d58e07e8-9e0a-4e43-948b-4ae370a2cbe3",
+ "slug": "indian-pursuit-2022-d58e",
+ "file": "indian-pursuit-2022-d58e--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "80bca3f1668830b55ca9cb256fe62b85aade8ef613b0a40294e01a064fe2a3cc",
+ "bytes": 121142,
+ "pixel_points": {
+  "peg": {
+   "x": 690.9,
+   "y": 752.5
+  },
+  "grip": {
+   "x": 997.8,
+   "y": 313.2
+  },
+  "seat": {
+   "x": 634.0,
+   "y": 458.7
+  },
+  "rearAxle": {
+   "x": 375.7,
+   "y": 772.9
+  },
+  "frontAxle": {
+   "x": 1308.3,
+   "y": 771.2
+  },
+  "rearGround": {
+   "x": 375.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1308.3,
+   "y": 943.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 172.08301107011067,
+  "front_R": 172.08301107011067
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-pursuit-2022-d58e-01.png",
+ "n": 1,
+ "label": "Indian Pursuit (2022)",
+ "source_url": "https://media.zigcdn.com/media/model/2026/Jan/indian-pursuit-limited-02-right-side-view.jpg",
+ "source_page": "https://media.zigcdn.com/media/model/2026/Jan/indian-pursuit-limited-02-right-side-view.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.258,
+ "ratio": 1.0
+}

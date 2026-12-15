@@ -1,0 +1,57 @@
+{
+ "moto_id": "6410eeda-24b3-40cf-b534-164afe9d1dee",
+ "slug": "ktm-890-adventure-2021-6410",
+ "file": "ktm-890-adventure-2021-6410--n4.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "07bd2a057e0cb9d66a912b882d333396de7b1aa976eff8710566ebed5f8f533f",
+ "bytes": 184412,
+ "pixel_points": {
+  "peg": {
+   "x": 630.7,
+   "y": 748.1
+  },
+  "grip": {
+   "x": 919.4,
+   "y": 334.7
+  },
+  "seat": {
+   "x": 577.2,
+   "y": 459.0
+  },
+  "rearAxle": {
+   "x": 334.1,
+   "y": 771.8
+  },
+  "frontAxle": {
+   "x": 1211.6,
+   "y": 761.2
+  },
+  "rearGround": {
+   "x": 334.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1211.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.2158281598066,
+  "front_R": 183.82087886346824
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-890-adventure-2021-6410-04.png",
+ "n": 4,
+ "label": "KTM 890 Adventure (2021)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/176371/890-adventure-r-right-side-view-2.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/ktm-bikes/890-adventure-r/images/890-adventure-r-right-side-view-720291/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.122,
+ "ratio": 0.94
+}
