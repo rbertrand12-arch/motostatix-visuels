@@ -1,0 +1,57 @@
+{
+ "moto_id": "d66af8db-e3b3-40fc-bfba-e551d9f3bc48",
+ "slug": "bmw-r-1100-gs-1994-d66a",
+ "file": "bmw-r-1100-gs-1994-d66a--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "44999a9e20b025fd6f4c8ea63cd25e242e7995fc2281fd73b6b73efdaea615b4",
+ "bytes": 113286,
+ "pixel_points": {
+  "peg": {
+   "x": 626.5,
+   "y": 715.9
+  },
+  "grip": {
+   "x": 933.3,
+   "y": 276.6
+  },
+  "seat": {
+   "x": 569.6,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 311.2,
+   "y": 744.7
+  },
+  "frontAxle": {
+   "x": 1243.9,
+   "y": 726.2
+  },
+  "rearGround": {
+   "x": 311.2,
+   "y": 940.7
+  },
+  "frontGround": {
+   "x": 1243.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.05667777608528,
+  "front_R": 218.7878867936024
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1100-gs-1994-d66a-01.png",
+ "n": 1,
+ "label": "BMW R 1100 GS (1994)",
+ "source_url": "https://www.cyclechaos.com/images/c/ce/1994-BMW-R1100GS.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1100GS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.099,
+ "ratio": 0.9
+}

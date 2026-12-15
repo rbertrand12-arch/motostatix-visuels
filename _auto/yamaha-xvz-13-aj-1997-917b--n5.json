@@ -1,0 +1,57 @@
+{
+ "moto_id": "917bd295-868e-4b1e-a369-933ce8bee916",
+ "slug": "yamaha-xvz-13-aj-1997-917b",
+ "file": "yamaha-xvz-13-aj-1997-917b--n5.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a4593a6a95ad34fda3b9408f8a42eab2c30b6ca94ad6301585f07ee249970c06",
+ "bytes": 151296,
+ "pixel_points": {
+  "peg": {
+   "x": 703.6,
+   "y": 749.1
+  },
+  "grip": {
+   "x": 1010.5,
+   "y": 309.8
+  },
+  "seat": {
+   "x": 646.8,
+   "y": 529.0
+  },
+  "rearAxle": {
+   "x": 388.4,
+   "y": 767.3
+  },
+  "frontAxle": {
+   "x": 1321.1,
+   "y": 770.1
+  },
+  "rearGround": {
+   "x": 388.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1321.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.65522285714283,
+  "front_R": 174.87935999999996
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xvz-13-aj-1997-917b-05.png",
+ "n": 5,
+ "label": "Yamaha XVZ 13 AJ (1997)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/b/bd/Yamaha-royal-star-2013-2013-0.jpg/1200px-Yamaha-royal-star-2013-2013-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_Royal_Star",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.239,
+ "ratio": 0.98
+}

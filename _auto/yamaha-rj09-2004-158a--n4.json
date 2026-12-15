@@ -1,0 +1,57 @@
+{
+ "moto_id": "158a008b-033f-4a0d-bb62-15634ab2cf06",
+ "slug": "yamaha-rj09-2004-158a",
+ "file": "yamaha-rj09-2004-158a--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6ca792a353205491135ee5167812b10cc53aaeed2350a8a62c0d63b3d144ef12",
+ "bytes": 125250,
+ "pixel_points": {
+  "peg": {
+   "x": 654.0,
+   "y": 722.1
+  },
+  "grip": {
+   "x": 960.8,
+   "y": 282.8
+  },
+  "seat": {
+   "x": 597.1,
+   "y": 408.0
+  },
+  "rearAxle": {
+   "x": 338.7,
+   "y": 745.4
+  },
+  "frontAxle": {
+   "x": 1271.4,
+   "y": 738.1
+  },
+  "rearGround": {
+   "x": 338.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1271.4,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 199.6000458221872,
+  "front_R": 205.4706354051927
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-rj09-2004-158a-04.png",
+ "n": 4,
+ "label": "Yamaha RJ09 (2004)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/3b/Yamaha-R6-99.jpg/120px-Yamaha-R6-99.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.226,
+ "ratio": 0.97
+}

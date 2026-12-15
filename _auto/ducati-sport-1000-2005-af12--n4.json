@@ -1,0 +1,57 @@
+{
+ "moto_id": "af12dfa5-a824-4da2-bd5c-a2b8845cbaeb",
+ "slug": "ducati-sport-1000-2005-af12",
+ "file": "ducati-sport-1000-2005-af12--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "404042966c35e23abd3c018cdba285cad81954963eda52ec015af3e982a3bce1",
+ "bytes": 127782,
+ "pixel_points": {
+  "peg": {
+   "x": 668.8,
+   "y": 761.4
+  },
+  "grip": {
+   "x": 975.7,
+   "y": 322.1
+  },
+  "seat": {
+   "x": 611.9,
+   "y": 467.6
+  },
+  "rearAxle": {
+   "x": 353.6,
+   "y": 770.1
+  },
+  "frontAxle": {
+   "x": 1286.3,
+   "y": 791.9
+  },
+  "rearGround": {
+   "x": 353.6,
+   "y": 936.3
+  },
+  "frontGround": {
+   "x": 1286.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.2003139976553,
+  "front_R": 153.07923657678776
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-sport-1000-2005-af12-04.png",
+ "n": 4,
+ "label": "Ducati Sport 1000 (2005)",
+ "source_url": "https://farm5.staticflickr.com/4209/35196432081_f74f5c9041_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/3592/SportClassic-1000-Sport-2006/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.108,
+ "ratio": 0.92
+}

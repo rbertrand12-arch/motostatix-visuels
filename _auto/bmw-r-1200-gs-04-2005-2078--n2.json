@@ -1,0 +1,57 @@
+{
+ "moto_id": "20782ddb-e71c-4fdc-ba6f-2ee5430fe46c",
+ "slug": "bmw-r-1200-gs-04-2005-2078",
+ "file": "bmw-r-1200-gs-04-2005-2078--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4d83dee50a6e10a63fc1dd5fb5b105fc41dbe43096e02a14dfab6228047209ab",
+ "bytes": 132414,
+ "pixel_points": {
+  "peg": {
+   "x": 693.7,
+   "y": 721.4
+  },
+  "grip": {
+   "x": 982.4,
+   "y": 308.1
+  },
+  "seat": {
+   "x": 640.2,
+   "y": 424.0
+  },
+  "rearAxle": {
+   "x": 397.1,
+   "y": 749.8
+  },
+  "frontAxle": {
+   "x": 1274.7,
+   "y": 729.8
+  },
+  "rearGround": {
+   "x": 397.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1274.7,
+   "y": 940.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 195.15409769574907,
+  "front_R": 210.16595136465284
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1200-gs-04-2005-2078-02.png",
+ "n": 2,
+ "label": "BMW R 1200 GS 04 (2005)",
+ "source_url": "https://www.cyclechaos.com/images/4/4e/Bmw-r1200gs-2006-2006-4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1200GS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.122,
+ "ratio": 0.93
+}

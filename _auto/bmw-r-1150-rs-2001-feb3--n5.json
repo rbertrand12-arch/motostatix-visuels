@@ -1,0 +1,57 @@
+{
+ "moto_id": "feb3915a-f739-48f1-a85a-884917cc694a",
+ "slug": "bmw-r-1150-rs-2001-feb3",
+ "file": "bmw-r-1150-rs-2001-feb3--n5.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6b6512448e89c533fc489ed08ee0b33a7918ef9a1139989d988095c25c97371d",
+ "bytes": 127484,
+ "pixel_points": {
+  "peg": {
+   "x": 647.9,
+   "y": 745.4
+  },
+  "grip": {
+   "x": 954.8,
+   "y": 306.1
+  },
+  "seat": {
+   "x": 591.0,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 332.7,
+   "y": 764.0
+  },
+  "frontAxle": {
+   "x": 1265.4,
+   "y": 766.0
+  },
+  "rearGround": {
+   "x": 332.7,
+   "y": 938.9
+  },
+  "frontGround": {
+   "x": 1265.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.94292937840783,
+  "front_R": 179.01136959651032
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1150-rs-2001-feb3-05.png",
+ "n": 5,
+ "label": "BMW R 1150 RS (2001)",
+ "source_url": "https://www.cyclechaos.com/images/1/1c/Bmw-r1150rs-2003-2003-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1150RS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.218,
+ "ratio": 0.98
+}

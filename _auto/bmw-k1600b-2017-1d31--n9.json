@@ -1,0 +1,57 @@
+{
+ "moto_id": "1d314fc1-3c5c-4bb1-a1ce-9b818d1e0860",
+ "slug": "bmw-k1600b-2017-1d31",
+ "file": "bmw-k1600b-2017-1d31--n9.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2e2c5e7fd1bda501c97dfadf324a60e1edd48846f6bc98c7869f0819df76423c",
+ "bytes": 122292,
+ "pixel_points": {
+  "peg": {
+   "x": 694.2,
+   "y": 673.2
+  },
+  "grip": {
+   "x": 991.8,
+   "y": 247.1
+  },
+  "seat": {
+   "x": 639.0,
+   "y": 388.2
+  },
+  "rearAxle": {
+   "x": 388.4,
+   "y": 693.6
+  },
+  "frontAxle": {
+   "x": 1293.1,
+   "y": 690.9
+  },
+  "rearGround": {
+   "x": 388.4,
+   "y": 940.1
+  },
+  "frontGround": {
+   "x": 1293.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8,
+  "front_fit": 0.7511737089201878,
+  "rear_R": 246.51477449591275,
+  "front_R": 254.1389427792915
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-k1600b-2017-1d31-09.png",
+ "n": 9,
+ "label": "BMW K1600B (2017)",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2017/01/2017-BMW-K1600B5.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2017/2017-bmw-k1600b",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.818,
+ "ratio": 0.97
+}

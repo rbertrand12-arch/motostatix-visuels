@@ -1,0 +1,57 @@
+{
+ "moto_id": "ca0e538a-eefe-425f-a537-e0180eb649b9",
+ "slug": "bmw-f-650-gs-2000-ca0e",
+ "file": "bmw-f-650-gs-2000-ca0e--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8f25490df45d003e2ca86740a754167ec6663310e56e80d494d46cce92d2a6bd",
+ "bytes": 128548,
+ "pixel_points": {
+  "peg": {
+   "x": 621.6,
+   "y": 722.3
+  },
+  "grip": {
+   "x": 928.4,
+   "y": 283.0
+  },
+  "seat": {
+   "x": 564.7,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 306.3,
+   "y": 746.2
+  },
+  "frontAxle": {
+   "x": 1239.0,
+   "y": 737.6
+  },
+  "rearGround": {
+   "x": 306.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1239.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 198.78178989961387,
+  "front_R": 207.4244764169884
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-f-650-gs-2000-ca0e-04.png",
+ "n": 4,
+ "label": "BMW F 650 GS (2000)",
+ "source_url": "https://www.cyclechaos.com/images/e/ed/Bmw-f650-2003-2003-3_BHbbG53.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_F650GS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.213,
+ "ratio": 0.96
+}

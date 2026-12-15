@@ -1,0 +1,57 @@
+{
+ "moto_id": "e5a3f534-cea7-4426-9a31-7a7377089750",
+ "slug": "triumph-daytona-955i-ss-2006-e5a3",
+ "file": "triumph-daytona-955i-ss-2006-e5a3--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "efe0c505612d13a2d66beb297b6fc557de65b34677ed7f75fc7a36350f8b5d6c",
+ "bytes": 148590,
+ "pixel_points": {
+  "peg": {
+   "x": 654.5,
+   "y": 730.3
+  },
+  "grip": {
+   "x": 961.3,
+   "y": 291.0
+  },
+  "seat": {
+   "x": 597.6,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 339.2,
+   "y": 751.3
+  },
+  "frontAxle": {
+   "x": 1271.9,
+   "y": 748.5
+  },
+  "rearGround": {
+   "x": 339.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1271.9,
+   "y": 939.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.69632650112862,
+  "front_R": 190.8891333634311
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-daytona-955i-ss-2006-e5a3-01.png",
+ "n": 1,
+ "label": "Triumph Daytona 955I SS (2006)",
+ "source_url": "https://www.cyclechaos.com/images/7/78/2002-Triumph-Daytona-955i.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Triumph_Daytona_955i",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.233,
+ "ratio": 0.99
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "f0d33c90-c630-4625-b822-183745349dc4",
+ "slug": "aprilia-rsv-1000-1999-f0d3",
+ "file": "aprilia-rsv-1000-1999-f0d3--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c3c3175d35f48cab0f59b466d93fb11e22c09c4de8ed4b430416af1af8a7de5a",
+ "bytes": 162022,
+ "pixel_points": {
+  "peg": {
+   "x": 656.6,
+   "y": 752.8
+  },
+  "grip": {
+   "x": 963.5,
+   "y": 313.6
+  },
+  "seat": {
+   "x": 599.7,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 341.4,
+   "y": 760.8
+  },
+  "frontAxle": {
+   "x": 1274.0,
+   "y": 784.1
+  },
+  "rearGround": {
+   "x": 341.4,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1274.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.09156213393865,
+  "front_R": 160.91812467650394
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-rsv-1000-1999-f0d3-02.png",
+ "n": 2,
+ "label": "Aprilia RSV 1000 (1999)",
+ "source_url": "https://farm5.staticflickr.com/4199/35150794992_ea7d95e480_b.jpg",
+ "source_page": "https://www.motoplanete.com/aprilia/552/RSV-1000-1999/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.097,
+ "ratio": 0.88
+}

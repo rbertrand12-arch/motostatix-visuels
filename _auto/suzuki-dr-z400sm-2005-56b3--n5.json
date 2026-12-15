@@ -1,0 +1,57 @@
+{
+ "moto_id": "56b3bc1e-ff55-434d-ac7e-471c15c988b0",
+ "slug": "suzuki-dr-z400sm-2005-56b3",
+ "file": "suzuki-dr-z400sm-2005-56b3--n5.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cc527f250bcdc9f68a6c0bc7649d5811e1a564dd472a7b160cdbeeb8ef7c9612",
+ "bytes": 135386,
+ "pixel_points": {
+  "peg": {
+   "x": 670.4,
+   "y": 748.3
+  },
+  "grip": {
+   "x": 977.2,
+   "y": 309.0
+  },
+  "seat": {
+   "x": 613.5,
+   "y": 454.5
+  },
+  "rearAxle": {
+   "x": 355.1,
+   "y": 758.5
+  },
+  "frontAxle": {
+   "x": 1287.8,
+   "y": 777.3
+  },
+  "rearGround": {
+   "x": 355.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1287.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 184.4420515955056,
+  "front_R": 167.67459235955056
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-dr-z400sm-2005-56b3-05.png",
+ "n": 5,
+ "label": "Suzuki DR-Z400SM (2005)",
+ "source_url": "https://farm5.staticflickr.com/4265/35210124082_292e0ae519_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/709/DR-Z-400-SM-2005/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.142,
+ "ratio": 0.91
+}

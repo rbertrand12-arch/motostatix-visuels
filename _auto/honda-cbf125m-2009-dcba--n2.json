@@ -1,0 +1,57 @@
+{
+ "moto_id": "dcbad224-f2d5-44ef-9f33-7a535349dee4",
+ "slug": "honda-cbf125m-2009-dcba",
+ "file": "honda-cbf125m-2009-dcba--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "79e95b45f32670af96b3a0c4702aab47ee2c809f9766016c6551d9185347a254",
+ "bytes": 131842,
+ "pixel_points": {
+  "peg": {
+   "x": 649.9,
+   "y": 710.6
+  },
+  "grip": {
+   "x": 938.6,
+   "y": 297.2
+  },
+  "seat": {
+   "x": 596.4,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 353.3,
+   "y": 727.8
+  },
+  "frontAxle": {
+   "x": 1230.9,
+   "y": 730.2
+  },
+  "rearGround": {
+   "x": 353.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1230.9,
+   "y": 942.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 217.232009069097,
+  "front_R": 212.29491795389023
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbf125m-2009-dcba-02.png",
+ "n": 2,
+ "label": "Honda CBF125M (2009)",
+ "source_url": "https://farm5.staticflickr.com/4200/34963165395_1a8accbe49_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/368/CBF-125-2009/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.181,
+ "ratio": 0.98
+}

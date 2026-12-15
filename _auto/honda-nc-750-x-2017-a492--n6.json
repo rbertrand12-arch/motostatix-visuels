@@ -1,0 +1,57 @@
+{
+ "moto_id": "a4921b7c-2868-48cf-986f-0858c99dafd7",
+ "slug": "honda-nc-750-x-2017-a492",
+ "file": "honda-nc-750-x-2017-a492--n6.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9cd8eb9f9743fe73311d271faf75bdf26b3da53c8d18800d362ad25b6ac33f02",
+ "bytes": 118848,
+ "pixel_points": {
+  "peg": {
+   "x": 634.3,
+   "y": 740.5
+  },
+  "grip": {
+   "x": 941.1,
+   "y": 301.2
+  },
+  "seat": {
+   "x": 577.4,
+   "y": 434.0
+  },
+  "rearAxle": {
+   "x": 319.0,
+   "y": 747.6
+  },
+  "frontAxle": {
+   "x": 1251.7,
+   "y": 772.6
+  },
+  "rearGround": {
+   "x": 319.0,
+   "y": 936.7
+  },
+  "frontGround": {
+   "x": 1251.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.0399837853949,
+  "front_R": 172.35998521609534
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nc-750-x-2017-a492-06.png",
+ "n": 6,
+ "label": "Honda NC 750 X (2017)",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2017/01/2017-Honda-NC750X5-small.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2017/2017-honda-nc750x",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.021,
+ "ratio": 0.91
+}

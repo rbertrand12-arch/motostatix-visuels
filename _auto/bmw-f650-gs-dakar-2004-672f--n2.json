@@ -1,0 +1,57 @@
+{
+ "moto_id": "672f5cf4-dc09-424a-bec1-acd85e195af5",
+ "slug": "bmw-f650-gs-dakar-2004-672f",
+ "file": "bmw-f650-gs-dakar-2004-672f--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bd419d9b01ebda4b5bac7e3b635206d9f8a4c4295db5b14872fa30debfb1a5b9",
+ "bytes": 129514,
+ "pixel_points": {
+  "peg": {
+   "x": 623.5,
+   "y": 721.1
+  },
+  "grip": {
+   "x": 921.1,
+   "y": 295.0
+  },
+  "seat": {
+   "x": 568.3,
+   "y": 401.0
+  },
+  "rearAxle": {
+   "x": 317.7,
+   "y": 752.5
+  },
+  "frontAxle": {
+   "x": 1222.4,
+   "y": 727.8
+  },
+  "rearGround": {
+   "x": 317.7,
+   "y": 936.8
+  },
+  "frontGround": {
+   "x": 1222.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 184.24169574711246,
+  "front_R": 217.24020841823707
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-f650-gs-dakar-2004-672f-02.png",
+ "n": 2,
+ "label": "BMW F650 GS Dakar (2004)",
+ "source_url": "https://www.cyclechaos.com/images/9/96/BMW-F650GS-Dakar-99--1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_F650GS_Dakar",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.002,
+ "ratio": 0.85
+}
