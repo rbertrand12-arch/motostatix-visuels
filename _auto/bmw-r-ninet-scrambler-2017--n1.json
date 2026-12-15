@@ -1,0 +1,57 @@
+{
+ "moto_id": "0902ba7b-5a63-48e7-bd23-14853dd85f58",
+ "slug": "bmw-r-ninet-scrambler-2017",
+ "file": "bmw-r-ninet-scrambler-2017--n1.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "355d5be9a00c4d175d161b69d9da2f6806c6cf165ab99480773808fb14a5bcf1",
+ "bytes": 130764,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 738.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 285.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 422.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 771.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 746.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.56699542184433,
+  "front_R": 198.7216324395029
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-ninet-scrambler-2017-01.png",
+ "n": 1,
+ "label": "BMW R nineT Scrambler (2017)",
+ "source_url": "https://motonomics.com/img/bikes/BMW_RnineTScrambler_2017.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.51,
+ "ratio": 0.87
+}

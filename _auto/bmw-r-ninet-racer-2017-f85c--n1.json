@@ -1,0 +1,57 @@
+{
+ "moto_id": "f85c3d1f-0c83-469d-ba95-0b8bd541d8ef",
+ "slug": "bmw-r-ninet-racer-2017-f85c",
+ "file": "bmw-r-ninet-racer-2017-f85c--n1.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d8018bf66c1f4b0126096d3dfa554016efd5a9e4d97962612a576742fb9844c7",
+ "bytes": 131826,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 726.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 273.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 750.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 743.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.24969696969694,
+  "front_R": 199.42968888888885
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-ninet-racer-2017-f85c-01.png",
+ "n": 1,
+ "label": "BMW R nineT Racer (2017)",
+ "source_url": "https://motonomics.com/img/bikes/BMW_RnineTRacer_2017.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.645,
+ "ratio": 0.97
+}
