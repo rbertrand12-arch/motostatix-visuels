@@ -1,0 +1,57 @@
+{
+ "moto_id": "8e1ef801-167a-4005-8fce-2b6e9fa77048",
+ "slug": "bmw-ce-02-2024",
+ "file": "bmw-ce-02-2024--n6.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "88cfe81ee29096a718a4759fa181bb0625d5dac14cb4fb0cc7ceee1d1938be2e",
+ "bytes": 85060,
+ "pixel_points": {
+  "peg": {
+   "x": 884.9,
+   "y": 756.7
+  },
+  "grip": {
+   "x": 935.9,
+   "y": 365.1
+  },
+  "seat": {
+   "x": 680.6,
+   "y": 492.0
+  },
+  "rearAxle": {
+   "x": 391.1,
+   "y": 771.2
+  },
+  "frontAxle": {
+   "x": 1242.4,
+   "y": 810.2
+  },
+  "rearGround": {
+   "x": 391.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1242.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.79501858521593,
+  "front_R": 134.77981033139196
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-ce-02-2024-06.png",
+ "n": 6,
+ "label": "BMW CE 02 (2024)",
+ "source_url": "https://www.motoplanete.com/bmw/zoom-700px/10619-CE-02-2024-700px.webp",
+ "source_page": "https://www.motoplanete.com/bmw/10619/CE-02-2024/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.971,
+ "ratio": 0.79
+}

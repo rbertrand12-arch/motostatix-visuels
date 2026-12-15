@@ -1,0 +1,57 @@
+{
+ "moto_id": "9ff42c9e-0a76-41cb-aa8d-1d675eafdc6c",
+ "slug": "hero-hunk-440-2026-9ff4",
+ "file": "hero-hunk-440-2026-9ff4--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "68cd809cf388d5f94d712e1f8b3be2f5a561470f0564c9ff330e8b62fcda0d3f",
+ "bytes": 170124,
+ "pixel_points": {
+  "peg": {
+   "x": 661.8,
+   "y": 725.7
+  },
+  "grip": {
+   "x": 959.5,
+   "y": 299.6
+  },
+  "seat": {
+   "x": 606.7,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 356.0,
+   "y": 744.7
+  },
+  "frontAxle": {
+   "x": 1260.8,
+   "y": 744.7
+  },
+  "rearGround": {
+   "x": 356.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1260.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.26573078368926,
+  "front_R": 200.26573078368926
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "hero-hunk-440-2026-9ff4-01.png",
+ "n": 1,
+ "label": "Hero Hunk 440 (2026)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/169219/mavrick-440-right-side-view-3.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/hero-bikes/mavrick-440/images/mavrick-440-right-side-view-721603/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.225,
+ "ratio": 1.0
+}

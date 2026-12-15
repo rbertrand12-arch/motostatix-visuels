@@ -1,0 +1,57 @@
+{
+ "moto_id": "3921aa89-38aa-493c-88b1-b6b6824a433e",
+ "slug": "hero-xpulse-200-pro-2026-3921",
+ "file": "hero-xpulse-200-pro-2026-3921--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "399af6b6a74e5574351811ce952ad11003d9ba6d1f26cce0f3a52ad71df42cf9",
+ "bytes": 161510,
+ "pixel_points": {
+  "peg": {
+   "x": 665.0,
+   "y": 735.0
+  },
+  "grip": {
+   "x": 953.7,
+   "y": 321.7
+  },
+  "seat": {
+   "x": 611.4,
+   "y": 389.0
+  },
+  "rearAxle": {
+   "x": 368.4,
+   "y": 759.6
+  },
+  "frontAxle": {
+   "x": 1245.9,
+   "y": 747.2
+  },
+  "rearGround": {
+   "x": 368.4,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1245.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 181.28164137104218,
+  "front_R": 197.76179058659147
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "hero-xpulse-200-pro-2026-3921-04.png",
+ "n": 4,
+ "label": "Hero Xpulse 200 PRO (2026)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/105184/xpulse-200-4v-right-side-view-16.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/hero-bikes/xpulse-200-4v/images/xpulse-200-4v-right-side-view-836328/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.038,
+ "ratio": 0.92
+}
