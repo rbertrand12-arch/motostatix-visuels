@@ -36,7 +36,7 @@ def same_model(cat, other):
     if digits(cat) != digits(other):
         return False
     # variante de finition seulement (ABS, SE, DCT…) : même moto, même profil
-    TRIM = {"abs", "se", "sp", "dct", "lams", "a2", "edition", "special", "limited", "es", "s", "l", "std", "standard", "base"}
+    TRIM = {"abs", "se", "sp", "dct", "lams", "a2", "edition", "special", "limited", "es", "std", "standard", "base"}
     long_, short = (a, b) if len(a) >= len(b) else (b, a)
     if len(short) >= 3 and long_.startswith(short):
         rest = long_[len(short):]
