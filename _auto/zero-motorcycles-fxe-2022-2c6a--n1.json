@@ -1,0 +1,57 @@
+{
+ "moto_id": "2c6a13e8-7140-45b3-8714-31b8bebaa92d",
+ "slug": "zero-motorcycles-fxe-2022-2c6a",
+ "file": "zero-motorcycles-fxe-2022-2c6a--n1.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "687e84980813c76374ecce4ca9751bb9fe4389f09a09f04475131998d1c024f7",
+ "bytes": 95042,
+ "pixel_points": {
+  "peg": {
+   "x": 631.2,
+   "y": 749.2
+  },
+  "grip": {
+   "x": 938.0,
+   "y": 309.9
+  },
+  "seat": {
+   "x": 574.3,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 315.9,
+   "y": 758.5
+  },
+  "frontAxle": {
+   "x": 1248.6,
+   "y": 779.2
+  },
+  "rearGround": {
+   "x": 315.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1248.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.53798399999994,
+  "front_R": 165.81154133333328
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zero-motorcycles-fxe-2022-2c6a-01.png",
+ "n": 1,
+ "label": "Zero Motorcycles FXE (2022)",
+ "source_url": "https://motonomics.com/img/bikes/Zero_FXE_2023.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.533,
+ "ratio": 0.89
+}

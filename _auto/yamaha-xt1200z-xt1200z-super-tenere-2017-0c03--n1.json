@@ -1,0 +1,57 @@
+{
+ "moto_id": "0c0363d9-a9ca-40d5-afde-356d675226c5",
+ "slug": "yamaha-xt1200z-xt1200z-super-tenere-2017-0c03",
+ "file": "yamaha-xt1200z-xt1200z-super-tenere-2017-0c03--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "19402d4064bd4c6a8a7585c32994fe16c452ce0b4474567a665d368d85cf1183",
+ "bytes": 128646,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 747.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 294.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 775.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 760.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 169.94008576998047,
+  "front_R": 184.93479922027285
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt1200z-xt1200z-super-tenere-2017-0c03-01.png",
+ "n": 1,
+ "label": "Yamaha XT1200Z (XT1200Z SUPER TENERE) (2017)",
+ "source_url": "https://motonomics.com/img/bikes/Yamaha_XT1200ZSuperTenere_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.578,
+ "ratio": 0.92
+}

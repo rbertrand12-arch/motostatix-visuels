@@ -1,0 +1,57 @@
+{
+ "moto_id": "158a008b-033f-4a0d-bb62-15634ab2cf06",
+ "slug": "yamaha-rj09-2004-158a",
+ "file": "yamaha-rj09-2004-158a--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c310ecb1708f753dfb8501bd1445baa8f6eff5ede0ea6aa2c5a96bc5d74b85b8",
+ "bytes": 117704,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 712.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 259.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 371.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 740.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 725.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.52307603186094,
+  "front_R": 220.0183750905141
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-rj09-2004-158a-01.png",
+ "n": 1,
+ "label": "Yamaha YZF-R6 (2004)",
+ "source_url": "https://motonomics.com/img/bikes/Yamaha_YZF-R6_2020.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.541,
+ "ratio": 0.91
+}
