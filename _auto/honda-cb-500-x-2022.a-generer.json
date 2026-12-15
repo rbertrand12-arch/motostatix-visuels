@@ -1,0 +1,21 @@
+{
+ "id": "89f287a4-06a7-472f-af80-3b3cfd568b02",
+ "slug": "honda-cb-500-x-2022",
+ "label": "Honda CB 500 X (2022)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://motonomics.com/img/bikes/Honda_CB500X_2022.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "ratio": 1.0,
+   "score": 3.7
+  },
+  {
+   "n": 2,
+   "url": "https://www.motorcycle-specs.net/SpecImages/2022-honda-cb-500x-137cb74e-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/honda/cb-500x/2022",
+   "ratio": 0.97,
+   "score": 0.007
+  }
+ ]
+}

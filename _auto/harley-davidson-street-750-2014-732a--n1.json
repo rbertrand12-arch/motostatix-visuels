@@ -1,0 +1,57 @@
+{
+ "moto_id": "732a1fe5-cab7-4d94-bad8-dd03aa85a8ac",
+ "slug": "harley-davidson-street-750-2014-732a",
+ "file": "harley-davidson-street-750-2014-732a--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "48b02993765fcd8a4953938439cd25c3e2d6bff1b6257af680cfcb376ec1b4ed",
+ "bytes": 102404,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 772.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 339.6
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 502.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 786.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 776.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 158.0607123287671,
+  "front_R": 168.09631311154595
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-street-750-2014-732a-01.png",
+ "n": 1,
+ "label": "Harley-Davidson Street 750 (2014)",
+ "source_url": "https://motonomics.com/img/bikes/HarleyDavidson_Street750_2020.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.61,
+ "ratio": 0.94
+}
