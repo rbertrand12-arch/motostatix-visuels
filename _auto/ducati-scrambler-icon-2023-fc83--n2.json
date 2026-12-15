@@ -1,0 +1,57 @@
+{
+ "moto_id": "fc83a3e9-0991-4b5f-a001-9ceadff433d3",
+ "slug": "ducati-scrambler-icon-2023-fc83",
+ "file": "ducati-scrambler-icon-2023-fc83--n2.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "29033a40ee5e1e8c209f003dce16dc1ea2b41eb3e49896effd0ea550385b9f5c",
+ "bytes": 162722,
+ "pixel_points": {
+  "peg": {
+   "x": 626.2,
+   "y": 709.1
+  },
+  "grip": {
+   "x": 933.1,
+   "y": 269.8
+  },
+  "seat": {
+   "x": 569.3,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 311.0,
+   "y": 733.2
+  },
+  "frontAxle": {
+   "x": 1243.7,
+   "y": 724.2
+  },
+  "rearGround": {
+   "x": 311.0,
+   "y": 941.1
+  },
+  "frontGround": {
+   "x": 1243.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9329608938547486,
+  "front_fit": 0.9263157894736842,
+  "rear_R": 207.97765593943564,
+  "front_R": 220.81578284927733
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-scrambler-icon-2023-fc83-02.png",
+ "n": 2,
+ "label": "Ducati Scrambler Icon (2023)",
+ "source_url": "https://motonomics.com/img/bikes/Ducati_ScramblerIcon_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.477,
+ "ratio": 0.94
+}

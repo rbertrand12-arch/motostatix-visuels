@@ -1,0 +1,57 @@
+{
+ "moto_id": "5ee369af-bfba-47c2-b89c-c77b2d1a3e5e",
+ "slug": "brixton-cromwell-1200-2022",
+ "file": "brixton-cromwell-1200-2022--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2ead123759293c74e71b474f7d1c17220fb4172788fe52f33d88c806bdf3393d",
+ "bytes": 133604,
+ "pixel_points": {
+  "peg": {
+   "x": 650.2,
+   "y": 731.5
+  },
+  "grip": {
+   "x": 957.0,
+   "y": 292.2
+  },
+  "seat": {
+   "x": 593.3,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 334.9,
+   "y": 748.5
+  },
+  "frontAxle": {
+   "x": 1267.6,
+   "y": 753.7
+  },
+  "rearGround": {
+   "x": 334.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1267.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.49184731808725,
+  "front_R": 191.3210092307692
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "brixton-cromwell-1200-2022-01.png",
+ "n": 1,
+ "label": "Brixton Cromwell 1200 (2022)",
+ "source_url": "https://motonomics.com/img/bikes/Brixton_Cromwell1200_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.66,
+ "ratio": 0.97
+}
