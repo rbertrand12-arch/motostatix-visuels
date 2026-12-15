@@ -1,174 +1,10 @@
 [
  {
-  "catalog_id": "110b1f88-e60e-4f2c-913b-dadcc96049c6",
-  "lot": "lot82",
-  "label": "Suzuki GSX-S 950 (2021)",
-  "base": "suzuki-gsx-s-950-2021-70bd8ffed1bd.webp",
-  "sha": "70bd8ffed1bdcb16f6db1753b8b52d4ffda15634ed83fec4192bcb4733db9a4a",
-  "points": {
-   "frontAxle": {
-    "x": 1269.4,
-    "y": 763.5
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 943.4
-   },
-   "grip": {
-    "x": 976.7,
-    "y": 270.9
-   },
-   "peg": {
-    "x": 591.3,
-    "y": 726.7
-   },
-   "rearAxle": {
-    "x": 285.8,
-    "y": 750.7
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 567.4,
-    "y": 415.0
-   }
-  },
-  "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-900-GSX-S/2027-1-bleu.webp",
-  "source_page": "https://www.motoplanete.com/suzuki/8811/GSX-S-950-2021/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "a33cec63-44dd-422e-b34f-529ebcb86da5",
-  "lot": "lot82",
-  "label": "Suzuki GSX-S950W (2021)",
-  "base": "suzuki-gsx-s-950-2021-70bd8ffed1bd.webp",
-  "sha": "70bd8ffed1bdcb16f6db1753b8b52d4ffda15634ed83fec4192bcb4733db9a4a",
-  "points": {
-   "frontAxle": {
-    "x": 1269.4,
-    "y": 763.5
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 943.4
-   },
-   "grip": {
-    "x": 976.7,
-    "y": 270.9
-   },
-   "peg": {
-    "x": 591.3,
-    "y": 726.7
-   },
-   "rearAxle": {
-    "x": 285.8,
-    "y": 750.7
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 567.4,
-    "y": 415.0
-   }
-  },
-  "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-900-GSX-S/2027-1-bleu.webp",
-  "source_page": "https://www.motoplanete.com/suzuki/8811/GSX-S-950-2021/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "1b834302-67e3-44de-9beb-b9baeb491a57",
-  "lot": "lot82",
-  "label": "Indian Chief Vintage (2026)",
-  "base": "indian-chief-vintage-2026-1b83-3955d6582c6d.webp",
-  "sha": "3955d6582c6da68d2a57204bd474887879a792312dcad412b4c8972d248b5e89",
-  "points": {
-   "frontAxle": {
-    "x": 1275.8,
-    "y": 760.3
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 935.1,
-    "y": 243.7
-   },
-   "peg": {
-    "x": 922.3,
-    "y": 792.3
-   },
-   "rearAxle": {
-    "x": 298.6,
-    "y": 766.7
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 560.7,
-    "y": 547.5
-   }
-  },
-  "source_url": "https://media.zigcdn.com/media/model/2026/Jan/indian-chief-bobber-02-right-side-view.jpg",
-  "source_page": "https://media.zigcdn.com/media/model/2026/Jan/indian-chief-bobber-02-right-side-view.jpg",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "3bd87ce9-bd9f-42a3-9edd-6e453e47b2fc",
-  "lot": "lot82",
-  "label": "Yamaha TENERE 700 (2020)",
-  "base": "yamaha-tenere-700-2020-b98a42393280.webp",
-  "sha": "b98a423932806697200b238c397ce625de873444a9b3f588364d3bce9bcd8bd7",
-  "points": {
-   "frontAxle": {
-    "x": 1261.4,
-    "y": 747.5
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 907.9,
-    "y": 206.9
-   },
-   "peg": {
-    "x": 647.2,
-    "y": 736.3
-   },
-   "rearAxle": {
-    "x": 290.6,
-    "y": 750.7
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 940.9
-   },
-   "seat": {
-    "x": 567.4,
-    "y": 413.0
-   }
-  },
-  "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2018/11/2021-Yamaha-Tenere-700c.jpg",
-  "source_page": "https://www.totalmotorcycle.com/motorcycles/2021/2021-yamaha-tenere-700",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "7db5d5a0-e0e0-48b1-bdc0-7aea3e8bed38",
-  "lot": "lot82",
-  "label": "Suzuki GSX-S1000T (2022)",
-  "base": "suzuki-gsx-s1000t-2022-1b88c4779729.webp",
-  "sha": "1b88c47797295254cde9b5f08619bd975df79b502faa044a4209e709f387150a",
+  "catalog_id": "0902ba7b-5a63-48e7-bd23-14853dd85f58",
+  "lot": "lot103",
+  "label": "BMW R nineT Scrambler (2017)",
+  "base": "bmw-r-ninet-scrambler-2017-355d5be9a00c.webp",
+  "sha": "355d5be9a00c4d175d161b69d9da2f6806c6cf165ab99480773808fb14a5bcf1",
   "points": {
    "frontAxle": {
     "x": 1267.8,
@@ -179,15 +15,1122 @@
     "y": 945.0
    },
    "grip": {
-    "x": 979.9,
-    "y": 248.5
+    "x": 920.7,
+    "y": 282.1
    },
    "peg": {
-    "x": 588.1,
-    "y": 718.7
+    "x": 605.7,
+    "y": 747.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 530.5,
+    "y": 424.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/BMW_RnineTScrambler_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "0c0363d9-a9ca-40d5-afde-356d675226c5",
+  "lot": "lot103",
+  "label": "Yamaha XT1200Z (XT1200Z SUPER TENERE) (2017)",
+  "base": "yamaha-xt1200z-xt1200z-super-tenere-2017-0c03-19402d4064bd.webp",
+  "sha": "19402d4064bd4c6a8a7585c32994fe16c452ce0b4474567a665d368d85cf1183",
+  "points": {
+   "frontAxle": {
+    "x": 1266.2,
+    "y": 749.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 911.1,
+    "y": 237.3
+   },
+   "peg": {
+    "x": 639.3,
+    "y": 768.3
+   },
+   "rearAxle": {
+    "x": 293.8,
+    "y": 765.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 416.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Yamaha_XT1200ZSuperTenere_2018.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "15804f32-b7e5-449b-8118-48eeeef531b3",
+  "lot": "lot103",
+  "label": "Ducati Xdiavel S (2016)",
+  "base": "ducati-xdiavel-s-2016-1580-976080f83fcd.webp",
+  "sha": "976080f83fcd26fca087cde21528ba4875d99b5fc5e8bc2292da953607ae8ccd",
+  "points": {
+   "frontAxle": {
+    "x": 1272.6,
+    "y": 776.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 892.0,
+    "y": 306.1
+   },
+   "peg": {
+    "x": 893.6,
+    "y": 760.3
+   },
+   "rearAxle": {
+    "x": 298.6,
+    "y": 757.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 532.1,
+    "y": 499.6
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Ducati_XDiavelS_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "18556d8e-a8e8-4194-bdd3-c66162b5d58a",
+  "lot": "lot103",
+  "label": "CF Moto 800 MT-ES (2026)",
+  "base": "cf-moto-800-mt-es-2026-57e7dcd316b2.webp",
+  "sha": "57e7dcd316b2c87ae55420ed7d15653ffe49594b5f1939daee53ca683aeca7dd",
+  "points": {
+   "frontAxle": {
+    "x": 1253.4,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1248.0,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 923.9,
+    "y": 221.3
+   },
+   "peg": {
+    "x": 687.2,
+    "y": 741.1
+   },
+   "rearAxle": {
+    "x": 311.4,
+    "y": 755.5
+   },
+   "rearGround": {
+    "x": 315.3,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 573.7,
+    "y": 434.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/CFMOTO_800MT_2023.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "1f3044b5-21fa-4afc-8f73-9153e1c2289a",
+  "lot": "lot103",
+  "label": "Royal Enfield Classic 650 (2025)",
+  "base": "royal-enfield-classic-650-2025-6e0ce321fd33.webp",
+  "sha": "6e0ce321fd3349ebf8dacd7df1197d905e5ca5a5e8064221877a22f3054dc6ac",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 737.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 915.9,
+    "y": 245.3
+   },
+   "peg": {
+    "x": 760.8,
+    "y": 763.5
+   },
+   "rearAxle": {
+    "x": 293.8,
+    "y": 734.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 589.7,
+    "y": 426.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/RoyalEnfield_Classic650_2025.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "2c6a13e8-7140-45b3-8714-31b8bebaa92d",
+  "lot": "lot103",
+  "label": "Zero Motorcycles FXE (2022)",
+  "base": "zero-motorcycles-fxe-2022-2c6a-687e84980813.webp",
+  "sha": "687e84980813c76374ecce4ca9751bb9fe4389f09a09f04475131998d1c024f7",
+  "points": {
+   "frontAxle": {
+    "x": 1256.6,
+    "y": 768.3
+   },
+   "frontGround": {
+    "x": 1248.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 976.7,
+    "y": 203.7
+   },
+   "peg": {
+    "x": 708.0,
+    "y": 731.5
+   },
+   "rearAxle": {
+    "x": 305.0,
+    "y": 755.5
+   },
+   "rearGround": {
+    "x": 315.9,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 666.4,
+    "y": 392.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Zero_FXE_2023.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "364832e7-600e-496a-8b02-23fd5991e75c",
+  "lot": "lot103",
+  "label": "Zero Motorcycles SR (2016)",
+  "base": "zero-motorcycles-sr-2016-3648-43393c36491a.webp",
+  "sha": "43393c36491ad852b920f4b76324f694154b39f68040dd9359c23e691c03e812",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 758.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1018.3,
+    "y": 261.3
+   },
+   "peg": {
+    "x": 666.4,
+    "y": 755.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 745.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 632.9,
+    "y": 397.2
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Zero_SR_2018.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "be7f6197-4cf6-4b8d-9d92-db0921450672",
+  "lot": "lot103",
+  "label": "Zero Motorcycles SR (2024)",
+  "base": "zero-motorcycles-sr-2016-3648-43393c36491a.webp",
+  "sha": "43393c36491ad852b920f4b76324f694154b39f68040dd9359c23e691c03e812",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 758.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1018.3,
+    "y": 261.3
+   },
+   "peg": {
+    "x": 666.4,
+    "y": 755.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 745.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 632.9,
+    "y": 397.2
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Zero_SR_2018.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "372de664-87e5-4c9e-ac22-9edc6611af6e",
+  "lot": "lot103",
+  "label": "Yamaha CZD300-A SP (2021)",
+  "base": "yamaha-xmax-300-2021-372d-e9c58cbb5cdc.webp",
+  "sha": "e9c58cbb5cdc5febc3c09d99abfdf1c50f68dda6fdad1bb2751c37af0cf7fef7",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 777.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 906.3,
+    "y": 250.1
+   },
+   "peg": {
+    "x": 888.8,
+    "y": 747.5
+   },
+   "rearAxle": {
+    "x": 279.4,
+    "y": 777.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.4
+   },
+   "seat": {
+    "x": 658.4,
+    "y": 453.2
+   }
+  },
+  "source_url": "https://www.motorcycle-specs.net/SpecImages/2020-yamaha-x-max-300-ca27d286-lg.webp",
+  "source_page": "https://www.motorcycle-specs.net/make/yamaha/x-max-300/2020",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "69ea86d6-783f-4063-a0bc-7d758b4f53c3",
+  "lot": "lot103",
+  "label": "Yamaha CZD300D-A (2023)",
+  "base": "yamaha-xmax-300-2021-372d-e9c58cbb5cdc.webp",
+  "sha": "e9c58cbb5cdc5febc3c09d99abfdf1c50f68dda6fdad1bb2751c37af0cf7fef7",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 777.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 906.3,
+    "y": 250.1
+   },
+   "peg": {
+    "x": 888.8,
+    "y": 747.5
+   },
+   "rearAxle": {
+    "x": 279.4,
+    "y": 777.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 939.4
+   },
+   "seat": {
+    "x": 658.4,
+    "y": 453.2
+   }
+  },
+  "source_url": "https://www.motorcycle-specs.net/SpecImages/2020-yamaha-x-max-300-ca27d286-lg.webp",
+  "source_page": "https://www.motorcycle-specs.net/make/yamaha/x-max-300/2020",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "37de7ab0-0012-493b-b150-7aa1940a69a3",
+  "lot": "lot103",
+  "label": "Kawasaki Z1000 (2014)",
+  "base": "kawasaki-z1000-2014-c467a7d7d783.webp",
+  "sha": "c467a7d7d783460041648e1a1bbfa2ff0880facfc7dff9b84cb405397a3d16ce",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 758.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 992.7,
+    "y": 267.7
+   },
+   "peg": {
+    "x": 584.9,
+    "y": 728.3
+   },
+   "rearAxle": {
+    "x": 282.6,
+    "y": 750.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.7
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 405.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Kawasaki_Z1000_2020.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "4d1f5e68-4f8c-4b23-bfd1-751720083814",
+  "lot": "lot103",
+  "label": "Honda NC750SD (2014)",
+  "base": "honda-nc750s-2014-4d1f-9018dbcb7b97.webp",
+  "sha": "9018dbcb7b9762052e17004c7b6a832713d51c74ab2e182e7279e0bdde51c039",
+  "points": {
+   "frontAxle": {
+    "x": 1266.2,
+    "y": 758.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 971.9,
+    "y": 274.1
+   },
+   "peg": {
+    "x": 629.7,
+    "y": 750.7
+   },
+   "rearAxle": {
+    "x": 295.4,
+    "y": 749.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.2
+   },
+   "seat": {
+    "x": 592.9,
+    "y": 437.2
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Honda_NC750S_2020.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "5e23762a-380c-4d51-845d-654becfc7e2c",
+  "lot": "lot103",
+  "label": "BMW R 1250 RS (2019)",
+  "base": "bmw-r-1250-rs-2019-1d50ab121ab2.webp",
+  "sha": "1d50ab121ab2571c9b132c9c221258f0ee4b7bb9ab97aecc5ea24dbbd731b237",
+  "points": {
+   "frontAxle": {
+    "x": 1267.8,
+    "y": 769.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 971.9,
+    "y": 310.9
+   },
+   "peg": {
+    "x": 604.1,
+    "y": 766.7
+   },
+   "rearAxle": {
+    "x": 297.0,
+    "y": 752.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 463.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/BMW_R1250RS_2019.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "64bc9056-e60e-48c2-95e5-9aad6e98d8d2",
+  "lot": "lot103",
+  "label": "MV Agusta Brutale 800 (2016)",
+  "base": "mv-agusta-brutale-800-2016-64bc-f5a85b3faae9.webp",
+  "sha": "f5a85b3faae90b1de3e536a45119f6f4f820050fa9e09dd8a9beb9d60f4f162d",
+  "points": {
+   "frontAxle": {
+    "x": 1261.4,
+    "y": 741.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 987.9,
+    "y": 230.9
+   },
+   "peg": {
+    "x": 551.3,
+    "y": 729.9
    },
    "rearAxle": {
     "x": 290.6,
+    "y": 726.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 358.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/MV-Agusta_Brutale800_2016.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "732a1fe5-cab7-4d94-bad8-dd03aa85a8ac",
+  "lot": "lot103",
+  "label": "Harley-Davidson Street 750 (2014)",
+  "base": "harley-davidson-street-750-2014-732a-48b02993765f.webp",
+  "sha": "48b02993765fcd8a4953938439cd25c3e2d6bff1b6257af680cfcb376ec1b4ed",
+  "points": {
+   "frontAxle": {
+    "x": 1263.0,
+    "y": 766.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 848.8,
+    "y": 288.5
+   },
+   "peg": {
+    "x": 733.6,
+    "y": 787.5
+   },
+   "rearAxle": {
+    "x": 293.8,
+    "y": 769.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 527.3,
+    "y": 501.2
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/HarleyDavidson_Street750_2020.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "85adc5ca-8d6b-428d-92c8-f4915b8ec984",
+  "lot": "lot103",
+  "label": "MV Agusta Dragster RR (2021)",
+  "base": "mv-agusta-dragster-800-rr-2021-85ad-98a339735a72.webp",
+  "sha": "98a339735a72612b635340bfa419e27c8a50a652e138d6ff14f5e2c1f6503053",
+  "points": {
+   "frontAxle": {
+    "x": 1275.8,
+    "y": 745.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1016.7,
+    "y": 227.7
+   },
+   "peg": {
+    "x": 591.3,
+    "y": 713.9
+   },
+   "rearAxle": {
+    "x": 301.1,
+    "y": 724.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 940.8
+   },
+   "seat": {
+    "x": 594.5,
+    "y": 379.7
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/MVAgusta_Dragster800RR_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "87d7ccd5-58bd-415d-b049-ba17a5afbb55",
+  "lot": "lot103",
+  "label": "Yamaha MT-07 (2014)",
+  "base": "yamaha-mt-07-2014-87d7-0ae2d4e7fdbd.webp",
+  "sha": "0ae2d4e7fdbd8814391372e1711efd8eac19971ac1d99002a3f13df601118b81",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 967.1,
+    "y": 221.3
+   },
+   "peg": {
+    "x": 583.3,
+    "y": 733.1
+   },
+   "rearAxle": {
+    "x": 282.6,
+    "y": 741.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 511.3,
+    "y": 400.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-07_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "113e00c2-6e7d-46af-ae85-9b450149275e",
+  "lot": "lot103",
+  "label": "Yamaha MT-07 (2017)",
+  "base": "yamaha-mt-07-2014-87d7-0ae2d4e7fdbd.webp",
+  "sha": "0ae2d4e7fdbd8814391372e1711efd8eac19971ac1d99002a3f13df601118b81",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 967.1,
+    "y": 221.3
+   },
+   "peg": {
+    "x": 583.3,
+    "y": 733.1
+   },
+   "rearAxle": {
+    "x": 282.6,
+    "y": 741.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 511.3,
+    "y": 400.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-07_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "72e52a76-a71b-4ac3-bd70-241accf6104c",
+  "lot": "lot103",
+  "label": "Yamaha MT-07 (2018)",
+  "base": "yamaha-mt-07-2014-87d7-0ae2d4e7fdbd.webp",
+  "sha": "0ae2d4e7fdbd8814391372e1711efd8eac19971ac1d99002a3f13df601118b81",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 967.1,
+    "y": 221.3
+   },
+   "peg": {
+    "x": 583.3,
+    "y": 733.1
+   },
+   "rearAxle": {
+    "x": 282.6,
+    "y": 741.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 511.3,
+    "y": 400.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-07_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "b1f63249-d75e-45a2-8323-1f689056a22c",
+  "lot": "lot103",
+  "label": "Yamaha MT-07 (2018)",
+  "base": "yamaha-mt-07-2014-87d7-0ae2d4e7fdbd.webp",
+  "sha": "0ae2d4e7fdbd8814391372e1711efd8eac19971ac1d99002a3f13df601118b81",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 967.1,
+    "y": 221.3
+   },
+   "peg": {
+    "x": 583.3,
+    "y": 733.1
+   },
+   "rearAxle": {
+    "x": 282.6,
+    "y": 741.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 511.3,
+    "y": 400.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-07_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "7c69ad34-c5f1-451e-b724-87578e3708cf",
+  "lot": "lot103",
+  "label": "Yamaha MT07A (2017)",
+  "base": "yamaha-mt-07-2014-87d7-0ae2d4e7fdbd.webp",
+  "sha": "0ae2d4e7fdbd8814391372e1711efd8eac19971ac1d99002a3f13df601118b81",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 967.1,
+    "y": 221.3
+   },
+   "peg": {
+    "x": 583.3,
+    "y": 733.1
+   },
+   "rearAxle": {
+    "x": 282.6,
+    "y": 741.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 511.3,
+    "y": 400.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-07_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "98d96513-8aaa-4bcd-a812-b17d84149e6f",
+  "lot": "lot103",
+  "label": "MV Agusta Brutale 1000 RR (2020)",
+  "base": "mv-agusta-brutale-1000-rr-2020-98d9-fce7a335a4d7.webp",
+  "sha": "fce7a335a4d736d739a681f3440f3446a97e5e253d9d7f399efa69f10bcd1898",
+  "points": {
+   "frontAxle": {
+    "x": 1275.8,
+    "y": 745.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1043.9,
+    "y": 288.5
+   },
+   "peg": {
+    "x": 560.9,
+    "y": 689.9
+   },
+   "rearAxle": {
+    "x": 297.0,
+    "y": 731.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 520.9,
+    "y": 374.9
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/MVAgusta_Brutale1000RR_2020.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "9b7e36a6-1046-4923-8795-88c27e47a13f",
+  "lot": "lot103",
+  "label": "Energica Ego (2020)",
+  "base": "energica-ego-2020-9b7e-3d1f6e455ef2.webp",
+  "sha": "3d1f6e455ef26f27d6ecf6f1241882a8b68772a88ad767560ebb6f4005c66718",
+  "points": {
+   "frontAxle": {
+    "x": 1263.0,
+    "y": 747.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1083.9,
+    "y": 358.9
+   },
+   "peg": {
+    "x": 576.9,
+    "y": 681.9
+   },
+   "rearAxle": {
+    "x": 303.4,
+    "y": 736.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 596.1,
+    "y": 408.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Energica_EGO_2020.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "a4921b7c-2868-48cf-986f-0858c99dafd7",
+  "lot": "lot103",
+  "label": "Honda NC 750 X (2017)",
+  "base": "honda-nc-750-x-2017-381073a5bd68.webp",
+  "sha": "381073a5bd686a7d3d8b07bfaa23e9294a6b7bf17d1026105ef6f11918f9c779",
+  "points": {
+   "frontAxle": {
+    "x": 1267.8,
+    "y": 758.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 946.3,
+    "y": 232.5
+   },
+   "peg": {
+    "x": 624.9,
+    "y": 742.7
+   },
+   "rearAxle": {
+    "x": 292.2,
+    "y": 760.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 588.1,
+    "y": 424.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Honda_NC750X_2018.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "a6d414b6-d273-4de4-99fc-b5c48d7ac1af",
+  "lot": "lot103",
+  "label": "Husqvarna Nuda 900R (2012)",
+  "base": "husqvarna-nuda-900r-2012-a6d4-964e4f86862d.webp",
+  "sha": "964e4f86862de39bdde5f7b307916ea6f942fdf5205ae08c82031d05af675c2c",
+  "points": {
+   "frontAxle": {
+    "x": 1266.2,
+    "y": 765.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 939.9,
+    "y": 213.3
+   },
+   "peg": {
+    "x": 645.6,
+    "y": 726.7
+   },
+   "rearAxle": {
+    "x": 290.6,
+    "y": 747.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 613.7,
+    "y": 368.5
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Husqvarna_Nuda900R_2013.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "abd3f1c4-bd52-4445-b623-de6bb79deaa5",
+  "lot": "lot103",
+  "label": "Zero Motorcycles SR/F (2020)",
+  "base": "zero-motorcycles-sr-f-2020-abd3-28ca5b20cbeb.webp",
+  "sha": "28ca5b20cbebf9c3fb1affb79c5e65e935ae3b704a0f86e12271fac04f0201b1",
+  "points": {
+   "frontAxle": {
+    "x": 1274.2,
+    "y": 750.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1035.9,
+    "y": 251.7
+   },
+   "peg": {
+    "x": 608.9,
+    "y": 721.9
+   },
+   "rearAxle": {
+    "x": 298.6,
+    "y": 739.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 414.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Zero_SRF_2019.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "af02df66-ecda-421f-88e6-97789f0731f0",
+  "lot": "lot103",
+  "label": "Ducati Monster 1200 S (2014)",
+  "base": "ducati-monster-1200-s-2014-af02-4f3b29aa529b.webp",
+  "sha": "4f3b29aa529b575359a1b4308b1bf18b35fc2555d92b377dc0a27c2660b7a9e5",
+  "points": {
+   "frontAxle": {
+    "x": 1272.6,
+    "y": 755.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1023.1,
+    "y": 264.5
+   },
+   "peg": {
+    "x": 616.9,
+    "y": 705.9
+   },
+   "rearAxle": {
+    "x": 300.2,
+    "y": 737.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 581.7,
+    "y": 410.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Ducati_Monster1200S_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ba81e33b-5d85-4b1e-a4d7-679c627891c1",
+  "lot": "lot103",
+  "label": "Suzuki GSX-S 1000 GT (2022)",
+  "base": "suzuki-gsx-s-1000-gt-2022-36b1d30239cb.webp",
+  "sha": "36b1d30239cb49602d636745c3deb3a280853237846e688d1a76cdfa85f114eb",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 758.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 970.3,
+    "y": 248.5
+   },
+   "peg": {
+    "x": 586.5,
+    "y": 720.3
+   },
+   "rearAxle": {
+    "x": 287.4,
     "y": 747.5
    },
    "rearGround": {
@@ -199,132 +1142,501 @@
     "y": 406.0
    }
   },
-  "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-GSX-S-1000-GT/2027-2-bleu.webp",
-  "source_page": "https://www.motoplanete.com/suzuki/8932/GSX-S-1000-GT-2022/contact.html",
+  "source_url": "https://motonomics.com/img/bikes/Suzuki_GSXS1000GT_2022.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
   "rights": "site_tiers_a_verifier",
   "mirrored": false
  },
  {
-  "catalog_id": "ed4144eb-f873-4848-a228-8b98c3b4efcc",
-  "lot": "lot82",
-  "label": "Honda VFR 750 R (1990)",
-  "base": "honda-vfr-750-r-1990-ffc45d07fe0f.webp",
-  "sha": "ffc45d07fe0f41b85285421e4f16af71a2014caa03fa8f6d3b825496045699c0",
+  "catalog_id": "c0e5f98b-cc09-47cd-85b7-aa71ad2e5368",
+  "lot": "lot103",
+  "label": "Royal Enfield 650 Continental GT (2019)",
+  "base": "royal-enfield-650-continental-gt-2019-c0e5-173d97df09e8.webp",
+  "sha": "173d97df09e87b771dd4869ba516ac3d204a9d9f5c02fdfe4e6f872a79b37d61",
+  "points": {
+   "frontAxle": {
+    "x": 1274.2,
+    "y": 733.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1005.5,
+    "y": 290.1
+   },
+   "peg": {
+    "x": 580.1,
+    "y": 731.5
+   },
+   "rearAxle": {
+    "x": 295.4,
+    "y": 734.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 549.7,
+    "y": 394.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/RoyalEnfield_ContinentalGT650_2018.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ccf97533-d68d-49f3-97b3-fc0d52a5ea2c",
+  "lot": "lot103",
+  "label": "MV Agusta Stradale 800 (2015)",
+  "base": "mv-agusta-stradale-800-2015-ccf9-3c84addb0599.webp",
+  "sha": "3c84addb05992eef10e36cdc5af6edcbc1ff8c31c7f08c6d568dfa199250e25d",
+  "points": {
+   "frontAxle": {
+    "x": 1290.2,
+    "y": 765.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 955.9,
+    "y": 182.9
+   },
+   "peg": {
+    "x": 626.5,
+    "y": 761.9
+   },
+   "rearAxle": {
+    "x": 284.2,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.2
+   },
+   "seat": {
+    "x": 612.1,
+    "y": 379.7
+   }
+  },
+  "source_url": "https://www.motorcycle-specs.net/SpecImages/2016-mv-agusta-stradale-800-dca4b921-lg.webp",
+  "source_page": "https://www.motorcycle-specs.net/make/mv-agusta/stradale-800/2016",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "cf88dadd-27fa-4f80-bf28-c8cb40ad77fe",
+  "lot": "lot103",
+  "label": "Honda CB1000 Hornet SP (2025)",
+  "base": "honda-cb1000-hornet-sp-2025-3e7383d80e21.webp",
+  "sha": "3e7383d80e21a8019aa07e0b7acfb62b6c3a0b97085d7983b3f904e12f05e925",
   "points": {
    "frontAxle": {
     "x": 1267.8,
+    "y": 752.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 994.3,
+    "y": 248.5
+   },
+   "peg": {
+    "x": 600.9,
+    "y": 731.5
+   },
+   "rearAxle": {
+    "x": 290.6,
     "y": 745.9
    },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1027.9,
-    "y": 366.9
-   },
-   "peg": {
-    "x": 573.7,
-    "y": 712.3
-   },
-   "rearAxle": {
-    "x": 289.0,
-    "y": 728.3
-   },
    "rearGround": {
     "x": 301.1,
-    "y": 941.4
+    "y": 945.0
    },
    "seat": {
-    "x": 535.3,
-    "y": 405.2
+    "x": 592.9,
+    "y": 413.2
    }
   },
-  "source_url": "https://www.cyclechaos.com/images/thumb/2/2b/Honda-RC30-4.jpg/240px-Honda-RC30-4.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Honda_RC30",
+  "source_url": "https://motonomics.com/img/bikes/Honda_CB1000Hornet_2025.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
   "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "fc5a9427-e55e-4fa8-baa9-378478e53cfb",
-  "lot": "lot82",
-  "label": "MV Agusta BRUTALE 1000 (2024)",
-  "base": "mv-agusta-brutale-1000-2024-97691dcf81c6.webp",
-  "sha": "97691dcf81c679189c4735899250dfcdf2271cf760d7377b6e0861a915390482",
-  "points": {
-   "frontAxle": {
-    "x": 1266.2,
-    "y": 744.3
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1010.3,
-    "y": 242.1
-   },
-   "peg": {
-    "x": 581.7,
-    "y": 717.1
-   },
-   "rearAxle": {
-    "x": 301.1,
-    "y": 736.0
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 943.1
-   },
-   "seat": {
-    "x": 567.4,
-    "y": 367.0
-   }
-  },
-  "source_url": "https://www.mvagusta.com/media/800cc2ba-cdf1-4f61-bb53-bc4f0c0cf92d/conversions/main-m.png",
-  "source_page": "https://www.mvagusta.com/product/brutale/brutale-1000-rs",
-  "rights": "site_constructeur",
   "mirrored": false
  },
  {
-  "catalog_id": "b0b73a4e-4fd4-46cb-8ed3-fbf1d034b008",
-  "lot": "lot82",
-  "label": "MV Agusta Brutale Serie Oro (2026)",
-  "base": "mv-agusta-brutale-1000-2024-97691dcf81c6.webp",
-  "sha": "97691dcf81c679189c4735899250dfcdf2271cf760d7377b6e0861a915390482",
+  "catalog_id": "305bc29c-5c5c-40bb-9bcd-cf4bea7f7add",
+  "lot": "lot103",
+  "label": "Honda CB1000SP (2025)",
+  "base": "honda-cb1000-hornet-sp-2025-3e7383d80e21.webp",
+  "sha": "3e7383d80e21a8019aa07e0b7acfb62b6c3a0b97085d7983b3f904e12f05e925",
   "points": {
    "frontAxle": {
-    "x": 1266.2,
-    "y": 744.3
+    "x": 1267.8,
+    "y": 752.3
    },
    "frontGround": {
     "x": 1262.6,
     "y": 945.0
    },
    "grip": {
-    "x": 1010.3,
-    "y": 242.1
+    "x": 994.3,
+    "y": 248.5
    },
    "peg": {
-    "x": 581.7,
-    "y": 717.1
+    "x": 600.9,
+    "y": 731.5
    },
    "rearAxle": {
-    "x": 301.1,
-    "y": 736.0
+    "x": 290.6,
+    "y": 745.9
    },
    "rearGround": {
     "x": 301.1,
-    "y": 943.1
+    "y": 945.0
+   },
+   "seat": {
+    "x": 592.9,
+    "y": 413.2
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Honda_CB1000Hornet_2025.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "d7adb007-a95f-4d3f-b8a9-408dad9c68e7",
+  "lot": "lot103",
+  "label": "Suzuki GSX-S 1000 (2021)",
+  "base": "suzuki-gsx-s-1000-2021-b0d46ac5747d.webp",
+  "sha": "b0d46ac5747d1db2ad8ccb7d6ae317a958b305d260ef9e3d1266eb5d1557439e",
+  "points": {
+   "frontAxle": {
+    "x": 1266.2,
+    "y": 757.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 973.5,
+    "y": 266.1
+   },
+   "peg": {
+    "x": 586.5,
+    "y": 715.5
+   },
+   "rearAxle": {
+    "x": 289.0,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 941.1
    },
    "seat": {
     "x": 567.4,
-    "y": 367.0
+    "y": 408.0
    }
   },
-  "source_url": "https://www.mvagusta.com/media/800cc2ba-cdf1-4f61-bb53-bc4f0c0cf92d/conversions/main-m.png",
-  "source_page": "https://www.mvagusta.com/product/brutale/brutale-serie-oro",
-  "rights": "site_constructeur",
+  "source_url": "https://motonomics.com/img/bikes/Suzuki_GSXS1000_2021.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "dfc535fa-c888-4f2e-9829-8e54641752b4",
+  "lot": "lot103",
+  "label": "Yamaha MT-09 (2017)",
+  "base": "yamaha-mt-09-2017-38926dcd9350.webp",
+  "sha": "38926dcd935025dbbd7c1b6266735382798c5d828846272225eee393b68aacb4",
+  "points": {
+   "frontAxle": {
+    "x": 1266.2,
+    "y": 757.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 952.7,
+    "y": 210.1
+   },
+   "peg": {
+    "x": 583.3,
+    "y": 725.1
+   },
+   "rearAxle": {
+    "x": 290.6,
+    "y": 741.1
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 588.1,
+    "y": 403.6
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Yamaha_MT-09_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "e3d00968-ef31-4121-a5c8-a197422ea5af",
+  "lot": "lot103",
+  "label": "Indian FTR 1200 (2019)",
+  "base": "indian-ftr-1200-2019-e3d0-941f4cad7a6b.webp",
+  "sha": "941f4cad7a6b84a581d17110f63a4e65496af360d7a7cc8602f7843368feb394",
+  "points": {
+   "frontAxle": {
+    "x": 1279.0,
+    "y": 752.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 994.3,
+    "y": 246.9
+   },
+   "peg": {
+    "x": 626.5,
+    "y": 745.9
+   },
+   "rearAxle": {
+    "x": 287.4,
+    "y": 744.3
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 616.9,
+    "y": 434.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Indian_FTR1200_2019.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "eea09e4a-4daf-4062-b938-51cb70ac2015",
+  "lot": "lot103",
+  "label": "Triumph Thruxton RS Showcase (2020)",
+  "base": "triumph-thruxton-rs-2020-eea0-bc1d1c8d4b34.webp",
+  "sha": "bc1d1c8d4b34f67d7d73b24f88e4cfa6933f16ae825d95f5793f9a3501904b37",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 749.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 999.1,
+    "y": 301.3
+   },
+   "peg": {
+    "x": 588.1,
+    "y": 715.5
+   },
+   "rearAxle": {
+    "x": 295.4,
+    "y": 734.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 389.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Triumph_ThruxtonRS_2020.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "ef9caa8d-4530-4b60-b3f8-61942f9ed20a",
+  "lot": "lot103",
+  "label": "Kawasaki Ninja 650 (2017)",
+  "base": "kawasaki-ninja-650-2017-ef9c-5ba9ca02f26a.webp",
+  "sha": "5ba9ca02f26a6fcdfc3c951e5533d7902c6a888241621656ec0e12be002fc325",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 749.1
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 967.1,
+    "y": 267.7
+   },
+   "peg": {
+    "x": 605.7,
+    "y": 737.9
+   },
+   "rearAxle": {
+    "x": 285.8,
+    "y": 745.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 549.7,
+    "y": 410.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Kawasaki_Ninja650_2018.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "f45f1734-f6c3-4de7-9007-f5c966f932b8",
+  "lot": "lot103",
+  "label": "Zero Motorcycles SR/S (2020)",
+  "base": "zero-motorcycles-sr-s-2020-f45f-0bc52db82399.webp",
+  "sha": "0bc52db82399c69760952e1f986e3e3b842088f0f5b0ba4caf78aa36ef35745b",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 750.7
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1008.7,
+    "y": 253.3
+   },
+   "peg": {
+    "x": 605.7,
+    "y": 721.9
+   },
+   "rearAxle": {
+    "x": 295.4,
+    "y": 739.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 413.0
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Zero_SRS_2020.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "f85c3d1f-0c83-469d-ba95-0b8bd541d8ef",
+  "lot": "lot103",
+  "label": "BMW R nineT Racer (2017)",
+  "base": "bmw-r-ninet-racer-2017-f85c-d8018bf66c1f.webp",
+  "sha": "d8018bf66c1f4b0126096d3dfa554016efd5a9e4d97962612a576742fb9844c7",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 763.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 942.4
+   },
+   "grip": {
+    "x": 1034.3,
+    "y": 379.7
+   },
+   "peg": {
+    "x": 541.7,
+    "y": 744.3
+   },
+   "rearAxle": {
+    "x": 279.4,
+    "y": 761.9
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 535.3,
+    "y": 429.2
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/BMW_RnineTRacer_2017.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "fc83a3e9-0991-4b5f-a001-9ceadff433d3",
+  "lot": "lot103",
+  "label": "Ducati Scrambler Icon (2023)",
+  "base": "ducati-scrambler-icon-2023-fc83-a1616caf4e72.webp",
+  "sha": "a1616caf4e723a18144863f4c77c644be1721ed8efe6a8d93ff042eb105fc8cd",
+  "points": {
+   "frontAxle": {
+    "x": 1271.0,
+    "y": 753.9
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 968.7,
+    "y": 238.9
+   },
+   "peg": {
+    "x": 664.8,
+    "y": 757.1
+   },
+   "rearAxle": {
+    "x": 292.2,
+    "y": 755.5
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.7
+   },
+   "seat": {
+    "x": 594.5,
+    "y": 424.4
+   }
+  },
+  "source_url": "https://motonomics.com/img/bikes/Ducati_ScramblerIcon_2023.jpg",
+  "source_page": "https://motonomics.com/simulator.php",
+  "rights": "site_tiers_a_verifier",
   "mirrored": false
  }
 ]
