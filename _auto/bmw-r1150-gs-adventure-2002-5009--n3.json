@@ -1,0 +1,57 @@
+{
+ "moto_id": "500932ed-4eb6-4b2c-9b78-b259c9e5d3a0",
+ "slug": "bmw-r1150-gs-adventure-2002-5009",
+ "file": "bmw-r1150-gs-adventure-2002-5009--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "02e1ba7f9ae5720129aaa9e96cfcbd575787fc252337ed75302b75b748ea5fb0",
+ "bytes": 142436,
+ "pixel_points": {
+  "peg": {
+   "x": 672.0,
+   "y": 736.0
+  },
+  "grip": {
+   "x": 960.7,
+   "y": 322.7
+  },
+  "seat": {
+   "x": 618.5,
+   "y": 413.5
+  },
+  "rearAxle": {
+   "x": 375.4,
+   "y": 751.6
+  },
+  "frontAxle": {
+   "x": 1253.0,
+   "y": 757.4
+  },
+  "rearGround": {
+   "x": 375.4,
+   "y": 939.2
+  },
+  "frontGround": {
+   "x": 1253.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.63788313263154,
+  "front_R": 187.63788313263154
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r1150-gs-adventure-2002-5009-03.png",
+ "n": 3,
+ "label": "BMW R1150 GS Adventure (2002)",
+ "source_url": "https://www.cyclechaos.com/images/7/73/BMW-R1150GS-ADV--5.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1150GS_Adventure",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.237,
+ "ratio": 1.0
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "dbe54d52-2cf3-4191-85ff-96f4fc69071c",
+ "slug": "bmw-r-1150-rt-2001-dbe5",
+ "file": "bmw-r-1150-rt-2001-dbe5--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "022c5212137dc76d93268bb041f70d812a1ef309da00e269ca43735ec6b8778a",
+ "bytes": 147736,
+ "pixel_points": {
+  "peg": {
+   "x": 703.9,
+   "y": 731.9
+  },
+  "grip": {
+   "x": 992.6,
+   "y": 318.6
+  },
+  "seat": {
+   "x": 650.4,
+   "y": 444.0
+  },
+  "rearAxle": {
+   "x": 407.3,
+   "y": 758.4
+  },
+  "frontAxle": {
+   "x": 1284.8,
+   "y": 742.3
+  },
+  "rearGround": {
+   "x": 407.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1284.8,
+   "y": 944.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9399141630901288,
+  "rear_R": 186.55457414608236,
+  "front_R": 201.78351897433396
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1150-rt-2001-dbe5-01.png",
+ "n": 1,
+ "label": "BMW R 1150 RT (2001)",
+ "source_url": "https://www.cyclechaos.com/images/c/c6/Bmw-r1150rt-2004-2004-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1150RT",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.078,
+ "ratio": 0.92
+}

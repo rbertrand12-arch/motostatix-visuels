@@ -1,0 +1,57 @@
+{
+ "moto_id": "803d23fa-f248-45ad-89b3-400fa3d2e2fb",
+ "slug": "suzuki-gsx1300bk-2007-803d",
+ "file": "suzuki-gsx1300bk-2007-803d--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "08e5bfccefca9448dff0ad14e8b1e0afd45018f686fac13dec78a93b0b037488",
+ "bytes": 101182,
+ "pixel_points": {
+  "peg": {
+   "x": 659.7,
+   "y": 745.9
+  },
+  "grip": {
+   "x": 966.6,
+   "y": 306.6
+  },
+  "seat": {
+   "x": 602.8,
+   "y": 454.0
+  },
+  "rearAxle": {
+   "x": 344.5,
+   "y": 766.3
+  },
+  "frontAxle": {
+   "x": 1277.1,
+   "y": 764.8
+  },
+  "rearGround": {
+   "x": 344.5,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1277.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.22610396135263,
+  "front_R": 180.22993623188404
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx1300bk-2007-803d-03.png",
+ "n": 3,
+ "label": "Suzuki GSX1300BK (2007)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/8/8a/Suzuki-gsx1300bka-b-king-abs-2009-2009-1.jpg/120px-Suzuki-gsx1300bka-b-king-abs-2009-2009-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_B-King",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.665,
+ "ratio": 0.98
+}

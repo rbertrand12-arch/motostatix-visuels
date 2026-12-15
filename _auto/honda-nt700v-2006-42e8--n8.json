@@ -1,0 +1,57 @@
+{
+ "moto_id": "42e87923-760a-4f68-bc6c-2d3b75afb8ca",
+ "slug": "honda-nt700v-2006-42e8",
+ "file": "honda-nt700v-2006-42e8--n8.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6c0c310b6004e50232a73c8eff8161dcdd87e3b1fbc8e70d4603faee4657d133",
+ "bytes": 127502,
+ "pixel_points": {
+  "peg": {
+   "x": 665.7,
+   "y": 736.7
+  },
+  "grip": {
+   "x": 972.6,
+   "y": 297.4
+  },
+  "seat": {
+   "x": 608.9,
+   "y": 432.5
+  },
+  "rearAxle": {
+   "x": 350.5,
+   "y": 749.6
+  },
+  "frontAxle": {
+   "x": 1283.2,
+   "y": 763.0
+  },
+  "rearGround": {
+   "x": 350.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1283.2,
+   "y": 942.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 195.36976803443326,
+  "front_R": 179.3119788809182
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-nt700v-2006-42e8-08.png",
+ "n": 8,
+ "label": "Honda NT700V (2006)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/e/e7/Honda-nt700-2010-2010-1.jpg/1200px-Honda-nt700-2010-2010-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_NT700V_Deauville",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.145,
+ "ratio": 0.93
+}

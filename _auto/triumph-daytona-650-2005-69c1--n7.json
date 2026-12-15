@@ -1,0 +1,57 @@
+{
+ "moto_id": "69c15068-a484-4caa-bd08-29f95fd3a282",
+ "slug": "triumph-daytona-650-2005-69c1",
+ "file": "triumph-daytona-650-2005-69c1--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7b3128908ce876ad1856273a35028be1d03f0568f6e3ff0554fca4e097851ea9",
+ "bytes": 125418,
+ "pixel_points": {
+  "peg": {
+   "x": 632.9,
+   "y": 738.4
+  },
+  "grip": {
+   "x": 939.8,
+   "y": 299.1
+  },
+  "seat": {
+   "x": 576.1,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 317.7,
+   "y": 748.1
+  },
+  "frontAxle": {
+   "x": 1250.4,
+   "y": 768.0
+  },
+  "rearGround": {
+   "x": 317.7,
+   "y": 938.4
+  },
+  "frontGround": {
+   "x": 1250.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.29972270462633,
+  "front_R": 177.02299786476868
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-daytona-650-2005-69c1-07.png",
+ "n": 7,
+ "label": "Triumph Daytona 650 (2005)",
+ "source_url": "https://farm5.staticflickr.com/4290/34525523594_5b4da825ce_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/2295/955i-DAYTONA-2005/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.186,
+ "ratio": 0.98
+}

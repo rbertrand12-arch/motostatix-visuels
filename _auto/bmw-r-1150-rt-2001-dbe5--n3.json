@@ -1,0 +1,57 @@
+{
+ "moto_id": "dbe54d52-2cf3-4191-85ff-96f4fc69071c",
+ "slug": "bmw-r-1150-rt-2001-dbe5",
+ "file": "bmw-r-1150-rt-2001-dbe5--n3.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "71b82f7bbff1cbd5372268caa66589990cadb10280620630fe4848ad1da52570",
+ "bytes": 118822,
+ "pixel_points": {
+  "peg": {
+   "x": 669.8,
+   "y": 733.3
+  },
+  "grip": {
+   "x": 976.7,
+   "y": 294.0
+  },
+  "seat": {
+   "x": 612.9,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 354.6,
+   "y": 742.1
+  },
+  "frontAxle": {
+   "x": 1287.2,
+   "y": 763.6
+  },
+  "rearGround": {
+   "x": 354.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1287.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.94641777777773,
+  "front_R": 181.3563733333333
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1150-rt-2001-dbe5-03.png",
+ "n": 3,
+ "label": "BMW R 1150 RT (2001)",
+ "source_url": "https://farm5.staticflickr.com/4282/34992625482_8c95a54878_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/348/R-1150-RT-2001/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.058,
+ "ratio": 0.85
+}

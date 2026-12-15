@@ -1,0 +1,57 @@
+{
+ "moto_id": "70178fab-b2b1-4066-9efb-d21fca6a979e",
+ "slug": "yamaha-mt-03-2005-7017",
+ "file": "yamaha-mt-03-2005-7017--n9.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5aedaee0fc56a836e68d2d1f30ee04830622f354c22c9e8a2b4943f5e71128d8",
+ "bytes": 104798,
+ "pixel_points": {
+  "peg": {
+   "x": 652.0,
+   "y": 713.1
+  },
+  "grip": {
+   "x": 958.9,
+   "y": 273.8
+  },
+  "seat": {
+   "x": 595.1,
+   "y": 422.0
+  },
+  "rearAxle": {
+   "x": 336.8,
+   "y": 727.5
+  },
+  "frontAxle": {
+   "x": 1269.5,
+   "y": 737.9
+  },
+  "rearGround": {
+   "x": 336.8,
+   "y": 940.6
+  },
+  "frontGround": {
+   "x": 1269.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 213.0172061538461,
+  "front_R": 207.1000615384615
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-mt-03-2005-7017-09.png",
+ "n": 9,
+ "label": "Yamaha MT-03 (2005)",
+ "source_url": "https://www.cyclechaos.com/images/f/fc/Yamaha-mt-03-2016-4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_MT-03",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.206,
+ "ratio": 0.97
+}

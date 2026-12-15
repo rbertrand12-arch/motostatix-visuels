@@ -1,0 +1,57 @@
+{
+ "moto_id": "500932ed-4eb6-4b2c-9b78-b259c9e5d3a0",
+ "slug": "bmw-r1150-gs-adventure-2002-5009",
+ "file": "bmw-r1150-gs-adventure-2002-5009--n10.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b6bea550ec07cb110f654f8510a9e73ada60bf2924145962e9085bbf5dd0a361",
+ "bytes": 177544,
+ "pixel_points": {
+  "peg": {
+   "x": 670.3,
+   "y": 768.7
+  },
+  "grip": {
+   "x": 959.1,
+   "y": 355.3
+  },
+  "seat": {
+   "x": 616.8,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 373.7,
+   "y": 790.3
+  },
+  "frontAxle": {
+   "x": 1251.3,
+   "y": 783.9
+  },
+  "rearGround": {
+   "x": 373.7,
+   "y": 938.6
+  },
+  "frontGround": {
+   "x": 1251.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 148.3810536255072,
+  "front_R": 161.09942965055066
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r1150-gs-adventure-2002-5009-10.png",
+ "n": 10,
+ "label": "BMW R1150 GS Adventure (2002)",
+ "source_url": "https://farm5.staticflickr.com/4228/35318579685_333bf4cc71_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/1141/R-1150-GS-ADVENTURE-2002/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.112,
+ "ratio": 0.92
+}
