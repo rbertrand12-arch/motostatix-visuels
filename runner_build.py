@@ -44,8 +44,12 @@ if ONE is None:
 
 def ok(m):
     p = m["pixel_points"]
-    return (not m["warnings"] and abs(p["frontAxle"]["x"] - 1262.6) < 15 and abs(p["rearAxle"]["x"] - 301.1) < 15
-            and abs(p["frontGround"]["y"] - 945) < 10 and abs(p["rearGround"]["y"] - 945) < 10)
+    # Les deux roues posées au sol et un empattement plausible. On tolère un décalage horizontal des
+    # axes (garde-boue arrière long, sacoches…), le placement fin des points se fait au contrôle.
+    wb = p["frontAxle"]["x"] - p["rearAxle"]["x"]
+    return (not m["warnings"] and abs(p["frontAxle"]["x"] - 1262.6) < 110 and abs(p["rearAxle"]["x"] - 301.1) < 110
+            and 780 < wb < 1000 and abs(p["frontGround"]["y"] - 945) < 10 and abs(p["rearGround"]["y"] - 945) < 10
+            and abs(p["frontAxle"]["y"] - p["rearAxle"]["y"]) < 45)
 
 
 done_mark = os.path.join(work, "built")

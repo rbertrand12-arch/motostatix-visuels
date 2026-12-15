@@ -1,0 +1,51 @@
+name: Visuels - recadrage des lots déjà collectés
+
+# Refait le détourage et le cadrage (runner_build.py) à partir des photos déjà téléchargées
+# dans les branches visuels-sources/<lot>, sans refaire la collecte. Sert quand les règles
+# de contrôle géométrique changent.
+on:
+  workflow_dispatch:
+    inputs:
+      lots:
+        description: "Lots, séparés par des virgules (ex. lot90,lot91)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      lots: ${{ steps.m.outputs.lots }}
+    steps:
+      - id: m
+        run: echo "lots=$(echo '${{ github.event.inputs.lots }}' | python3 -c 'import sys,json;print(json.dumps([x.strip() for x in sys.stdin.read().split(",") if x.strip()]))')" >> "$GITHUB_OUTPUT"
+  recadrage:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        lot: ${{ fromJson(needs.prep.outputs.lots) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow numpy opencv-python-headless "rembg[cpu]"
+      - name: Recadrage
+        run: |
+          set -e
+          lot=${{ matrix.lot }}
+          git config --global user.name "motostatix-bot"
+          git config --global user.email "motostatix-bot@users.noreply.github.com"
+          remote="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          d="$RUNNER_TEMP/src/$lot"
+          git clone -q --depth 1 -b "visuels-sources/$lot" "$remote" "$d"
+          rm -f "$d"/_auto/*.a-generer.json
+          OMP_NUM_THREADS=2 python3 runner_build.py "requests/$lot.json" "$d" "$RUNNER_TEMP/work/$lot" "$d/_auto" 6 || true
+          cd "$d"
+          git add -A _auto && git commit -q -m "Recadrage $lot (contrôle géométrique assoupli)" || true
+          git push -q "$remote" "HEAD:visuels-sources/$lot"
