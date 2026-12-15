@@ -1,0 +1,57 @@
+{
+ "moto_id": "45231cfd-3fd2-4805-9393-b8d96d8c1868",
+ "slug": "yamaha-mt-03-2016-4523",
+ "file": "yamaha-mt-03-2016-4523--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c70722232fc4dbd9cfb1508fb53a1ea3d1fe430599c253967bb862d3b32e215d",
+ "bytes": 115880,
+ "pixel_points": {
+  "peg": {
+   "x": 657.5,
+   "y": 726.4
+  },
+  "grip": {
+   "x": 964.4,
+   "y": 287.1
+  },
+  "seat": {
+   "x": 600.6,
+   "y": 412.0
+  },
+  "rearAxle": {
+   "x": 342.3,
+   "y": 741.9
+  },
+  "frontAxle": {
+   "x": 1275.0,
+   "y": 750.1
+  },
+  "rearGround": {
+   "x": 342.3,
+   "y": 939.6
+  },
+  "frontGround": {
+   "x": 1275.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.63821236574742,
+  "front_R": 194.93083959361388
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-mt-03-2016-4523-01.png",
+ "n": 1,
+ "label": "Yamaha MT-03 (2016)",
+ "source_url": "https://motonomics.com/img/bikes/Yamaha_MT03_2021.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.644,
+ "ratio": 0.99
+}
