@@ -1,0 +1,57 @@
+{
+ "moto_id": "4178c4bf-a504-48e9-a711-318a735d943d",
+ "slug": "suzuki-gsx-s1000x-2024",
+ "file": "suzuki-gsx-s1000x-2024--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e800adab35a99166d18e3ccc20b3b4b6130682f99ef5fdd3d6d2bc983c580b00",
+ "bytes": 128250,
+ "pixel_points": {
+  "peg": {
+   "x": 641.7,
+   "y": 733.5
+  },
+  "grip": {
+   "x": 948.5,
+   "y": 294.2
+  },
+  "seat": {
+   "x": 584.8,
+   "y": 409.0
+  },
+  "rearAxle": {
+   "x": 326.4,
+   "y": 751.9
+  },
+  "frontAxle": {
+   "x": 1259.1,
+   "y": 754.4
+  },
+  "rearGround": {
+   "x": 326.4,
+   "y": 942.5
+  },
+  "frontGround": {
+   "x": 1259.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.6042070844686,
+  "front_R": 190.6042070844686
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-s1000x-2024-01.png",
+ "n": 1,
+ "label": "Suzuki GSX-S1000X (2024)",
+ "source_url": "https://motonomics.com/img/bikes/Suzuki_GSX-S1000GX_2024.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.683,
+ "ratio": 1.0
+}

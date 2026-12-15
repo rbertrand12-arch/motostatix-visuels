@@ -1,0 +1,57 @@
+{
+ "moto_id": "56b3bc1e-ff55-434d-ac7e-471c15c988b0",
+ "slug": "suzuki-dr-z400sm-2005-56b3",
+ "file": "suzuki-dr-z400sm-2005-56b3--n1.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "744cf19b504e91c520a12dd16506fb5a34d02e6d61fcecfaf0b89d96b7956f13",
+ "bytes": 115672,
+ "pixel_points": {
+  "peg": {
+   "x": 671.9,
+   "y": 726.6
+  },
+  "grip": {
+   "x": 969.6,
+   "y": 300.5
+  },
+  "seat": {
+   "x": 616.7,
+   "y": 385.0
+  },
+  "rearAxle": {
+   "x": 366.1,
+   "y": 748.1
+  },
+  "frontAxle": {
+   "x": 1270.8,
+   "y": 743.1
+  },
+  "rearGround": {
+   "x": 366.1,
+   "y": 940.0
+  },
+  "frontGround": {
+   "x": 1270.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.994413407821229,
+  "rear_R": 191.90801687272722,
+  "front_R": 201.87726450247928
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-dr-z400sm-2005-56b3-01.png",
+ "n": 1,
+ "label": "Suzuki DR-Z400SM (2005)",
+ "source_url": "https://motonomics.com/img/bikes/Suzuki_DR-Z400SM_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.584,
+ "ratio": 0.95
+}
