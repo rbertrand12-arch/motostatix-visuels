@@ -1,0 +1,57 @@
+{
+ "moto_id": "dc45956a-49e8-4f45-a10e-8c7e5eaf40bf",
+ "slug": "royal-enfield-bullet-standard-2015-dc45",
+ "file": "royal-enfield-bullet-standard-2015-dc45--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bbd7b68f16930b498cad6789950c93d12f9a586df9a538f0e0b79c0f6bce291f",
+ "bytes": 141930,
+ "pixel_points": {
+  "peg": {
+   "x": 919.8,
+   "y": 720.7
+  },
+  "grip": {
+   "x": 938.5,
+   "y": 301.0
+  },
+  "seat": {
+   "x": 593.4,
+   "y": 496.9
+  },
+  "rearAxle": {
+   "x": 341.5,
+   "y": 735.3
+  },
+  "frontAxle": {
+   "x": 1274.2,
+   "y": 724.8
+  },
+  "rearGround": {
+   "x": 341.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1274.2,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7342342342342343,
+  "front_fit": 1.0,
+  "rear_R": 209.7135158637455,
+  "front_R": 216.1995008904593
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-bullet-standard-2015-dc45-01.png",
+ "n": 1,
+ "label": "Royal Enfield Bullet Standard (2015)",
+ "source_url": "https://motonomics.com/img/bikes/RoyalEnfield_Bullet500_2016.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.231,
+ "ratio": 0.97
+}

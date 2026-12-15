@@ -1,0 +1,57 @@
+{
+ "moto_id": "6beb63f3-0cee-462c-b5ac-8c0477f5a681",
+ "slug": "royal-enfield-meteor-350-2021-6beb",
+ "file": "royal-enfield-meteor-350-2021-6beb--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3ce82a39b36626a639c9a9887ad8ed1455b3eecf2288a2f410b314fc012645a3",
+ "bytes": 107844,
+ "pixel_points": {
+  "peg": {
+   "x": 904.0,
+   "y": 691.8
+  },
+  "grip": {
+   "x": 922.6,
+   "y": 272.1
+  },
+  "seat": {
+   "x": 577.5,
+   "y": 436.0
+  },
+  "rearAxle": {
+   "x": 325.7,
+   "y": 705.8
+  },
+  "frontAxle": {
+   "x": 1258.4,
+   "y": 696.5
+  },
+  "rearGround": {
+   "x": 325.7,
+   "y": 938.3
+  },
+  "frontGround": {
+   "x": 1258.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9658536585365853,
+  "rear_R": 232.50436401146126,
+  "front_R": 248.53914773638962
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-meteor-350-2021-6beb-01.png",
+ "n": 1,
+ "label": "Royal Enfield Meteor 350 (2021)",
+ "source_url": "https://motonomics.com/img/bikes/RoyalEnfield_Meteor350_2020.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.509,
+ "ratio": 0.94
+}

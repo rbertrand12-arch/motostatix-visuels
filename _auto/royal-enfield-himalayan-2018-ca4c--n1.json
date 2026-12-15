@@ -1,0 +1,57 @@
+{
+ "moto_id": "ca4c678f-95ec-4b4c-a4af-20ed4d677634",
+ "slug": "royal-enfield-himalayan-2018-ca4c",
+ "file": "royal-enfield-himalayan-2018-ca4c--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d732ccc5c16ae48ea78c533c03f26db6a624cf160257046f736c34f4401c9510",
+ "bytes": 141098,
+ "pixel_points": {
+  "peg": {
+   "x": 634.6,
+   "y": 690.1
+  },
+  "grip": {
+   "x": 932.3,
+   "y": 264.0
+  },
+  "seat": {
+   "x": 579.4,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 328.8,
+   "y": 721.6
+  },
+  "frontAxle": {
+   "x": 1233.5,
+   "y": 696.6
+  },
+  "rearGround": {
+   "x": 328.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1233.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9591836734693877,
+  "front_fit": 0.8715596330275229,
+  "rear_R": 223.35401052316223,
+  "front_R": 248.4499667617198
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-himalayan-2018-ca4c-01.png",
+ "n": 1,
+ "label": "Royal Enfield Himalayan (2018)",
+ "source_url": "https://motonomics.com/img/bikes/RoyalEnfield_Himalayan_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.356,
+ "ratio": 0.9
+}
