@@ -1,0 +1,57 @@
+{
+ "moto_id": "9b7e36a6-1046-4923-8795-88c27e47a13f",
+ "slug": "energica-ego-2020-9b7e",
+ "file": "energica-ego-2020-9b7e--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3d1f6e455ef26f27d6ecf6f1241882a8b68772a88ad767560ebb6f4005c66718",
+ "bytes": 119908,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 704.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 251.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 413.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 723.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 725.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9578947368421052,
+  "rear_R": 222.04016456536164,
+  "front_R": 219.48797876575978
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "energica-ego-2020-9b7e-01.png",
+ "n": 1,
+ "label": "Energica Ego (2020)",
+ "source_url": "https://motonomics.com/img/bikes/Energica_EGO_2020.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.619,
+ "ratio": 0.99
+}
