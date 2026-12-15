@@ -1,0 +1,57 @@
+{
+ "moto_id": "3a39d66f-447b-48ec-9d5d-ba0c5f29d89c",
+ "slug": "kawasaki-gpz550-1990-3a39",
+ "file": "kawasaki-gpz550-1990-3a39--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bee541d476cb34cb2596b2beed0fd2d9c2825d4036f1f8b0b84a52810923907d",
+ "bytes": 102714,
+ "pixel_points": {
+  "peg": {
+   "x": 647.8,
+   "y": 682.7
+  },
+  "grip": {
+   "x": 954.7,
+   "y": 243.4
+  },
+  "seat": {
+   "x": 590.9,
+   "y": 426.0
+  },
+  "rearAxle": {
+   "x": 332.6,
+   "y": 708.7
+  },
+  "frontAxle": {
+   "x": 1265.3,
+   "y": 695.9
+  },
+  "rearGround": {
+   "x": 332.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1265.3,
+   "y": 939.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7933884297520661,
+  "front_fit": 1.0,
+  "rear_R": 236.3178085801169,
+  "front_R": 243.62660678362568
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-gpz550-1990-3a39-01.png",
+ "n": 1,
+ "label": "Kawasaki GPZ550 (1990)",
+ "source_url": "https://www.cyclechaos.com/images/3/35/Kawasaki-gpz550-2-1982-1982-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_GPZ550",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.079,
+ "ratio": 0.8
+}

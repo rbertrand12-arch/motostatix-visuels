@@ -1,0 +1,57 @@
+{
+ "moto_id": "cd3a708a-6095-4a77-a6df-686bdf7e0c5c",
+ "slug": "kawasaki-klr650-tengai-1990-cd3a",
+ "file": "kawasaki-klr650-tengai-1990-cd3a--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "635fdc9386166488161771938968e7cd36a9bd60269a61f9959ea22e09255908",
+ "bytes": 137318,
+ "pixel_points": {
+  "peg": {
+   "x": 635.7,
+   "y": 734.5
+  },
+  "grip": {
+   "x": 915.7,
+   "y": 333.5
+  },
+  "seat": {
+   "x": 583.7,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 347.9,
+   "y": 758.9
+  },
+  "frontAxle": {
+   "x": 1199.2,
+   "y": 745.8
+  },
+  "rearGround": {
+   "x": 347.9,
+   "y": 942.4
+  },
+  "frontGround": {
+   "x": 1199.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9415584415584416,
+  "front_fit": 1.0,
+  "rear_R": 183.48533799824844,
+  "front_R": 199.2126526838126
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-klr650-tengai-1990-cd3a-01.png",
+ "n": 1,
+ "label": "Kawasaki KLR650 Tengai (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/7c/Kawasaki-KLR650-Tengai--4.jpg/120px-Kawasaki-KLR650-Tengai--4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KLR650_Tengai",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.465,
+ "ratio": 0.92
+}

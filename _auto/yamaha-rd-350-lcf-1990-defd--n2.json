@@ -1,0 +1,57 @@
+{
+ "moto_id": "defd8b71-64e6-4d0c-89ee-b3ee0a98a7b9",
+ "slug": "yamaha-rd-350-lcf-1990-defd",
+ "file": "yamaha-rd-350-lcf-1990-defd--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "192137d11db3e3e098f8c2355a6dc21c0888addf3a2a1bd9fe1e9a1e34e34005",
+ "bytes": 119126,
+ "pixel_points": {
+  "peg": {
+   "x": 648.5,
+   "y": 719.0
+  },
+  "grip": {
+   "x": 955.4,
+   "y": 279.7
+  },
+  "seat": {
+   "x": 591.7,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 333.3,
+   "y": 739.6
+  },
+  "frontAxle": {
+   "x": 1266.0,
+   "y": 737.5
+  },
+  "rearGround": {
+   "x": 333.3,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1266.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 203.3450771078976,
+  "front_R": 207.49497664071183
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-rd-350-lcf-1990-defd-02.png",
+ "n": 2,
+ "label": "Yamaha RD 350 LCF (1990)",
+ "source_url": "https://www.motoplanete.com/yamaha/zoom-700px/Yamaha-RD-350-LC-1990-700px.webp",
+ "source_page": "https://www.motoplanete.com/yamaha/7655/RD-350-LC-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.247,
+ "ratio": 0.98
+}

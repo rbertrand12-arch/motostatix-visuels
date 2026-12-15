@@ -1,0 +1,57 @@
+{
+ "moto_id": "be5103bd-c5f9-47de-b896-925effde723f",
+ "slug": "bmw-r-80-g-s-1990-be51",
+ "file": "bmw-r-80-g-s-1990-be51--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "752b35d2bfe661c61999291625a464bcc253c463785bd0c73aee204ff5df689f",
+ "bytes": 127950,
+ "pixel_points": {
+  "peg": {
+   "x": 626.5,
+   "y": 774.4
+  },
+  "grip": {
+   "x": 933.3,
+   "y": 335.2
+  },
+  "seat": {
+   "x": 569.6,
+   "y": 480.7
+  },
+  "rearAxle": {
+   "x": 311.2,
+   "y": 796.3
+  },
+  "frontAxle": {
+   "x": 1243.9,
+   "y": 791.7
+  },
+  "rearGround": {
+   "x": 311.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1243.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6433566433566433,
+  "front_fit": 0.8072289156626506,
+  "rear_R": 148.66573168086484,
+  "front_R": 153.26364090810807
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-80-g-s-1990-be51-02.png",
+ "n": 2,
+ "label": "BMW R 80 G/S (1990)",
+ "source_url": "https://www.cyclechaos.com/images/e/e8/Bmw-r80gs-1994-1994-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R80GS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.12,
+ "ratio": 0.97
+}

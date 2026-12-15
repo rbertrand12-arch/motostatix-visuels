@@ -1,0 +1,57 @@
+{
+ "moto_id": "766b17a8-a7b8-4b94-9a3f-3c5bd10de505",
+ "slug": "honda-nsr250r-1990-766b",
+ "file": "honda-nsr250r-1990-766b--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "451fa96182497a5590e8d271de41bedf331eb90453f1a8386035ea16d0fc5edd",
+ "bytes": 115224,
+ "pixel_points": {
+  "peg": {
+   "x": 643.9,
+   "y": 686.9
+  },
+  "grip": {
+   "x": 950.7,
+   "y": 247.6
+  },
+  "seat": {
+   "x": 587.0,
+   "y": 342.0
+  },
+  "rearAxle": {
+   "x": 328.6,
+   "y": 714.6
+  },
+  "frontAxle": {
+   "x": 1261.3,
+   "y": 698.4
+  },
+  "rearGround": {
+   "x": 328.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1261.3,
+   "y": 935.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6515151515151515,
+  "front_fit": 0.916083916083916,
+  "rear_R": 230.38628582174334,
+  "front_R": 237.51163486777665
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nsr250r-1990-766b-07.png",
+ "n": 7,
+ "label": "Honda NSR250R (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/6/65/Honda-NSR250R-87-4.jpg/120px-Honda-NSR250R-87-4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_NSR250R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.61,
+ "ratio": 0.97
+}
