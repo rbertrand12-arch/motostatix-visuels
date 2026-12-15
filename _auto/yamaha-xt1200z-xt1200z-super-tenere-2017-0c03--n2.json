@@ -1,0 +1,57 @@
+{
+ "moto_id": "0c0363d9-a9ca-40d5-afde-356d675226c5",
+ "slug": "yamaha-xt1200z-xt1200z-super-tenere-2017-0c03",
+ "file": "yamaha-xt1200z-xt1200z-super-tenere-2017-0c03--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ac95837b7e45379d4fd3189a80d927cb950edb27728ee7056eb9dc5352388616",
+ "bytes": 116064,
+ "pixel_points": {
+  "peg": {
+   "x": 666.1,
+   "y": 746.0
+  },
+  "grip": {
+   "x": 972.9,
+   "y": 306.7
+  },
+  "seat": {
+   "x": 609.2,
+   "y": 444.0
+  },
+  "rearAxle": {
+   "x": 350.8,
+   "y": 761.0
+  },
+  "frontAxle": {
+   "x": 1283.5,
+   "y": 770.1
+  },
+  "rearGround": {
+   "x": 350.8,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1283.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.990909090909091,
+  "front_fit": 1.0,
+  "rear_R": 182.16599999999997,
+  "front_R": 174.87935999999996
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt1200z-xt1200z-super-tenere-2017-0c03-02.png",
+ "n": 2,
+ "label": "Yamaha XT1200Z (XT1200Z SUPER TENERE) (2017)",
+ "source_url": "https://www.motorcycle-specs.net/SpecImages/2011-yamaha-xt1200z-super-tenere-e2dde5d0-lg.webp",
+ "source_page": "https://www.motorcycle-specs.net/make/yamaha/xt1200z-super-tenere/2011",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.209,
+ "ratio": 0.96
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "d9e7e1db-f6f4-4276-b232-c12c47b5a2e9",
+ "slug": "yamaha-yzf320-a-2022",
+ "file": "yamaha-yzf320-a-2022--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8791e2f6ed79e800e7c57d5cfd4e5b4679ba7099f0209891d701355efaee16a8",
+ "bytes": 112634,
+ "pixel_points": {
+  "peg": {
+   "x": 660.2,
+   "y": 735.9
+  },
+  "grip": {
+   "x": 967.1,
+   "y": 296.6
+  },
+  "seat": {
+   "x": 603.3,
+   "y": 422.0
+  },
+  "rearAxle": {
+   "x": 345.0,
+   "y": 747.4
+  },
+  "frontAxle": {
+   "x": 1277.7,
+   "y": 763.6
+  },
+  "rearGround": {
+   "x": 345.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1277.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.63821236574742,
+  "front_R": 181.39397573294627
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf320-a-2022-01.png",
+ "n": 1,
+ "label": "Yamaha YZF320-A (2022)",
+ "source_url": "https://motonomics.com/img/bikes/Yamaha_YZF-R3_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.576,
+ "ratio": 0.92
+}
