@@ -1,0 +1,25 @@
+{
+ "slug": "suzuki-gsx-s-1000-2021",
+ "id": "d7adb007-a95f-4d3f-b8a9-408dad9c68e7",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Suzuki_GSXS1000_2021.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1058,
+   "h": 648
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://motonomics.com/img/bikes/Suzuki_GSX-S1000_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1057,
+   "h": 652
+  }
+ ]
+}

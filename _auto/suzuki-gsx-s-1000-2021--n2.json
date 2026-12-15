@@ -1,0 +1,57 @@
+{
+ "moto_id": "d7adb007-a95f-4d3f-b8a9-408dad9c68e7",
+ "slug": "suzuki-gsx-s-1000-2021",
+ "file": "suzuki-gsx-s-1000-2021--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "afec1db8989fd30bc2a68692931d7cd8d2339471cbd3bf18fba8e77c55fcbb24",
+ "bytes": 116870,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 718.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 265.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 412.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 723.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 221.74062868908712,
+  "front_R": 190.06339601921752
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-s-1000-2021-02.png",
+ "n": 2,
+ "label": "Suzuki GSX-S 1000 (2021)",
+ "source_url": "https://motonomics.com/img/bikes/Suzuki_GSX-S1000_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.477,
+ "ratio": 0.86
+}

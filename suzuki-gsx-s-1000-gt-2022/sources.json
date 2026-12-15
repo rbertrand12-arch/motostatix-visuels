@@ -1,0 +1,25 @@
+{
+ "slug": "suzuki-gsx-s-1000-gt-2022",
+ "id": "ba81e33b-5d85-4b1e-a4d7-679c627891c1",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Suzuki_GSXS1000GT_2022.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1070,
+   "h": 616
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2022-suzuki-gsx-s1000gt-d0ad394f-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/suzuki/gsx-s1000gt/2022",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 533
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "ba81e33b-5d85-4b1e-a4d7-679c627891c1",
+ "slug": "suzuki-gsx-s-1000-gt-2022",
+ "file": "suzuki-gsx-s-1000-gt-2022--n1.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "36b1d30239cb49602d636745c3deb3a280853237846e688d1a76cdfa85f114eb",
+ "bytes": 122372,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 735.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 282.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 755.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 755.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.5430308008213,
+  "front_R": 189.5430308008213
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-s-1000-gt-2022-01.png",
+ "n": 1,
+ "label": "Suzuki GSX-S 1000 GT (2022)",
+ "source_url": "https://motonomics.com/img/bikes/Suzuki_GSXS1000GT_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.7,
+ "ratio": 1.0
+}
