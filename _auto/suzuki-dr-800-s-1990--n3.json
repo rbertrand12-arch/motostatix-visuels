@@ -1,0 +1,57 @@
+{
+ "moto_id": "06618b48-4690-455f-aabb-4f65957946b5",
+ "slug": "suzuki-dr-800-s-1990",
+ "file": "suzuki-dr-800-s-1990--n3.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "39963297702bec85f8134fe7b2545b609ad5e3d8b86a55ee3e74c2373995da68",
+ "bytes": 246736,
+ "pixel_points": {
+  "peg": {
+   "x": 623.5,
+   "y": 724.0
+  },
+  "grip": {
+   "x": 930.3,
+   "y": 284.7
+  },
+  "seat": {
+   "x": 566.6,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 308.2,
+   "y": 759.3
+  },
+  "frontAxle": {
+   "x": 1240.9,
+   "y": 727.8
+  },
+  "rearGround": {
+   "x": 308.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1240.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.66221881690137,
+  "front_R": 217.18976540845068
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-dr-800-s-1990-03.png",
+ "n": 3,
+ "label": "Suzuki DR 800 S (1990)",
+ "source_url": "https://farm5.staticflickr.com/4872/46904956322_4eed876fb6_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/7623/DR-800-S-Big-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.077,
+ "ratio": 0.85
+}

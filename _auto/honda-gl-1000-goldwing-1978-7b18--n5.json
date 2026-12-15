@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b188fe2-886f-47e4-aebf-8181209b38f2",
+ "slug": "honda-gl-1000-goldwing-1978-7b18",
+ "file": "honda-gl-1000-goldwing-1978-7b18--n5.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "16721bfc7428872b2cbb52632870fd7ff0b31954b1535be346b164719cdabe11",
+ "bytes": 180514,
+ "pixel_points": {
+  "peg": {
+   "x": 663.4,
+   "y": 706.1
+  },
+  "grip": {
+   "x": 961.0,
+   "y": 280.0
+  },
+  "seat": {
+   "x": 608.2,
+   "y": 464.0
+  },
+  "rearAxle": {
+   "x": 357.6,
+   "y": 725.7
+  },
+  "frontAxle": {
+   "x": 1262.3,
+   "y": 724.5
+  },
+  "rearGround": {
+   "x": 357.6,
+   "y": 939.0
+  },
+  "frontGround": {
+   "x": 1262.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8051282051282052,
+  "front_fit": 1.0,
+  "rear_R": 213.29568422145692,
+  "front_R": 220.48542638622513
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl-1000-goldwing-1978-7b18-05.png",
+ "n": 5,
+ "label": "Honda GL 1000 GoldWing (1978)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery%20B/Honda%20GL1000%2078.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_gl1000_78.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.903,
+ "ratio": 0.97
+}

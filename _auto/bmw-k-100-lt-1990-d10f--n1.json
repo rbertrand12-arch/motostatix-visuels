@@ -1,0 +1,57 @@
+{
+ "moto_id": "d10f8536-c5a2-40be-a2d5-3e5abab04d14",
+ "slug": "bmw-k-100-lt-1990-d10f",
+ "file": "bmw-k-100-lt-1990-d10f--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bfc28106e09cc6857a4d6620965b5ca9db0816101bd75d27b3b4042cae7822e5",
+ "bytes": 106510,
+ "pixel_points": {
+  "peg": {
+   "x": 659.6,
+   "y": 765.4
+  },
+  "grip": {
+   "x": 948.4,
+   "y": 352.1
+  },
+  "seat": {
+   "x": 606.1,
+   "y": 449.5
+  },
+  "rearAxle": {
+   "x": 363.0,
+   "y": 778.4
+  },
+  "frontAxle": {
+   "x": 1240.6,
+   "y": 789.3
+  },
+  "rearGround": {
+   "x": 363.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1240.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.63546985029723,
+  "front_R": 155.70855379454002
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-k-100-lt-1990-d10f-01.png",
+ "n": 1,
+ "label": "BMW K 100 LT (1990)",
+ "source_url": "https://www.cyclechaos.com/images/4/4b/1987-BMW-K100LT.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_K100LT",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.181,
+ "ratio": 0.93
+}

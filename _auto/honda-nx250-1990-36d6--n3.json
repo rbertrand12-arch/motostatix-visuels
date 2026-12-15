@@ -1,0 +1,57 @@
+{
+ "moto_id": "36d6adab-591f-416f-94fb-5b53728ffa4a",
+ "slug": "honda-nx250-1990-36d6",
+ "file": "honda-nx250-1990-36d6--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "736391dd40ba9063df04ee895b5829a26740a48b19b96a0332dfe281cef4b565",
+ "bytes": 115880,
+ "pixel_points": {
+  "peg": {
+   "x": 650.5,
+   "y": 718.8
+  },
+  "grip": {
+   "x": 939.2,
+   "y": 305.5
+  },
+  "seat": {
+   "x": 597.0,
+   "y": 400.0
+  },
+  "rearAxle": {
+   "x": 353.9,
+   "y": 749.1
+  },
+  "frontAxle": {
+   "x": 1231.5,
+   "y": 725.4
+  },
+  "rearGround": {
+   "x": 353.9,
+   "y": 938.1
+  },
+  "frontGround": {
+   "x": 1231.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.99325513698807,
+  "front_R": 219.56569346797144
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nx250-1990-36d6-03.png",
+ "n": 3,
+ "label": "Honda NX250 (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/a/a5/Nx-250-dominator_1990_5.jpg/558px-Nx-250-dominator_1990_5.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_NX250",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.43,
+ "ratio": 0.86
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "7aae03aa-060e-4428-a610-88af691b669d",
+ "slug": "kawasaki-klr-650-1990",
+ "file": "kawasaki-klr-650-1990--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f2aa6b06e99f14e95cff1b0023fc8aac41f081498300267076da3fc552b3a49a",
+ "bytes": 115042,
+ "pixel_points": {
+  "peg": {
+   "x": 620.9,
+   "y": 715.2
+  },
+  "grip": {
+   "x": 927.8,
+   "y": 275.9
+  },
+  "seat": {
+   "x": 564.0,
+   "y": 386.0
+  },
+  "rearAxle": {
+   "x": 305.7,
+   "y": 737.2
+  },
+  "frontAxle": {
+   "x": 1238.4,
+   "y": 732.4
+  },
+  "rearGround": {
+   "x": 305.7,
+   "y": 943.4
+  },
+  "frontGround": {
+   "x": 1238.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.1905177202072,
+  "front_R": 212.63397139896367
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-klr-650-1990-08.png",
+ "n": 8,
+ "label": "Kawasaki KLR 650 (1990)",
+ "source_url": "https://www.cyclechaos.com/images/3/3d/Kawasaki-klr650-2008-2008-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KLR_650",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.194,
+ "ratio": 0.97
+}

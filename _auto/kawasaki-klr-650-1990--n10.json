@@ -1,0 +1,57 @@
+{
+ "moto_id": "7aae03aa-060e-4428-a610-88af691b669d",
+ "slug": "kawasaki-klr-650-1990",
+ "file": "kawasaki-klr-650-1990--n10.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "67e794d4dd90eb59db0b003f42f9a86be6d03aeb4415de6d9c29075ebd424c64",
+ "bytes": 142502,
+ "pixel_points": {
+  "peg": {
+   "x": 618.3,
+   "y": 737.9
+  },
+  "grip": {
+   "x": 916.0,
+   "y": 311.8
+  },
+  "seat": {
+   "x": 563.2,
+   "y": 405.0
+  },
+  "rearAxle": {
+   "x": 312.6,
+   "y": 766.8
+  },
+  "frontAxle": {
+   "x": 1217.3,
+   "y": 747.0
+  },
+  "rearGround": {
+   "x": 312.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1217.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.21905338659366,
+  "front_R": 198.0211704295485
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-klr-650-1990-10.png",
+ "n": 10,
+ "label": "Kawasaki KLR 650 (1990)",
+ "source_url": "https://farm5.staticflickr.com/4255/34982152530_9188ee4642_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/2698/KLR-650-1990/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.082,
+ "ratio": 0.9
+}
