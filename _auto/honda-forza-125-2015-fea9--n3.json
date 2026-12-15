@@ -1,0 +1,57 @@
+{
+ "moto_id": "fea9c837-a63a-45db-8cd3-fcdebe92f830",
+ "slug": "honda-forza-125-2015-fea9",
+ "file": "honda-forza-125-2015-fea9--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "baa4b8fcb245026732201aec679861a183c0e54bd960e876d1167508cb6f048b",
+ "bytes": 91232,
+ "pixel_points": {
+  "peg": {
+   "x": 867.2,
+   "y": 721.5
+  },
+  "grip": {
+   "x": 921.5,
+   "y": 305.3
+  },
+  "seat": {
+   "x": 650.1,
+   "y": 468.0
+  },
+  "rearAxle": {
+   "x": 342.5,
+   "y": 762.2
+  },
+  "frontAxle": {
+   "x": 1247.2,
+   "y": 753.1
+  },
+  "rearGround": {
+   "x": 342.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1247.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9945652173913043,
+  "rear_R": 182.76953987878784,
+  "front_R": 191.90801687272722
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-forza-125-2015-fea9-03.png",
+ "n": 3,
+ "label": "Honda Forza 125 (2015)",
+ "source_url": "https://www.motoplanete.com/honda/galerie/Honda-Forza-125-2015/Honda_Forza_125_2015_7.webp",
+ "source_page": "https://www.motoplanete.com/honda/12411/Forza-125-2015/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.205,
+ "ratio": 0.95
+}

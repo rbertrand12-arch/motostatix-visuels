@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b9588c1-6d06-41a3-847a-a35627f3d3ea",
+ "slug": "yamaha-nmax-125-2015-7b95",
+ "file": "yamaha-nmax-125-2015-7b95--n6.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c6fc01edef3c734665e3754efc241570943006dcda0c03c3b24e1d296c6d5307",
+ "bytes": 145546,
+ "pixel_points": {
+  "peg": {
+   "x": 865.2,
+   "y": 694.0
+  },
+  "grip": {
+   "x": 919.5,
+   "y": 277.8
+  },
+  "seat": {
+   "x": 648.1,
+   "y": 399.0
+  },
+  "rearAxle": {
+   "x": 340.5,
+   "y": 724.9
+  },
+  "frontAxle": {
+   "x": 1245.2,
+   "y": 735.5
+  },
+  "rearGround": {
+   "x": 340.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1245.2,
+   "y": 942.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 220.09300381192978,
+  "front_R": 207.3953305150877
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-nmax-125-2015-7b95-06.png",
+ "n": 6,
+ "label": "Yamaha Nmax 125 (2015)",
+ "source_url": "https://farm5.staticflickr.com/4220/35299267695_21a3feb92e_b.jpg",
+ "source_page": "https://www.motoplanete.com/yamaha/5312/YBR-125-2015/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.181,
+ "ratio": 0.94
+}
