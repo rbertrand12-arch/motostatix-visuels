@@ -1,0 +1,57 @@
+{
+ "moto_id": "3bd87ce9-bd9f-42a3-9edd-6e453e47b2fc",
+ "slug": "yamaha-tenere-700-2020",
+ "file": "yamaha-tenere-700-2020--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "aeb5e19888df6db2b8dd6327b41f4c3b55d1a933d228e924315c8d53354b4d89",
+ "bytes": 117314,
+ "pixel_points": {
+  "peg": {
+   "x": 639.2,
+   "y": 697.6
+  },
+  "grip": {
+   "x": 946.1,
+   "y": 258.3
+  },
+  "seat": {
+   "x": 582.3,
+   "y": 430.0
+  },
+  "rearAxle": {
+   "x": 324.0,
+   "y": 729.5
+  },
+  "frontAxle": {
+   "x": 1256.7,
+   "y": 704.9
+  },
+  "rearGround": {
+   "x": 324.0,
+   "y": 941.9
+  },
+  "frontGround": {
+   "x": 1256.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9883040935672515,
+  "rear_R": 212.3947342574257,
+  "front_R": 240.0983952475247
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tenere-700-2020-06.png",
+ "n": 6,
+ "label": "Yamaha TENERE 700 (2020)",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2018/11/2021-Yamaha-Tenere-700c-1024x576.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2021/2021-yamaha-tenere-700",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.053,
+ "ratio": 0.88
+}

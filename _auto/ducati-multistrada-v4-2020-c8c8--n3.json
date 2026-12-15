@@ -1,0 +1,57 @@
+{
+ "moto_id": "c8c8b981-ed70-4a1b-98b8-baf247a5f6d6",
+ "slug": "ducati-multistrada-v4-2020-c8c8",
+ "file": "ducati-multistrada-v4-2020-c8c8--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7e3b4521f9618661e1eac09c32394226ae399e1f2505e6839a4c68174107a2da",
+ "bytes": 144642,
+ "pixel_points": {
+  "peg": {
+   "x": 637.9,
+   "y": 743.1
+  },
+  "grip": {
+   "x": 944.7,
+   "y": 303.8
+  },
+  "seat": {
+   "x": 581.0,
+   "y": 465.5
+  },
+  "rearAxle": {
+   "x": 322.6,
+   "y": 760.6
+  },
+  "frontAxle": {
+   "x": 1255.3,
+   "y": 764.7
+  },
+  "rearGround": {
+   "x": 322.6,
+   "y": 940.8
+  },
+  "frontGround": {
+   "x": 1255.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.25018678651685,
+  "front_R": 180.25018678651685
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-multistrada-v4-2020-c8c8-03.png",
+ "n": 3,
+ "label": "Ducati MULTISTRADA V4 (2020)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/209915/multistrada-v4-right-side-view-2.jpeg?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/ducati-bikes/multistrada-v4/images/multistrada-v4-right-side-view-795189/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.157,
+ "ratio": 1.0
+}

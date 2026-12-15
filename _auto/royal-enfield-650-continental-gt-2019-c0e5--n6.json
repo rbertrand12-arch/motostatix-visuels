@@ -1,0 +1,57 @@
+{
+ "moto_id": "c0e5f98b-cc09-47cd-85b7-aa71ad2e5368",
+ "slug": "royal-enfield-650-continental-gt-2019-c0e5",
+ "file": "royal-enfield-650-continental-gt-2019-c0e5--n6.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f655ad3670dd66f9d44fa4566ea96e903119a1451f068d284135cf2f0b42ff78",
+ "bytes": 150952,
+ "pixel_points": {
+  "peg": {
+   "x": 622.1,
+   "y": 704.4
+  },
+  "grip": {
+   "x": 919.8,
+   "y": 278.3
+  },
+  "seat": {
+   "x": 567.0,
+   "y": 419.5
+  },
+  "rearAxle": {
+   "x": 316.4,
+   "y": 717.8
+  },
+  "frontAxle": {
+   "x": 1221.1,
+   "y": 729.1
+  },
+  "rearGround": {
+   "x": 316.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1221.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9829545454545454,
+  "front_fit": 1.0,
+  "rear_R": 227.24250484144423,
+  "front_R": 215.88037959937202
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "royal-enfield-650-continental-gt-2019-c0e5-06.png",
+ "n": 6,
+ "label": "Royal Enfield 650 Continental GT (2019)",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2018/10/2019-Royal-Enfield-Continental-GT-650c.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2019/2019-royal-enfield-continental-gt-650",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.049,
+ "ratio": 0.93
+}

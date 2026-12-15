@@ -1,0 +1,57 @@
+{
+ "moto_id": "8222da36-7756-4fa6-bddc-8c29906f0fb9",
+ "slug": "moto-morini-milano-2019-8222",
+ "file": "moto-morini-milano-2019-8222--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2efe7b1bb43290d43af84ae48555f59943e3253cf986fdbd00922e1aca5d16e1",
+ "bytes": 166730,
+ "pixel_points": {
+  "peg": {
+   "x": 631.6,
+   "y": 733.1
+  },
+  "grip": {
+   "x": 938.5,
+   "y": 293.8
+  },
+  "seat": {
+   "x": 574.8,
+   "y": 434.0
+  },
+  "rearAxle": {
+   "x": 316.4,
+   "y": 745.3
+  },
+  "frontAxle": {
+   "x": 1249.1,
+   "y": 760.1
+  },
+  "rearGround": {
+   "x": 316.4,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1249.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 198.3306151724138,
+  "front_R": 184.92989793103447
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "moto-morini-milano-2019-8222-02.png",
+ "n": 2,
+ "label": "Moto Morini Milano (2019)",
+ "source_url": "https://farm5.staticflickr.com/4681/38716628114_45046b2363_b.jpg",
+ "source_page": "https://www.motoplanete.com/morini/7879/1200-SCRAMBLER-2019/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.181,
+ "ratio": 0.93
+}
