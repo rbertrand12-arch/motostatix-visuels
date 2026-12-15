@@ -1,0 +1,57 @@
+{
+ "moto_id": "17d76c6a-a402-484b-a935-69e981146124",
+ "slug": "honda-gl1800da-2018-17d7",
+ "file": "honda-gl1800da-2018-17d7--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1eb6557f6ee7b5b61ffa4c302090c26a3b45d7f82306c1afc6ed1c5a0c85e2bf",
+ "bytes": 108242,
+ "pixel_points": {
+  "peg": {
+   "x": 663.8,
+   "y": 770.2
+  },
+  "grip": {
+   "x": 970.7,
+   "y": 330.9
+  },
+  "seat": {
+   "x": 606.9,
+   "y": 538.0
+  },
+  "rearAxle": {
+   "x": 348.6,
+   "y": 786.4
+  },
+  "frontAxle": {
+   "x": 1281.3,
+   "y": 793.1
+  },
+  "rearGround": {
+   "x": 348.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1281.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 158.61313609580836,
+  "front_R": 151.91117259880238
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl1800da-2018-17d7-01.png",
+ "n": 1,
+ "label": "Honda GL1800DA (2018)",
+ "source_url": "https://motonomics.com/img/bikes/Honda_GL1800GoldWing_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.636,
+ "ratio": 0.96
+}
