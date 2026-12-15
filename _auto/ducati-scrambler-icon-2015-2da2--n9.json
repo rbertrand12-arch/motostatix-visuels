@@ -1,0 +1,57 @@
+{
+ "moto_id": "2da2de6f-be40-4b3a-9c80-da73e9553850",
+ "slug": "ducati-scrambler-icon-2015-2da2",
+ "file": "ducati-scrambler-icon-2015-2da2--n9.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ebcf64c7fe6dc238621bfe3fdd9844a40795717c9ff1d05e5863049dfdcafd0b",
+ "bytes": 124786,
+ "pixel_points": {
+  "peg": {
+   "x": 625.4,
+   "y": 733.2
+  },
+  "grip": {
+   "x": 932.2,
+   "y": 293.9
+  },
+  "seat": {
+   "x": 568.5,
+   "y": 432.0
+  },
+  "rearAxle": {
+   "x": 310.1,
+   "y": 737.0
+  },
+  "frontAxle": {
+   "x": 1242.8,
+   "y": 768.6
+  },
+  "rearGround": {
+   "x": 310.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1242.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 208.01811549090903,
+  "front_R": 176.36318487272723
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-scrambler-icon-2015-2da2-09.png",
+ "n": 9,
+ "label": "Ducati Scrambler Icon (2015)",
+ "source_url": "https://farm5.staticflickr.com/4251/34803658482_bf10e60127_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/5456/SCRAMBLER-800-Icon-2015/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.028,
+ "ratio": 0.85
+}

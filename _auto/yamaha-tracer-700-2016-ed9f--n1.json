@@ -1,0 +1,57 @@
+{
+ "moto_id": "ed9f1f58-6101-43ce-bb97-a12c5d4d9d61",
+ "slug": "yamaha-tracer-700-2016-ed9f",
+ "file": "yamaha-tracer-700-2016-ed9f--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "123fa3c118d5c8a9596bb588fca6a1f44a879828a1df1cb8b4cd003d6c964452",
+ "bytes": 136164,
+ "pixel_points": {
+  "peg": {
+   "x": 590.7,
+   "y": 860.4
+  },
+  "grip": {
+   "x": 897.5,
+   "y": 421.1
+  },
+  "seat": {
+   "x": 533.8,
+   "y": 566.6
+  },
+  "rearAxle": {
+   "x": 275.4,
+   "y": 867.0
+  },
+  "frontAxle": {
+   "x": 1208.1,
+   "y": 893.0
+  },
+  "rearGround": {
+   "x": 275.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1208.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7407407407407407,
+  "front_fit": 0.5606060606060606,
+  "rear_R": 78.04936569037656,
+  "front_R": 52.03291046025104
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tracer-700-2016-ed9f-01.png",
+ "n": 1,
+ "label": "Yamaha Tracer 700 (2016)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/4/46/Yamaha-Tracer-700-16--6.jpg/120px-Yamaha-Tracer-700-16--6.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_Tracer_700",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 1.541,
+ "ratio": 0.67
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "a2df18ba-0132-4aed-9500-3a388b6f3746",
+ "slug": "yamaha-mt-07-tracer-2016-a2df",
+ "file": "yamaha-mt-07-tracer-2016-a2df--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bf61a299f47c3d9ad470039625ed61b109b91f12947277974b58c9c0778b6cf9",
+ "bytes": 139634,
+ "pixel_points": {
+  "peg": {
+   "x": 648.9,
+   "y": 736.5
+  },
+  "grip": {
+   "x": 946.5,
+   "y": 310.3
+  },
+  "seat": {
+   "x": 593.7,
+   "y": 410.0
+  },
+  "rearAxle": {
+   "x": 343.1,
+   "y": 749.3
+  },
+  "frontAxle": {
+   "x": 1247.8,
+   "y": 761.7
+  },
+  "rearGround": {
+   "x": 343.1,
+   "y": 940.2
+  },
+  "frontGround": {
+   "x": 1247.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.967645889182,
+  "front_R": 183.32894005361473
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-mt-07-tracer-2016-a2df-07.png",
+ "n": 7,
+ "label": "Yamaha MT-07 Tracer (2016)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/7c/Yamaha-mt-07-tracer-2016-3.jpg/240px-Yamaha-mt-07-tracer-2016-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_MT-07_Tracer",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.171,
+ "ratio": 0.96
+}

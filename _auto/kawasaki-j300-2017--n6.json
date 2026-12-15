@@ -1,0 +1,57 @@
+{
+ "moto_id": "f7b484c6-4a5a-4536-9b3e-8b37164e5f1a",
+ "slug": "kawasaki-j300-2017",
+ "file": "kawasaki-j300-2017--n6.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "615f2a5dfc38e5ea3e3726ad345faa451d75beaf959ae7c75fbd8c2061d4ac4c",
+ "bytes": 113080,
+ "pixel_points": {
+  "peg": {
+   "x": 900.5,
+   "y": 750.7
+  },
+  "grip": {
+   "x": 956.5,
+   "y": 321.7
+  },
+  "seat": {
+   "x": 676.6,
+   "y": 490.5
+  },
+  "rearAxle": {
+   "x": 359.5,
+   "y": 788.0
+  },
+  "frontAxle": {
+   "x": 1292.2,
+   "y": 788.0
+  },
+  "rearGround": {
+   "x": 359.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1292.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 157.0005856776034,
+  "front_R": 157.0005856776034
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-j300-2017-06.png",
+ "n": 6,
+ "label": "Kawasaki J300 (2017)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/4/49/Kawasaki-j300-2016-0.jpg/1200px-Kawasaki-j300-2016-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_J300",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.233,
+ "ratio": 0.98
+}

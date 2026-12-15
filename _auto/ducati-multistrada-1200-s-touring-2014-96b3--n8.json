@@ -1,0 +1,57 @@
+{
+ "moto_id": "96b3d3ea-27cb-4841-aeb5-ab6d09006f7e",
+ "slug": "ducati-multistrada-1200-s-touring-2014-96b3",
+ "file": "ducati-multistrada-1200-s-touring-2014-96b3--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "af8c5c9ae456c79702af2beb98d8600c5c0d8bfe7fa7d2f5de260d20212cb4e5",
+ "bytes": 128052,
+ "pixel_points": {
+  "peg": {
+   "x": 632.4,
+   "y": 759.5
+  },
+  "grip": {
+   "x": 939.3,
+   "y": 320.2
+  },
+  "seat": {
+   "x": 575.5,
+   "y": 411.0
+  },
+  "rearAxle": {
+   "x": 317.1,
+   "y": 789.1
+  },
+  "frontAxle": {
+   "x": 1249.8,
+   "y": 769.1
+  },
+  "rearGround": {
+   "x": 317.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1249.8,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 155.94815382636654,
+  "front_R": 171.94283627009642
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-multistrada-1200-s-touring-2014-96b3-08.png",
+ "n": 8,
+ "label": "Ducati Multistrada 1200 S Touring (2014)",
+ "source_url": "https://farm5.staticflickr.com/4234/35451404315_857a7f1a0d_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/4849/Multistrada-1200-S-Touring-2014/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.118,
+ "ratio": 0.91
+}

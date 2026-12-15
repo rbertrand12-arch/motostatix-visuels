@@ -1,0 +1,57 @@
+{
+ "moto_id": "fb930bb5-1cf9-42de-86f5-cac462e114cc",
+ "slug": "honda-cbf125na-2018-fb93",
+ "file": "honda-cbf125na-2018-fb93--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e6dac6129d3fbfd4e849c16af97d76c3c30c7408d5add471a2864250dff92b98",
+ "bytes": 113002,
+ "pixel_points": {
+  "peg": {
+   "x": 666.2,
+   "y": 724.1
+  },
+  "grip": {
+   "x": 955.0,
+   "y": 310.7
+  },
+  "seat": {
+   "x": 612.7,
+   "y": 423.0
+  },
+  "rearAxle": {
+   "x": 369.6,
+   "y": 733.9
+  },
+  "frontAxle": {
+   "x": 1247.2,
+   "y": 751.0
+  },
+  "rearGround": {
+   "x": 369.6,
+   "y": 935.5
+  },
+  "frontGround": {
+   "x": 1247.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.56490194402593,
+  "front_R": 193.95867922915704
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbf125na-2018-fb93-02.png",
+ "n": 2,
+ "label": "Honda CBF125NA (2018)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery_A-L_16/honda-CB125F-17-04.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_cb125f_18.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.129,
+ "ratio": 0.96
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "245b0ed2-ad6a-4e7b-be8b-cb1e5470cee4",
+ "slug": "triumph-tiger-explorer-xca-2017-245b",
+ "file": "triumph-tiger-explorer-xca-2017-245b--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "dcc774842f5c916eabc20c9227764d51f4a99e4a4d3f9f06e7ce5f57518d9490",
+ "bytes": 145800,
+ "pixel_points": {
+  "peg": {
+   "x": 620.1,
+   "y": 718.8
+  },
+  "grip": {
+   "x": 917.7,
+   "y": 292.7
+  },
+  "seat": {
+   "x": 564.9,
+   "y": 439.0
+  },
+  "rearAxle": {
+   "x": 314.3,
+   "y": 748.9
+  },
+  "frontAxle": {
+   "x": 1219.0,
+   "y": 726.8
+  },
+  "rearGround": {
+   "x": 314.3,
+   "y": 936.7
+  },
+  "frontGround": {
+   "x": 1219.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.84802175022895,
+  "front_R": 218.23520173923657
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-explorer-xca-2017-245b-04.png",
+ "n": 4,
+ "label": "Triumph TIGER EXPLORER XCA (2017)",
+ "source_url": "https://www.motoplanete.com/triumph/galerie/Triiump-Tiger-1200-Explorer-XCa-2016/1.webp",
+ "source_page": "https://www.motoplanete.com/triumph/11448/Tiger-1200-Explorer-XCa-2017/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.019,
+ "ratio": 0.86
+}

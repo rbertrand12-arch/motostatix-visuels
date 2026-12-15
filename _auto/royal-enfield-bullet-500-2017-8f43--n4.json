@@ -1,0 +1,57 @@
+{
+ "moto_id": "8f43918a-3562-4a4e-b995-faacae5e9894",
+ "slug": "royal-enfield-bullet-500-2017-8f43",
+ "file": "royal-enfield-bullet-500-2017-8f43--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ee8b189efa693080b8422a693bddfe6babe87cf2e2b87f580408186741061d2e",
+ "bytes": 128588,
+ "pixel_points": {
+  "peg": {
+   "x": 926.8,
+   "y": 722.7
+  },
+  "grip": {
+   "x": 945.4,
+   "y": 303.0
+  },
+  "seat": {
+   "x": 600.3,
+   "y": 498.9
+  },
+  "rearAxle": {
+   "x": 348.5,
+   "y": 720.8
+  },
+  "frontAxle": {
+   "x": 1281.2,
+   "y": 743.3
+  },
+  "rearGround": {
+   "x": 348.5,
+   "y": 935.4
+  },
+  "frontGround": {
+   "x": 1281.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 214.5587112103004,
+  "front_R": 201.74923591416308
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-bullet-500-2017-8f43-04.png",
+ "n": 4,
+ "label": "Royal Enfield Bullet 500 (2017)",
+ "source_url": "https://farm2.staticflickr.com/1763/41382415000_d1d999dae3_b.jpg",
+ "source_page": "https://www.motoplanete.com/royal-enfield/7154/Classic-500-Pegasus-2018/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.119,
+ "ratio": 0.94
+}
