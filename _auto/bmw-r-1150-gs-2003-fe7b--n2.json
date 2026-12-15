@@ -1,0 +1,57 @@
+{
+ "moto_id": "fe7bb134-7ab5-4c93-a70b-27623ea5aa2c",
+ "slug": "bmw-r-1150-gs-2003-fe7b",
+ "file": "bmw-r-1150-gs-2003-fe7b--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b11732b2716f13f863d4af94eebcf10c82fe367a9fe3955e0930caebf1bc4735",
+ "bytes": 149192,
+ "pixel_points": {
+  "peg": {
+   "x": 633.0,
+   "y": 732.7
+  },
+  "grip": {
+   "x": 930.7,
+   "y": 306.6
+  },
+  "seat": {
+   "x": 577.8,
+   "y": 440.0
+  },
+  "rearAxle": {
+   "x": 327.2,
+   "y": 757.2
+  },
+  "frontAxle": {
+   "x": 1231.9,
+   "y": 746.3
+  },
+  "rearGround": {
+   "x": 327.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1231.9,
+   "y": 938.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.76983861132072,
+  "front_R": 192.64697727654982
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-1150-gs-2003-fe7b-02.png",
+ "n": 2,
+ "label": "BMW R 1150 GS (2003)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/8/83/Bmw-r1150gs-2000-2000-0.jpg/1200px-Bmw-r1150gs-2000-2000-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1150GS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.193,
+ "ratio": 0.97
+}

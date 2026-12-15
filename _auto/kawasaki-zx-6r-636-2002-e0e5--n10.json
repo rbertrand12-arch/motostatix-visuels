@@ -1,0 +1,57 @@
+{
+ "moto_id": "e0e543f1-c43a-476e-91cc-6dc638e09d02",
+ "slug": "kawasaki-zx-6r-636-2002-e0e5",
+ "file": "kawasaki-zx-6r-636-2002-e0e5--n10.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "78772a626daf2d04c7ab5d4ef04edcbaf939477855adf12b5eab0d96fd08c155",
+ "bytes": 133594,
+ "pixel_points": {
+  "peg": {
+   "x": 651.0,
+   "y": 718.1
+  },
+  "grip": {
+   "x": 957.8,
+   "y": 278.9
+  },
+  "seat": {
+   "x": 594.1,
+   "y": 400.5
+  },
+  "rearAxle": {
+   "x": 335.7,
+   "y": 740.7
+  },
+  "frontAxle": {
+   "x": 1268.4,
+   "y": 734.8
+  },
+  "rearGround": {
+   "x": 335.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1268.4,
+   "y": 942.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.30350628571426,
+  "front_R": 207.26442666666662
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-zx-6r-636-2002-e0e5-10.png",
+ "n": 10,
+ "label": "Kawasaki ZX-6R 636 (2002)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/8/86/Kawasaki-ZX-6R-se-13--1.jpg/120px-Kawasaki-ZX-6R-se-13--1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_Ninja_ZX-6R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.243,
+ "ratio": 0.99
+}

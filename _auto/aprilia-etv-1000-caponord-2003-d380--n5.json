@@ -1,0 +1,57 @@
+{
+ "moto_id": "d380fe60-bca1-4b62-879d-1b03681c2b9e",
+ "slug": "aprilia-etv-1000-caponord-2003-d380",
+ "file": "aprilia-etv-1000-caponord-2003-d380--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0ba0e8c1071459f803cc8b92d5dbc0a2db572bba4f0eba43eaf303d6b7b20c65",
+ "bytes": 109312,
+ "pixel_points": {
+  "peg": {
+   "x": 641.2,
+   "y": 720.4
+  },
+  "grip": {
+   "x": 948.0,
+   "y": 281.1
+  },
+  "seat": {
+   "x": 584.3,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 325.9,
+   "y": 751.0
+  },
+  "frontAxle": {
+   "x": 1258.6,
+   "y": 728.9
+  },
+  "rearGround": {
+   "x": 325.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1258.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.03478241134746,
+  "front_R": 216.08418950354604
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-etv-1000-caponord-2003-d380-05.png",
+ "n": 5,
+ "label": "Aprilia ETV 1000 Caponord (2003)",
+ "source_url": "https://farm5.staticflickr.com/4203/34475661974_a35e3d4723_b.jpg",
+ "source_page": "https://www.motoplanete.com/aprilia/1122/CAPONORD-1000-ETV-2003/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.115,
+ "ratio": 0.9
+}

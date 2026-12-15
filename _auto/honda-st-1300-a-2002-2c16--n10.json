@@ -1,0 +1,57 @@
+{
+ "moto_id": "2c165a11-910a-4d23-a4f6-18c0ab700fc2",
+ "slug": "honda-st-1300-a-2002-2c16",
+ "file": "honda-st-1300-a-2002-2c16--n10.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c27a3f67f24206980565033852cd1443be63703640e7447a0ea47be37a35ae18",
+ "bytes": 118000,
+ "pixel_points": {
+  "peg": {
+   "x": 676.4,
+   "y": 721.1
+  },
+  "grip": {
+   "x": 983.2,
+   "y": 281.8
+  },
+  "seat": {
+   "x": 619.5,
+   "y": 449.0
+  },
+  "rearAxle": {
+   "x": 361.1,
+   "y": 739.5
+  },
+  "frontAxle": {
+   "x": 1293.8,
+   "y": 741.9
+  },
+  "rearGround": {
+   "x": 361.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1293.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.53832958360022,
+  "front_R": 203.1483490070467
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-st-1300-a-2002-2c16-10.png",
+ "n": 10,
+ "label": "Honda ST 1300 A (2002)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/5/5f/Honda-st1300a-pan-european-abs-2-2007-2007-0.jpg/120px-Honda-st1300a-pan-european-abs-2-2007-2007-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_ST1300_Pan_European",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.267,
+ "ratio": 0.99
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "32b9032c-9b1c-49a9-b70f-5646adf8f7de",
+ "slug": "honda-st1100-pan-european-2001-32b9",
+ "file": "honda-st1100-pan-european-2001-32b9--n5.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cd49266b289a3dbb83473d26bd9c2bb7884ddd58d40fb9082863ca08752d896a",
+ "bytes": 101598,
+ "pixel_points": {
+  "peg": {
+   "x": 664.9,
+   "y": 734.9
+  },
+  "grip": {
+   "x": 971.8,
+   "y": 295.6
+  },
+  "seat": {
+   "x": 608.0,
+   "y": 465.0
+  },
+  "rearAxle": {
+   "x": 349.7,
+   "y": 760.4
+  },
+  "frontAxle": {
+   "x": 1282.4,
+   "y": 748.5
+  },
+  "rearGround": {
+   "x": 349.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1282.4,
+   "y": 942.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 184.60263380686348,
+  "front_R": 193.53501931364718
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-st1100-pan-european-2001-32b9-05.png",
+ "n": 5,
+ "label": "Honda ST1100 Pan European (2001)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/8/88/St1100_mod1.jpg/120px-St1100_mod1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_ST1100_Pan_European",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.191,
+ "ratio": 0.95
+}

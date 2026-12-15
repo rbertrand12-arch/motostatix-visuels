@@ -1,0 +1,57 @@
+{
+ "moto_id": "fbf9e670-f03b-48fb-9043-e2ccfa8ecdd2",
+ "slug": "honda-cbr-600-fs-2001-fbf9",
+ "file": "honda-cbr-600-fs-2001-fbf9--n5.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b4f12ab79976ffb040d11df730f47d5d6351107f4a0d9ec5571a0439d52a72be",
+ "bytes": 146618,
+ "pixel_points": {
+  "peg": {
+   "x": 663.9,
+   "y": 741.8
+  },
+  "grip": {
+   "x": 970.8,
+   "y": 302.5
+  },
+  "seat": {
+   "x": 607.0,
+   "y": 400.0
+  },
+  "rearAxle": {
+   "x": 348.7,
+   "y": 768.0
+  },
+  "frontAxle": {
+   "x": 1281.4,
+   "y": 754.7
+  },
+  "rearGround": {
+   "x": 348.7,
+   "y": 936.1
+  },
+  "frontGround": {
+   "x": 1281.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 168.17184797153024,
+  "front_R": 190.29972270462633
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr-600-fs-2001-fbf9-05.png",
+ "n": 5,
+ "label": "Honda CBR 600 FS (2001)",
+ "source_url": "https://farm5.staticflickr.com/4215/34785767710_23670a6836_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/625/CBR-600-FS-2001/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.045,
+ "ratio": 0.88
+}

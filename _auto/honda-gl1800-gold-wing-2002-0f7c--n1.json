@@ -1,0 +1,57 @@
+{
+ "moto_id": "0f7ca43d-3f9c-4a29-ad80-66eb2bfaa7d1",
+ "slug": "honda-gl1800-gold-wing-2002-0f7c",
+ "file": "honda-gl1800-gold-wing-2002-0f7c--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7a7198c12f22c575f973dee0983c6c48db3ad5d3e612df78e112c8cba5361420",
+ "bytes": 129456,
+ "pixel_points": {
+  "peg": {
+   "x": 703.3,
+   "y": 747.2
+  },
+  "grip": {
+   "x": 1010.1,
+   "y": 307.9
+  },
+  "seat": {
+   "x": 646.4,
+   "y": 520.0
+  },
+  "rearAxle": {
+   "x": 388.0,
+   "y": 773.4
+  },
+  "frontAxle": {
+   "x": 1320.7,
+   "y": 760.2
+  },
+  "rearGround": {
+   "x": 388.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1320.7,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.55695419689116,
+  "front_R": 183.63842984455954
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl1800-gold-wing-2002-0f7c-01.png",
+ "n": 1,
+ "label": "Honda GL1800 Gold Wing (2002)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/78/Honda-gl1800-gold-wing-2001-2001-3.jpg/120px-Honda-gl1800-gold-wing-2001-2001-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_GL1800_Gold_Wing",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.175,
+ "ratio": 0.93
+}
