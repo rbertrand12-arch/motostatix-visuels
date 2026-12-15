@@ -1,0 +1,57 @@
+{
+ "moto_id": "80052b25-4806-4770-9e7e-6720fc0c4408",
+ "slug": "harley-davidson-electra-glide-ultra-classic-2010-8005",
+ "file": "harley-davidson-electra-glide-ultra-classic-2010-8005--n6.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c6a34b856a4874c481d9e7961972790198065475628b811445c3208a8f7ff4a3",
+ "bytes": 119930,
+ "pixel_points": {
+  "peg": {
+   "x": 957.8,
+   "y": 755.8
+  },
+  "grip": {
+   "x": 976.5,
+   "y": 336.1
+  },
+  "seat": {
+   "x": 631.4,
+   "y": 504.0
+  },
+  "rearAxle": {
+   "x": 379.6,
+   "y": 767.6
+  },
+  "frontAxle": {
+   "x": 1312.3,
+   "y": 762.8
+  },
+  "rearGround": {
+   "x": 379.6,
+   "y": 935.4
+  },
+  "frontGround": {
+   "x": 1312.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.83623239074547,
+  "front_R": 182.2221951670951
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-electra-glide-ultra-classic-2010-8005-06.png",
+ "n": 6,
+ "label": "Harley-Davidson Electra Glide Ultra Classic (2010)",
+ "source_url": "https://farm5.staticflickr.com/4286/34530450213_7462988445_b.jpg",
+ "source_page": "https://www.motoplanete.com/harley-davidson/1684/1584-ELECTRA-GLIDE-ULTRA-CLASSIC-FLHTCUI-2010/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.078,
+ "ratio": 0.92
+}

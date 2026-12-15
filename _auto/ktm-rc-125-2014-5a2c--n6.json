@@ -1,0 +1,57 @@
+{
+ "moto_id": "5a2c41bf-cb07-49cc-830f-139a7627430c",
+ "slug": "ktm-rc-125-2014-5a2c",
+ "file": "ktm-rc-125-2014-5a2c--n6.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d7d45218b59168d25087c0b31e7edaf89f4a1cbf67b75971d6184d22d511270a",
+ "bytes": 137426,
+ "pixel_points": {
+  "peg": {
+   "x": 621.3,
+   "y": 723.7
+  },
+  "grip": {
+   "x": 928.2,
+   "y": 284.4
+  },
+  "seat": {
+   "x": 564.4,
+   "y": 379.0
+  },
+  "rearAxle": {
+   "x": 306.1,
+   "y": 742.1
+  },
+  "frontAxle": {
+   "x": 1238.8,
+   "y": 744.4
+  },
+  "rearGround": {
+   "x": 306.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1238.8,
+   "y": 942.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.8545452482269,
+  "front_R": 198.44466382978717
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-rc-125-2014-5a2c-06.png",
+ "n": 6,
+ "label": "KTM RC 125 (2014)",
+ "source_url": "https://farm5.staticflickr.com/4286/35176046702_9d3b2649a6_b.jpg",
+ "source_page": "https://www.motoplanete.com/ktm/5037/RC-125-2014/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.215,
+ "ratio": 0.98
+}

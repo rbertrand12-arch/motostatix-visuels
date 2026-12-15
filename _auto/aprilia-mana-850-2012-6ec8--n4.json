@@ -1,0 +1,57 @@
+{
+ "moto_id": "6ec804c1-d6a6-4b2b-9bf6-a23dd888a8f4",
+ "slug": "aprilia-mana-850-2012-6ec8",
+ "file": "aprilia-mana-850-2012-6ec8--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5f764aefe441cabbe3a97fff7603a0d044375013e4fdf456cd042049194fbf43",
+ "bytes": 124694,
+ "pixel_points": {
+  "peg": {
+   "x": 648.3,
+   "y": 717.9
+  },
+  "grip": {
+   "x": 955.1,
+   "y": 278.6
+  },
+  "seat": {
+   "x": 591.4,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 333.0,
+   "y": 720.5
+  },
+  "frontAxle": {
+   "x": 1265.7,
+   "y": 754.5
+  },
+  "rearGround": {
+   "x": 333.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1265.7,
+   "y": 940.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9285714285714286,
+  "front_fit": 1.0,
+  "rear_R": 224.49543600950113,
+  "front_R": 186.09490090261278
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-mana-850-2012-6ec8-04.png",
+ "n": 4,
+ "label": "Aprilia Mana 850 (2012)",
+ "source_url": "https://www.cyclechaos.com/images/b/b1/Aprilia-mana-850-2008-2008-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Aprilia_Mana_850",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.881,
+ "ratio": 0.83
+}

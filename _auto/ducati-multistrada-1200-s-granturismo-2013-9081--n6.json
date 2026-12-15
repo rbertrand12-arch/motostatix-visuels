@@ -1,0 +1,57 @@
+{
+ "moto_id": "9081fb85-7641-4207-a116-824c03c2a676",
+ "slug": "ducati-multistrada-1200-s-granturismo-2013-9081",
+ "file": "ducati-multistrada-1200-s-granturismo-2013-9081--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "366d67a474300405aeb370c3ba4510b6720cafdef60e3983b2182932aaaee165",
+ "bytes": 136808,
+ "pixel_points": {
+  "peg": {
+   "x": 661.8,
+   "y": 724.7
+  },
+  "grip": {
+   "x": 968.7,
+   "y": 285.4
+  },
+  "seat": {
+   "x": 604.9,
+   "y": 431.5
+  },
+  "rearAxle": {
+   "x": 346.5,
+   "y": 742.2
+  },
+  "frontAxle": {
+   "x": 1279.2,
+   "y": 746.4
+  },
+  "rearGround": {
+   "x": 346.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1279.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.804603216308,
+  "front_R": 198.57950731596824
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-multistrada-1200-s-granturismo-2013-9081-06.png",
+ "n": 6,
+ "label": "Ducati Multistrada 1200 S Granturismo (2013)",
+ "source_url": "https://farm5.staticflickr.com/4200/35284819662_f451212400_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/4389/Multistrada-1200-S-Granturismo-2013/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.249,
+ "ratio": 0.98
+}

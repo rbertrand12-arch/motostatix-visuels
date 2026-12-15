@@ -1,0 +1,28 @@
+{
+ "id": "fc05325b-93ee-4f25-8417-21e91a90b993",
+ "slug": "mv-agusta-rivale-800-2014-fc05",
+ "label": "MV Agusta Rivale 800 (2014)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.cyclechaos.com/images/thumb/7/74/Mv-agusta-rivale-800-2-2016-4.jpg/720px-Mv-agusta-rivale-800-2-2016-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/MV_Agusta_Rivale_800",
+   "ratio": 0.86,
+   "score": 3.856
+  },
+  {
+   "n": 3,
+   "url": "https://www.cyclechaos.com/images/thumb/4/47/Mv-agusta-rivale-800-2-2016-3.jpg/720px-Mv-agusta-rivale-800-2-2016-3.jpg",
+   "page": "https://www.cyclechaos.com/wiki/MV_Agusta_Rivale_800",
+   "ratio": 1.0,
+   "score": 3.807
+  },
+  {
+   "n": 5,
+   "url": "https://www.cyclechaos.com/images/thumb/4/42/Mv-agusta-rivale-800-2-2016-0.jpg/720px-Mv-agusta-rivale-800-2-2016-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/MV_Agusta_Rivale_800",
+   "ratio": 0.71,
+   "score": 3.63
+  }
+ ]
+}

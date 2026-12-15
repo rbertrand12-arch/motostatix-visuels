@@ -1,0 +1,57 @@
+{
+ "moto_id": "44067f44-00a6-4143-a491-c0eec208b220",
+ "slug": "ktm-990-adventure-2009-4406",
+ "file": "ktm-990-adventure-2009-4406--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "57807a924a8c3d09c33af1dd50778f151c16ee77981df97e1c93f7e25cd69670",
+ "bytes": 121794,
+ "pixel_points": {
+  "peg": {
+   "x": 616.2,
+   "y": 717.5
+  },
+  "grip": {
+   "x": 923.1,
+   "y": 278.2
+  },
+  "seat": {
+   "x": 559.3,
+   "y": 421.5
+  },
+  "rearAxle": {
+   "x": 301.0,
+   "y": 741.8
+  },
+  "frontAxle": {
+   "x": 1233.7,
+   "y": 732.4
+  },
+  "rearGround": {
+   "x": 301.0,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1233.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.88093506493502,
+  "front_R": 212.64791826839823
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-990-adventure-2009-4406-01.png",
+ "n": 1,
+ "label": "KTM 990 Adventure (2009)",
+ "source_url": "https://www.cyclechaos.com/images/e/e5/KTM-990-Adventure-06--3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/KTM_990_Adventure",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.208,
+ "ratio": 0.95
+}

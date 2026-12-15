@@ -1,0 +1,57 @@
+{
+ "moto_id": "67f9d6f2-662d-4216-ad39-6eef09286530",
+ "slug": "bmw-k-1300-gt-2009-67f9",
+ "file": "bmw-k-1300-gt-2009-67f9--n3.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "81d65a26bc13367eccf65d07ce5e90ad330df7e2889611562e0fac73f21334dd",
+ "bytes": 111426,
+ "pixel_points": {
+  "peg": {
+   "x": 668.3,
+   "y": 754.4
+  },
+  "grip": {
+   "x": 975.2,
+   "y": 315.1
+  },
+  "seat": {
+   "x": 611.4,
+   "y": 466.0
+  },
+  "rearAxle": {
+   "x": 353.1,
+   "y": 782.4
+  },
+  "frontAxle": {
+   "x": 1285.8,
+   "y": 765.6
+  },
+  "rearGround": {
+   "x": 353.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1285.8,
+   "y": 942.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 162.6228578461538,
+  "front_R": 176.9719335384615
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-k-1300-gt-2009-67f9-03.png",
+ "n": 3,
+ "label": "BMW K 1300 GT (2009)",
+ "source_url": "https://farm5.staticflickr.com/4246/34794662960_c04391c57c_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/101/K-1300-GT-2009/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.114,
+ "ratio": 0.92
+}

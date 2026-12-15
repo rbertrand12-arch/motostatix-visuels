@@ -1,0 +1,57 @@
+{
+ "moto_id": "1576c911-602a-4f63-97c6-6e96ea61255c",
+ "slug": "ktm-990-supermoto-t-85kw-2009-1576",
+ "file": "ktm-990-supermoto-t-85kw-2009-1576--n5.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "651b0c12f3026fc1a25179e16aec195a73526bf3db39fd24589027ea4b5737be",
+ "bytes": 114084,
+ "pixel_points": {
+  "peg": {
+   "x": 621.3,
+   "y": 748.2
+  },
+  "grip": {
+   "x": 928.2,
+   "y": 308.9
+  },
+  "seat": {
+   "x": 564.4,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 306.1,
+   "y": 763.3
+  },
+  "frontAxle": {
+   "x": 1238.8,
+   "y": 772.2
+  },
+  "rearGround": {
+   "x": 306.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1238.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 181.66406992874104,
+  "front_R": 172.80240798099757
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-990-supermoto-t-85kw-2009-1576-05.png",
+ "n": 5,
+ "label": "KTM 990 SUPERMOTO T (85KW) (2009)",
+ "source_url": "https://www.motoplanete.com/ktm/millesimes/990-supermoto-T/2009_1.jpg",
+ "source_page": "https://www.motoplanete.com/ktm/111/990-Supermoto-T-2009/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.182,
+ "ratio": 0.95
+}

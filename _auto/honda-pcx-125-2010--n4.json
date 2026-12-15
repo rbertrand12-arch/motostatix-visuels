@@ -1,0 +1,57 @@
+{
+ "moto_id": "95387947-81b0-4984-8e44-6cb311b45e08",
+ "slug": "honda-pcx-125-2010",
+ "file": "honda-pcx-125-2010--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "224861d2495b4b70823d480e185943e15e31d040009a99d672aed34794d2d016",
+ "bytes": 109400,
+ "pixel_points": {
+  "peg": {
+   "x": 869.1,
+   "y": 734.6
+  },
+  "grip": {
+   "x": 923.4,
+   "y": 318.5
+  },
+  "seat": {
+   "x": 652.0,
+   "y": 424.0
+  },
+  "rearAxle": {
+   "x": 344.4,
+   "y": 769.6
+  },
+  "frontAxle": {
+   "x": 1249.1,
+   "y": 772.0
+  },
+  "rearGround": {
+   "x": 344.4,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1249.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.00268038035358,
+  "front_R": 173.00268038035358
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-pcx-125-2010-04.png",
+ "n": 4,
+ "label": "Honda PCX 125 (2010)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/5/5c/Honda-pcx-2011-2011-3.jpg/1200px-Honda-pcx-2011-2011-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_PCX125",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.264,
+ "ratio": 1.0
+}

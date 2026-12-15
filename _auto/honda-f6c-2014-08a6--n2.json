@@ -1,0 +1,57 @@
+{
+ "moto_id": "08a6f461-3836-459b-8f22-0694237b7c1f",
+ "slug": "honda-f6c-2014-08a6",
+ "file": "honda-f6c-2014-08a6--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cd0e462d5a14f6cf9d863cf72a035501df7cde23755e222ef5f54ac907266dec",
+ "bytes": 103890,
+ "pixel_points": {
+  "peg": {
+   "x": 905.0,
+   "y": 822.0
+  },
+  "grip": {
+   "x": 923.1,
+   "y": 414.9
+  },
+  "seat": {
+   "x": 588.4,
+   "y": 604.9
+  },
+  "rearAxle": {
+   "x": 344.1,
+   "y": 829.2
+  },
+  "frontAxle": {
+   "x": 1248.8,
+   "y": 833.0
+  },
+  "rearGround": {
+   "x": 344.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1248.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 115.77290358885446,
+  "front_R": 112.03829379566561
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-f6c-2014-08a6-02.png",
+ "n": 2,
+ "label": "Honda F6C (2014)",
+ "source_url": "https://farm5.staticflickr.com/4198/35242561735_f00659f992_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/4910/1800-GOLDWING-F6C-Valkyrie-2014/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.999,
+ "ratio": 0.97
+}

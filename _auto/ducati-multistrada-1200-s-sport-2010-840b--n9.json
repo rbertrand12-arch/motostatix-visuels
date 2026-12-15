@@ -1,0 +1,57 @@
+{
+ "moto_id": "840b0d3a-6d3f-4f3c-95e6-cca2f63a6632",
+ "slug": "ducati-multistrada-1200-s-sport-2010-840b",
+ "file": "ducati-multistrada-1200-s-sport-2010-840b--n9.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "11726e8c1babca3674e98104c17e1e28f8ae56ee20bce07c9fe059178dd97a17",
+ "bytes": 150054,
+ "pixel_points": {
+  "peg": {
+   "x": 664.3,
+   "y": 768.2
+  },
+  "grip": {
+   "x": 971.1,
+   "y": 328.9
+  },
+  "seat": {
+   "x": 607.4,
+   "y": 432.0
+  },
+  "rearAxle": {
+   "x": 349.0,
+   "y": 794.2
+  },
+  "frontAxle": {
+   "x": 1281.7,
+   "y": 781.3
+  },
+  "rearGround": {
+   "x": 349.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1281.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 150.78128036951497,
+  "front_R": 163.70539011547342
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-multistrada-1200-s-sport-2010-840b-09.png",
+ "n": 9,
+ "label": "Ducati MULTISTRADA 1200 S SPORT (2010)",
+ "source_url": "https://farm5.staticflickr.com/4230/34745201330_e4fdcde0dd_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/4155/Multistrada-1200-S-Touring-2010/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.159,
+ "ratio": 0.92
+}

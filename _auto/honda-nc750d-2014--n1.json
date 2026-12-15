@@ -1,0 +1,57 @@
+{
+ "moto_id": "e2d83820-9570-4ce9-a831-c535f1a50337",
+ "slug": "honda-nc750d-2014",
+ "file": "honda-nc750d-2014--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "76f52378d408c50a5b756e7bdb220dea5cd0f5eb712b032a9fb7e2ecadc5a5d4",
+ "bytes": 123322,
+ "pixel_points": {
+  "peg": {
+   "x": 861.4,
+   "y": 709.7
+  },
+  "grip": {
+   "x": 917.3,
+   "y": 280.6
+  },
+  "seat": {
+   "x": 637.5,
+   "y": 458.0
+  },
+  "rearAxle": {
+   "x": 320.4,
+   "y": 731.5
+  },
+  "frontAxle": {
+   "x": 1253.1,
+   "y": 762.4
+  },
+  "rearGround": {
+   "x": 320.4,
+   "y": 937.6
+  },
+  "frontGround": {
+   "x": 1253.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.11931933701652,
+  "front_R": 182.56282569850035
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nc750d-2014-01.png",
+ "n": 1,
+ "label": "Honda NC750D (2014)",
+ "source_url": "https://www.cyclechaos.com/images/1/14/Honda-integra-14-02.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_NC750D_Integra",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.065,
+ "ratio": 0.89
+}
