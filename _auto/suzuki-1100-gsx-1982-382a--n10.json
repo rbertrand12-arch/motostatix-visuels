@@ -1,0 +1,57 @@
+{
+ "moto_id": "382a14b1-0454-4f17-9ccd-f3c7f299da23",
+ "slug": "suzuki-1100-gsx-1982-382a",
+ "file": "suzuki-1100-gsx-1982-382a--n10.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5083ab8139c4a8c9ffb10eac54b729b314d676a9ecdbfb201412f83466b975e6",
+ "bytes": 116242,
+ "pixel_points": {
+  "peg": {
+   "x": 657.9,
+   "y": 734.1
+  },
+  "grip": {
+   "x": 964.8,
+   "y": 294.8
+  },
+  "seat": {
+   "x": 601.0,
+   "y": 390.0
+  },
+  "rearAxle": {
+   "x": 342.7,
+   "y": 750.4
+  },
+  "frontAxle": {
+   "x": 1275.3,
+   "y": 756.9
+  },
+  "rearGround": {
+   "x": 342.7,
+   "y": 942.8
+  },
+  "frontGround": {
+   "x": 1275.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.44246883939033,
+  "front_R": 188.06877636576783
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-1100-gsx-1982-382a-10.png",
+ "n": 10,
+ "label": "Suzuki 1100 GSX (1982)",
+ "source_url": "https://farm5.staticflickr.com/4201/35150528586_cc9bd1f5bc_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/12685/GSX-S125-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.231,
+ "ratio": 0.98
+}
