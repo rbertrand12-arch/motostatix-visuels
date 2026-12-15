@@ -1,0 +1,57 @@
+{
+ "moto_id": "382b0900-2be9-4155-af4b-a175b9e51932",
+ "slug": "harley-davidson-vr-1000-1994-382b",
+ "file": "harley-davidson-vr-1000-1994-382b--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5a7092837743d5bdf9fd8ad1a32fa2875bf57513fbc519901a81ac9a27dd162c",
+ "bytes": 138670,
+ "pixel_points": {
+  "peg": {
+   "x": 903.4,
+   "y": 730.2
+  },
+  "grip": {
+   "x": 921.5,
+   "y": 323.0
+  },
+  "seat": {
+   "x": 586.8,
+   "y": 513.0
+  },
+  "rearAxle": {
+   "x": 342.5,
+   "y": 734.2
+  },
+  "frontAxle": {
+   "x": 1247.2,
+   "y": 744.2
+  },
+  "rearGround": {
+   "x": 342.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1247.2,
+   "y": 935.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 210.76742324043948,
+  "front_R": 190.88370406681312
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-vr-1000-1994-382b-08.png",
+ "n": 8,
+ "label": "Harley-Davidson VR 1000 (1994)",
+ "source_url": "https://www.motoplanete.com/harley-davidson/zoom-700px/11969-VR-1000-1994-1000px_px_700x700_.jpg",
+ "source_page": "https://www.motoplanete.com/harley-davidson/11969/VR-1000-1994/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.082,
+ "ratio": 0.91
+}

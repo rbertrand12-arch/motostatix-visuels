@@ -1,0 +1,57 @@
+{
+ "moto_id": "9cb6a1d3-4d8c-4c63-a9c7-5b8a330e40b3",
+ "slug": "bmw-r-850-c-1999-9cb6",
+ "file": "bmw-r-850-c-1999-9cb6--n10.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "182e905dc821727a656916997bff5a7b90901dc7ec21516caaf6ed5f453318dd",
+ "bytes": 131260,
+ "pixel_points": {
+  "peg": {
+   "x": 930.0,
+   "y": 755.0
+  },
+  "grip": {
+   "x": 948.1,
+   "y": 347.9
+  },
+  "seat": {
+   "x": 613.4,
+   "y": 537.9
+  },
+  "rearAxle": {
+   "x": 369.1,
+   "y": 759.9
+  },
+  "frontAxle": {
+   "x": 1273.8,
+   "y": 768.2
+  },
+  "rearGround": {
+   "x": 369.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1273.8,
+   "y": 940.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.0541591272727,
+  "front_R": 172.7172151854545
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-850-c-1999-9cb6-10.png",
+ "n": 10,
+ "label": "BMW R 850 C (1999)",
+ "source_url": "https://farm5.staticflickr.com/4223/34524627074_49952af2a2_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/4173/R-850-RT-1999/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.192,
+ "ratio": 0.95
+}

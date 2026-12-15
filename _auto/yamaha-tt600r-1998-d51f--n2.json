@@ -1,0 +1,57 @@
+{
+ "moto_id": "d51f92c3-49e5-41f0-a86e-a91fc3ca0f69",
+ "slug": "yamaha-tt600r-1998-d51f",
+ "file": "yamaha-tt600r-1998-d51f--n2.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1b19eed69357c06e1d9bec0239611a0c2e2cc613281d03b4730feab8391a8f1b",
+ "bytes": 130876,
+ "pixel_points": {
+  "peg": {
+   "x": 645.7,
+   "y": 711.8
+  },
+  "grip": {
+   "x": 934.4,
+   "y": 298.5
+  },
+  "seat": {
+   "x": 592.1,
+   "y": 392.0
+  },
+  "rearAxle": {
+   "x": 349.0,
+   "y": 735.5
+  },
+  "frontAxle": {
+   "x": 1226.6,
+   "y": 724.9
+  },
+  "rearGround": {
+   "x": 349.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1226.6,
+   "y": 940.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7125,
+  "front_fit": 0.9540229885057471,
+  "rear_R": 209.4954257979334,
+  "front_R": 215.97466577106536
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tt600r-1998-d51f-02.png",
+ "n": 2,
+ "label": "Yamaha TT600R (1998)",
+ "source_url": "https://www.cyclechaos.com/images/6/62/Yamaha-tt-600r-1998-2003-3.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_TT600R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.779,
+ "ratio": 0.97
+}

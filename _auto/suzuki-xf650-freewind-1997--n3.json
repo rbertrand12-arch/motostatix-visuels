@@ -1,0 +1,57 @@
+{
+ "moto_id": "0ed5701e-9245-470a-b40f-6ff0ded035ed",
+ "slug": "suzuki-xf650-freewind-1997",
+ "file": "suzuki-xf650-freewind-1997--n3.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c9c0489d7b01b12b69b84016b851d840b72e4a7b96982454c8579144900ac699",
+ "bytes": 124740,
+ "pixel_points": {
+  "peg": {
+   "x": 642.9,
+   "y": 735.6
+  },
+  "grip": {
+   "x": 949.8,
+   "y": 296.3
+  },
+  "seat": {
+   "x": 586.0,
+   "y": 421.5
+  },
+  "rearAxle": {
+   "x": 327.7,
+   "y": 762.8
+  },
+  "frontAxle": {
+   "x": 1260.4,
+   "y": 747.6
+  },
+  "rearGround": {
+   "x": 327.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1260.4,
+   "y": 938.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.19989134883718,
+  "front_R": 190.87607665116275
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-xf650-freewind-1997-03.png",
+ "n": 3,
+ "label": "Suzuki XF650 Freewind (1997)",
+ "source_url": "https://farm5.staticflickr.com/4269/35425578365_2da8f7d447_b.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/528/XF-650-FREEWIND-1997/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.168,
+ "ratio": 0.95
+}

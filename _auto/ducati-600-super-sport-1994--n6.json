@@ -1,0 +1,57 @@
+{
+ "moto_id": "8e87fa84-139f-43a3-9fff-e81390b25fe5",
+ "slug": "ducati-600-super-sport-1994",
+ "file": "ducati-600-super-sport-1994--n6.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "25e4d2416c9f5535441c2515884c944e1869e54d7e0153df3047344bdeb96216",
+ "bytes": 165032,
+ "pixel_points": {
+  "peg": {
+   "x": 640.5,
+   "y": 757.0
+  },
+  "grip": {
+   "x": 947.4,
+   "y": 317.7
+  },
+  "seat": {
+   "x": 583.6,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 325.3,
+   "y": 764.2
+  },
+  "frontAxle": {
+   "x": 1258.0,
+   "y": 788.9
+  },
+  "rearGround": {
+   "x": 325.3,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1258.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 176.67694519823783,
+  "front_R": 156.13311436123342
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-600-super-sport-1994-06.png",
+ "n": 6,
+ "label": "Ducati 600 Super Sport (1994)",
+ "source_url": "https://farm5.staticflickr.com/4231/35180446921_d1be7f7476_b.jpg",
+ "source_page": "https://www.motoplanete.com/ducati/503/600-Monster--1994/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.082,
+ "ratio": 0.88
+}

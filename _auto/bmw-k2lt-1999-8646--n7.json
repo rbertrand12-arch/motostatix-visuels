@@ -1,0 +1,57 @@
+{
+ "moto_id": "86463882-a880-4e24-b8f8-8b540c77184d",
+ "slug": "bmw-k2lt-1999-8646",
+ "file": "bmw-k2lt-1999-8646--n7.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9f37ffc09c74a1b8e185228614fcf6c675045ce77bc60fbcc9c0cfb75e933bf5",
+ "bytes": 130838,
+ "pixel_points": {
+  "peg": {
+   "x": 694.9,
+   "y": 748.8
+  },
+  "grip": {
+   "x": 1001.8,
+   "y": 309.5
+  },
+  "seat": {
+   "x": 638.1,
+   "y": 504.0
+  },
+  "rearAxle": {
+   "x": 379.7,
+   "y": 765.3
+  },
+  "frontAxle": {
+   "x": 1312.4,
+   "y": 771.4
+  },
+  "rearGround": {
+   "x": 379.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1312.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 179.68556826122446,
+  "front_R": 173.59453204897957
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-k2lt-1999-8646-07.png",
+ "n": 7,
+ "label": "BMW K2LT (1999)",
+ "source_url": "https://www.cyclechaos.com/images/0/0e/Bmw-k1200lt-2009-2009-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_K1200LT",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.177,
+ "ratio": 0.93
+}

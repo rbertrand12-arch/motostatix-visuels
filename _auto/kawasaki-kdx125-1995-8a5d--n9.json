@@ -1,0 +1,57 @@
+{
+ "moto_id": "8a5d2488-7c3c-4251-a808-d7b11939cad6",
+ "slug": "kawasaki-kdx125-1995-8a5d",
+ "file": "kawasaki-kdx125-1995-8a5d--n9.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6ff3d555cd37d3471cd9473e8fa7c82dbfdc5d568c02fe2930eb6d236e6425c5",
+ "bytes": 96828,
+ "pixel_points": {
+  "peg": {
+   "x": 650.8,
+   "y": 744.2
+  },
+  "grip": {
+   "x": 930.8,
+   "y": 343.3
+  },
+  "seat": {
+   "x": 598.9,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 363.1,
+   "y": 770.8
+  },
+  "frontAxle": {
+   "x": 1214.3,
+   "y": 753.4
+  },
+  "rearGround": {
+   "x": 363.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1214.3,
+   "y": 940.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.16693756647766,
+  "front_R": 187.2294578839635
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-kdx125-1995-8a5d-09.png",
+ "n": 9,
+ "label": "Kawasaki KDX125 (1995)",
+ "source_url": "https://farm5.staticflickr.com/4253/35330303841_e7dfd900f4_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/3238/KDX-125-1995/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.087,
+ "ratio": 0.91
+}

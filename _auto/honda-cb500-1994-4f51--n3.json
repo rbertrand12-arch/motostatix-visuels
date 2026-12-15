@@ -1,0 +1,57 @@
+{
+ "moto_id": "4f51e592-870e-4e34-9d1c-07550ef69a39",
+ "slug": "honda-cb500-1994-4f51",
+ "file": "honda-cb500-1994-4f51--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "527fa35068520db6bbf0184adf250a33f6716293f6aa372a8f0b9d982b45c9b6",
+ "bytes": 139074,
+ "pixel_points": {
+  "peg": {
+   "x": 621.3,
+   "y": 718.1
+  },
+  "grip": {
+   "x": 928.2,
+   "y": 278.9
+  },
+  "seat": {
+   "x": 564.4,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 306.1,
+   "y": 742.1
+  },
+  "frontAxle": {
+   "x": 1238.8,
+   "y": 733.3
+  },
+  "rearGround": {
+   "x": 306.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1238.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.8545452482269,
+  "front_R": 211.67430808510633
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-cb500-1994-4f51-03.png",
+ "n": 3,
+ "label": "Honda CB500 (1994)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/f/f8/Honda-CB500F-72.jpg/120px-Honda-CB500F-72.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CB500",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.206,
+ "ratio": 0.96
+}

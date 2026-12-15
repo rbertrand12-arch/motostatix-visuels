@@ -1,0 +1,57 @@
+{
+ "moto_id": "0da45c27-b006-4d5e-96b1-88e0488ad910",
+ "slug": "aprilia-moto-6-5-1995-0da4",
+ "file": "aprilia-moto-6-5-1995-0da4--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a2a93b384c010d9163da1bf4fee51d48c4df8888dcb13b4ab39b37dd813ddcc4",
+ "bytes": 116116,
+ "pixel_points": {
+  "peg": {
+   "x": 659.6,
+   "y": 743.9
+  },
+  "grip": {
+   "x": 966.5,
+   "y": 304.6
+  },
+  "seat": {
+   "x": 602.8,
+   "y": 409.0
+  },
+  "rearAxle": {
+   "x": 344.4,
+   "y": 756.7
+  },
+  "frontAxle": {
+   "x": 1277.1,
+   "y": 770.2
+  },
+  "rearGround": {
+   "x": 344.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1277.1,
+   "y": 939.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.26696634397527,
+  "front_R": 169.05605141091655
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-moto-6-5-1995-0da4-03.png",
+ "n": 3,
+ "label": "Aprilia MOTO 6.5 (1995)",
+ "source_url": "https://www.cyclechaos.com/images/8/89/Aprilia-moto-65-1999-1999-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Aprilia_Moto_6.5",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.096,
+ "ratio": 0.9
+}

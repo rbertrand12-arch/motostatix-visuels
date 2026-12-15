@@ -1,0 +1,57 @@
+{
+ "moto_id": "a3312564-a15c-43b3-b516-91c183859672",
+ "slug": "ktm-duke-620-1994-a331",
+ "file": "ktm-duke-620-1994-a331--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "006f2a9f43285adedaf02588dc76692575715b3f5900072686068b4b1c98323a",
+ "bytes": 124428,
+ "pixel_points": {
+  "peg": {
+   "x": 629.3,
+   "y": 731.8
+  },
+  "grip": {
+   "x": 936.2,
+   "y": 292.5
+  },
+  "seat": {
+   "x": 572.5,
+   "y": 382.0
+  },
+  "rearAxle": {
+   "x": 314.1,
+   "y": 748.4
+  },
+  "frontAxle": {
+   "x": 1246.8,
+   "y": 754.5
+  },
+  "rearGround": {
+   "x": 314.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1246.8,
+   "y": 938.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.61127786597265,
+  "front_R": 184.47477923227063
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-duke-620-1994-a331-04.png",
+ "n": 4,
+ "label": "KTM Duke 620 (1994)",
+ "source_url": "https://www.motoplanete.com/ktm/images-wysiwyg/KTM-390-Duke-2026-fiche-1.webp",
+ "source_page": "https://www.motoplanete.com/ktm/12637/390-Duke-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.149,
+ "ratio": 0.94
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "8a5d2488-7c3c-4251-a808-d7b11939cad6",
+ "slug": "kawasaki-kdx125-1995-8a5d",
+ "file": "kawasaki-kdx125-1995-8a5d--n3.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f4fc5f668396d9473731a0e7aca9a8c0f2ce61299c4b2fd4e59d7c49385bff5d",
+ "bytes": 149896,
+ "pixel_points": {
+  "peg": {
+   "x": 635.2,
+   "y": 715.4
+  },
+  "grip": {
+   "x": 923.9,
+   "y": 302.1
+  },
+  "seat": {
+   "x": 581.6,
+   "y": 387.0
+  },
+  "rearAxle": {
+   "x": 338.6,
+   "y": 749.7
+  },
+  "frontAxle": {
+   "x": 1216.1,
+   "y": 718.1
+  },
+  "rearGround": {
+   "x": 338.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1216.1,
+   "y": 939.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 195.33427269886738,
+  "front_R": 221.18733820312923
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-kdx125-1995-8a5d-03.png",
+ "n": 3,
+ "label": "Kawasaki KDX125 (1995)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/1/1f/Kawasaki-KDX125SR-93--1.jpg/120px-Kawasaki-KDX125SR-93--1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KDX125",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.073,
+ "ratio": 0.88
+}

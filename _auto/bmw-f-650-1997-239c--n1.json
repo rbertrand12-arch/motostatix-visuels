@@ -1,0 +1,57 @@
+{
+ "moto_id": "239c55d9-6b20-430c-9ef2-81052ab40c4e",
+ "slug": "bmw-f-650-1997-239c",
+ "file": "bmw-f-650-1997-239c--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b09644d9421dd252c6fde28dabcda428e58a06b56ddee59189a80cdd5974a451",
+ "bytes": 83988,
+ "pixel_points": {
+  "peg": {
+   "x": 645.3,
+   "y": 758.9
+  },
+  "grip": {
+   "x": 934.1,
+   "y": 345.5
+  },
+  "seat": {
+   "x": 591.8,
+   "y": 460.0
+  },
+  "rearAxle": {
+   "x": 348.7,
+   "y": 777.3
+  },
+  "frontAxle": {
+   "x": 1226.3,
+   "y": 777.3
+  },
+  "rearGround": {
+   "x": 348.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1226.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.7129851835733,
+  "front_R": 167.7129851835733
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-f-650-1997-239c-01.png",
+ "n": 1,
+ "label": "BMW F 650 (1997)",
+ "source_url": "https://farm5.staticflickr.com/4216/34524542994_08b5a4c075_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/3765/F-650-ST-1997/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.287,
+ "ratio": 1.0
+}

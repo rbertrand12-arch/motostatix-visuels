@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c96c19a-d287-40f4-a5d9-2e822c5ec8ae",
+ "slug": "kawasaki-kmx125-1999-5c96",
+ "file": "kawasaki-kmx125-1999-5c96--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2438cea0e80b534d6ee3545849ad0402bb68bec08a583595c1ebb3f4518d0095",
+ "bytes": 114646,
+ "pixel_points": {
+  "peg": {
+   "x": 650.2,
+   "y": 744.2
+  },
+  "grip": {
+   "x": 921.8,
+   "y": 355.3
+  },
+  "seat": {
+   "x": 599.8,
+   "y": 419.5
+  },
+  "rearAxle": {
+   "x": 371.1,
+   "y": 769.5
+  },
+  "frontAxle": {
+   "x": 1196.8,
+   "y": 753.5
+  },
+  "rearGround": {
+   "x": 371.1,
+   "y": 941.0
+  },
+  "frontGround": {
+   "x": 1196.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.5229866948088,
+  "front_R": 191.46752003141447
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-kmx125-1999-5c96-03.png",
+ "n": 3,
+ "label": "Kawasaki KMX125 (1999)",
+ "source_url": "https://farm5.staticflickr.com/4260/35073804910_22ff6b13bd_b.jpg",
+ "source_page": "https://www.motoplanete.com/kawasaki/3261/KMX-125-1998/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.023,
+ "ratio": 0.88
+}

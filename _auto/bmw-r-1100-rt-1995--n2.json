@@ -1,0 +1,57 @@
+{
+ "moto_id": "b135e3a3-8dfd-4e5c-a33e-9b4091d492f6",
+ "slug": "bmw-r-1100-rt-1995",
+ "file": "bmw-r-1100-rt-1995--n2.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e305e7f7827429cc29ff9e6e1279687bbc8c1b58afed0b6fdf90970a54fb284a",
+ "bytes": 111998,
+ "pixel_points": {
+  "peg": {
+   "x": 697.5,
+   "y": 740.5
+  },
+  "grip": {
+   "x": 995.1,
+   "y": 314.4
+  },
+  "seat": {
+   "x": 642.3,
+   "y": 443.0
+  },
+  "rearAxle": {
+   "x": 391.7,
+   "y": 756.8
+  },
+  "frontAxle": {
+   "x": 1296.4,
+   "y": 762.1
+  },
+  "rearGround": {
+   "x": 391.7,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1296.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.39295932827986,
+  "front_R": 182.87611103906704
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1100-rt-1995-02.png",
+ "n": 2,
+ "label": "BMW R 1100 RT (1995)",
+ "source_url": "https://www.cyclechaos.com/images/3/31/Bmw-r1100rt-1995-1995-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1100RT",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.161,
+ "ratio": 0.93
+}
