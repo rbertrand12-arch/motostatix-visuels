@@ -1,0 +1,57 @@
+{
+ "moto_id": "53a51989-9721-4fbf-87d4-df0f6dfcb470",
+ "slug": "bmw-s1000xr-2020-53a5",
+ "file": "bmw-s1000xr-2020-53a5--n2.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "23e23af84cd28501f70e7573d1ab76b581874984fef633b96bad1ac09cae2628",
+ "bytes": 121304,
+ "pixel_points": {
+  "peg": {
+   "x": 628.2,
+   "y": 750.2
+  },
+  "grip": {
+   "x": 935.0,
+   "y": 310.9
+  },
+  "seat": {
+   "x": 571.3,
+   "y": 436.0
+  },
+  "rearAxle": {
+   "x": 312.9,
+   "y": 774.6
+  },
+  "frontAxle": {
+   "x": 1245.6,
+   "y": 764.9
+  },
+  "rearGround": {
+   "x": 312.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1245.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.3543232876712,
+  "front_R": 180.0888560469667
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-s1000xr-2020-53a5-02.png",
+ "n": 2,
+ "label": "BMW S1000XR (2020)",
+ "source_url": "https://motonomics.com/img/bikes/BMW_S1000XR_2015.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.619,
+ "ratio": 0.95
+}

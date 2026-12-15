@@ -1,0 +1,57 @@
+{
+ "moto_id": "bfdaf327-bb4c-4439-a6b6-d0c25ebbd96d",
+ "slug": "bmw-r-1300-gs-2024",
+ "file": "bmw-r-1300-gs-2024--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6e3e1256e04ba8a00a0f6b183499ba9daa9133a36a1601f98230f48cc215ab9d",
+ "bytes": 104538,
+ "pixel_points": {
+  "peg": {
+   "x": 627.5,
+   "y": 739.6
+  },
+  "grip": {
+   "x": 934.4,
+   "y": 300.3
+  },
+  "seat": {
+   "x": 570.6,
+   "y": 437.0
+  },
+  "rearAxle": {
+   "x": 312.3,
+   "y": 755.5
+  },
+  "frontAxle": {
+   "x": 1244.9,
+   "y": 763.0
+  },
+  "rearGround": {
+   "x": 312.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1244.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.5305719786096,
+  "front_R": 182.04910203208553
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-1300-gs-2024-01.png",
+ "n": 1,
+ "label": "BMW R 1300 GS (2024)",
+ "source_url": "https://motonomics.com/img/bikes/BMW_R1300GS_2023.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.641,
+ "ratio": 0.96
+}
