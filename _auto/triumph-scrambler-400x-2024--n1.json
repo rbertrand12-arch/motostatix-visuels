@@ -1,0 +1,57 @@
+{
+ "moto_id": "157f47db-096e-4bc3-9eae-943cb718f582",
+ "slug": "triumph-scrambler-400x-2024",
+ "file": "triumph-scrambler-400x-2024--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "06c48656b77339a13b93cf293875566791b135e58b8c2813691dcc3ac8e6841c",
+ "bytes": 135494,
+ "pixel_points": {
+  "peg": {
+   "x": 639.5,
+   "y": 689.8
+  },
+  "grip": {
+   "x": 937.2,
+   "y": 263.7
+  },
+  "seat": {
+   "x": 584.3,
+   "y": 410.0
+  },
+  "rearAxle": {
+   "x": 333.7,
+   "y": 702.4
+  },
+  "frontAxle": {
+   "x": 1238.4,
+   "y": 715.3
+  },
+  "rearGround": {
+   "x": 333.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1238.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.961352657004831,
+  "front_fit": 0.9794871794871794,
+  "rear_R": 242.63243054379453,
+  "front_R": 229.72645019572036
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-scrambler-400x-2024-01.png",
+ "n": 1,
+ "label": "Triumph Scrambler 400X (2024)",
+ "source_url": "https://motonomics.com/img/bikes/Triumph_Scrambler400X_2023.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.562,
+ "ratio": 0.95
+}

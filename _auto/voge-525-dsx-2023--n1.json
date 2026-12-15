@@ -1,0 +1,57 @@
+{
+ "moto_id": "9321d043-7210-40d6-af60-0b8b2f5bb260",
+ "slug": "voge-525-dsx-2023",
+ "file": "voge-525-dsx-2023--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2936a75f386984570795bb6372cf9c2eb4dd9f024af4dae528b7df7fbb07c63f",
+ "bytes": 109168,
+ "pixel_points": {
+  "peg": {
+   "x": 659.1,
+   "y": 717.1
+  },
+  "grip": {
+   "x": 956.8,
+   "y": 291.0
+  },
+  "seat": {
+   "x": 603.9,
+   "y": 450.0
+  },
+  "rearAxle": {
+   "x": 353.3,
+   "y": 739.9
+  },
+  "frontAxle": {
+   "x": 1258.0,
+   "y": 732.3
+  },
+  "rearGround": {
+   "x": 353.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1258.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.8967391304347826,
+  "rear_R": 205.12651368621408,
+  "front_R": 212.7237919708887
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-525-dsx-2023-01.png",
+ "n": 1,
+ "label": "Voge 525 DSX (2023)",
+ "source_url": "https://motonomics.com/img/bikes/Voge_525DSX_2023.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.491,
+ "ratio": 0.96
+}

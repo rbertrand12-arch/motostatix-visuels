@@ -1,0 +1,57 @@
+{
+ "moto_id": "372de664-87e5-4c9e-ac22-9edc6611af6e",
+ "slug": "yamaha-xmax-300-2021-372d",
+ "file": "yamaha-xmax-300-2021-372d--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "51a6f3997db9c18b1ac6e36e42fbfe438a3d58a0bc4a6885049092168d4c4326",
+ "bytes": 96688,
+ "pixel_points": {
+  "peg": {
+   "x": 868.7,
+   "y": 732.1
+  },
+  "grip": {
+   "x": 924.6,
+   "y": 303.0
+  },
+  "seat": {
+   "x": 644.8,
+   "y": 468.0
+  },
+  "rearAxle": {
+   "x": 327.7,
+   "y": 751.2
+  },
+  "frontAxle": {
+   "x": 1260.4,
+   "y": 787.5
+  },
+  "rearGround": {
+   "x": 327.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1260.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9375,
+  "front_fit": 1.0,
+  "rear_R": 193.80569766233762,
+  "front_R": 157.46712935064932
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xmax-300-2021-372d-01.png",
+ "n": 1,
+ "label": "Yamaha CZD300-A SP (2021)",
+ "source_url": "https://motonomics.com/img/bikes/Yamaha%20XMAX300_2022.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.325,
+ "ratio": 0.81
+}

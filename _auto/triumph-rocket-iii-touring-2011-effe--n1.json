@@ -1,0 +1,57 @@
+{
+ "moto_id": "effee0eb-6f38-41c0-b7c0-c08104e0d772",
+ "slug": "triumph-rocket-iii-touring-2011-effe",
+ "file": "triumph-rocket-iii-touring-2011-effe--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "92bff6d4f89ddd9c0b98263a9f52f6bf196a22dd5cc5a3adb4668a6057ce8bc8",
+ "bytes": 102564,
+ "pixel_points": {
+  "peg": {
+   "x": 680.9,
+   "y": 799.1
+  },
+  "grip": {
+   "x": 987.8,
+   "y": 359.8
+  },
+  "seat": {
+   "x": 624.1,
+   "y": 526.5
+  },
+  "rearAxle": {
+   "x": 365.7,
+   "y": 818.7
+  },
+  "frontAxle": {
+   "x": 1298.4,
+   "y": 818.7
+  },
+  "rearGround": {
+   "x": 365.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1298.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 126.28296789168276,
+  "front_R": 126.28296789168276
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-rocket-iii-touring-2011-effe-01.png",
+ "n": 1,
+ "label": "Triumph Rocket 111 Touring (2011)",
+ "source_url": "https://www.motorcycle-specs.net/SpecImages/2011-triumph-rocket-iii-touring-7bb66d06-lg.webp",
+ "source_page": "https://www.motorcycle-specs.net/make/triumph/rocket-iii-touring/2011",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.696,
+ "ratio": 1.0
+}
