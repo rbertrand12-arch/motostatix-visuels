@@ -1,0 +1,57 @@
+{
+ "moto_id": "15804f32-b7e5-449b-8118-48eeeef531b3",
+ "slug": "ducati-xdiavel-s-2016-1580",
+ "file": "ducati-xdiavel-s-2016-1580--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "976080f83fcd26fca087cde21528ba4875d99b5fc5e8bc2292da953607ae8ccd",
+ "bytes": 166644,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 724.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 291.4
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 494.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 720.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 746.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8862559241706162,
+  "front_fit": 0.9893048128342246,
+  "rear_R": 224.18325683060107,
+  "front_R": 198.49559198542804
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-xdiavel-s-2016-1580-01.png",
+ "n": 1,
+ "label": "Ducati Xdiavel S (2016)",
+ "source_url": "https://motonomics.com/img/bikes/Ducati_XDiavelS_2017.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.357,
+ "ratio": 0.89
+}

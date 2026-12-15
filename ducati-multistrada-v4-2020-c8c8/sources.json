@@ -1,0 +1,25 @@
+{
+ "slug": "ducati-multistrada-v4-2020-c8c8",
+ "id": "c8c8b981-ed70-4a1b-98b8-baf247a5f6d6",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Ducati_MultistradaV4S_2021.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1140,
+   "h": 730
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2021-ducati-multistrada-v4-0e067545-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/ducati/multistrada-v4/2021",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}

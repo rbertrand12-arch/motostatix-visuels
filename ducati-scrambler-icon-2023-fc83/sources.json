@@ -1,0 +1,25 @@
+{
+ "slug": "ducati-scrambler-icon-2023-fc83",
+ "id": "fc83a3e9-0991-4b5f-a001-9ceadff433d3",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Ducati_ScramblerIcon_2023.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1095,
+   "h": 683
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://motonomics.com/img/bikes/Ducati_ScramblerIcon_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1050,
+   "h": 673
+  }
+ ]
+}

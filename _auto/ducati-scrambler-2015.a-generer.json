@@ -1,0 +1,21 @@
+{
+ "id": "b8889dae-f276-45fa-9aec-e2fedcc939e9",
+ "slug": "ducati-scrambler-2015",
+ "label": "Ducati Scrambler (2015)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://motonomics.com/img/bikes/Ducati_ScramblerIcon_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "ratio": 0.94,
+   "score": 3.477
+  },
+  {
+   "n": 2,
+   "url": "https://www.motorcycle-specs.net/SpecImages/2015-ducati-scrambler-icon-a8763ee9-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/ducati/scrambler-icon/2015",
+   "ratio": 0.53,
+   "score": 1.105
+  }
+ ]
+}
