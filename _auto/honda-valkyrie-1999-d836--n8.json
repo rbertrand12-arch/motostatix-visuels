@@ -1,0 +1,57 @@
+{
+ "moto_id": "d8367cff-38e4-4e53-8538-f8839e09d3b6",
+ "slug": "honda-valkyrie-1999-d836",
+ "file": "honda-valkyrie-1999-d836--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "44464105601f58055991a1ab093a36f178bcc2d17185faf1bfc220d380a4883f",
+ "bytes": 156612,
+ "pixel_points": {
+  "peg": {
+   "x": 925.9,
+   "y": 750.9
+  },
+  "grip": {
+   "x": 944.6,
+   "y": 331.2
+  },
+  "seat": {
+   "x": 599.5,
+   "y": 551.0
+  },
+  "rearAxle": {
+   "x": 347.7,
+   "y": 774.0
+  },
+  "frontAxle": {
+   "x": 1280.4,
+   "y": 746.4
+  },
+  "rearGround": {
+   "x": 347.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1280.4,
+   "y": 940.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.02938703962698,
+  "front_R": 194.21981240093234
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-valkyrie-1999-d836-08.png",
+ "n": 8,
+ "label": "Honda Valkyrie (1999)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/9/91/Honda-gl1500c-valkyrie-2001-2001-0.jpg/559px-Honda-gl1500c-valkyrie-2001-2001-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_Valkyrie",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.073,
+ "ratio": 0.88
+}

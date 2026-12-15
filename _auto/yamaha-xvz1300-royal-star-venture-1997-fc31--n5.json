@@ -1,0 +1,57 @@
+{
+ "moto_id": "fc31c919-3b9b-4c98-afc4-c8acdf154efd",
+ "slug": "yamaha-xvz1300-royal-star-venture-1997-fc31",
+ "file": "yamaha-xvz1300-royal-star-venture-1997-fc31--n5.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "368f96d1ffdb50a249a1fc67102a90fb4991940552430898a7aefc31900d96f6",
+ "bytes": 106528,
+ "pixel_points": {
+  "peg": {
+   "x": 699.8,
+   "y": 764.0
+  },
+  "grip": {
+   "x": 1006.7,
+   "y": 324.7
+  },
+  "seat": {
+   "x": 642.9,
+   "y": 535.0
+  },
+  "rearAxle": {
+   "x": 384.6,
+   "y": 787.1
+  },
+  "frontAxle": {
+   "x": 1317.3,
+   "y": 780.0
+  },
+  "rearGround": {
+   "x": 384.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1317.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 157.93432323612413,
+  "front_R": 164.95362649106298
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xvz1300-royal-star-venture-1997-fc31-05.png",
+ "n": 5,
+ "label": "Yamaha XVZ1300 Royal Star Venture (1997)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/2/21/Yamaha-royal-star-tf-venture-1999-2003-0.jpg/120px-Yamaha-royal-star-tf-venture-1999-2003-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XVZ1300_Royal_Star_Venture",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.221,
+ "ratio": 0.96
+}

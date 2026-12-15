@@ -1,0 +1,57 @@
+{
+ "moto_id": "6e08bb82-f28c-449a-b2ad-632ac87fbbbb",
+ "slug": "honda-xl1000v-1999-6e08",
+ "file": "honda-xl1000v-1999-6e08--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "192bf03b20a3b210a2d48b2bfd774a5149611115939d21977b84946c6e4e25d0",
+ "bytes": 134886,
+ "pixel_points": {
+  "peg": {
+   "x": 638.8,
+   "y": 745.5
+  },
+  "grip": {
+   "x": 945.7,
+   "y": 306.2
+  },
+  "seat": {
+   "x": 581.9,
+   "y": 436.0
+  },
+  "rearAxle": {
+   "x": 323.6,
+   "y": 769.6
+  },
+  "frontAxle": {
+   "x": 1256.3,
+   "y": 760.6
+  },
+  "rearGround": {
+   "x": 323.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1256.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.35175157212313,
+  "front_R": 184.42166975688812
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xl1000v-1999-6e08-08.png",
+ "n": 8,
+ "label": "Honda XL1000V (1999)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/d/dd/Honda-XL1000V-03--4.jpg/240px-Honda-XL1000V-03--4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_XL1000V_Varadero",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.193,
+ "ratio": 0.95
+}

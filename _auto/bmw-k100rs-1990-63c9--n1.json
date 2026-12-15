@@ -1,0 +1,57 @@
+{
+ "moto_id": "63c99d45-4548-4291-8e92-0a1dd4c2eac5",
+ "slug": "bmw-k100rs-1990-63c9",
+ "file": "bmw-k100rs-1990-63c9--n1.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0c0862704fde1713c5b0594ddb3a97810ef4bbd51ff59ca9fc12e10254314170",
+ "bytes": 112006,
+ "pixel_points": {
+  "peg": {
+   "x": 661.0,
+   "y": 754.3
+  },
+  "grip": {
+   "x": 967.8,
+   "y": 315.0
+  },
+  "seat": {
+   "x": 604.1,
+   "y": 442.0
+  },
+  "rearAxle": {
+   "x": 345.7,
+   "y": 779.1
+  },
+  "frontAxle": {
+   "x": 1278.4,
+   "y": 768.7
+  },
+  "rearGround": {
+   "x": 345.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1278.4,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 165.943242319301,
+  "front_R": 174.8330588721207
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-k100rs-1990-63c9-01.png",
+ "n": 1,
+ "label": "BMW K100RS (1990)",
+ "source_url": "https://www.cyclechaos.com/images/8/83/1989-K100RS-Special-Edition.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_K100RS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.192,
+ "ratio": 0.95
+}

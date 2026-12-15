@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c092156-14a1-4385-a950-bf2c1582a918",
+ "slug": "yamaha-xt250-1990-5c09",
+ "file": "yamaha-xt250-1990-5c09--n7.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2f44992c3c9ac79ce0f0b2c830fe1051738354399ea0d2b21b6455f4b6eb235c",
+ "bytes": 163588,
+ "pixel_points": {
+  "peg": {
+   "x": 664.4,
+   "y": 695.4
+  },
+  "grip": {
+   "x": 953.1,
+   "y": 282.1
+  },
+  "seat": {
+   "x": 610.8,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 367.7,
+   "y": 723.3
+  },
+  "frontAxle": {
+   "x": 1245.3,
+   "y": 704.5
+  },
+  "rearGround": {
+   "x": 367.7,
+   "y": 939.4
+  },
+  "frontGround": {
+   "x": 1245.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9762845849802372,
+  "front_fit": 0.9857651245551602,
+  "rear_R": 216.1034555861241,
+  "front_R": 240.53254186977293
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt250-1990-5c09-07.png",
+ "n": 7,
+ "label": "Yamaha XT250 (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/3/32/Yamaha-XT250-15--2.jpg/270px-Yamaha-XT250-15--2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XT250",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.054,
+ "ratio": 0.9
+}

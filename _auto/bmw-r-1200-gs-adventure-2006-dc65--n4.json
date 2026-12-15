@@ -1,0 +1,57 @@
+{
+ "moto_id": "dc652e04-1f05-42d6-ad6d-0fd4e0f61c26",
+ "slug": "bmw-r-1200-gs-adventure-2006-dc65",
+ "file": "bmw-r-1200-gs-adventure-2006-dc65--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2cb4ff457e31d6b59e9a7bf13a1f9ecab6717797758c87e5a5e6443ee5ca589d",
+ "bytes": 118932,
+ "pixel_points": {
+  "peg": {
+   "x": 691.8,
+   "y": 731.0
+  },
+  "grip": {
+   "x": 980.5,
+   "y": 317.6
+  },
+  "seat": {
+   "x": 638.2,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 395.1,
+   "y": 766.9
+  },
+  "frontAxle": {
+   "x": 1272.7,
+   "y": 731.9
+  },
+  "rearGround": {
+   "x": 395.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1272.7,
+   "y": 938.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.13319495374324,
+  "front_R": 206.0756569072716
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1200-gs-adventure-2006-dc65-04.png",
+ "n": 4,
+ "label": "BMW R 1200 GS Adventure (2006)",
+ "source_url": "https://www.cyclechaos.com/images/e/e8/BMW-R1200GS-Adventure-06--1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1200GS_Adventure",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.043,
+ "ratio": 0.88
+}

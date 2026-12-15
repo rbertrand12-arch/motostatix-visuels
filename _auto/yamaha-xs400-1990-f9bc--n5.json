@@ -1,0 +1,57 @@
+{
+ "moto_id": "f9bccb6f-2612-4fb5-a286-db4ca738e9ad",
+ "slug": "yamaha-xs400-1990-f9bc",
+ "file": "yamaha-xs400-1990-f9bc--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bdb36b6bcbf1765452b45bebf42c99ae20a01726b62457d4989976370ffd22a5",
+ "bytes": 130648,
+ "pixel_points": {
+  "peg": {
+   "x": 662.6,
+   "y": 706.2
+  },
+  "grip": {
+   "x": 969.4,
+   "y": 266.9
+  },
+  "seat": {
+   "x": 605.7,
+   "y": 409.0
+  },
+  "rearAxle": {
+   "x": 347.3,
+   "y": 733.2
+  },
+  "frontAxle": {
+   "x": 1280.0,
+   "y": 718.4
+  },
+  "rearGround": {
+   "x": 347.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1280.0,
+   "y": 936.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7523510971786834,
+  "front_fit": 1.0,
+  "rear_R": 211.82567135386125,
+  "front_R": 218.37698077717656
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xs400-1990-f9bc-05.png",
+ "n": 5,
+ "label": "Yamaha XS400 (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/2/2d/Yamaha-XS400-83.jpg/475px-Yamaha-XS400-83.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XS400",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.223,
+ "ratio": 0.97
+}
