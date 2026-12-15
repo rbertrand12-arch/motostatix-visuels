@@ -1,0 +1,57 @@
+{
+ "moto_id": "aff24304-4c59-415e-a336-a86f7647aec6",
+ "slug": "bmw-r-100-rs-1990-aff2",
+ "file": "bmw-r-100-rs-1990-aff2--n3.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e3543596753fb17be8e2001165ef36337a3eb51730736ada4c1faca0449fc521",
+ "bytes": 199400,
+ "pixel_points": {
+  "peg": {
+   "x": 650.5,
+   "y": 737.9
+  },
+  "grip": {
+   "x": 957.4,
+   "y": 298.6
+  },
+  "seat": {
+   "x": 593.6,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 335.3,
+   "y": 755.6
+  },
+  "frontAxle": {
+   "x": 1268.0,
+   "y": 759.4
+  },
+  "rearGround": {
+   "x": 335.3,
+   "y": 941.2
+  },
+  "frontGround": {
+   "x": 1268.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.591090680203,
+  "front_R": 185.591090680203
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-100-rs-1990-aff2-03.png",
+ "n": 3,
+ "label": "BMW R 100 RS (1990)",
+ "source_url": "https://www.cyclechaos.com/images/3/32/Bmw-r100rs-1977-1977-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R100RS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.227,
+ "ratio": 0.98
+}

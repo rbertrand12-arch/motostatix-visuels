@@ -1,0 +1,57 @@
+{
+ "moto_id": "c713795f-9e3a-4133-8627-0e7441e1f07d",
+ "slug": "bmw-f-800-gs-adventure-2013-c713",
+ "file": "bmw-f-800-gs-adventure-2013-c713--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f1590537ff61b946178129f3bd30b9aa73fc32a566c79e27cf275909971709d0",
+ "bytes": 130610,
+ "pixel_points": {
+  "peg": {
+   "x": 625.0,
+   "y": 765.1
+  },
+  "grip": {
+   "x": 896.7,
+   "y": 376.2
+  },
+  "seat": {
+   "x": 574.6,
+   "y": 505.0
+  },
+  "rearAxle": {
+   "x": 345.9,
+   "y": 762.8
+  },
+  "frontAxle": {
+   "x": 1171.6,
+   "y": 802.0
+  },
+  "rearGround": {
+   "x": 345.9,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1171.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8488372093023255,
+  "front_fit": 1.0,
+  "rear_R": 179.9019191356621,
+  "front_R": 142.99896136424422
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-f-800-gs-adventure-2013-c713-04.png",
+ "n": 4,
+ "label": "BMW F 800 GS ADVENTURE (2013)",
+ "source_url": "https://farm5.staticflickr.com/4227/35182641655_8a45d324fd_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/4630/F-800-GS-ADVENTURE-2013/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.669,
+ "ratio": 0.79
+}

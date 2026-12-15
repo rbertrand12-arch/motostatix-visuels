@@ -1,0 +1,57 @@
+{
+ "moto_id": "1f23ede1-e9c8-4955-98a9-9d1756675294",
+ "slug": "bmw-k-1200-lt-1998-1f23",
+ "file": "bmw-k-1200-lt-1998-1f23--n8.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "39c2a3793514ffdcc9073d7eb7d7789ae2b8b0c0b0012858f583e428fcab3a33",
+ "bytes": 135050,
+ "pixel_points": {
+  "peg": {
+   "x": 694.9,
+   "y": 748.8
+  },
+  "grip": {
+   "x": 1001.8,
+   "y": 309.5
+  },
+  "seat": {
+   "x": 638.1,
+   "y": 504.0
+  },
+  "rearAxle": {
+   "x": 379.7,
+   "y": 765.3
+  },
+  "frontAxle": {
+   "x": 1312.4,
+   "y": 771.4
+  },
+  "rearGround": {
+   "x": 379.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1312.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 179.68556826122446,
+  "front_R": 173.59453204897957
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-k-1200-lt-1998-1f23-08.png",
+ "n": 8,
+ "label": "BMW K 1200 LT (1998)",
+ "source_url": "https://www.cyclechaos.com/images/7/76/Bmw-k1200lt-2009-2009-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_K1200LT",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.177,
+ "ratio": 0.93
+}

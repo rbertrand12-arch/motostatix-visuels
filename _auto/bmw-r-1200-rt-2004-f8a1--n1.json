@@ -1,0 +1,57 @@
+{
+ "moto_id": "f8a1b257-09dc-42b5-9d53-a0ed2d22cc73",
+ "slug": "bmw-r-1200-rt-2004-f8a1",
+ "file": "bmw-r-1200-rt-2004-f8a1--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0f4f3f51fd55e79ec8e557fb9630fa0f5817ecf7a5279546b853905c2c227472",
+ "bytes": 142496,
+ "pixel_points": {
+  "peg": {
+   "x": 667.7,
+   "y": 735.6
+  },
+  "grip": {
+   "x": 965.4,
+   "y": 309.5
+  },
+  "seat": {
+   "x": 612.6,
+   "y": 465.0
+  },
+  "rearAxle": {
+   "x": 362.0,
+   "y": 762.7
+  },
+  "frontAxle": {
+   "x": 1266.7,
+   "y": 746.4
+  },
+  "rearGround": {
+   "x": 362.0,
+   "y": 937.6
+  },
+  "frontGround": {
+   "x": 1266.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.86599220835376,
+  "front_R": 198.57663521965594
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-1200-rt-2004-f8a1-01.png",
+ "n": 1,
+ "label": "BMW R 1200 RT (2004)",
+ "source_url": "https://www.cyclechaos.com/images/a/aa/Bmw-r1200rt-2006-2006-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1200RT",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.089,
+ "ratio": 0.91
+}

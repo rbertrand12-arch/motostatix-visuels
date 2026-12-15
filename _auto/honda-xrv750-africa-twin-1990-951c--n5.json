@@ -1,0 +1,57 @@
+{
+ "moto_id": "951c32ca-c493-441e-9a93-68d80d52605a",
+ "slug": "honda-xrv750-africa-twin-1990-951c",
+ "file": "honda-xrv750-africa-twin-1990-951c--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8b8c93e5dda555dd30f2d8e03e4475e5d50a8386e580b6472425360f8940040a",
+ "bytes": 110558,
+ "pixel_points": {
+  "peg": {
+   "x": 638.5,
+   "y": 728.9
+  },
+  "grip": {
+   "x": 945.4,
+   "y": 289.6
+  },
+  "seat": {
+   "x": 581.6,
+   "y": 410.0
+  },
+  "rearAxle": {
+   "x": 323.3,
+   "y": 755.3
+  },
+  "frontAxle": {
+   "x": 1256.0,
+   "y": 741.6
+  },
+  "rearGround": {
+   "x": 323.3,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1256.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.20756725793325,
+  "front_R": 203.3855968755085
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xrv750-africa-twin-1990-951c-05.png",
+ "n": 5,
+ "label": "Honda XRV750 Africa Twin (1990)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/6/63/Honda-XRV750-90--4.jpg/240px-Honda-XRV750-90--4.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_XRV750_Africa_Twin",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.147,
+ "ratio": 0.93
+}

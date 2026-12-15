@@ -1,0 +1,57 @@
+{
+ "moto_id": "8cd537c9-5b4f-430a-866e-5905ff7b4aa0",
+ "slug": "triumph-legend-tt-1998-8cd5",
+ "file": "triumph-legend-tt-1998-8cd5--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e66316d7b2c6eac9a92619ab520b114618bdee40132ca6c769d5e56a556f0d9f",
+ "bytes": 108100,
+ "pixel_points": {
+  "peg": {
+   "x": 661.8,
+   "y": 750.9
+  },
+  "grip": {
+   "x": 968.7,
+   "y": 311.6
+  },
+  "seat": {
+   "x": 604.9,
+   "y": 482.0
+  },
+  "rearAxle": {
+   "x": 346.6,
+   "y": 765.4
+  },
+  "frontAxle": {
+   "x": 1279.2,
+   "y": 775.6
+  },
+  "rearGround": {
+   "x": 346.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1279.2,
+   "y": 938.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 179.59893426695837,
+  "front_R": 163.2717584245076
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-legend-tt-1998-8cd5-06.png",
+ "n": 6,
+ "label": "Triumph Legend TT (1998)",
+ "source_url": "https://farm5.staticflickr.com/4252/34981508180_9ce2eb1e7a_b.jpg",
+ "source_page": "https://www.motoplanete.com/triumph/642/900-LEGEND-TT-1998/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.115,
+ "ratio": 0.91
+}

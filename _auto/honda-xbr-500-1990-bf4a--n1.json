@@ -1,0 +1,57 @@
+{
+ "moto_id": "bf4a3b91-9a22-42ad-b7cd-1b66a730edca",
+ "slug": "honda-xbr-500-1990-bf4a",
+ "file": "honda-xbr-500-1990-bf4a--n1.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a4d685ddab15f23c406b74345d12895039f805ccf086dc768f116a0e9c031f12",
+ "bytes": 179066,
+ "pixel_points": {
+  "peg": {
+   "x": 650.7,
+   "y": 730.6
+  },
+  "grip": {
+   "x": 957.5,
+   "y": 291.3
+  },
+  "seat": {
+   "x": 593.8,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 335.4,
+   "y": 759.0
+  },
+  "frontAxle": {
+   "x": 1268.1,
+   "y": 741.4
+  },
+  "rearGround": {
+   "x": 335.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1268.1,
+   "y": 941.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.01153625587952,
+  "front_R": 200.05014276575724
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-xbr-500-1990-bf4a-01.png",
+ "n": 1,
+ "label": "Honda XBR 500 (1990)",
+ "source_url": "https://www.cyclechaos.com/images/b/bd/XBR500.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_XBR500",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.163,
+ "ratio": 0.98
+}

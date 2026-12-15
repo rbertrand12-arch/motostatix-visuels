@@ -1,0 +1,57 @@
+{
+ "moto_id": "596e49d7-b168-4175-b3c5-5652b6864dd0",
+ "slug": "yamaha-xvs650-1997-596e",
+ "file": "yamaha-xvs650-1997-596e--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1fb80d114f00377cbb8f85a36c2b57d8618341c933bbbfe74b95dcb108bda426",
+ "bytes": 122386,
+ "pixel_points": {
+  "peg": {
+   "x": 931.5,
+   "y": 756.8
+  },
+  "grip": {
+   "x": 950.2,
+   "y": 337.1
+  },
+  "seat": {
+   "x": 605.1,
+   "y": 540.0
+  },
+  "rearAxle": {
+   "x": 353.3,
+   "y": 758.1
+  },
+  "frontAxle": {
+   "x": 1286.0,
+   "y": 774.1
+  },
+  "rearGround": {
+   "x": 353.3,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1286.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.11402992366408,
+  "front_R": 170.8744891603053
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xvs650-1997-596e-03.png",
+ "n": 3,
+ "label": "Yamaha XVS650 (1997)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/5/5a/Yamaha-V-Star-650-Classic-09.jpg/120px-Yamaha-V-Star-650-Classic-09.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XVS650_Drag_Star",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.169,
+ "ratio": 0.92
+}

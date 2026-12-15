@@ -1,0 +1,57 @@
+{
+ "moto_id": "7cf84289-201c-4819-a566-972095eafa0c",
+ "slug": "kawasaki-kle500-1991-7cf8",
+ "file": "kawasaki-kle500-1991-7cf8--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "33ae491478ed18f83893682a9ea10b256d9d13e27f50a9336e23f1d01669693e",
+ "bytes": 145736,
+ "pixel_points": {
+  "peg": {
+   "x": 630.9,
+   "y": 714.0
+  },
+  "grip": {
+   "x": 928.6,
+   "y": 287.9
+  },
+  "seat": {
+   "x": 575.7,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 325.1,
+   "y": 743.2
+  },
+  "frontAxle": {
+   "x": 1229.8,
+   "y": 722.9
+  },
+  "rearGround": {
+   "x": 325.1,
+   "y": 943.6
+  },
+  "frontGround": {
+   "x": 1229.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.4445582562874,
+  "front_R": 222.11424022994007
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-kle500-1991-7cf8-01.png",
+ "n": 1,
+ "label": "Kawasaki KLE500 (1991)",
+ "source_url": "https://www.cyclechaos.com/images/e/e9/Kawasaki-kle500-1999-2004-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KLE500",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.136,
+ "ratio": 0.9
+}
