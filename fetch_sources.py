@@ -270,7 +270,7 @@ def main(req_path, out_dir, start=0, count=10**6):
             pages += motoplanete_pages(it["brand"], it.get("search_model", it["model"]), int(it["year"]))
         if it.get("spec_sites"):
             pages += spec_site_pages(it["brand"], it.get("search_model", it["model"]), int(it["year"]))
-        if not pages or it.get("search"):
+        if (not pages and not it.get("images")) or it.get("search"):
             q = f'{it["brand"]} {it.get("search_model", it["model"])} {it["year"]}'
             press = PRESS.get(it["brand"])
             order = ([press] if press else []) + ["1000ps.com", "motoplanete.com", "lerepairedesmotards.com"]

@@ -1,0 +1,169 @@
+"""Ajoute aux demandes marquées "ext": true les photos de profil trouvées sur
+motonomics.com (simulateur, photos de profil sans pilote) et motorcycle-specs.net.
+Usage : python3 external_sources.py requests/lotNN.json   (réécrit le fichier sur place)
+Les modèles pour lesquels rien n'est trouvé sont retirés de la demande."""
+import json, re, sys, time, unicodedata
+import requests
+
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+S = requests.Session(); S.headers.update(UA)
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def compact(s):
+    return norm(s).replace(" ", "")
+
+
+def digits(s):
+    return set(re.findall(r"\d+", norm(s)))
+
+
+def same_brand(a, b):
+    a, b = compact(a), compact(b)
+    return a == b or (min(len(a), len(b)) >= 3 and (a.startswith(b) or b.startswith(a)))
+
+
+def same_model(cat, other):
+    a, b = compact(cat), compact(other)
+    if not a or not b:
+        return False
+    if a == b:
+        return 3
+    if digits(cat) != digits(other):
+        return False
+    # variante de finition seulement (ABS, SE, DCT…) : même moto, même profil
+    TRIM = {"abs", "se", "sp", "dct", "lams", "a2", "edition", "special", "limited", "es", "s", "l", "std", "standard", "base"}
+    long_, short = (a, b) if len(a) >= len(b) else (b, a)
+    if len(short) >= 3 and long_.startswith(short):
+        rest = long_[len(short):]
+        if rest in TRIM or all(t in TRIM for t in re.findall(r"[a-z]+", rest)) and not re.search(r"\d", rest):
+            if rest in TRIM:
+                return 2
+    ta, tb = set(norm(cat).split()), set(norm(other).split())
+    extra = (ta - tb) | (tb - ta)
+    if ta and tb and (ta <= tb or tb <= ta) and extra <= TRIM:
+        return 1
+    return False
+
+
+# ---------- motonomics ----------
+_MN = None
+
+
+def motonomics():
+    global _MN
+    if _MN is None:
+        try:
+            r = S.post("https://motonomics.com/php/getBikes.php",
+                       data={"herstellerId": 0, "modellName": "", "baujahr": "", "sort": "hersteller",
+                             "sortDir": "ASC", "limit": 100000}, timeout=30)
+            _MN = json.loads(r.text)[0]
+        except Exception as e:
+            print("motonomics indisponible", e, flush=True)
+            _MN = []
+    return _MN
+
+
+def mn_images(brand, model, year):
+    best = []
+    for b in motonomics():
+        if not same_brand(brand, (b.get("Hersteller") or "").strip()):
+            continue
+        sc = same_model(model, b.get("Modell", ""))
+        if not sc:
+            continue
+        y0 = int(b.get("BaujahrStart") or 0)
+        y1 = int(b.get("BaujahrEnde") or 2027)
+        if y1 < y0:
+            y1 = 2027
+        if year and not (y0 - 1 <= year <= y1 + 1):
+            continue
+        u = "https://motonomics.com/img/bikes/" + requests.utils.quote(b["Datei"])
+        best.append((sc, -abs((year or y0) - y0), u))
+    best.sort(reverse=True)
+    return [{"url": u, "page": "https://motonomics.com/simulator.php"} for _, _, u in best[:2]]
+
+
+# ---------- motorcycle-specs.net ----------
+_MAKES = {}
+
+
+def ms_make_models(brand):
+    slug = re.sub(r"[^a-z0-9]+", "-", norm(brand)).strip("-")
+    if slug in _MAKES:
+        return slug, _MAKES[slug]
+    links = set()
+    try:
+        r = S.get(f"https://www.motorcycle-specs.net/make/{slug}", timeout=30)
+        if r.ok:
+            links = set(re.findall(rf'/make/{re.escape(slug)}/([a-z0-9\-]+)', r.text))
+        time.sleep(0.5)
+    except Exception:
+        pass
+    _MAKES[slug] = links
+    return slug, links
+
+
+def ms_images(brand, model, year):
+    slug, models = ms_make_models(brand)
+    cands = sorted(((same_model(model, m.replace("-", " ")), m) for m in models), reverse=True)
+    out = []
+    for sc, m in cands[:2]:
+        if not sc:
+            break
+        years = [year] if year else []
+        try:
+            r = S.get(f"https://www.motorcycle-specs.net/make/{slug}/{m}", timeout=30)
+            ys = sorted({int(y) for y in re.findall(rf'/make/{re.escape(slug)}/{re.escape(m)}/(\d{{4}})', r.text)})
+            if ys:
+                years += sorted(ys, key=lambda y: abs(y - (year or y)))[:2]
+            time.sleep(0.5)
+        except Exception:
+            pass
+        for y in dict.fromkeys(years):
+            page = f"https://www.motorcycle-specs.net/make/{slug}/{m}/{y}"
+            try:
+                r = S.get(page, timeout=30)
+                if not r.ok:
+                    continue
+                ims = re.findall(r'(?:https://www\.motorcycle-specs\.net)?/SpecImages/(\d{4}-[a-z0-9\-]+-lg\.webp)', r.text)
+                key = f"{y}-{slug}-{m}"
+                ims = [i for i in dict.fromkeys(ims) if i.startswith(key)]
+                if ims:
+                    out.append({"url": "https://www.motorcycle-specs.net/SpecImages/" + ims[0], "page": page})
+                    break
+                time.sleep(0.5)
+            except Exception:
+                continue
+        if out:
+            break
+    return out
+
+
+def main(path):
+    items = json.load(open(path))
+    if not any(it.get("ext") for it in items):
+        return
+    kept = []
+    for it in items:
+        if not it.get("ext"):
+            kept.append(it); continue
+        b, m, y = it["brand"], it.get("search_model", it["model"]), int(it.get("year") or 0)
+        ims = mn_images(b, m, y) + ms_images(b, m, y)
+        print(it["slug"], len(ims), [i["url"].rsplit("/", 1)[-1] for i in ims], flush=True)
+        if ims:
+            it["images"] = ims
+            it["pages"] = []
+            it["no_mp"] = True
+            it["spec_sites"] = False
+            kept.append(it)
+    json.dump(kept, open(path, "w"), ensure_ascii=False, indent=1)
+    print(len(kept), "modèles avec photo trouvée sur", len(items), flush=True)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
