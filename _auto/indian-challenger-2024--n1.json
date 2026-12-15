@@ -1,0 +1,57 @@
+{
+ "moto_id": "c76b954a-a987-4c3f-a6f7-7f1a12e68198",
+ "slug": "indian-challenger-2024",
+ "file": "indian-challenger-2024--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cbc3c60c90e198ddcbf71b4e38a13cb481ba1487aad04c7f4512e5cb6123c542",
+ "bytes": 103092,
+ "pixel_points": {
+  "peg": {
+   "x": 939.3,
+   "y": 736.4
+  },
+  "grip": {
+   "x": 957.9,
+   "y": 316.7
+  },
+  "seat": {
+   "x": 612.8,
+   "y": 559.0
+  },
+  "rearAxle": {
+   "x": 361.0,
+   "y": 743.5
+  },
+  "frontAxle": {
+   "x": 1293.7,
+   "y": 747.9
+  },
+  "rearGround": {
+   "x": 361.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1293.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9040404040404041,
+  "front_fit": 0.9585492227979274,
+  "rear_R": 201.54163937575026,
+  "front_R": 197.06293627851136
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-challenger-2024-01.png",
+ "n": 1,
+ "label": "Indian Challenger (2024)",
+ "source_url": "https://motonomics.com/img/bikes/Indian_ChallengerLimited_2020.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.522,
+ "ratio": 0.98
+}

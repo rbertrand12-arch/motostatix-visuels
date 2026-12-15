@@ -1,0 +1,57 @@
+{
+ "moto_id": "8dbb6525-7e09-4762-b7c9-56c4c51ed964",
+ "slug": "indian-chieftain-2014-8dbb",
+ "file": "indian-chieftain-2014-8dbb--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f9bf691c21f0f60261014ae6986fc57ed1ee8e452b565bfedc2a9e4476e107d8",
+ "bytes": 98000,
+ "pixel_points": {
+  "peg": {
+   "x": 934.9,
+   "y": 751.2
+  },
+  "grip": {
+   "x": 953.5,
+   "y": 331.5
+  },
+  "seat": {
+   "x": 608.4,
+   "y": 564.0
+  },
+  "rearAxle": {
+   "x": 356.6,
+   "y": 751.3
+  },
+  "frontAxle": {
+   "x": 1289.3,
+   "y": 769.8
+  },
+  "rearGround": {
+   "x": 356.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1289.3,
+   "y": 943.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8673469387755102,
+  "front_fit": 1.0,
+  "rear_R": 193.72089353558923,
+  "front_R": 174.13114025670944
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-chieftain-2014-8dbb-01.png",
+ "n": 1,
+ "label": "Indian Chieftain (2014)",
+ "source_url": "https://motonomics.com/img/bikes/Indian_Chieftain_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.342,
+ "ratio": 0.9
+}

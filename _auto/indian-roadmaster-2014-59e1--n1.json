@@ -1,0 +1,57 @@
+{
+ "moto_id": "59e10f6c-a5b8-4f3c-8f7c-62222645ca2b",
+ "slug": "indian-roadmaster-2014-59e1",
+ "file": "indian-roadmaster-2014-59e1--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d6c49a343ccfd3bd021c9771682ba29018cd39075b87635da2b0ee086268638a",
+ "bytes": 129208,
+ "pixel_points": {
+  "peg": {
+   "x": 938.6,
+   "y": 745.1
+  },
+  "grip": {
+   "x": 956.7,
+   "y": 338.0
+  },
+  "seat": {
+   "x": 622.0,
+   "y": 569.5
+  },
+  "rearAxle": {
+   "x": 377.7,
+   "y": 757.0
+  },
+  "frontAxle": {
+   "x": 1282.4,
+   "y": 751.2
+  },
+  "rearGround": {
+   "x": 377.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1282.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7320574162679426,
+  "front_fit": 0.9285714285714286,
+  "rear_R": 187.97484276724904,
+  "front_R": 193.7884976981949
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-roadmaster-2014-59e1-01.png",
+ "n": 1,
+ "label": "Indian Roadmaster (2014)",
+ "source_url": "https://motonomics.com/img/bikes/Indian_Roadmaster_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.253,
+ "ratio": 0.97
+}

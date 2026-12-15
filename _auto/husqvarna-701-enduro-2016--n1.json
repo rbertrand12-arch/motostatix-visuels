@@ -1,0 +1,57 @@
+{
+ "moto_id": "55447200-e674-462b-98b3-d4fadb88c603",
+ "slug": "husqvarna-701-enduro-2016",
+ "file": "husqvarna-701-enduro-2016--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5cf8c599c5feb070da00bf941da891c5b5388acd2b5a6373ea85893f251e73b8",
+ "bytes": 103996,
+ "pixel_points": {
+  "peg": {
+   "x": 656.2,
+   "y": 744.1
+  },
+  "grip": {
+   "x": 936.3,
+   "y": 343.2
+  },
+  "seat": {
+   "x": 604.3,
+   "y": 476.0
+  },
+  "rearAxle": {
+   "x": 368.5,
+   "y": 781.3
+  },
+  "frontAxle": {
+   "x": 1219.8,
+   "y": 742.7
+  },
+  "rearGround": {
+   "x": 368.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1219.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.882051282051282,
+  "rear_R": 163.65646282948867,
+  "front_R": 202.29757210867348
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-701-enduro-2016-01.png",
+ "n": 1,
+ "label": "Husqvarna 701 Enduro (2016)",
+ "source_url": "https://motonomics.com/img/bikes/Husqvarna_701Enduro_2018.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.236,
+ "ratio": 0.81
+}

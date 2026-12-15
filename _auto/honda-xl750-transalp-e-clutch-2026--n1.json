@@ -1,0 +1,57 @@
+{
+ "moto_id": "3434cb3f-346a-4ff8-a979-36978e88e8c4",
+ "slug": "honda-xl750-transalp-e-clutch-2026",
+ "file": "honda-xl750-transalp-e-clutch-2026--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0660a2b5ef3fe94a38b12676cd55c011ecb940988c9b0ed485aee01b100107d7",
+ "bytes": 136088,
+ "pixel_points": {
+  "peg": {
+   "x": 629.1,
+   "y": 746.3
+  },
+  "grip": {
+   "x": 935.9,
+   "y": 307.0
+  },
+  "seat": {
+   "x": 572.2,
+   "y": 438.0
+  },
+  "rearAxle": {
+   "x": 313.8,
+   "y": 774.2
+  },
+  "frontAxle": {
+   "x": 1246.5,
+   "y": 757.6
+  },
+  "rearGround": {
+   "x": 313.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1246.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8987341772151899,
+  "front_fit": 1.0,
+  "rear_R": 170.7658594787031,
+  "front_R": 187.36809581691034
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xl750-transalp-e-clutch-2026-01.png",
+ "n": 1,
+ "label": "Honda XL750 Transalp E-Clutch (2026)",
+ "source_url": "https://motonomics.com/img/bikes/Honda_XL750Transalp_2023.jpg",
+ "source_page": "https://motonomics.com/simulator.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.415,
+ "ratio": 0.91
+}
