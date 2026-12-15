@@ -1,0 +1,57 @@
+{
+ "moto_id": "30b4f6bf-2b50-4646-bbab-b5eb269951cf",
+ "slug": "suzuki-dl-1000-2002-30b4",
+ "file": "suzuki-dl-1000-2002-30b4--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9c7db2a9dc63cba2c2a5b416f3c34445f90acbc2eca9054bbe62245cb9eb985d",
+ "bytes": 128784,
+ "pixel_points": {
+  "peg": {
+   "x": 646.3,
+   "y": 724.8
+  },
+  "grip": {
+   "x": 953.2,
+   "y": 285.5
+  },
+  "seat": {
+   "x": 589.4,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 331.0,
+   "y": 735.3
+  },
+  "frontAxle": {
+   "x": 1263.7,
+   "y": 753.5
+  },
+  "rearGround": {
+   "x": 331.0,
+   "y": 938.9
+  },
+  "frontGround": {
+   "x": 1263.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 203.6282086549707,
+  "front_R": 191.50748194931768
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-dl-1000-2002-30b4-06.png",
+ "n": 6,
+ "label": "Suzuki DL 1000 (2002)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/7/78/Suzuki-dl1000-v-strom-1000-2006-2006-1.jpg/120px-Suzuki-dl1000-v-strom-1000-2006-2006-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_V-Strom_1000",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.141,
+ "ratio": 0.94
+}

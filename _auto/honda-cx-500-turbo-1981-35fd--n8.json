@@ -1,0 +1,57 @@
+{
+ "moto_id": "35fdf345-07f9-4998-b32c-c0478dd47478",
+ "slug": "honda-cx-500-turbo-1981-35fd",
+ "file": "honda-cx-500-turbo-1981-35fd--n8.webp",
+ "category": "Vintage",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "027fb2ca786839a6395a4729685f6c4a588d4c83816da2e3d723e23fe765ed43",
+ "bytes": 160494,
+ "pixel_points": {
+  "peg": {
+   "x": 654.5,
+   "y": 730.3
+  },
+  "grip": {
+   "x": 961.3,
+   "y": 291.0
+  },
+  "seat": {
+   "x": 597.6,
+   "y": 455.0
+  },
+  "rearAxle": {
+   "x": 339.2,
+   "y": 752.6
+  },
+  "frontAxle": {
+   "x": 1271.9,
+   "y": 747.1
+  },
+  "rearGround": {
+   "x": 339.2,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1271.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.5692567387033,
+  "front_R": 197.89884353634574
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cx-500-turbo-1981-35fd-08.png",
+ "n": 8,
+ "label": "Honda CX 500 Turbo (1981)",
+ "source_url": "https://www.cyclechaos.com/images/thumb/2/2b/Honda-cx-500-turbo-2-1981-1986-0.jpg/120px-Honda-cx-500-turbo-2-1981-1986-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Honda_CX500_Turbo",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.632,
+ "ratio": 0.96
+}

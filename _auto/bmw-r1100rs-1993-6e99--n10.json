@@ -1,0 +1,57 @@
+{
+ "moto_id": "6e99d107-48fa-4d92-b7c1-93b2b31f0b14",
+ "slug": "bmw-r1100rs-1993-6e99",
+ "file": "bmw-r1100rs-1993-6e99--n10.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "11a92b1c78adb446c75e0c873105b9e3140bef30304626e7089e032cc0a679ea",
+ "bytes": 113650,
+ "pixel_points": {
+  "peg": {
+   "x": 652.3,
+   "y": 755.5
+  },
+  "grip": {
+   "x": 959.2,
+   "y": 316.2
+  },
+  "seat": {
+   "x": 595.5,
+   "y": 433.0
+  },
+  "rearAxle": {
+   "x": 337.1,
+   "y": 765.0
+  },
+  "frontAxle": {
+   "x": 1269.8,
+   "y": 785.2
+  },
+  "rearGround": {
+   "x": 337.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1269.8,
+   "y": 942.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.0125297949336,
+  "front_R": 157.51096357056693
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r1100rs-1993-6e99-10.png",
+ "n": 10,
+ "label": "BMW R1100RS (1993)",
+ "source_url": "https://farm5.staticflickr.com/4288/35237460121_81e989317b_b.jpg",
+ "source_page": "https://www.motoplanete.com/bmw/2484/R-1100-RS-1993/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.076,
+ "ratio": 0.88
+}

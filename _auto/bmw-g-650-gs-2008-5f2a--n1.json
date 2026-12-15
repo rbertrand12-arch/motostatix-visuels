@@ -1,0 +1,57 @@
+{
+ "moto_id": "5f2a63aa-acf1-4e2a-b549-36112d56cac2",
+ "slug": "bmw-g-650-gs-2008-5f2a",
+ "file": "bmw-g-650-gs-2008-5f2a--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7d0ce0639fdeef611e03614eb0c652ff206d3fd790dfea0eb56f706198fef8bb",
+ "bytes": 148918,
+ "pixel_points": {
+  "peg": {
+   "x": 618.0,
+   "y": 709.5
+  },
+  "grip": {
+   "x": 924.8,
+   "y": 270.2
+  },
+  "seat": {
+   "x": 561.1,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 302.7,
+   "y": 731.9
+  },
+  "frontAxle": {
+   "x": 1235.4,
+   "y": 726.2
+  },
+  "rearGround": {
+   "x": 302.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1235.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9272727272727272,
+  "front_fit": 1.0,
+  "rear_R": 213.10508453922313,
+  "front_R": 218.7878867936024
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-g-650-gs-2008-5f2a-01.png",
+ "n": 1,
+ "label": "BMW G 650 GS (2008)",
+ "source_url": "https://www.cyclechaos.com/images/0/09/Bmw-g650gs-2011-2011-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_G650GS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.142,
+ "ratio": 0.97
+}

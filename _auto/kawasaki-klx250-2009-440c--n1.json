@@ -1,0 +1,57 @@
+{
+ "moto_id": "440c30c7-7c3c-4a29-adff-9a21912e527a",
+ "slug": "kawasaki-klx250-2009-440c",
+ "file": "kawasaki-klx250-2009-440c--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "df546121db5babb7099f969f4ecc283ece15089716cde8d4569fb1f975836c34",
+ "bytes": 119984,
+ "pixel_points": {
+  "peg": {
+   "x": 643.3,
+   "y": 728.4
+  },
+  "grip": {
+   "x": 932.0,
+   "y": 315.1
+  },
+  "seat": {
+   "x": 589.8,
+   "y": 396.5
+  },
+  "rearAxle": {
+   "x": 346.7,
+   "y": 748.5
+  },
+  "frontAxle": {
+   "x": 1224.3,
+   "y": 745.2
+  },
+  "rearGround": {
+   "x": 346.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1224.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.49528955579504,
+  "front_R": 199.82571819233394
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-klx250-2009-440c-01.png",
+ "n": 1,
+ "label": "Kawasaki KLX250 (2009)",
+ "source_url": "https://www.cyclechaos.com/images/9/9d/Kawasaki-klx250-2012-2012-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_KLX250",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.141,
+ "ratio": 0.97
+}

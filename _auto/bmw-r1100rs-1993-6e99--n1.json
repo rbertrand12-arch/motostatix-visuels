@@ -1,0 +1,57 @@
+{
+ "moto_id": "6e99d107-48fa-4d92-b7c1-93b2b31f0b14",
+ "slug": "bmw-r1100rs-1993-6e99",
+ "file": "bmw-r1100rs-1993-6e99--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "de2367547ba18acad8d6d2fff9b21bf215075bdeb858f5a07a8fcc3bd46eca80",
+ "bytes": 119678,
+ "pixel_points": {
+  "peg": {
+   "x": 653.5,
+   "y": 732.9
+  },
+  "grip": {
+   "x": 960.3,
+   "y": 293.6
+  },
+  "seat": {
+   "x": 596.6,
+   "y": 434.0
+  },
+  "rearAxle": {
+   "x": 338.2,
+   "y": 750.9
+  },
+  "frontAxle": {
+   "x": 1270.9,
+   "y": 754.0
+  },
+  "rearGround": {
+   "x": 338.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1270.9,
+   "y": 941.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.08576369942193,
+  "front_R": 187.92431088356727
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r1100rs-1993-6e99-01.png",
+ "n": 1,
+ "label": "BMW R1100RS (1993)",
+ "source_url": "https://www.cyclechaos.com/images/0/0d/1994-BMW-R1100RS.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R1100RS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.199,
+ "ratio": 0.97
+}

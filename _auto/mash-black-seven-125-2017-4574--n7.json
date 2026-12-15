@@ -1,0 +1,57 @@
+{
+ "moto_id": "45746488-3d35-40fc-b071-fb6394779415",
+ "slug": "mash-black-seven-125-2017-4574",
+ "file": "mash-black-seven-125-2017-4574--n7.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f8e3c45124acfaa3c9ffd9070bebe5219892ed9b4a5ffadaff66053a13830950",
+ "bytes": 119888,
+ "pixel_points": {
+  "peg": {
+   "x": 639.0,
+   "y": 746.1
+  },
+  "grip": {
+   "x": 919.1,
+   "y": 345.2
+  },
+  "seat": {
+   "x": 587.1,
+   "y": 438.0
+  },
+  "rearAxle": {
+   "x": 351.3,
+   "y": 754.1
+  },
+  "frontAxle": {
+   "x": 1202.6,
+   "y": 774.0
+  },
+  "rearGround": {
+   "x": 351.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1202.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.93253996773674,
+  "front_R": 171.04373372109748
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mash-black-seven-125-2017-4574-07.png",
+ "n": 7,
+ "label": "Mash Black Seven 125 (2017)",
+ "source_url": "https://farm5.staticflickr.com/4219/35132980486_3edab5f73a_b.jpg",
+ "source_page": "https://www.motoplanete.com/mash/6388/125-Black-Seven-2017/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.077,
+ "ratio": 0.9
+}

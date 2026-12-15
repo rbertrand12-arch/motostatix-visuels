@@ -1,0 +1,57 @@
+{
+ "moto_id": "34f6a871-b7ff-43cb-90f7-379411bdf9df",
+ "slug": "honda-msx-125-2014-34f6",
+ "file": "honda-msx-125-2014-34f6--n8.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9e03f7c861229fe0c72310b51fe86230bcc616caf454311b0712b32519c7535e",
+ "bytes": 140526,
+ "pixel_points": {
+  "peg": {
+   "x": 646.2,
+   "y": 703.9
+  },
+  "grip": {
+   "x": 943.8,
+   "y": 277.8
+  },
+  "seat": {
+   "x": 591.0,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 340.4,
+   "y": 721.7
+  },
+  "frontAxle": {
+   "x": 1245.1,
+   "y": 724.2
+  },
+  "rearGround": {
+   "x": 340.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1245.1,
+   "y": 942.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 223.3223325980364,
+  "front_R": 218.24682503899012
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-msx-125-2014-34f6-08.png",
+ "n": 8,
+ "label": "Honda MSX 125 (2014)",
+ "source_url": "https://farm5.staticflickr.com/4225/34575931900_bbea8c861f_b.jpg",
+ "source_page": "https://www.motoplanete.com/honda/4909/CBF-125-2014/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.181,
+ "ratio": 0.98
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "057180b8-5b3b-4e7d-9d46-448aaa36da38",
+ "slug": "honda-slr650-1996-0571",
+ "file": "honda-slr650-1996-0571--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "72c376ad7baaf60cd9c7d27f342c8ce7246f5460e2c41bfdd4839f01fd81cb56",
+ "bytes": 145720,
+ "pixel_points": {
+  "peg": {
+   "x": 646.4,
+   "y": 717.5
+  },
+  "grip": {
+   "x": 944.0,
+   "y": 291.4
+  },
+  "seat": {
+   "x": 591.2,
+   "y": 408.0
+  },
+  "rearAxle": {
+   "x": 340.6,
+   "y": 740.1
+  },
+  "frontAxle": {
+   "x": 1245.3,
+   "y": 733.0
+  },
+  "rearGround": {
+   "x": 340.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1245.3,
+   "y": 940.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.94576643972067,
+  "front_R": 207.7532426923196
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-slr650-1996-0571-01.png",
+ "n": 1,
+ "label": "Honda SLR650 (1996)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery/Honda%20SLR650%2097%20%201.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_slr650_97.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.238,
+ "ratio": 0.99
+}

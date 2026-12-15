@@ -1,0 +1,57 @@
+{
+ "moto_id": "4e0452ad-9a7c-477d-8243-649cb1f5f211",
+ "slug": "kawasaki-er-6f-2006-4e04",
+ "file": "kawasaki-er-6f-2006-4e04--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "27508a4b1243d3551911a421cc39055503cf3092ab8c957d37cd1a5220c3f9b7",
+ "bytes": 144364,
+ "pixel_points": {
+  "peg": {
+   "x": 655.0,
+   "y": 839.2
+  },
+  "grip": {
+   "x": 952.7,
+   "y": 413.1
+  },
+  "seat": {
+   "x": 599.9,
+   "y": 554.2
+  },
+  "rearAxle": {
+   "x": 349.3,
+   "y": 858.2
+  },
+  "frontAxle": {
+   "x": 1254.0,
+   "y": 858.2
+  },
+  "rearGround": {
+   "x": 349.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1254.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5652173913043478,
+  "rear_R": 86.82967769164085,
+  "front_R": 86.82967769164085
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-er-6f-2006-4e04-03.png",
+ "n": 3,
+ "label": "Kawasaki ER-6F (2006)",
+ "source_url": "https://www.cyclechaos.com/images/f/f6/Kawasaki-er-6f-2006-2006-2.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_ER-6f",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.044,
+ "ratio": 1.0
+}

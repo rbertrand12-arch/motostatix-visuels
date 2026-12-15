@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b557cde-b0e9-4b85-88b0-2157b1136f7a",
+ "slug": "bmw-r100r-1992-7b55",
+ "file": "bmw-r100r-1992-7b55--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "873b27ce47b40a9470a6b57103c851a6b7fbc7963803b2a54f3ecad47468ec3e",
+ "bytes": 169514,
+ "pixel_points": {
+  "peg": {
+   "x": 659.3,
+   "y": 742.9
+  },
+  "grip": {
+   "x": 966.2,
+   "y": 303.6
+  },
+  "seat": {
+   "x": 602.4,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 344.1,
+   "y": 749.6
+  },
+  "frontAxle": {
+   "x": 1276.7,
+   "y": 775.4
+  },
+  "rearGround": {
+   "x": 344.1,
+   "y": 942.1
+  },
+  "frontGround": {
+   "x": 1276.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.5738817873651,
+  "front_R": 169.5799854545454
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r100r-1992-7b55-01.png",
+ "n": 1,
+ "label": "BMW R100R (1992)",
+ "source_url": "https://www.cyclechaos.com/images/5/51/1995-BMW-R100R-Classic.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/BMW_R100R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.107,
+ "ratio": 0.89
+}
