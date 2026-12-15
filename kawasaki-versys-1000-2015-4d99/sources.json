@@ -1,0 +1,25 @@
+{
+ "slug": "kawasaki-versys-1000-2015-4d99",
+ "id": "4d99c29e-7139-4112-838b-61fb5c031e3a",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Kawasaki_Versys1000_2019.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1135,
+   "h": 755
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2014-kawasaki-versys-1000-a6823c59-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/kawasaki/versys-1000/2014",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 562
+  }
+ ]
+}

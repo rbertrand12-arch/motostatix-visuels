@@ -1,0 +1,25 @@
+{
+ "slug": "kawasaki-z1000-2014",
+ "id": "37de7ab0-0012-493b-b150-7aa1940a69a3",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Kawasaki_Z1000_2020.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1023,
+   "h": 631
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2014-kawasaki-z-1000-bc090588-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/kawasaki/z-1000/2014",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}
