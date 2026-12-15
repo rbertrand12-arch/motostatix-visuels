@@ -1,603 +1,193 @@
 [
  {
-  "catalog_id": "00b06c86-3818-4088-98a6-9e71dda5428c",
-  "lot": "lot68",
-  "label": "Ducati 750 SS Moreparts (1974)",
-  "base": "ducati-750-ss-moreparts-1974-00b0-0c7926c3c80b.webp",
-  "sha": "0c7926c3c80ba5b8d102ac96344d1661a6d2ec642a2c9b4f73dacd307d7fb4e7",
+  "catalog_id": "110b1f88-e60e-4f2c-913b-dadcc96049c6",
+  "lot": "lot82",
+  "label": "Suzuki GSX-S 950 (2021)",
+  "base": "suzuki-gsx-s-950-2021-70bd8ffed1bd.webp",
+  "sha": "70bd8ffed1bdcb16f6db1753b8b52d4ffda15634ed83fec4192bcb4733db9a4a",
   "points": {
    "frontAxle": {
-    "x": 1279.0,
-    "y": 744.3
+    "x": 1269.4,
+    "y": 763.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.4
+   },
+   "grip": {
+    "x": 976.7,
+    "y": 270.9
+   },
+   "peg": {
+    "x": 591.3,
+    "y": 726.7
+   },
+   "rearAxle": {
+    "x": 285.8,
+    "y": 750.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 415.0
+   }
+  },
+  "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-900-GSX-S/2027-1-bleu.webp",
+  "source_page": "https://www.motoplanete.com/suzuki/8811/GSX-S-950-2021/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "a33cec63-44dd-422e-b34f-529ebcb86da5",
+  "lot": "lot82",
+  "label": "Suzuki GSX-S950W (2021)",
+  "base": "suzuki-gsx-s-950-2021-70bd8ffed1bd.webp",
+  "sha": "70bd8ffed1bdcb16f6db1753b8b52d4ffda15634ed83fec4192bcb4733db9a4a",
+  "points": {
+   "frontAxle": {
+    "x": 1269.4,
+    "y": 763.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 943.4
+   },
+   "grip": {
+    "x": 976.7,
+    "y": 270.9
+   },
+   "peg": {
+    "x": 591.3,
+    "y": 726.7
+   },
+   "rearAxle": {
+    "x": 285.8,
+    "y": 750.7
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 945.0
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 415.0
+   }
+  },
+  "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-900-GSX-S/2027-1-bleu.webp",
+  "source_page": "https://www.motoplanete.com/suzuki/8811/GSX-S-950-2021/contact.html",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "1b834302-67e3-44de-9beb-b9baeb491a57",
+  "lot": "lot82",
+  "label": "Indian Chief Vintage (2026)",
+  "base": "indian-chief-vintage-2026-1b83-3955d6582c6d.webp",
+  "sha": "3955d6582c6da68d2a57204bd474887879a792312dcad412b4c8972d248b5e89",
+  "points": {
+   "frontAxle": {
+    "x": 1275.8,
+    "y": 760.3
    },
    "frontGround": {
     "x": 1262.6,
     "y": 945.0
    },
    "grip": {
-    "x": 1011.9,
-    "y": 376.5
+    "x": 935.1,
+    "y": 243.7
    },
    "peg": {
-    "x": 559.3,
-    "y": 720.3
+    "x": 922.3,
+    "y": 792.3
    },
    "rearAxle": {
+    "x": 298.6,
+    "y": 766.7
+   },
+   "rearGround": {
     "x": 301.1,
-    "y": 744.7
+    "y": 945.0
+   },
+   "seat": {
+    "x": 560.7,
+    "y": 547.5
+   }
+  },
+  "source_url": "https://media.zigcdn.com/media/model/2026/Jan/indian-chief-bobber-02-right-side-view.jpg",
+  "source_page": "https://media.zigcdn.com/media/model/2026/Jan/indian-chief-bobber-02-right-side-view.jpg",
+  "rights": "site_tiers_a_verifier",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "3bd87ce9-bd9f-42a3-9edd-6e453e47b2fc",
+  "lot": "lot82",
+  "label": "Yamaha TENERE 700 (2020)",
+  "base": "yamaha-tenere-700-2020-b98a42393280.webp",
+  "sha": "b98a423932806697200b238c397ce625de873444a9b3f588364d3bce9bcd8bd7",
+  "points": {
+   "frontAxle": {
+    "x": 1261.4,
+    "y": 747.5
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 907.9,
+    "y": 206.9
+   },
+   "peg": {
+    "x": 647.2,
+    "y": 736.3
+   },
+   "rearAxle": {
+    "x": 290.6,
+    "y": 750.7
    },
    "rearGround": {
     "x": 301.1,
     "y": 940.9
    },
    "seat": {
-    "x": 504.9,
-    "y": 458.0
-   }
-  },
-  "source_url": "https://www.motoplanete.com/ducati/zoom-700px/Ducati-750-SS-1974-700px.webp",
-  "source_page": "https://www.motoplanete.com/ducati/7785/750-SS-1974/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "06bc974b-ed18-43da-a77b-c95935e476ff",
-  "lot": "lot68",
-  "label": "Ducati 999 F03 (2003)",
-  "base": "ducati-999-f03-2003-06bc-9edbe8e2f30b.webp",
-  "sha": "9edbe8e2f30b50ea2b86cf9207c02b3118776e61c387f0c69033c0f944a07085",
-  "points": {
-   "frontAxle": {
-    "x": 1272.6,
-    "y": 752.3
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1063.1,
-    "y": 368.5
-   },
-   "peg": {
-    "x": 554.5,
-    "y": 693.1
-   },
-   "rearAxle": {
-    "x": 300.2,
-    "y": 745.9
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 942.8
-   },
-   "seat": {
     "x": 567.4,
-    "y": 419.0
+    "y": 413.0
    }
   },
-  "source_url": "https://farm5.staticflickr.com/4287/35174443235_762d11093a_b.jpg",
-  "source_page": "https://www.motoplanete.com/ducati/581/999-2003/contact.html",
+  "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2018/11/2021-Yamaha-Tenere-700c.jpg",
+  "source_page": "https://www.totalmotorcycle.com/motorcycles/2021/2021-yamaha-tenere-700",
   "rights": "site_tiers_a_verifier",
   "mirrored": false
  },
  {
-  "catalog_id": "0aa676ab-3e7b-4e7d-b7d5-97ac1a562dbf",
-  "lot": "lot69",
-  "label": "KTM EXC 125 (2018)",
-  "base": "ktm-exc-125-2018-0aa6-112810cf1a08.webp",
-  "sha": "112810cf1a0805c67eacd2ceb51781d82b077f64e31040a7742777115aa4ced2",
+  "catalog_id": "7db5d5a0-e0e0-48b1-bdc0-7aea3e8bed38",
+  "lot": "lot82",
+  "label": "Suzuki GSX-S1000T (2022)",
+  "base": "suzuki-gsx-s1000t-2022-1b88c4779729.webp",
+  "sha": "1b88c47797295254cde9b5f08619bd975df79b502faa044a4209e709f387150a",
   "points": {
    "frontAxle": {
     "x": 1267.8,
-    "y": 731.5
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 939.9,
-    "y": 136.5
-   },
-   "peg": {
-    "x": 674.4,
-    "y": 680.3
-   },
-   "rearAxle": {
-    "x": 290.6,
-    "y": 741.1
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 942.6
-   },
-   "seat": {
-    "x": 671.2,
-    "y": 318.9
-   }
-  },
-  "source_url": "https://farm5.staticflickr.com/4205/35285013605_3140b55a22_b.jpg",
-  "source_page": "https://www.motoplanete.com/ktm/6664/125-XC-W-2018/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "0d74166a-3e48-4eb3-8a7f-36bfa099fc37",
-  "lot": "lot68",
-  "label": "Piaggio X10 125 (2014)",
-  "base": "piaggio-x10-125-2014-0d74-01829f6a80b4.webp",
-  "sha": "01829f6a80b4e7b7a5a9a8aa21cf05262437dd9eef732876c98d052ea80129f8",
-  "points": {
-   "frontAxle": {
-    "x": 1259.8,
-    "y": 795.5
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 937.4
-   },
-   "grip": {
-    "x": 890.4,
-    "y": 342.9
-   },
-   "peg": {
-    "x": 887.2,
-    "y": 797.1
-   },
-   "rearAxle": {
-    "x": 293.8,
-    "y": 808.3
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 655.2,
-    "y": 493.2
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/7/73/Piaggio-x10-125-2013-2013-1.jpg/1200px-Piaggio-x10-125-2013-2013-1.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Piaggio_X10_125",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "21217804-300a-41ad-9d07-952362e9ebcd",
-  "lot": "lot68",
-  "label": "Yamaha Majesty 250 YP250 (1995)",
-  "base": "yamaha-majesty-250-yp250-1995-2121-f9c557bbb4f8.webp",
-  "sha": "f9c557bbb4f820e181f116a6026a18414d2948aa909b00bb9d741e040799a4df",
-  "points": {
-   "frontAxle": {
-    "x": 1271.0,
-    "y": 790.7
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 942.6
-   },
-   "grip": {
-    "x": 869.6,
-    "y": 306.1
-   },
-   "peg": {
-    "x": 879.2,
-    "y": 741.1
-   },
-   "rearAxle": {
-    "x": 293.8,
-    "y": 805.1
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 634.5,
-    "y": 485.2
-   }
-  },
-  "source_url": "https://www.motoplanete.com/yamaha/galerie/Yamaha_YP_250_Majesty/Yamaha_YP_250_Majesty_95_2.webp",
-  "source_page": "https://www.motoplanete.com/yamaha/12455/YP-250-Majesty-1995/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "2f574eca-36fe-4087-ae52-4db32f9f3734",
-  "lot": "lot68",
-  "label": "Yamaha Majesty 400 (2008)",
-  "base": "yamaha-majesty-400-2008-2f57-9fae618a9d4f.webp",
-  "sha": "9fae618a9d4f8dbf1b84e3daadf17f3c72c00dc5b1a7c85e17f4b33435952b75",
-  "points": {
-   "frontAxle": {
-    "x": 1266.2,
-    "y": 789.1
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 890.4,
-    "y": 323.7
-   },
-   "peg": {
-    "x": 903.1,
-    "y": 758.7
-   },
-   "rearAxle": {
-    "x": 301.8,
-    "y": 795.5
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 942.8
-   },
-   "seat": {
-    "x": 669.6,
-    "y": 478.8
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/e/eb/Yamaha-majesty-400-2010-2010-0.jpg/120px-Yamaha-majesty-400-2010-2010-0.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_Majesty_400",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "30b4f6bf-2b50-4646-bbab-b5eb269951cf",
-  "lot": "lot69",
-  "label": "Suzuki DL 1000 (2002)",
-  "base": "suzuki-dl-1000-2002-30b4-6d4dd05f6c60.webp",
-  "sha": "6d4dd05f6c6054c6232a4a6c29cc7c38da2ef6765f009b2062f5adb6a8fbf740",
-  "points": {
-   "frontAxle": {
-    "x": 1269.4,
-    "y": 757.1
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 943.1,
-    "y": 242.1
-   },
-   "peg": {
-    "x": 669.6,
-    "y": 760.3
-   },
-   "rearAxle": {
-    "x": 289.0,
-    "y": 761.9
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 594.5,
-    "y": 426.0
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/a/a5/Suzuki-dl1000-v-strom-1000-2003-2003-1.jpg/120px-Suzuki-dl1000-v-strom-1000-2003-2003-1.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_V-Strom_1000",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "36e1faf8-48a9-47c4-af88-bcb633cae6c3",
-  "lot": "lot69",
-  "label": "Suzuki GSF1200 Bandit S (1996)",
-  "base": "suzuki-gsf1200-bandit-s-1996-36e1-527c0166b6e1.webp",
-  "sha": "527c0166b6e14da692d191e5c3e1c74fbb3621eab9f508e9e7a57625c72cdff4",
-  "points": {
-   "frontAxle": {
-    "x": 1267.8,
-    "y": 758.7
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 942.5
-   },
-   "grip": {
-    "x": 968.7,
-    "y": 267.7
-   },
-   "peg": {
-    "x": 580.1,
-    "y": 734.7
-   },
-   "rearAxle": {
-    "x": 285.8,
-    "y": 750.7
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 519.3,
-    "y": 405.2
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/5/5e/Suzuki-gsf1200-2001-2001-1.jpg/1200px-Suzuki-gsf1200-2001-2001-1.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSF1200S_Bandit",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "3a7dd62c-b658-4966-a014-545ed973836d",
-  "lot": "lot68",
-  "label": "Yamaha XP500 (2005)",
-  "base": "yamaha-xp500-2005-3a7d-f803f70c0fd1.webp",
-  "sha": "f803f70c0fd1fad90b21cb8aebfcba5f85fd65131e9326f2a7d18ba090839236",
-  "points": {
-   "frontAxle": {
-    "x": 1267.8,
-    "y": 784.3
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 938.6
-   },
-   "grip": {
-    "x": 890.4,
-    "y": 294.9
-   },
-   "peg": {
-    "x": 922.3,
-    "y": 739.5
-   },
-   "rearAxle": {
-    "x": 285.8,
-    "y": 784.3
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 639.3,
-    "y": 464.4
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/3/3a/Yamaha-t-max-500-2008-2011-2.jpg/120px-Yamaha-t-max-500-2008-2011-2.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_XP500",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "4a6d8523-2c1e-4928-8828-8be3de2131fb",
-  "lot": "lot68",
-  "label": "Yamaha TMax (2017)",
-  "base": "yamaha-tmax-2017-4a6d-ff811f6e23b9.webp",
-  "sha": "ff811f6e23b99f2cfcf8b0099a6ac5fa28208f2386e3e8245e42f419e9e42233",
-  "points": {
-   "frontAxle": {
-    "x": 1267.8,
-    "y": 797.1
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 906.3,
-    "y": 314.1
-   },
-   "peg": {
-    "x": 925.5,
-    "y": 750.7
-   },
-   "rearAxle": {
-    "x": 295.4,
-    "y": 777.9
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 656.8,
-    "y": 466.0
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/6/67/YamahaTMaxBlackMax.jpg/120px-YamahaTMaxBlackMax.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_TMax",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "50c19b23-ab0f-43ee-ba91-06e891a975ca",
-  "lot": "lot69",
-  "label": "Triumph Tiger Sport 1050 (2014)",
-  "base": "triumph-tiger-sport-1050-2014-50c1-6895ee0d6bb4.webp",
-  "sha": "6895ee0d6bb40904601677da52fd78b3a15cf6510dcf24d0eb39fe8c5c3cbe65",
-  "points": {
-   "frontAxle": {
-    "x": 1266.2,
-    "y": 766.7
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 963.9,
-    "y": 251.7
-   },
-   "peg": {
-    "x": 663.2,
-    "y": 725.1
-   },
-   "rearAxle": {
-    "x": 303.4,
     "y": 755.5
    },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 612.1,
-    "y": 424.4
-   }
-  },
-  "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2015-Triumph-Tiger-Sport4-small.jpg",
-  "source_page": "https://www.totalmotorcycle.com/motorcycles/2015/2015-triumph-tiger-sport",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "5f2a63aa-acf1-4e2a-b549-36112d56cac2",
-  "lot": "lot68",
-  "label": "BMW G 650 GS (2008)",
-  "base": "bmw-g-650-gs-2008-5f2a-bc3b17a78c5a.webp",
-  "sha": "bc3b17a78c5a9eab9bdadbedbb7825abbcd52faaabf9ba4e01733aee95e44e73",
-  "points": {
-   "frontAxle": {
-    "x": 1267.8,
-    "y": 760.3
-   },
    "frontGround": {
     "x": 1262.6,
     "y": 945.0
    },
    "grip": {
-    "x": 949.5,
-    "y": 272.5
+    "x": 979.9,
+    "y": 248.5
    },
    "peg": {
-    "x": 680.8,
-    "y": 776.3
+    "x": 588.1,
+    "y": 718.7
    },
    "rearAxle": {
     "x": 290.6,
-    "y": 766.7
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 942.5
-   },
-   "seat": {
-    "x": 618.5,
-    "y": 464.4
-   }
-  },
-  "source_url": "https://farm5.staticflickr.com/4233/35141681176_76e49b1ab1_b.jpg",
-  "source_page": "https://www.motoplanete.com/bmw/1802/F-650-GS-2008/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "81346f47-cbbc-4d19-b2c9-394f7e6531e9",
-  "lot": "lot68",
-  "label": "Kawasaki Z 1300 (1982)",
-  "base": "kawasaki-z-1300-1982-8134-90e69ac67074.webp",
-  "sha": "90e69ac6707487dc549222e6e17b711cf6187a3812b01147a64a556a1648e22e",
-  "points": {
-   "frontAxle": {
-    "x": 1269.4,
-    "y": 741.1
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 943.5
-   },
-   "grip": {
-    "x": 863.2,
-    "y": 237.3
-   },
-   "peg": {
-    "x": 672.8,
-    "y": 737.9
-   },
-   "rearAxle": {
-    "x": 301.1,
-    "y": 756.6
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 567.4,
-    "y": 435.0
-   }
-  },
-  "source_url": "https://www.motoplanete.com/kawasaki/galerie/Kawasaki-Z-1100-KZ-1981/1.webp",
-  "source_page": "https://www.motoplanete.com/kawasaki/11507/Z-1100-1981/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "8504b353-e5b1-4825-ac8c-e3712ff2530f",
-  "lot": "lot68",
-  "label": "Kawasaki J125 (2016)",
-  "base": "kawasaki-j125-2016-8504-5376840752ae.webp",
-  "sha": "5376840752ae66ffe1dff2e22dc43b1e4462f3016975b8b5a830b63757acbeb2",
-  "points": {
-   "frontAxle": {
-    "x": 1267.8,
-    "y": 787.5
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 943.9
-   },
-   "grip": {
-    "x": 899.9,
-    "y": 278.9
-   },
-   "peg": {
-    "x": 898.3,
-    "y": 745.9
-   },
-   "rearAxle": {
-    "x": 298.6,
-    "y": 789.1
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 666.4,
-    "y": 464.4
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/8/8e/Kawasaki-j125-special-edition-2-2016-3.jpg/120px-Kawasaki-j125-special-edition-2-2016-3.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_J125",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "900bf4be-2497-4d1a-9fbd-88c7ace72bb0",
-  "lot": "lot69",
-  "label": "Honda CBR1000RR (2006)",
-  "base": "honda-cbr1000rr-2006-900b-29aced8a25c1.webp",
-  "sha": "29aced8a25c1f1b1719420de7a95ce7fc3fb3b458a51c0e91ceb2534114afb38",
-  "points": {
-   "frontAxle": {
-    "x": 1267.8,
-    "y": 757.1
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1040.7,
-    "y": 352.5
-   },
-   "peg": {
-    "x": 559.3,
-    "y": 693.1
-   },
-   "rearAxle": {
-    "x": 277.8,
     "y": 747.5
    },
    "rearGround": {
@@ -606,381 +196,135 @@
    },
    "seat": {
     "x": 567.4,
-    "y": 387.0
+    "y": 406.0
    }
   },
-  "source_url": "https://www.cyclechaos.com/images/thumb/4/41/Honda-CBR1000RR-05--repsol.jpg/120px-Honda-CBR1000RR-05--repsol.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Honda_CBR1000RR_Fireblade",
+  "source_url": "https://www.motoplanete.com/suzuki/millesimes/Suzuki-GSX-S-1000-GT/2027-2-bleu.webp",
+  "source_page": "https://www.motoplanete.com/suzuki/8932/GSX-S-1000-GT-2022/contact.html",
   "rights": "site_tiers_a_verifier",
   "mirrored": false
  },
  {
-  "catalog_id": "94a7fcfe-d096-440d-8524-880df3f99343",
-  "lot": "lot69",
-  "label": "Suzuki GSX1300RU2 (2007)",
-  "base": "suzuki-gsx1300ru2-2007-94a7-2e65d2e35365.webp",
-  "sha": "2e65d2e3536500e96b71872c85a6a0d30825baea21b30b2eb8e00465dd41f129",
+  "catalog_id": "ed4144eb-f873-4848-a228-8b98c3b4efcc",
+  "lot": "lot82",
+  "label": "Honda VFR 750 R (1990)",
+  "base": "honda-vfr-750-r-1990-ffc45d07fe0f.webp",
+  "sha": "ffc45d07fe0f41b85285421e4f16af71a2014caa03fa8f6d3b825496045699c0",
   "points": {
    "frontAxle": {
     "x": 1267.8,
-    "y": 766.7
+    "y": 745.9
    },
    "frontGround": {
     "x": 1262.6,
     "y": 945.0
    },
    "grip": {
-    "x": 1032.7,
-    "y": 370.1
+    "x": 1027.9,
+    "y": 366.9
    },
    "peg": {
-    "x": 575.3,
-    "y": 721.9
-   },
-   "rearAxle": {
-    "x": 284.2,
-    "y": 753.9
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 943.8
-   },
-   "seat": {
-    "x": 552.9,
-    "y": 427.6
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/0/0f/Suzuki-gsx-1300r-hayabusa-2003-2003-0.jpg/120px-Suzuki-gsx-1300r-hayabusa-2003-2003-0.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_Hayabusa",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "d7da6e5c-7da2-427a-bb2e-05f7b80166f1",
-  "lot": "lot68",
-  "label": "Triumph Rocket III (0)",
-  "base": "triumph-rocket-iii-0-d7da-9ac869e775d0.webp",
-  "sha": "9ac869e775d0259a707fea7703b6d715cc08be308a294d9dea2e3ec7bfed8189",
-  "points": {
-   "frontAxle": {
-    "x": 1269.4,
-    "y": 758.7
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 944.7,
-    "y": 320.5
-   },
-   "peg": {
-    "x": 770.4,
-    "y": 787.5
-   },
-   "rearAxle": {
-    "x": 298.6,
-    "y": 761.9
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 567.3,
-    "y": 499.6
-   }
-  },
-  "source_url": "https://www.motoplanete.com/triumph/images-wysiwyg/Triumph-2500-Rocket-3-R-Storm-2024-fiche-2.webp",
-  "source_page": "https://www.motoplanete.com/triumph/12260/2500-Rocket-III-R-Storm-2027/contact.html",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "e15be683-aa09-4d1f-9bf6-5ceb4dcc309d",
-  "lot": "lot69",
-  "label": "Suzuki SV650SA (2007)",
-  "base": "suzuki-sv650sa-2007-e15b-1348d3637d7f.webp",
-  "sha": "1348d3637d7fe1e6fd18eee44c707abdf3a05b9eb287e60200692ead74eb7daa",
-  "points": {
-   "frontAxle": {
-    "x": 1266.2,
-    "y": 766.7
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1037.5,
-    "y": 349.3
-   },
-   "peg": {
-    "x": 584.9,
-    "y": 715.5
-   },
-   "rearAxle": {
-    "x": 284.2,
-    "y": 747.5
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 567.4,
-    "y": 417.0
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/9/9a/Suzuki-sv650sa-abs-2014-2014-1.jpg/120px-Suzuki-sv650sa-abs-2014-2014-1.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_SV650S",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "ec63ef20-47df-41a4-adc6-7c9eafa64621",
-  "lot": "lot69",
-  "label": "Suzuki GR650 Tempter (1990)",
-  "base": "suzuki-gr650-tempter-1990-ec63-f2651e1a5776.webp",
-  "sha": "f2651e1a57763c121f01f33115f736a6391562ceb12860a9f0d5b17251f95b46",
-  "points": {
-   "frontAxle": {
-    "x": 1275.8,
-    "y": 744.3
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 941.3
-   },
-   "grip": {
-    "x": 874.4,
-    "y": 203.7
-   },
-   "peg": {
-    "x": 656.8,
-    "y": 761.9
+    "x": 573.7,
+    "y": 712.3
    },
    "rearAxle": {
     "x": 289.0,
-    "y": 755.5
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 560.9,
-    "y": 419.6
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/6/60/Suzuki-gr650-1983-1989-0.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GR650_Tempter",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "f0bf8c57-aff2-4e3d-87bf-3370dd958c1b",
-  "lot": "lot68",
-  "label": "Yamaha X-Max 300 (2017)",
-  "base": "yamaha-x-max-300-2017-f0bf-5b5e38e6de76.webp",
-  "sha": "5b5e38e6de768682b6a4d435e6ec8acb3366605ee71d3373bfceaca766e05d14",
-  "points": {
-   "frontAxle": {
-    "x": 1263.0,
-    "y": 781.1
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 911.1,
-    "y": 275.7
-   },
-   "peg": {
-    "x": 885.6,
-    "y": 739.5
-   },
-   "rearAxle": {
-    "x": 290.6,
-    "y": 779.5
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 939.2
-   },
-   "seat": {
-    "x": 661.6,
-    "y": 451.6
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/e/ec/Yamaha-xmax-300-2018-0.jpg/120px-Yamaha-xmax-300-2018-0.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_X-Max_300",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "f23221ad-0fee-4b06-88eb-21ab5c3dce04",
-  "lot": "lot68",
-  "label": "Honda CN250 (1992)",
-  "base": "honda-cn250-1992-f232-ae782aac55fa.webp",
-  "sha": "ae782aac55faf78c7902004667a69f29f20bb7ae4a9eb3530724f925abfc0ca2",
-  "points": {
-   "frontAxle": {
-    "x": 1264.6,
-    "y": 793.9
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 943.9
-   },
-   "grip": {
-    "x": 872.8,
-    "y": 357.3
-   },
-   "peg": {
-    "x": 863.2,
-    "y": 792.3
-   },
-   "rearAxle": {
-    "x": 301.1,
-    "y": 808.3
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 945.0
-   },
-   "seat": {
-    "x": 652.0,
-    "y": 550.8
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/0/0d/Honda-helix-2006-2006-0.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Honda_CN250",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "f2f74eb9-adf9-49e3-bd17-25789a4449d8",
-  "lot": "lot68",
-  "label": "Vespa 946 (2013)",
-  "base": "vespa-946-2013-f2f7-f7ec7eb975ec.webp",
-  "sha": "f7ec7eb975ec5a37b54d337834b0f8e2b1911568c2bb0ff788b3e3572daf84a0",
-  "points": {
-   "frontAxle": {
-    "x": 1271.0,
-    "y": 793.9
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 941.5,
-    "y": 235.7
-   },
-   "peg": {
-    "x": 858.7,
-    "y": 730.2
-   },
-   "rearAxle": {
-    "x": 293.8,
-    "y": 790.7
+    "y": 728.3
    },
    "rearGround": {
     "x": 301.1,
     "y": 941.4
    },
    "seat": {
-    "x": 660.0,
-    "y": 395.6
-   }
-  },
-  "source_url": "https://www.cyclechaos.com/images/thumb/3/3a/Vespa-946-2013-2013-0.jpg/1200px-Vespa-946-2013-2013-0.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Vespa_946",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "fc9e66e9-58fd-492f-a15b-ee9ca72d275f",
-  "lot": "lot68",
-  "label": "Ducati 851 F90 (1990)",
-  "base": "ducati-851-f90-1990-fc9e-610ce90fdb9e.webp",
-  "sha": "610ce90fdb9e85b6c80b8b31ce1653488b0bebe417b354c05aaaa5b7e1b07f59",
-  "points": {
-   "frontAxle": {
-    "x": 1274.2,
-    "y": 749.1
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1061.5,
-    "y": 357.3
-   },
-   "peg": {
-    "x": 575.3,
-    "y": 694.7
-   },
-   "rearAxle": {
-    "x": 292.2,
-    "y": 744.3
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 940.9
-   },
-   "seat": {
     "x": 535.3,
-    "y": 410.0
+    "y": 405.2
    }
   },
-  "source_url": "https://farm5.staticflickr.com/4287/35220927702_1ab19c433f_b.jpg",
-  "source_page": "https://www.motoplanete.com/ducati/2466/851-1990/contact.html",
+  "source_url": "https://www.cyclechaos.com/images/thumb/2/2b/Honda-RC30-4.jpg/240px-Honda-RC30-4.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Honda_RC30",
   "rights": "site_tiers_a_verifier",
   "mirrored": true
  },
  {
-  "catalog_id": "fe4356cb-fbfc-41bb-96ea-2dc60a97fa2e",
-  "lot": "lot69",
-  "label": "Kawasaki EX 500 (1990)",
-  "base": "kawasaki-ex-500-1990-fe43-dffbb1618f0b.webp",
-  "sha": "dffbb1618f0b9b42e97ce0d438e0d731c13e3c2dfa7d3c452e38eac4f28f95af",
+  "catalog_id": "fc5a9427-e55e-4fa8-baa9-378478e53cfb",
+  "lot": "lot82",
+  "label": "MV Agusta BRUTALE 1000 (2024)",
+  "base": "mv-agusta-brutale-1000-2024-97691dcf81c6.webp",
+  "sha": "97691dcf81c679189c4735899250dfcdf2271cf760d7377b6e0861a915390482",
   "points": {
    "frontAxle": {
-    "x": 1262.6,
-    "y": 742.0
+    "x": 1266.2,
+    "y": 744.3
    },
    "frontGround": {
     "x": 1262.6,
     "y": 945.0
    },
    "grip": {
-    "x": 933.5,
+    "x": 1010.3,
     "y": 242.1
    },
    "peg": {
     "x": 581.7,
-    "y": 702.7
+    "y": 717.1
    },
    "rearAxle": {
-    "x": 289.0,
-    "y": 726.7
+    "x": 301.1,
+    "y": 736.0
    },
    "rearGround": {
     "x": 301.1,
-    "y": 937.7
+    "y": 943.1
    },
    "seat": {
-    "x": 528.9,
-    "y": 411.6
+    "x": 567.4,
+    "y": 367.0
    }
   },
-  "source_url": "https://www.cyclechaos.com/images/thumb/a/ac/Kawasaki-GPz-500S--%28EX-500R-Ninja%29.jpg/120px-Kawasaki-GPz-500S--%28EX-500R-Ninja%29.jpg",
-  "source_page": "https://www.cyclechaos.com/wiki/Kawasaki_EX500",
-  "rights": "site_tiers_a_verifier",
+  "source_url": "https://www.mvagusta.com/media/800cc2ba-cdf1-4f61-bb53-bc4f0c0cf92d/conversions/main-m.png",
+  "source_page": "https://www.mvagusta.com/product/brutale/brutale-1000-rs",
+  "rights": "site_constructeur",
+  "mirrored": false
+ },
+ {
+  "catalog_id": "b0b73a4e-4fd4-46cb-8ed3-fbf1d034b008",
+  "lot": "lot82",
+  "label": "MV Agusta Brutale Serie Oro (2026)",
+  "base": "mv-agusta-brutale-1000-2024-97691dcf81c6.webp",
+  "sha": "97691dcf81c679189c4735899250dfcdf2271cf760d7377b6e0861a915390482",
+  "points": {
+   "frontAxle": {
+    "x": 1266.2,
+    "y": 744.3
+   },
+   "frontGround": {
+    "x": 1262.6,
+    "y": 945.0
+   },
+   "grip": {
+    "x": 1010.3,
+    "y": 242.1
+   },
+   "peg": {
+    "x": 581.7,
+    "y": 717.1
+   },
+   "rearAxle": {
+    "x": 301.1,
+    "y": 736.0
+   },
+   "rearGround": {
+    "x": 301.1,
+    "y": 943.1
+   },
+   "seat": {
+    "x": 567.4,
+    "y": 367.0
+   }
+  },
+  "source_url": "https://www.mvagusta.com/media/800cc2ba-cdf1-4f61-bb53-bc4f0c0cf92d/conversions/main-m.png",
+  "source_page": "https://www.mvagusta.com/product/brutale/brutale-serie-oro",
+  "rights": "site_constructeur",
   "mirrored": false
  }
 ]
