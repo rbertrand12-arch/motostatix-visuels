@@ -1,0 +1,25 @@
+{
+ "slug": "kawasaki-ninja-650-2017-ef9c",
+ "id": "ef9caa8d-4530-4b60-b3f8-61942f9ed20a",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Kawasaki_Ninja650_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1028,
+   "h": 567
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2017-kawasaki-ninja-650-c4c32a78-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/kawasaki/ninja-650/2017",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}
