@@ -1,0 +1,28 @@
+{
+ "id": "5b6c1cb1-55ed-49fc-af44-259da66c234b",
+ "slug": "bmw-c1-200-2001-5b6c",
+ "label": "BMW C1-200 (2001)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Wuppertal%2C_Gartenstr._%C3%B6stl._Querung_Elisenstr.%2C_BMW_C1_200%2C_Bild_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wuppertal,_Gartenstr._%C3%B6stl._Querung_Elisenstr.,_BMW_C1_200,_Bild_3.jpg",
+   "ratio": 0.65,
+   "score": 2.109
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Wuppertal%2C_Gartenstr._%C3%B6stl._Querung_Elisenstr.%2C_BMW_C1_200%2C_Bild_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wuppertal,_Gartenstr._%C3%B6stl._Querung_Elisenstr.,_BMW_C1_200,_Bild_2.jpg",
+   "ratio": 0.97,
+   "score": 0.294
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Wuppertal%2C_Gartenstr._%C3%B6stl._Querung_Elisenstr.%2C_BMW_C1_200%2C_Bild_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wuppertal,_Gartenstr._%C3%B6stl._Querung_Elisenstr.,_BMW_C1_200,_Bild_1.jpg",
+   "ratio": 0.97,
+   "score": -1.52
+  }
+ ]
+}

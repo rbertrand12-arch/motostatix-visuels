@@ -1,0 +1,25 @@
+{
+ "slug": "bmw-k-75-1991-7d98",
+ "id": "7d981ad1-d1d6-4286-883f-b9baf5d3aec2",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/BMW_K_75_QRpedia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K_75_QRpedia.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/BMW_K_75_RT_closeup.jpg/3840px-BMW_K_75_RT_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K_75_RT_closeup.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

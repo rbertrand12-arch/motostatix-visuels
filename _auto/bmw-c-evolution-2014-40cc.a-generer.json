@@ -1,0 +1,28 @@
+{
+ "id": "40cce8c6-539f-4e3a-837b-82aa54addba8",
+ "slug": "bmw-c-evolution-2014-40cc",
+ "label": "BMW C Evolution (2014)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/BMW_C_Evolution_2014-05-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_C_Evolution_2014-05-25.jpg",
+   "ratio": 0.97,
+   "score": 3.22
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/BMW_C_Evolution_Polizia_italiana_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_C_Evolution_Polizia_italiana_(1).jpg",
+   "ratio": 0.97,
+   "score": 1.627
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/BMW_C_Evolution_Polizia_italiana_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_C_Evolution_Polizia_italiana_(2).jpg",
+   "ratio": 0.97,
+   "score": 0.721
+  }
+ ]
+}

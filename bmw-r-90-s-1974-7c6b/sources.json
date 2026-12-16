@@ -1,0 +1,43 @@
+{
+ "slug": "bmw-r-90-s-1974-7c6b",
+ "id": "7c6b6335-b5fc-43b8-bdf7-aeb83020ea2d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg/3840px-BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg/3840px-BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R_90_S,_Bauzeit_1973-76_(2018-06-30_Sp).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/BMW_R_90_S_%2852901066847%29.jpg/3840px-BMW_R_90_S_%2852901066847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R_90_S_(52901066847).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1069
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/BMW_R_90_S_vr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R_90_S_vr.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  }
+ ]
+}

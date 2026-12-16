@@ -1,0 +1,43 @@
+{
+ "slug": "bmw-ce-04-2021-e9f9",
+ "id": "e9f972f8-a1fb-43c4-8583-cfa2622d7593",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/BMW_CE_04%2C_front_left.jpg/3840px-BMW_CE_04%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_CE_04,_front_left.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1205
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/BMW_CE_04%2C_front_right.jpg/3840px-BMW_CE_04%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_CE_04,_front_right.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1205
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2024-06_BMW_CE_04.jpg/3840px-2024-06_BMW_CE_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-06_BMW_CE_04.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1056
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/BMW_CE_04.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_CE_04.jpeg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1126
+  }
+ ]
+}
