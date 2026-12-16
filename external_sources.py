@@ -145,13 +145,19 @@ def ms_images(brand, model, year):
 
 
 # ---------- Wikimedia Commons ----------
+CS = requests.Session()
+CS.headers.update({"User-Agent": "MotoStatixBot/1.0 (https://www.motostatix.com; rbertrand12-arch@users.noreply.github.com) python-requests"})
+
+
 def commons_images(brand, model, year, n=6):
-    q = f'{brand} {model}'
     try:
-        r = S.get("https://commons.wikimedia.org/w/api.php", params={
+        time.sleep(1)
+        r = CS.get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
             "gsrsearch": f'intitle:"{norm(model)}" {norm(brand)} filetype:bitmap', "gsrlimit": 40,
             "prop": "imageinfo", "iiprop": "url|size|mime", "iiurlwidth": 2000}, timeout=30)
+        if r.status_code != 200 or not r.text.startswith("{"):
+            print("commons HTTP", r.status_code, r.text[:200].replace("\n", " "), flush=True); return []
         pages = (r.json().get("query") or {}).get("pages", {}).values()
     except Exception as e:
         print("commons", e, flush=True); return []

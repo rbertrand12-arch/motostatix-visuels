@@ -54,6 +54,8 @@ def norm(s):
 
 
 def get(url, **kw):
+    if "wikimedia.org" in url:
+        kw["headers"] = {**kw.get("headers", {}), "User-Agent": "MotoStatixBot/1.0 (https://www.motostatix.com; rbertrand12-arch@users.noreply.github.com) python-requests"}
     for i in range(1):
         try:
             r = S.get(url, timeout=(6, 12), **kw)
