@@ -1,0 +1,25 @@
+{
+ "slug": "can-am-pulse-2025-f91b",
+ "id": "f91b66b5-005a-4dec-9f32-92c6a32b58af",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Can-Am_Pulse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Can-Am_Pulse.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1502,
+   "h": 1112
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Can-Am_Pulse_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Can-Am_Pulse_2026.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1088
+  }
+ ]
+}

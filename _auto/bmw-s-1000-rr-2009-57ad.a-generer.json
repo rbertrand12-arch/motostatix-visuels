@@ -1,0 +1,28 @@
+{
+ "id": "57addf0c-024b-44f2-8f21-a4ee317e7f5a",
+ "slug": "bmw-s-1000-rr-2009-57ad",
+ "label": "BMW S 1000 RR (2009)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/BMW_S_1000_RR_HP4_%281%29.jpg/3840px-BMW_S_1000_RR_HP4_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_HP4_(1).jpg",
+   "ratio": 0.97,
+   "score": 3.673
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BMW_S_1000_RR%2C_right_view.jpg/3840px-BMW_S_1000_RR%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR,_right_view.jpg",
+   "ratio": 0.68,
+   "score": 2.762
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BMW_S_1000_RR%2C_left_view.jpg/3840px-BMW_S_1000_RR%2C_left_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR,_left_view.jpg",
+   "ratio": 0.97,
+   "score": 1.942
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "slug": "bmw-s-1000-rr-2009-57ad",
+ "id": "57addf0c-024b-44f2-8f21-a4ee317e7f5a",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BMW_S_1000_RR%2C_left_view.jpg/3840px-BMW_S_1000_RR%2C_left_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR,_left_view.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1058
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BMW_S_1000_RR%2C_right_view.jpg/3840px-BMW_S_1000_RR%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR,_right_view.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 930
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_%2822121615413%29.jpg/3840px-BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_%2822121615413%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_(22121615413).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/BMW_S_1000_RR_2011_%2811792172294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_2011_(11792172294).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/BMW_S_1000_RR_HP4_%281%29.jpg/3840px-BMW_S_1000_RR_HP4_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_HP4_(1).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 983
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/BMW_S_1000_RR_HP4_%282%29.jpg/3840px-BMW_S_1000_RR_HP4_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_HP4_(2).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1208
+  }
+ ]
+}
