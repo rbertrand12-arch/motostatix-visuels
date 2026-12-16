@@ -1,0 +1,57 @@
+{
+ "moto_id": "e7a86f43-87b1-47cf-919d-3c28b335de1f",
+ "slug": "yamaha-xt-500-1990-e7a8",
+ "file": "yamaha-xt-500-1990-e7a8--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1c61dc05a4b742fc940ab98d1b548ef5496a828b4d8ddd1ab7c896bac2e81e68",
+ "bytes": 158302,
+ "pixel_points": {
+  "peg": {
+   "x": 662.5,
+   "y": 717.2
+  },
+  "grip": {
+   "x": 969.3,
+   "y": 277.9
+  },
+  "seat": {
+   "x": 605.6,
+   "y": 386.0
+  },
+  "rearAxle": {
+   "x": 347.2,
+   "y": 736.2
+  },
+  "frontAxle": {
+   "x": 1279.9,
+   "y": 737.4
+  },
+  "rearGround": {
+   "x": 347.2,
+   "y": 937.5
+  },
+  "frontGround": {
+   "x": 1279.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7611940298507462,
+  "front_fit": 0.8285714285714286,
+  "rear_R": 201.34881942135334,
+  "front_R": 207.57610249624057
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt-500-1990-e7a8-04.png",
+ "n": 4,
+ "label": "Yamaha XT 500 (1990)",
+ "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yamaha_XT_500_%283%29.jpg/3840px-Yamaha_XT_500_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_500_(3).jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.845,
+ "ratio": 0.97
+}

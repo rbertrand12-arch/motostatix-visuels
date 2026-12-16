@@ -1,0 +1,25 @@
+{
+ "slug": "yamaha-xt-350-1990-7a51",
+ "id": "7a511a08-9692-44c3-b9c0-933468baf4b9",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Yamaha_XT_350.JPG/3840px-Yamaha_XT_350.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_350.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Yamaha_XT_350_%28cropped%29.JPG/3840px-Yamaha_XT_350_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_350_(cropped).JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1197
+  }
+ ]
+}

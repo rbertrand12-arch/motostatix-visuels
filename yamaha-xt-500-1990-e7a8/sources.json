@@ -1,0 +1,43 @@
+{
+ "slug": "yamaha-xt-500-1990-e7a8",
+ "id": "e7a86f43-87b1-47cf-919d-3c28b335de1f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Yamaha_XT_500.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_500.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Yamaha_XT_500_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_500_(1).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Yamaha_XT_500_%282%29.jpg/3840px-Yamaha_XT_500_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_500_(2).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 744
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yamaha_XT_500_%283%29.jpg/3840px-Yamaha_XT_500_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_500_(3).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 965
+  }
+ ]
+}

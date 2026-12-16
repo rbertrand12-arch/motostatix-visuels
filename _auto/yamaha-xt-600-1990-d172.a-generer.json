@@ -1,0 +1,28 @@
+{
+ "id": "d17216e2-10cb-4775-970b-5ad5a81eb45a",
+ "slug": "yamaha-xt-600-1990-d172",
+ "label": "Yamaha XT 600 (1990)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Yamaha_XT600_-_instruments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT600_-_instruments.jpg",
+   "ratio": 0.97,
+   "score": 1.97
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Yamaha_XT600_-_arri%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT600_-_arri%C3%A8re.jpg",
+   "ratio": 0.97,
+   "score": 1.761
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Yamaha_XT600_-_c%C3%B4t%C3%A9_droit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT600_-_c%C3%B4t%C3%A9_droit.jpg",
+   "ratio": 0.97,
+   "score": 1.626
+  }
+ ]
+}
