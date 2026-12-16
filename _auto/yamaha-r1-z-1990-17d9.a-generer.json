@@ -1,0 +1,21 @@
+{
+ "id": "17d9d979-f468-4fbf-af06-6f7b3b811cf7",
+ "slug": "yamaha-r1-z-1990-17d9",
+ "label": "Yamaha R1-Z (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1991_Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1991_Yamaha_R1-Z.jpg",
+   "ratio": 0.93,
+   "score": 3.78
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_R1-Z.jpg",
+   "ratio": 1.0,
+   "score": 2.042
+  }
+ ]
+}

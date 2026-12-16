@@ -1,0 +1,21 @@
+{
+ "id": "5bb52f37-0bff-49a9-aa58-b7cb5a6583ba",
+ "slug": "yamaha-tracer-900-2018-5bb5",
+ "label": "Yamaha Tracer 900 (2018)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Yamaha_Tracer_900_GT_%282%29.jpg/3840px-Yamaha_Tracer_900_GT_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Tracer_900_GT_(2).jpg",
+   "ratio": 0.97,
+   "score": 2.737
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Yamaha_Tracer_900_GT_%281%29.jpg/3840px-Yamaha_Tracer_900_GT_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Tracer_900_GT_(1).jpg",
+   "ratio": 0.43,
+   "score": 1.483
+  }
+ ]
+}

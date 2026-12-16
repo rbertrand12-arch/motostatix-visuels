@@ -1,0 +1,21 @@
+{
+ "id": "fcbd44fa-0f52-433c-b92c-8da5cee8e0d4",
+ "slug": "yamaha-tdm850-1991-fcbd",
+ "label": "Yamaha TDM850 (1991)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Yamaha_TDM850.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_TDM850.JPG",
+   "ratio": 0.94,
+   "score": 3.425
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Yamaha_TDM850_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_TDM850_red.jpg",
+   "ratio": 0.97,
+   "score": -0.122
+  }
+ ]
+}
