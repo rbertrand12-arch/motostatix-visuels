@@ -1,0 +1,52 @@
+{
+ "slug": "suzuki-gs500e-1990-197e",
+ "id": "197e9ba4-3d81-4663-8a60-eb8cb00fc39d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1990_Suzuki_GS500E.jpg/3840px-1990_Suzuki_GS500E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1990_Suzuki_GS500E.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1063
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Suzuki_-_GS500e.jpg/3840px-Suzuki_-_GS500e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_-_GS500e.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Suzuki_GS500E%2C_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GS500E,_red.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1511
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Suzuki_GS500E.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GS500E.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Suzuki_GS500E_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GS500E_01.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1061
+  }
+ ]
+}

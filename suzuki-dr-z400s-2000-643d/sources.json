@@ -1,0 +1,25 @@
+{
+ "slug": "suzuki-dr-z400s-2000-643d",
+ "id": "643df630-ac18-4f71-b07c-12ee38e60733",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Suzuki_DR-Z400S_itansha_20110814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_DR-Z400S_itansha_20110814.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1599,
+   "h": 1066
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suzuki_DR-Z400S_itansha_20110814_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_DR-Z400S_itansha_20110814_2.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1410,
+   "h": 1128
+  }
+ ]
+}

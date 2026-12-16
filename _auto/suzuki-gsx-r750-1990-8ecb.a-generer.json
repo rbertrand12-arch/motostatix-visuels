@@ -1,0 +1,28 @@
+{
+ "id": "8ecbf2e8-2206-4a31-9f25-30c8a537a06b",
+ "slug": "suzuki-gsx-r750-1990-8ecb",
+ "label": "Suzuki GSX-R750 (1990)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Suzuki_GSX-R750_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R750_1.jpg",
+   "ratio": 0.97,
+   "score": 3.75
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Suzuki_GSX-R750.JPG/3840px-Suzuki_GSX-R750.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R750.JPG",
+   "ratio": 0.79,
+   "score": 2.022
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Suzuki_GSX-R750_-_52710371558.jpg/3840px-Suzuki_GSX-R750_-_52710371558.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R750_-_52710371558.jpg",
+   "ratio": 0.97,
+   "score": 1.784
+  }
+ ]
+}

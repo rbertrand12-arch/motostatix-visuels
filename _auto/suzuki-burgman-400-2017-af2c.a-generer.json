@@ -1,0 +1,28 @@
+{
+ "id": "af2c9da2-85b5-4c8d-b55c-fc7b648edf24",
+ "slug": "suzuki-burgman-400-2017-af2c",
+ "label": "Suzuki Burgman 400 (2017)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Suzuki_Burgman_400_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400_black.jpg",
+   "ratio": 0.97,
+   "score": 2.034
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Suzuki_Burgman_400_-_Flickr_-_mick_-_Lumix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400_-_Flickr_-_mick_-_Lumix.jpg",
+   "ratio": 0.97,
+   "score": 1.854
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Suzuki_Burgman_400_black_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400_black_2.jpg",
+   "ratio": 0.97,
+   "score": 1.548
+  }
+ ]
+}
