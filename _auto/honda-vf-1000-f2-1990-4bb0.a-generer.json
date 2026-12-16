@@ -1,0 +1,21 @@
+{
+ "id": "4bb0610b-45b4-422e-95bc-96e375dc3439",
+ "slug": "honda-vf-1000-f2-1990-4bb0",
+ "label": "Honda VF 1000 F2 (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Honda_VF_1000_F2_Bold%27or.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VF_1000_F2_Bold%27or.png",
+   "ratio": 0.97,
+   "score": 2.445
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Honda_VF_1000_F2_rot_E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VF_1000_F2_rot_E.jpg",
+   "ratio": 0.37,
+   "score": -0.838
+  }
+ ]
+}
