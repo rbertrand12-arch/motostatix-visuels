@@ -1,0 +1,21 @@
+{
+ "id": "8039eaa2-15aa-4ec2-93d9-dd96dfb42e88",
+ "slug": "kawasaki-er-6n-2005-8039",
+ "label": "Kawasaki ER-6N (2005)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Kawasaki_ER-6n_green_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ER-6n_green_2008.jpg",
+   "ratio": 0.97,
+   "score": 0.61
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Kawasaki_ER-6n_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ER-6n_01.jpg",
+   "ratio": 1.0,
+   "score": -2.19
+  }
+ ]
+}

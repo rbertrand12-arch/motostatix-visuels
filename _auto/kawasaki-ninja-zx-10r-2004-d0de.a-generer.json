@@ -1,0 +1,28 @@
+{
+ "id": "d0de1631-55a8-4d56-b2b9-abbb4842a7ed",
+ "slug": "kawasaki-ninja-zx-10r-2004-d0de",
+ "label": "Kawasaki Ninja ZX-10R (2004)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kawasaki_Ninja_ZX-10R%2C_Passo_gardena-6242_-_Flickr_-_Ragnhild_%26_Neil_Crawford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10R,_Passo_gardena-6242_-_Flickr_-_Ragnhild_%26_Neil_Crawford.jpg",
+   "ratio": 1.0,
+   "score": 0.062
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kawasaki_Ninja_ZX-10R_%28crop_%26_shrink%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10R_(crop_%26_shrink).png",
+   "ratio": 1.0,
+   "score": 0.021
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Kawasaki_Ninja_ZX-10R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10R.jpg",
+   "ratio": 0.97,
+   "score": -0.552
+  }
+ ]
+}

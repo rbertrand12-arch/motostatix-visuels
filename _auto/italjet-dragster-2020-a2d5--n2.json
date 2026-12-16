@@ -1,0 +1,57 @@
+{
+ "moto_id": "a2d5f209-5bf2-4524-9fa7-f0f51022b4dd",
+ "slug": "italjet-dragster-2020-a2d5",
+ "file": "italjet-dragster-2020-a2d5--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3abf789b258ffef75cc9e9878d536be2108c5f277364d36d30e02c7e7ea99924",
+ "bytes": 105940,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 722.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 280.0
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 365.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 746.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 775.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.65429494079655,
+  "front_R": 169.74370721205597
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "italjet-dragster-2020-a2d5-02.png",
+ "n": 2,
+ "label": "Italjet Dragster (2020)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Italjet-dragster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Italjet-dragster.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.052,
+ "ratio": 0.86
+}

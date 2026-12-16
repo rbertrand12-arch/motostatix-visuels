@@ -1,0 +1,28 @@
+{
+ "id": "ebdc7478-b59b-4648-9263-a77720dc1d09",
+ "slug": "kawasaki-900-z1-1974-ebdc",
+ "label": "Kawasaki 900 Z1 (1974)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kawasaki_900_Z1%2C_pic1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_900_Z1,_pic1.jpg",
+   "ratio": 0.97,
+   "score": 0.979
+  },
+  {
+   "n": 4,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kawasaki_900_Z1%2C_pic3.jpg/3840px-Kawasaki_900_Z1%2C_pic3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_900_Z1,_pic3.jpg",
+   "ratio": 0.37,
+   "score": 0.711
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/1974_Kawasaki_900_Z1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1974_Kawasaki_900_Z1.jpg",
+   "ratio": 0.97,
+   "score": 0.059
+  }
+ ]
+}

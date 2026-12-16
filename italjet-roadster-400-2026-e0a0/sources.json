@@ -1,0 +1,25 @@
+{
+ "slug": "italjet-roadster-400-2026-e0a0",
+ "id": "e0a0c821-143f-4455-8cc7-a28f3d3a90b6",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Italjet_Roadster_400_Eicma_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Italjet_Roadster_400_Eicma_2026.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1309
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Italjet_Roadster_400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Italjet_Roadster_400.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1458
+  }
+ ]
+}
