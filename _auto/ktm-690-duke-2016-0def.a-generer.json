@@ -1,0 +1,28 @@
+{
+ "id": "0defd254-bb20-4e17-82e1-707e5c838d2f",
+ "slug": "ktm-690-duke-2016-0def",
+ "label": "KTM 690 Duke (2016)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/2014_KTM_690_Duke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_KTM_690_Duke.JPG",
+   "ratio": 0.97,
+   "score": 2.69
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/KTM_690_Duke_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_690_Duke_(1).jpg",
+   "ratio": 0.97,
+   "score": 1.477
+  },
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/KTM_690_Duke_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_690_Duke_(2).jpg",
+   "ratio": 0.21,
+   "score": 1.409
+  }
+ ]
+}

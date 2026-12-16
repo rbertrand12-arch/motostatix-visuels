@@ -1,0 +1,21 @@
+{
+ "id": "0d121f9d-cc91-4b26-b98d-360d0920d75d",
+ "slug": "ktm-990-super-duke-2005-0d12",
+ "label": "KTM 990 Super Duke (2005)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/KTM_990_Super_Duke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_990_Super_Duke.JPG",
+   "ratio": 0.97,
+   "score": 3.448
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/KTM_990_Super_Duke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_990_Super_Duke.jpg",
+   "ratio": 1.0,
+   "score": 1.882
+  }
+ ]
+}
