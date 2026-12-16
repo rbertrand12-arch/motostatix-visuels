@@ -144,16 +144,48 @@ def ms_images(brand, model, year):
     return out
 
 
+# ---------- Wikimedia Commons ----------
+def commons_images(brand, model, year, n=6):
+    q = f'{brand} {model}'
+    try:
+        r = S.get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+            "gsrsearch": f'intitle:"{norm(model)}" {norm(brand)} filetype:bitmap', "gsrlimit": 40,
+            "prop": "imageinfo", "iiprop": "url|size|mime", "iiurlwidth": 2000}, timeout=30)
+        pages = (r.json().get("query") or {}).get("pages", {}).values()
+    except Exception as e:
+        print("commons", e, flush=True); return []
+    out = []
+    for pg in pages:
+        t = pg.get("title", ""); ii = (pg.get("imageinfo") or [{}])[0]
+        if ii.get("mime") not in ("image/jpeg", "image/png", "image/webp") or (ii.get("width") or 0) < 800:
+            continue
+        tn = norm(t)
+        if not same_brand(brand, tn.split()[0] if tn.split() else "") and compact(brand) not in compact(t):
+            continue
+        if not all(d in digits(t) for d in digits(model)):
+            continue
+        sc = 0
+        if year and str(year) in t: sc += 3
+        ys = [int(y) for y in re.findall(r"(?<!\d)(19[5-9]\d|20[0-2]\d)(?!\d)", t)]
+        if year and ys and min(abs(y - year) for y in ys) > 3: continue
+        if re.search(r"side|profil|seite|lato|right|left|droite|gauche|lateral", t, re.I): sc += 2
+        if re.search(r"engine|motor|dash|cockpit|detail|tank|logo|wheel|seat|exhaust|rear view|front view|museum", t, re.I): sc -= 3
+        out.append((sc, ii.get("thumburl") or ii["url"], ii.get("descriptionurl") or ""))
+    out.sort(key=lambda x: -x[0])
+    return [{"url": u, "page": pg} for sc, u, pg in out[:n] if sc > -2]
+
+
 def main(path):
     items = json.load(open(path))
-    if not any(it.get("ext") for it in items):
+    if not any(it.get("ext") or it.get("commons") for it in items):
         return
     kept = []
     for it in items:
-        if not it.get("ext"):
+        if not (it.get("ext") or it.get("commons")):
             kept.append(it); continue
         b, m, y = it["brand"], it.get("search_model", it["model"]), int(it.get("year") or 0)
-        ims = mn_images(b, m, y) + ms_images(b, m, y)
+        ims = commons_images(b, m, y) if it.get("commons") else mn_images(b, m, y) + ms_images(b, m, y)
         print(it["slug"], len(ims), [i["url"].rsplit("/", 1)[-1] for i in ims], flush=True)
         if ims:
             it["images"] = ims
