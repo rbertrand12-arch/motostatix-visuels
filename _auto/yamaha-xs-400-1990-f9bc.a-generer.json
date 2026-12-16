@@ -1,0 +1,21 @@
+{
+ "id": "f9bccb6f-2612-4fb5-a286-db4ca738e9ad",
+ "slug": "yamaha-xs-400-1990-f9bc",
+ "label": "Yamaha XS 400 (1990)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Yamaha_XS_400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XS_400.jpg",
+   "ratio": 0.26,
+   "score": 1.756
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Yamaha_XS-400.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XS-400.JPG",
+   "ratio": 0.97,
+   "score": 1.625
+  }
+ ]
+}
