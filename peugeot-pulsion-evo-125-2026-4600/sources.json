@@ -1,0 +1,25 @@
+{
+ "slug": "peugeot-pulsion-evo-125-2026-4600",
+ "id": "4600bc68-b475-48c3-8176-b551a529be42",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Peugeot_Pulsion_Evo_125_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Pulsion_Evo_125_2026.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Peugeot_Pulsion_Evo_125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Pulsion_Evo_125.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

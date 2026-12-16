@@ -1,0 +1,34 @@
+{
+ "slug": "peugeot-pulsion-125-2022-964c",
+ "id": "964c9466-e440-4d7a-9b31-fb4dbbcb8fcf",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Peugeot_Pulsion_125_Allure_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Pulsion_125_Allure_2023.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1080,
+   "h": 893
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Peugeot_Pulsion_125_GT_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Pulsion_125_GT_2023.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1070,
+   "h": 942
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Peugeot_pulsion_125.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_pulsion_125.png",
+   "rights": "site_tiers_a_verifier",
+   "w": 1560,
+   "h": 720
+  }
+ ]
+}

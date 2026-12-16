@@ -1,0 +1,57 @@
+{
+ "moto_id": "964c9466-e440-4d7a-9b31-fb4dbbcb8fcf",
+ "slug": "peugeot-pulsion-125-2022-964c",
+ "file": "peugeot-pulsion-125-2022-964c--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cb8f716748dd00decb6f9eb56aa509750b00820e91f795d1d4ece1af882067b7",
+ "bytes": 101006,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 840.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 398.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 460.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 878.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 880.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 66.72102070509233,
+  "front_R": 64.56872971460548
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "peugeot-pulsion-125-2022-964c-03.png",
+ "n": 3,
+ "label": "Peugeot Pulsion 125 (2022)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Peugeot_pulsion_125.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Peugeot_pulsion_125.png",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.948,
+ "ratio": 0.97
+}

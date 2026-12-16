@@ -1,0 +1,28 @@
+{
+ "id": "56942d30-c2cd-420a-8fd9-60bc2239da3b",
+ "slug": "peugeot-xp400-2023-5694",
+ "label": "Peugeot XP400 (2023)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Peugeot_XP400_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_XP400_2023.jpg",
+   "ratio": 0.74,
+   "score": 3.092
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Peugeot_XP400_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_XP400_2026.jpg",
+   "ratio": 0.94,
+   "score": 1.844
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Peugeot_XP400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_XP400.jpg",
+   "ratio": 0.97,
+   "score": 0.94
+  }
+ ]
+}
