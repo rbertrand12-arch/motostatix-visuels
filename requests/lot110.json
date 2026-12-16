@@ -1,0 +1,57 @@
+[
+ {
+  "id": "e6414d96-56de-4f3a-975b-30b6ad54e163",
+  "slug": "aprilia-atlantic-500-2006-e641",
+  "brand": "Aprilia",
+  "model": "Atlantic 500",
+  "year": 2006,
+  "category": "Scooter",
+  "search_model": "Atlantic 500",
+  "commons": true,
+  "pages": []
+ },
+ {
+  "id": "aad11ab9-4428-46ac-9976-e67954d259fd",
+  "slug": "aprilia-dorsoduro-1200-2016-aad1",
+  "brand": "Aprilia",
+  "model": "Dorsoduro 1200",
+  "year": 2016,
+  "category": "Supermotard",
+  "search_model": "Dorsoduro 1200",
+  "commons": true,
+  "pages": []
+ },
+ {
+  "id": "e23860a3-4f42-403b-85ea-1b98b99b3982",
+  "slug": "aprilia-pegaso-650-1999-e238",
+  "brand": "Aprilia",
+  "model": "Pegaso 650",
+  "year": 1999,
+  "category": "Trail",
+  "search_model": "Pegaso 650",
+  "commons": true,
+  "pages": []
+ },
+ {
+  "id": "21ad2d19-7354-4462-be6f-7e802a9f5c4d",
+  "slug": "aprilia-rs-250-1995-21ad",
+  "brand": "Aprilia",
+  "model": "RS 250",
+  "year": 1995,
+  "category": "Sportive",
+  "search_model": "RS 250",
+  "commons": true,
+  "pages": []
+ },
+ {
+  "id": "8c0f0993-32db-4afb-b96a-551a52031d85",
+  "slug": "aprilia-rsv-1000-tuono-2003-8c0f",
+  "brand": "Aprilia",
+  "model": "RSV 1000 Tuono",
+  "year": 2003,
+  "category": "Sportive",
+  "search_model": "RSV 1000 Tuono",
+  "commons": true,
+  "pages": []
+ }
+]
