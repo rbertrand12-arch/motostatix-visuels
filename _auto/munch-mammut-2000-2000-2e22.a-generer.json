@@ -1,0 +1,28 @@
+{
+ "id": "2e22c909-5b3d-4570-80e4-af832058d702",
+ "slug": "munch-mammut-2000-2000-2e22",
+ "label": "Münch Mammut 2000 (2000)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/M%C3%BCnch_Mammut_2000%2C_Prototype_%2837400128120%29.jpg/3840px-M%C3%BCnch_Mammut_2000%2C_Prototype_%2837400128120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnch_Mammut_2000,_Prototype_(37400128120).jpg",
+   "ratio": 0.97,
+   "score": 2.099
+  },
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/M%C3%BCnch_Mammut_2000_%2837608815076%29.jpg/3840px-M%C3%BCnch_Mammut_2000_%2837608815076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnch_Mammut_2000_(37608815076).jpg",
+   "ratio": 0.26,
+   "score": 1.375
+  },
+  {
+   "n": 6,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/M%C3%BCnch_Mammut_2000_-_Flickr_-_Triple-green.jpg/3840px-M%C3%BCnch_Mammut_2000_-_Flickr_-_Triple-green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnch_Mammut_2000_-_Flickr_-_Triple-green.jpg",
+   "ratio": 0.97,
+   "score": 1.284
+  }
+ ]
+}
