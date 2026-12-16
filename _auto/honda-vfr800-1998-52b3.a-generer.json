@@ -1,0 +1,28 @@
+{
+ "id": "52b3cc6b-ba18-4700-ab52-a7beda23df58",
+ "slug": "honda-vfr800-1998-52b3",
+ "label": "Honda VFR800 (1998)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Honda_VFR800_FI_RC46_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_FI_RC46_002.jpg",
+   "ratio": 0.47,
+   "score": 2.062
+  },
+  {
+   "n": 5,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Honda_VFR800_FI_in_the_Honda_Collection_Hall.JPG/3840px-Honda_VFR800_FI_in_the_Honda_Collection_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_FI_in_the_Honda_Collection_Hall.JPG",
+   "ratio": 1.0,
+   "score": 1.659
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Honda_VFR800_FI_RC46_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_FI_RC46_003.jpg",
+   "ratio": 0.97,
+   "score": 0.333
+  }
+ ]
+}

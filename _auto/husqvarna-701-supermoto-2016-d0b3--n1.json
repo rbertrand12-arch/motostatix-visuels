@@ -1,0 +1,57 @@
+{
+ "moto_id": "d0b365e8-b13a-4c75-8286-c9f22d282988",
+ "slug": "husqvarna-701-supermoto-2016-d0b3",
+ "file": "husqvarna-701-supermoto-2016-d0b3--n1.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8ebc1b4cdd27fb294b48d139d13ce81f6f2dd5a3a0381fbb2c7c1dd0730a0749",
+ "bytes": 116098,
+ "pixel_points": {
+  "peg": {
+   "x": 658.7,
+   "y": 741.7
+  },
+  "grip": {
+   "x": 947.4,
+   "y": 328.4
+  },
+  "seat": {
+   "x": 605.2,
+   "y": 400.0
+  },
+  "rearAxle": {
+   "x": 362.1,
+   "y": 755.5
+  },
+  "frontAxle": {
+   "x": 1239.7,
+   "y": 764.7
+  },
+  "rearGround": {
+   "x": 362.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1239.7,
+   "y": 943.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.4599463040959,
+  "front_R": 178.93439373164614
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-701-supermoto-2016-d0b3-01.png",
+ "n": 1,
+ "label": "Husqvarna 701 Supermoto (2016)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Husqvarna_701_Supermoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Husqvarna_701_Supermoto.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.154,
+ "ratio": 0.94
+}

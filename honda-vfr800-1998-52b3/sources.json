@@ -1,0 +1,61 @@
+{
+ "slug": "honda-vfr800-1998-52b3",
+ "id": "52b3cc6b-ba18-4700-ab52-a7beda23df58",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Honda_VFR800-20070326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800-20070326.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1000,
+   "h": 769
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Honda_VFR800_FI_RC46_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_FI_RC46_001.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Honda_VFR800_FI_RC46_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_FI_RC46_002.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Honda_VFR800_FI_RC46_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_FI_RC46_003.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Honda_VFR800_FI_in_the_Honda_Collection_Hall.JPG/3840px-Honda_VFR800_FI_in_the_Honda_Collection_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_FI_in_the_Honda_Collection_Hall.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1071
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Honda_VFR800_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR800_red.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}
