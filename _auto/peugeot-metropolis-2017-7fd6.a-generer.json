@@ -1,0 +1,21 @@
+{
+ "id": "7fd6143c-ea32-4c44-a132-1c005b100bf7",
+ "slug": "peugeot-metropolis-2017-7fd6",
+ "label": "Peugeot Metropolis (2017)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Peugeot_SC_Metropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_SC_Metropolis.jpg",
+   "ratio": 0.97,
+   "score": 1.837
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Peugeot_Metropolis_400_RS_%281%29.jpg/3840px-Peugeot_Metropolis_400_RS_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Metropolis_400_RS_(1).jpg",
+   "ratio": 0.97,
+   "score": -1.777
+  }
+ ]
+}
