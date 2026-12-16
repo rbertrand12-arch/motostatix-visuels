@@ -150,18 +150,24 @@ CS.headers.update({"User-Agent": "MotoStatixBot/1.0 (https://www.motostatix.com;
 
 
 def commons_images(brand, model, year, n=6):
-    try:
-        time.sleep(1)
-        r = CS.get("https://commons.wikimedia.org/w/api.php", params={
-            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-            "gsrsearch": f'intitle:"{norm(model)}" {norm(brand)} filetype:bitmap', "gsrlimit": 40,
-            "prop": "imageinfo", "iiprop": "url|size|mime", "iiurlwidth": 2000}, timeout=30)
-        if r.status_code != 200 or not r.text.startswith("{"):
-            print("commons HTTP", r.status_code, r.text[:200].replace("\n", " "), flush=True); return []
-        pages = list((r.json().get("query") or {}).get("pages", {}).values())
-        print("commons", len(pages), [p.get("title") for p in pages[:4]], str(r.json().get("error", ""))[:150], flush=True)
-    except Exception as e:
-        print("commons", e, flush=True); return []
+    pages = []
+    for k in range(5):
+        try:
+            time.sleep(1 + 6 * k)
+            r = CS.get("https://commons.wikimedia.org/w/api.php", params={
+                "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+                "gsrsearch": f'intitle:"{norm(model)}" {norm(brand)} filetype:bitmap', "gsrlimit": 40,
+                "prop": "imageinfo", "iiprop": "url|size|mime", "iiurlwidth": 2000}, timeout=30)
+            if r.status_code != 200 or not r.text.startswith("{"):
+                print("commons HTTP", r.status_code, r.text[:120].replace("\n", " "), flush=True); continue
+            js = r.json()
+            if "error" in js:
+                print("commons", str(js["error"])[:100], flush=True); continue
+            pages = list((js.get("query") or {}).get("pages", {}).values())
+            print("commons", len(pages), flush=True)
+            break
+        except Exception as e:
+            print("commons", e, flush=True)
     out = []
     for pg in pages:
         t = pg.get("title", ""); ii = (pg.get("imageinfo") or [{}])[0]
