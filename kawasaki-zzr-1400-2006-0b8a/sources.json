@@ -1,0 +1,25 @@
+{
+ "slug": "kawasaki-zzr-1400-2006-0b8a",
+ "id": "0b8ac4f2-555a-4abb-8174-370894fe48e5",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/2006_Kawasaki_ZZR_1400.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2006_Kawasaki_ZZR_1400.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kawasaki_ZZR_1400%2C_right_view.jpg/3840px-Kawasaki_ZZR_1400%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ZZR_1400,_right_view.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

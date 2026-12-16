@@ -1,0 +1,28 @@
+{
+ "id": "5f93a696-d7c0-47c4-aa66-7b555fbdeb8f",
+ "slug": "kawasaki-zx-9r-1999-5f93",
+ "label": "Kawasaki ZX-9R (1999)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Kawasaki_ZX-9R_1998_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ZX-9R_1998_side.jpg",
+   "ratio": 0.69,
+   "score": 3.785
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2000_Kawasaki_zx-9R.jpg/3840px-2000_Kawasaki_zx-9R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2000_Kawasaki_zx-9R.jpg",
+   "ratio": 0.97,
+   "score": -0.225
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kawasaki_ZX-9R_DSCF3963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ZX-9R_DSCF3963.jpg",
+   "ratio": 0.97,
+   "score": -0.517
+  }
+ ]
+}

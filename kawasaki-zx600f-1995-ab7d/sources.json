@@ -1,0 +1,43 @@
+{
+ "slug": "kawasaki-zx600f-1995-ab7d",
+ "id": "ab7df914-b3dc-43f6-b623-a031d2851faf",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kawasaki_Ninja_ZX-6R_ZX600F_Front_1995_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-6R_ZX600F_Front_1995_1997.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1152
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kawasaki_Ninja_ZX-6R_ZX600F_Heck_1995_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-6R_ZX600F_Heck_1995_1997.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1198
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kawasaki_Ninja_ZX-6R_ZX600F_Cockpit_1995_1997.jpg/3840px-Kawasaki_Ninja_ZX-6R_ZX600F_Cockpit_1995_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-6R_ZX600F_Cockpit_1995_1997.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 899
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kawasaki_Ninja_ZX-6R_ZX600F_Thermometer_beleuchtet.jpg/3840px-Kawasaki_Ninja_ZX-6R_ZX600F_Thermometer_beleuchtet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-6R_ZX600F_Thermometer_beleuchtet.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 899
+  }
+ ]
+}
