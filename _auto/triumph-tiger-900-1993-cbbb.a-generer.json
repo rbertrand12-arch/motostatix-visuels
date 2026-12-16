@@ -1,0 +1,28 @@
+{
+ "id": "cbbb07e2-4b0d-4048-a2f5-9d715e9fd2d2",
+ "slug": "triumph-tiger-900-1993-cbbb",
+ "label": "Triumph Tiger 900 (1993)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Triumph_Tiger_900_GT_Pro_%281%29.jpg/3840px-Triumph_Tiger_900_GT_Pro_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_900_GT_Pro_(1).jpg",
+   "ratio": 0.97,
+   "score": 3.384
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Triumph_Tiger_900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_900.jpg",
+   "ratio": 0.97,
+   "score": 1.077
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Triumph_Tiger_900_Rally_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_900_Rally_Pro.jpg",
+   "ratio": 1.0,
+   "score": -4.414
+  }
+ ]
+}

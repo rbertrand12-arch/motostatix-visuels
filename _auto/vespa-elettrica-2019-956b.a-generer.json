@@ -1,0 +1,28 @@
+{
+ "id": "956bc477-30ae-47c2-93dd-2112097e8a16",
+ "slug": "vespa-elettrica-2019-956b",
+ "label": "Vespa Elettrica (2019)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Vespa_elettrica.jpg/3840px-Vespa_elettrica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vespa_elettrica.jpg",
+   "ratio": 0.97,
+   "score": 2.327
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vespa_Elettrica_Concept_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Vespa_Elettrica_Concept_rear.jpg",
+   "ratio": 0.97,
+   "score": 0.979
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Vespa-Elettrica-Madrid-070219.jpg/3840px-Vespa-Elettrica-Madrid-070219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vespa-Elettrica-Madrid-070219.jpg",
+   "ratio": 0.97,
+   "score": 0.721
+  }
+ ]
+}
