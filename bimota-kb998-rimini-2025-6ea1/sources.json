@@ -1,0 +1,34 @@
+{
+ "slug": "bimota-kb998-rimini-2025-6ea1",
+ "id": "6ea1324e-8b1a-42ea-9807-920cd5f701bc",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/BIMOTA_KB998_Rimini_SBK_%282025%29.jpg/3840px-BIMOTA_KB998_Rimini_SBK_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BIMOTA_KB998_Rimini_SBK_(2025).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 982
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/BIMOTA_KB998_Rimini_SBK_%282025%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BIMOTA_KB998_Rimini_SBK_(2025)_(2).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1340
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bimota_KB998_Rimini_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_KB998_Rimini_2026.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 904
+  }
+ ]
+}

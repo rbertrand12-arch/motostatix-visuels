@@ -1,0 +1,61 @@
+{
+ "slug": "aprilia-tuono-2003-4e15",
+ "id": "4e151022-22ff-441f-b410-a75072af7d59",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Aprilia_Tuono_1000%2C_right_view.jpg/3840px-Aprilia_Tuono_1000%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_1000,_right_view.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Aprilia_Tuono_125_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_125_side.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Aprilia_RSV_Mille_Tuono.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RSV_Mille_Tuono.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Aprilia_Tuono.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 481
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Aprilia_Tuono_1000R_Factory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_1000R_Factory.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 979
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aprilia_Tuono_1000R_black.jpg/3840px-Aprilia_Tuono_1000R_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_1000R_black.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "b7e42fd3-0740-4a60-a4d0-2c64c1ae5b15",
+ "slug": "aprilia-tuono-v4-2012-b7e4",
+ "label": "Aprilia Tuono V4 (2012)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Aprilia_Tuono_V4_RR_E5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_V4_RR_E5.jpg",
+   "ratio": 0.97,
+   "score": 2.71
+  },
+  {
+   "n": 4,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Aprilia_Tuono_V4_Factory_%282%29.jpg/3840px-Aprilia_Tuono_V4_Factory_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_V4_Factory_(2).jpg",
+   "ratio": 0.97,
+   "score": 1.999
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aprilia_Tuono_V4_Factory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_V4_Factory.jpg",
+   "ratio": 1.0,
+   "score": 0.143
+  }
+ ]
+}

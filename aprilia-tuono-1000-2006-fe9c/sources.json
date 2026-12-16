@@ -1,0 +1,25 @@
+{
+ "slug": "aprilia-tuono-1000-2006-fe9c",
+ "id": "fe9c576c-f003-4e4f-8424-44a3c6a61833",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Aprilia_Tuono_1000%2C_right_view.jpg/3840px-Aprilia_Tuono_1000%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_1000,_right_view.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Aprilia_Tuono_1000_R.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_1000_R.jpeg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

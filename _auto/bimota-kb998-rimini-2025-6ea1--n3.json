@@ -1,0 +1,57 @@
+{
+ "moto_id": "6ea1324e-8b1a-42ea-9807-920cd5f701bc",
+ "slug": "bimota-kb998-rimini-2025-6ea1",
+ "file": "bimota-kb998-rimini-2025-6ea1--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f646b8113539341fb38f621401576339fc5000f101346d69b268aa4990921e3c",
+ "bytes": 143100,
+ "pixel_points": {
+  "peg": {
+   "x": 623.9,
+   "y": 676.5
+  },
+  "grip": {
+   "x": 921.5,
+   "y": 250.4
+  },
+  "seat": {
+   "x": 568.7,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 318.1,
+   "y": 699.3
+  },
+  "frontAxle": {
+   "x": 1222.8,
+   "y": 691.7
+  },
+  "rearGround": {
+   "x": 318.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1222.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.8205128205128205,
+  "rear_R": 245.66712329891766,
+  "front_R": 253.26507556589448
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bimota-kb998-rimini-2025-6ea1-03.png",
+ "n": 3,
+ "label": "Bimota KB998 Rimini (2025)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bimota_KB998_Rimini_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Bimota_KB998_Rimini_2026.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.998,
+ "ratio": 0.97
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "bimota-bb3-2014-5f49",
+ "id": "5f4964b0-f08a-4ea9-9df4-069879e2aad6",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bimota_BB3_Brandon_Cretu.jpg/3840px-Bimota_BB3_Brandon_Cretu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_BB3_Brandon_Cretu.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bimota_BB3_Brandon_Cretu_at_Ballaugh_Bridge_-_IOMTT2015.jpg/3840px-Bimota_BB3_Brandon_Cretu_at_Ballaugh_Bridge_-_IOMTT2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_BB3_Brandon_Cretu_at_Ballaugh_Bridge_-_IOMTT2015.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bimota_BB3_Eicma_2013.jpg/3840px-Bimota_BB3_Eicma_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_BB3_Eicma_2013.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

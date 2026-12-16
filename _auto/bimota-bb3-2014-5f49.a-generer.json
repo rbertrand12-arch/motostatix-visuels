@@ -1,0 +1,28 @@
+{
+ "id": "5f4964b0-f08a-4ea9-9df4-069879e2aad6",
+ "slug": "bimota-bb3-2014-5f49",
+ "label": "Bimota BB3 (2014)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bimota_BB3_Brandon_Cretu_at_Ballaugh_Bridge_-_IOMTT2015.jpg/3840px-Bimota_BB3_Brandon_Cretu_at_Ballaugh_Bridge_-_IOMTT2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_BB3_Brandon_Cretu_at_Ballaugh_Bridge_-_IOMTT2015.jpg",
+   "ratio": 0.77,
+   "score": 2.187
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bimota_BB3_Brandon_Cretu.jpg/3840px-Bimota_BB3_Brandon_Cretu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_BB3_Brandon_Cretu.jpg",
+   "ratio": 0.81,
+   "score": 2.18
+  },
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bimota_BB3_Eicma_2013.jpg/3840px-Bimota_BB3_Eicma_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_BB3_Eicma_2013.jpg",
+   "ratio": 0.97,
+   "score": 0.876
+  }
+ ]
+}
