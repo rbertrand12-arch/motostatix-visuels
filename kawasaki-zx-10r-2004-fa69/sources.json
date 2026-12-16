@@ -1,0 +1,25 @@
+{
+ "slug": "kawasaki-zx-10r-2004-fa69",
+ "id": "fa69aef9-5c6a-4933-b2a6-e089339e9f17",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Kawasaki_ZX-10R_2004_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ZX-10R_2004_blue.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1000,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Action_Day_Burnout_Kawasaki_ZX_10R-3644.jpg/3840px-Action_Day_Burnout_Kawasaki_ZX_10R-3644.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Action_Day_Burnout_Kawasaki_ZX_10R-3644.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  }
+ ]
+}
