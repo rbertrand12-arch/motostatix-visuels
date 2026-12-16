@@ -1,0 +1,28 @@
+{
+ "id": "d453049a-85ff-4c8a-ab8e-d93c3785f96b",
+ "slug": "mv-agusta-brutale-1000-rs-2022-d453",
+ "label": "MV Agusta Brutale 1000 RS (2022)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/2024_MV_Agusta_Brutale_1000_RS_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_MV_Agusta_Brutale_1000_RS_(1).jpg",
+   "ratio": 0.97,
+   "score": 1.428
+  },
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mv_Agusta_Brutale_1000_RS_%282021%29.jpg/3840px-Mv_Agusta_Brutale_1000_RS_%282021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mv_Agusta_Brutale_1000_RS_(2021).jpg",
+   "ratio": 0.97,
+   "score": 1.093
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2024_MV_Agusta_Brutale_1000_RS_%282%29.jpg/3840px-2024_MV_Agusta_Brutale_1000_RS_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_MV_Agusta_Brutale_1000_RS_(2).jpg",
+   "ratio": 0.97,
+   "score": -0.755
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "mv-agusta-f4-1000-s-2004-333d",
+ "id": "333d3c35-3c42-4997-90e5-eb82e58c12f1",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/MV_Agusta_F4_1000_S_1%2B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_F4_1000_S_1%2B1.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 678
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/MV_Agusta_F4_1000_S_1_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_F4_1000_S_1_1.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  }
+ ]
+}

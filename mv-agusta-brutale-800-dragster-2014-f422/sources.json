@@ -1,0 +1,25 @@
+{
+ "slug": "mv-agusta-brutale-800-dragster-2014-f422",
+ "id": "f4227362-d430-491e-ba71-a79e2820c926",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/MV_Agusta_Brutale_800_Dragster_RR.jpg/3840px-MV_Agusta_Brutale_800_Dragster_RR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Brutale_800_Dragster_RR.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg/3840px-MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1120
+  }
+ ]
+}
