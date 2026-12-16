@@ -1,0 +1,28 @@
+{
+ "id": "21ad2d19-7354-4462-be6f-7e802a9f5c4d",
+ "slug": "aprilia-rs-250-1995-21ad",
+ "label": "Aprilia RS 250 (1995)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Aprilia_RS_250_LD01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS_250_LD01.jpg",
+   "ratio": 0.9,
+   "score": 3.912
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Auslasssteuerung_Aprilia_RS_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Auslasssteuerung_Aprilia_RS_250.jpg",
+   "ratio": 1.0,
+   "score": 1.34
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Auslasschieber_Aprilia_RS_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Auslasschieber_Aprilia_RS_250.jpg",
+   "ratio": 0.38,
+   "score": 0.362
+  }
+ ]
+}

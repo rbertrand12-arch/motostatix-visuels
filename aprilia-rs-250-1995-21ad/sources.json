@@ -1,0 +1,61 @@
+{
+ "slug": "aprilia-rs-250-1995-21ad",
+ "id": "21ad2d19-7354-4462-be6f-7e802a9f5c4d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Aprilia_RS_250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS_250.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Aprilia_RS_250_LD01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS_250_LD01.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1026
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Auslasschieber_Aprilia_RS_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Auslasschieber_Aprilia_RS_250.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 946
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Auslasssteuerung_Aprilia_RS_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Auslasssteuerung_Aprilia_RS_250.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1470
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kassettengetriebe_Aprilia_RS_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kassettengetriebe_Aprilia_RS_250.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1541
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Vergaser_Aprilia_RS_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Vergaser_Aprilia_RS_250.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1181
+  }
+ ]
+}
