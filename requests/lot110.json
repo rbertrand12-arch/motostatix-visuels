@@ -8,7 +8,8 @@
   "category": "Scooter",
   "search_model": "Atlantic 500",
   "commons": true,
-  "pages": []
+  "pages": [],
+  "dbg": 1
  },
  {
   "id": "aad11ab9-4428-46ac-9976-e67954d259fd",

@@ -158,7 +158,8 @@ def commons_images(brand, model, year, n=6):
             "prop": "imageinfo", "iiprop": "url|size|mime", "iiurlwidth": 2000}, timeout=30)
         if r.status_code != 200 or not r.text.startswith("{"):
             print("commons HTTP", r.status_code, r.text[:200].replace("\n", " "), flush=True); return []
-        pages = (r.json().get("query") or {}).get("pages", {}).values()
+        pages = list((r.json().get("query") or {}).get("pages", {}).values())
+        print("commons", len(pages), [p.get("title") for p in pages[:4]], str(r.json().get("error", ""))[:150], flush=True)
     except Exception as e:
         print("commons", e, flush=True); return []
     out = []
