@@ -1,0 +1,28 @@
+{
+ "id": "33ef6611-a239-4200-9c71-55710d16d74b",
+ "slug": "honda-cb-500-1993-33ef",
+ "label": "Honda CB 500 (1993)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Honda_CB_500_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB_500_01.jpg",
+   "ratio": 0.97,
+   "score": 2.421
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Honda_CB_500-Four._%2855012202428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB_500-Four._(55012202428).jpg",
+   "ratio": 0.49,
+   "score": 1.36
+  },
+  {
+   "n": 6,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Honda_CB_500_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB_500_02.jpg",
+   "ratio": 0.97,
+   "score": 0.047
+  }
+ ]
+}
