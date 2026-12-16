@@ -1,0 +1,28 @@
+{
+ "id": "cd156f50-7df9-4021-80d7-a1ef06d5bd06",
+ "slug": "suzuki-re-5-rotary-1975-cd15",
+ "label": "Suzuki RE-5 Rotary (1975)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Suzuki_RE-5_Rotary_-_moteur_cot%C3%A9_droit.jpg/3840px-Suzuki_RE-5_Rotary_-_moteur_cot%C3%A9_droit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_RE-5_Rotary_-_moteur_cot%C3%A9_droit.jpg",
+   "ratio": 0.97,
+   "score": 0.059
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Suzuki_RE-5_Rotary_-_moteur_cot%C3%A9_gauche.jpg/3840px-Suzuki_RE-5_Rotary_-_moteur_cot%C3%A9_gauche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_RE-5_Rotary_-_moteur_cot%C3%A9_gauche.jpg",
+   "ratio": 0.97,
+   "score": 0.009
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Suzuki_RE-5_Rotary_-_cot%C3%A9_droit.jpg/3840px-Suzuki_RE-5_Rotary_-_cot%C3%A9_droit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_RE-5_Rotary_-_cot%C3%A9_droit.jpg",
+   "ratio": 0.97,
+   "score": -0.584
+  }
+ ]
+}

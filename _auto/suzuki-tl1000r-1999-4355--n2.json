@@ -1,0 +1,57 @@
+{
+ "moto_id": "43552772-abb3-4dcc-a9bf-58cd5b3b8dac",
+ "slug": "suzuki-tl1000r-1999-4355",
+ "file": "suzuki-tl1000r-1999-4355--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d781548adb36b61a5ed9150db283bdc5a5e384998a48c71b34f48ea21a9c1ee5",
+ "bytes": 121200,
+ "pixel_points": {
+  "peg": {
+   "x": 664.7,
+   "y": 723.3
+  },
+  "grip": {
+   "x": 962.3,
+   "y": 297.2
+  },
+  "seat": {
+   "x": 609.5,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 358.9,
+   "y": 738.2
+  },
+  "frontAxle": {
+   "x": 1263.6,
+   "y": 746.4
+  },
+  "rearGround": {
+   "x": 358.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1263.6,
+   "y": 940.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.967741935483871,
+  "front_fit": 0.8497854077253219,
+  "rear_R": 206.8429785153262,
+  "front_R": 194.0296966603945
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-tl1000r-1999-4355-02.png",
+ "n": 2,
+ "label": "Suzuki TL1000R (1999)",
+ "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Suzuki_TL1000R.jpg/3840px-Suzuki_TL1000R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Suzuki_TL1000R.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.94,
+ "ratio": 0.94
+}

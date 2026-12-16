@@ -1,0 +1,25 @@
+{
+ "slug": "suzuki-tl1000r-1999-4355",
+ "id": "43552772-abb3-4dcc-a9bf-58cd5b3b8dac",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Suzuki_TL1000R_-_right_view.jpg/3840px-Suzuki_TL1000R_-_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_TL1000R_-_right_view.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Suzuki_TL1000R.jpg/3840px-Suzuki_TL1000R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_TL1000R.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 910
+  }
+ ]
+}
