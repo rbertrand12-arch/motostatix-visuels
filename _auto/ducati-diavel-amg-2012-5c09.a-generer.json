@@ -1,0 +1,28 @@
+{
+ "id": "5c090b82-a59e-4c41-806a-0877395e9f5c",
+ "slug": "ducati-diavel-amg-2012-5c09",
+ "label": "Ducati Diavel Amg (2012)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_002.jpg/3840px-Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_002.jpg",
+   "ratio": 0.96,
+   "score": 1.659
+  },
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_003.jpg/3840px-Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_003.jpg",
+   "ratio": 0.97,
+   "score": 0.754
+  },
+  {
+   "n": 4,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_004.jpg/3840px-Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Ducati_-_Diavel_AMG_-_004.jpg",
+   "ratio": 0.97,
+   "score": 0.341
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "ducati-900-superlight-1992-eebf",
+ "id": "eebf9096-189d-485e-adfd-dc196317126d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1992_Ducati_900_Superlight_in_Speed_Yellow%2C_front_right.jpg/3840px-1992_Ducati_900_Superlight_in_Speed_Yellow%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1992_Ducati_900_Superlight_in_Speed_Yellow,_front_right.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1301
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ducati_900_Superlight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_900_Superlight.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  }
+ ]
+}

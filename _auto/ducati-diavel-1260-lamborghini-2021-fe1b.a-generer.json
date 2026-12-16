@@ -1,0 +1,28 @@
+{
+ "id": "fe1b94bd-e029-4f2f-bb49-53fed2f0990e",
+ "slug": "ducati-diavel-1260-lamborghini-2021-fe1b",
+ "label": "Ducati Diavel 1260 Lamborghini (2021)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ducati_Diavel_1260_Lamborghini_%2853651680752%29.jpg/3840px-Ducati_Diavel_1260_Lamborghini_%2853651680752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Diavel_1260_Lamborghini_(53651680752).jpg",
+   "ratio": 0.97,
+   "score": 2.092
+  },
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ducati_Diavel_1260_Lamborghini_%2854473876592%29.jpg/3840px-Ducati_Diavel_1260_Lamborghini_%2854473876592%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Diavel_1260_Lamborghini_(54473876592).jpg",
+   "ratio": 0.28,
+   "score": 1.878
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ducati_Diavel_1260_Lamborghini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Diavel_1260_Lamborghini.jpg",
+   "ratio": 0.97,
+   "score": 0.605
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "ducati-st4s-2003-b4e4",
+ "id": "b4e48b8c-bdd4-49b3-bddc-3634aa5d87ee",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/2005_Ducati_ST4s_front_right_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2005_Ducati_ST4s_front_right_black.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1091,
+   "h": 845
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ducati_ST4s_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_ST4s_2002.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1586,
+   "h": 1094
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ducati_ST4s_2002_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_ST4s_2002_front.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1425,
+   "h": 1113
+  }
+ ]
+}
