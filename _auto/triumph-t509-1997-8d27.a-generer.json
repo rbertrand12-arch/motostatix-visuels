@@ -1,0 +1,28 @@
+{
+ "id": "8d2752fb-2db4-40b0-88a4-7bb0ec8db578",
+ "slug": "triumph-t509-1997-8d27",
+ "label": "Triumph T509 (1997)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_frontview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg",
+   "ratio": 1.0,
+   "score": 1.988
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Triumph_T509.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_T509.JPG",
+   "ratio": 0.97,
+   "score": -0.269
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_rearview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg",
+   "ratio": 0.97,
+   "score": -2.919
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "triumph-tiger-1050-2007-0fef",
+ "id": "0fefdd25-dc9a-40a2-ae52-0b087c6d1ae1",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Triumph_Tiger_1050_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050_left.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 860,
+   "h": 573
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Triumph_Tiger_1050_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050_right.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 905,
+   "h": 603
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Triumph_Tiger_1050.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Triumph_Tiger_1050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1183
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Triumph_Tiger_1050_IMG_3557_%283467666524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050_IMG_3557_(3467666524).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1127
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "0fefdd25-dc9a-40a2-ae52-0b087c6d1ae1",
+ "slug": "triumph-tiger-1050-2007-0fef",
+ "label": "Triumph Tiger 1050 (2007)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Triumph_Tiger_1050_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050_right.jpg",
+   "ratio": 0.91,
+   "score": 3.666
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Triumph_Tiger_1050_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050_left.jpg",
+   "ratio": 0.44,
+   "score": 2.918
+  },
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Triumph_Tiger_1050_IMG_3557_%283467666524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1050_IMG_3557_(3467666524).jpg",
+   "ratio": 0.42,
+   "score": 2.367
+  }
+ ]
+}
