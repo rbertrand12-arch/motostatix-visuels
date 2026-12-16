@@ -1,0 +1,28 @@
+{
+ "id": "c2e3270e-c3f2-493d-89dd-a655eedf6104",
+ "slug": "yamaha-xvs950a-2009-c2e3",
+ "label": "Yamaha XVS950A (2009)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Yamaha_XVS950A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XVS950A.jpg",
+   "ratio": 0.97,
+   "score": 2.392
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Yamaha_XVS950A_at_the_Tokyo_Motor_Show_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XVS950A_at_the_Tokyo_Motor_Show_2009.JPG",
+   "ratio": 0.36,
+   "score": 2.18
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/YAMAHA_XVS950A_2010-1_Yamaha_Communication_Plaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:YAMAHA_XVS950A_2010-1_Yamaha_Communication_Plaza.jpg",
+   "ratio": 0.97,
+   "score": 1.739
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "yamaha-xvs950a-2009-c2e3",
+ "id": "c2e3270e-c3f2-493d-89dd-a655eedf6104",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/YAMAHA_XVS950A_2010-1_Yamaha_Communication_Plaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:YAMAHA_XVS950A_2010-1_Yamaha_Communication_Plaza.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Yamaha_XVS950A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XVS950A.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1090
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Yamaha_XVS950A_at_the_Tokyo_Motor_Show_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XVS950A_at_the_Tokyo_Motor_Show_2009.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1043
+  }
+ ]
+}

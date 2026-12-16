@@ -1,0 +1,34 @@
+{
+ "slug": "yamaha-xv-535-virago-1990-704a",
+ "id": "704a308b-670c-4ebf-8343-874765fe3463",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Yamaha_XV_535_Virago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_535_Virago.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1204
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Yamaha_XV_535_Virago_DSCF3960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_535_Virago_DSCF3960.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1125
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Yamaha_XV_535_Virago_DSCF5437.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_535_Virago_DSCF5437.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}
