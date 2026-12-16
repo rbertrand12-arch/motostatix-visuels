@@ -1,0 +1,28 @@
+{
+ "id": "cd30b1f1-2d79-4945-a92f-2fdbde90616e",
+ "slug": "ducati-1199-panigale-s-tricolore-2012-cd30",
+ "label": "Ducati 1199 Panigale S Tricolore (2012)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Ducati_1199_Panigale_S_Tricolore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S_Tricolore.jpg",
+   "ratio": 0.6,
+   "score": 3.282
+  },
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ducati_1199_Panigale_S_Tricolore_%282%29.jpg/3840px-Ducati_1199_Panigale_S_Tricolore_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S_Tricolore_(2).jpg",
+   "ratio": 0.57,
+   "score": 2.69
+  },
+  {
+   "n": 4,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ducati_1199_Panigale_S_Tricolore_%284%29.jpg/3840px-Ducati_1199_Panigale_S_Tricolore_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S_Tricolore_(4).jpg",
+   "ratio": 0.97,
+   "score": 2.154
+  }
+ ]
+}

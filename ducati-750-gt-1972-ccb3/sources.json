@@ -1,0 +1,52 @@
+{
+ "slug": "ducati-750-gt-1972-ccb3",
+ "id": "ccb36584-57a9-45d2-b23d-2e9da337e6c6",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ducati_750_GT_1972.jpg/3840px-Ducati_750_GT_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_750_GT_1972.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ducati_750_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_750_GT.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 823
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ducati_750_GT_rosso_dx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_750_GT_rosso_dx.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ducati_750_GT_rosso_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_750_GT_rosso_r.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ducati_750_GT_rosso_sx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_750_GT_rosso_sx.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 960
+  }
+ ]
+}

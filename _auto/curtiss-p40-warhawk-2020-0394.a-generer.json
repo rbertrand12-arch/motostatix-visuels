@@ -1,0 +1,21 @@
+{
+ "id": "039447bf-123a-4a6d-b568-45106539f3fc",
+ "slug": "curtiss-p40-warhawk-2020-0394",
+ "label": "Curtiss P40 Warhawk (2020)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Curtiss_P40_Warhawk%2C_Carthage%2C_North_Carolina_image_1.jpg/3840px-Curtiss_P40_Warhawk%2C_Carthage%2C_North_Carolina_image_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtiss_P40_Warhawk,_Carthage,_North_Carolina_image_1.jpg",
+   "ratio": 0.97,
+   "score": 2.453
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Curtiss_P40_Warhawk_%2838892972644%29.jpg/3840px-Curtiss_P40_Warhawk_%2838892972644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtiss_P40_Warhawk_(38892972644).jpg",
+   "ratio": 1.0,
+   "score": -6.253
+  }
+ ]
+}
