@@ -1,0 +1,43 @@
+{
+ "slug": "honda-f6c-2014-08a6",
+ "id": "08a6f461-3836-459b-8f22-0694237b7c1f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Honda_F6C_Flat_6_Custom_-_Flickr_-_exfordy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_F6C_Flat_6_Custom_-_Flickr_-_exfordy.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1053
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Honda_F6C_Flat_6_Custom_-_Flickr_-_exfordy_%281%29.jpg/3840px-Honda_F6C_Flat_6_Custom_-_Flickr_-_exfordy_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_F6C_Flat_6_Custom_-_Flickr_-_exfordy_(1).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1063
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Honda_F6C_Valkyrie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_F6C_Valkyrie.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Honda_F6C_hinten_seitlich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_F6C_hinten_seitlich.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}
