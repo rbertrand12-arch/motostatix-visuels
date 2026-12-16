@@ -1,0 +1,28 @@
+{
+ "id": "158a008b-033f-4a0d-bb62-15634ab2cf06",
+ "slug": "yamaha-yzf-r6-2004-158a",
+ "label": "Yamaha YZF-R6 (2004)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Yamaha_YZF-R6%2C_right_view.jpg/3840px-Yamaha_YZF-R6%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF-R6,_right_view.jpg",
+   "ratio": 0.3,
+   "score": 2.401
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Yamaha-YZF-R6-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha-YZF-R6-09.jpg",
+   "ratio": 0.97,
+   "score": 1.456
+  },
+  {
+   "n": 6,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Yamaha_YZF-R6%2C_Nr_57%2C_Alex_Plancassagne_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF-R6,_Nr_57,_Alex_Plancassagne_(1).jpg",
+   "ratio": 0.97,
+   "score": 0.806
+  }
+ ]
+}
