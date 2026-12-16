@@ -1,0 +1,57 @@
+{
+ "moto_id": "255d9201-686b-4725-8c6a-d960925bf2ff",
+ "slug": "gilera-cx-125-1991-255d",
+ "file": "gilera-cx-125-1991-255d--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7a4766a7451094bf7fecead5bfa2b321353397e9eb205c20b27878b099e5d14c",
+ "bytes": 160788,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 674.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 221.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 329.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 698.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 690.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6212121212121212,
+  "front_fit": 0.8736059479553904,
+  "rear_R": 246.5615823185265,
+  "front_R": 254.18719826652216
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "gilera-cx-125-1991-255d-02.png",
+ "n": 2,
+ "label": "Gilera CX 125 (1991)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Gilera_CX_125_-_Museo_Piaggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Gilera_CX_125_-_Museo_Piaggio.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.68,
+ "ratio": 0.97
+}

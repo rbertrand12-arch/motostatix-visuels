@@ -1,0 +1,25 @@
+{
+ "slug": "gilera-cx-125-1991-255d",
+ "id": "255d9201-686b-4725-8c6a-d960925bf2ff",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Gilera_CX_125.jpg/3840px-Gilera_CX_125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilera_CX_125.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1071
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Gilera_CX_125_-_Museo_Piaggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilera_CX_125_-_Museo_Piaggio.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1375,
+   "h": 964
+  }
+ ]
+}

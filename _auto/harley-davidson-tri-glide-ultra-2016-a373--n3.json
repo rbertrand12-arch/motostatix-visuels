@@ -1,0 +1,57 @@
+{
+ "moto_id": "a37325f5-762f-4d60-bf2b-109297622dc2",
+ "slug": "harley-davidson-tri-glide-ultra-2016-a373",
+ "file": "harley-davidson-tri-glide-ultra-2016-a373--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5465a54f2deadcd7e267e2174d09fdf8da8887a6d3c3daf4168b0426ce0854c4",
+ "bytes": 162114,
+ "pixel_points": {
+  "peg": {
+   "x": 821.1,
+   "y": 786.2
+  },
+  "grip": {
+   "x": 839.7,
+   "y": 366.4
+  },
+  "seat": {
+   "x": 494.6,
+   "y": 562.3
+  },
+  "rearAxle": {
+   "x": 242.8,
+   "y": 795.7
+  },
+  "frontAxle": {
+   "x": 1175.5,
+   "y": 795.3
+  },
+  "rearGround": {
+   "x": 242.8,
+   "y": 941.0
+  },
+  "frontGround": {
+   "x": 1175.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.729064039408867,
+  "rear_R": 145.24947564527756,
+  "front_R": 149.7417274693583
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "harley-davidson-tri-glide-ultra-2016-a373-03.png",
+ "n": 3,
+ "label": "Harley-Davidson Tri Glide Ultra (2016)",
+ "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Harley_Davidson_Tri_Glide_Ultra_%2815794845955%29.jpg/3840px-Harley_Davidson_Tri_Glide_Ultra_%2815794845955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_Tri_Glide_Ultra_(15794845955).jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.693,
+ "ratio": 0.97
+}
