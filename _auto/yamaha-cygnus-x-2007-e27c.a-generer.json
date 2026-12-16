@@ -1,0 +1,28 @@
+{
+ "id": "e27c0cde-aef6-4f55-885e-6207a2341ba0",
+ "slug": "yamaha-cygnus-x-2007-e27c",
+ "label": "Yamaha Cygnus-X (2007)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714.jpg",
+   "ratio": 0.97,
+   "score": 1.724
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Yamaha_cygnus_x_sr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_cygnus_x_sr.jpg",
+   "ratio": 0.97,
+   "score": 1.523
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714_2.jpg",
+   "ratio": 0.94,
+   "score": -2.698
+  }
+ ]
+}

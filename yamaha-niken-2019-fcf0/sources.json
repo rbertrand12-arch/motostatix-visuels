@@ -1,0 +1,52 @@
+{
+ "slug": "yamaha-niken-2019-fcf0",
+ "id": "fcf06c84-3c2c-4917-95dc-7a6462a0db8f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Paris-Nice_2021%2C_Yamaha_Niken_%281%29.jpg/3840px-Paris-Nice_2021%2C_Yamaha_Niken_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris-Nice_2021,_Yamaha_Niken_(1).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Paris-Nice_2021%2C_Yamaha_Niken_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris-Nice_2021,_Yamaha_Niken_(2).jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Paris-Nice_2021%2C_Yamaha_Niken_and_BMW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris-Nice_2021,_Yamaha_Niken_and_BMW.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1558
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Yamaha_Niken_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/3840px-Yamaha_Niken_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Niken_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Yamaha_Niken_-_Mondial_de_l%27Automobile_de_Paris_2018_-_003.jpg/3840px-Yamaha_Niken_-_Mondial_de_l%27Automobile_de_Paris_2018_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Niken_-_Mondial_de_l%27Automobile_de_Paris_2018_-_003.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  }
+ ]
+}
