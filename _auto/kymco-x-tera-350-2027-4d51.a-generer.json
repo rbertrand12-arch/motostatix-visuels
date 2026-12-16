@@ -1,0 +1,21 @@
+{
+ "id": "4d51050a-275e-49da-a52f-7f91c05858ae",
+ "slug": "kymco-x-tera-350-2027-4d51",
+ "label": "Kymco X-Tera 350 (2027)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kymco_X-Tera_350_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kymco_X-Tera_350_2026.jpg",
+   "ratio": 1.0,
+   "score": 1.525
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kymco_X-Tera_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kymco_X-Tera_350.jpg",
+   "ratio": 1.0,
+   "score": -0.49
+  }
+ ]
+}

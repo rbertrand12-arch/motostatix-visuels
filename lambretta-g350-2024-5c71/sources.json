@@ -1,0 +1,61 @@
+{
+ "slug": "lambretta-g350-2024-5c71",
+ "id": "5c7140c1-d947-4e02-a4c8-8016f87a1aed",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2024_Lambretta_G350_Series_II.jpg/1920px-2024_Lambretta_G350_Series_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Lambretta_G350_Series_II.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1600
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Lambretta_G350_2025_Eicma_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Lambretta_G350_2025_Eicma_2024.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2022_Lambretta_G350.jpg/1920px-2022_Lambretta_G350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Lambretta_G350.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1600
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2025_Lambretta_G350_Series_III.jpg/3840px-2025_Lambretta_G350_Series_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Lambretta_G350_Series_III.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Lambretta_G350_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Lambretta_G350_2025.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Lambretta_G350_2025_accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Lambretta_G350_2025_accessories.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

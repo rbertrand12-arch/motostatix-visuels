@@ -1,0 +1,28 @@
+{
+ "id": "5c7140c1-d947-4e02-a4c8-8016f87a1aed",
+ "slug": "lambretta-g350-2024-5c71",
+ "label": "Lambretta G350 (2024)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2025_Lambretta_G350_Series_III.jpg/3840px-2025_Lambretta_G350_Series_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Lambretta_G350_Series_III.jpg",
+   "ratio": 0.97,
+   "score": 3.002
+  },
+  {
+   "n": 6,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Lambretta_G350_2025_accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Lambretta_G350_2025_accessories.jpg",
+   "ratio": 1.0,
+   "score": 2.462
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Lambretta_G350_2025_Eicma_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Lambretta_G350_2025_Eicma_2024.jpg",
+   "ratio": 0.72,
+   "score": 2.199
+  }
+ ]
+}

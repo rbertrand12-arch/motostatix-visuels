@@ -1,0 +1,28 @@
+{
+ "id": "97b96d86-040c-4f80-a050-619bfe87a255",
+ "slug": "kymco-cv3-2021-97b9",
+ "label": "Kymco CV3 (2021)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2021_Kymco_CV3.jpg/3840px-2021_Kymco_CV3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Kymco_CV3.jpg",
+   "ratio": 0.97,
+   "score": 1.883
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kymco_CV3_2025_EICMA_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kymco_CV3_2025_EICMA_2024.jpg",
+   "ratio": 1.0,
+   "score": -0.526
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kymco_CV3_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/3840px-Kymco_CV3_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kymco_CV3_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+   "ratio": 0.97,
+   "score": -0.806
+  }
+ ]
+}

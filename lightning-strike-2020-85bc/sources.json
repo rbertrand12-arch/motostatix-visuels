@@ -1,0 +1,43 @@
+{
+ "slug": "lightning-strike-2020-85bc",
+ "id": "85bc4a14-79ab-4ae4-ac21-3dfe909d94b8",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Atlanta_Lightning_Strike_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlanta_Lightning_Strike_edit1.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 933
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Big_Lightning_Strike.jpg/3840px-Big_Lightning_Strike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Big_Lightning_Strike.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1068
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cloud-to-ground_lightning_strike.jpg/3840px-Cloud-to-ground_lightning_strike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cloud-to-ground_lightning_strike.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1065
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cloud_to_Ground_Lightning_Strike.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cloud_to_Ground_Lightning_Strike.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}
