@@ -1,0 +1,34 @@
+{
+ "slug": "rieju-xplora-707-2025-97f0",
+ "id": "97f0d0b5-1906-44b4-93b0-37b5757d129d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rieju_Xplora_707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Rieju_Xplora_707.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1328
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Rieju_Xplora_707_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Rieju_Xplora_707_2026.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1099
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Rieju_Xplora_707_EICMA_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Rieju_Xplora_707_EICMA_2024.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

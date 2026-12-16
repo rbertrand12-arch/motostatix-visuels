@@ -1,0 +1,25 @@
+{
+ "slug": "super-soco-cpx-2020-f346",
+ "id": "f346adbd-3efc-4eb7-9eca-085e152e10a6",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Super_Soco_CPX_-_Getir.jpg/3840px-Super_Soco_CPX_-_Getir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Super_Soco_CPX_-_Getir.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Super_Soco_CPX_2.jpg/3840px-Super_Soco_CPX_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Super_Soco_CPX_2.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 900
+  }
+ ]
+}

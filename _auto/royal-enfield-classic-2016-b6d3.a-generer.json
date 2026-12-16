@@ -1,0 +1,28 @@
+{
+ "id": "b6d32090-c157-46da-9015-3dbb7886f4e1",
+ "slug": "royal-enfield-classic-2016-b6d3",
+ "label": "Royal Enfield Classic (2016)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Royal_Enfield_Bullet_Classic_500_with_Watsonian_Squire_Sidecar_-_20220205-01_PvE.jpg/3840px-Royal_Enfield_Bullet_Classic_500_with_Watsonian_Squire_Sidecar_-_20220205-01_PvE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Bullet_Classic_500_with_Watsonian_Squire_Sidecar_-_20220205-01_PvE.jpg",
+   "ratio": 0.68,
+   "score": 3.557
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Royal_Enfield_500_Classic_20160503.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_500_Classic_20160503.jpg",
+   "ratio": 0.97,
+   "score": 2.01
+  },
+  {
+   "n": 6,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Royal_Enfield_Classic_350_SideView.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_350_SideView.JPG",
+   "ratio": 0.97,
+   "score": 1.956
+  }
+ ]
+}

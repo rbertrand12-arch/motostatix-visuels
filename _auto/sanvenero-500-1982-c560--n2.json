@@ -1,0 +1,57 @@
+{
+ "moto_id": "c560bd54-f618-4bbb-9098-b46d9b4b5b8d",
+ "slug": "sanvenero-500-1982-c560",
+ "file": "sanvenero-500-1982-c560--n2.webp",
+ "category": "Hypersport",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2562f9fd354e61ad48b0d72ef0bfc0b00a88f1ac98a7e469d08be1ac3e988dc9",
+ "bytes": 126470,
+ "pixel_points": {
+  "peg": {
+   "x": 661.8,
+   "y": 848.3
+  },
+  "grip": {
+   "x": 968.6,
+   "y": 409.0
+  },
+  "seat": {
+   "x": 604.9,
+   "y": 554.5
+  },
+  "rearAxle": {
+   "x": 346.5,
+   "y": 863.1
+  },
+  "frontAxle": {
+   "x": 1279.2,
+   "y": 872.7
+  },
+  "rearGround": {
+   "x": 346.5,
+   "y": 935.4
+  },
+  "frontGround": {
+   "x": 1279.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6060606060606061,
+  "front_fit": 0.6818181818181818,
+  "rear_R": 72.25486791478372,
+  "front_R": 72.25486791478372
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "sanvenero-500-1982-c560-02.png",
+ "n": 2,
+ "label": "Sanvenero 500 (1982)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Sanvenero_500_-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Sanvenero_500_-3.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.619,
+ "ratio": 1.0
+}

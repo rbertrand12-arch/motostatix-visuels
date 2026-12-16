@@ -1,0 +1,28 @@
+{
+ "id": "da02c2b7-a55b-424f-b975-fbdd64c5e6b4",
+ "slug": "royal-enfield-bullet-350-2023-da02",
+ "label": "Royal Enfield Bullet 350 (2023)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2024_Royal_Enfield_Bullet_350_Black_Gold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Royal_Enfield_Bullet_350_Black_Gold.jpg",
+   "ratio": 0.99,
+   "score": 4.149
+  },
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Royal_Enfield_Bullet_350_%2854832566003%29.jpg/3840px-Royal_Enfield_Bullet_350_%2854832566003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Bullet_350_(54832566003).jpg",
+   "ratio": 0.97,
+   "score": 3.114
+  },
+  {
+   "n": 6,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Royal_enfield_bullet_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_enfield_bullet_350.jpg",
+   "ratio": 0.97,
+   "score": 1.566
+  }
+ ]
+}

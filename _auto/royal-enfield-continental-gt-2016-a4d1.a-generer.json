@@ -1,0 +1,28 @@
+{
+ "id": "a4d146a8-519e-4370-ae7a-12e6c7a5b70a",
+ "slug": "royal-enfield-continental-gt-2016-a4d1",
+ "label": "Royal Enfield Continental GT (2016)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Royal_Enfield_Continental_GT_535.jpg/3840px-Royal_Enfield_Continental_GT_535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_535.jpg",
+   "ratio": 0.59,
+   "score": 3.496
+  },
+  {
+   "n": 5,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Royal_Enfield_Continental_GT_650.jpg/3840px-Royal_Enfield_Continental_GT_650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650.jpg",
+   "ratio": 0.5,
+   "score": 3.369
+  },
+  {
+   "n": 6,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Royal_Enfield_Continental_GT_650_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650_(1).jpg",
+   "ratio": 1.0,
+   "score": 2.304
+  }
+ ]
+}

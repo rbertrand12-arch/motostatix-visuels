@@ -1,0 +1,43 @@
+{
+ "slug": "sanvenero-500-1982-c560",
+ "id": "c560bd54-f618-4bbb-9098-b46d9b4b5b8d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Sanvenero_500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanvenero_500.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Sanvenero_500_-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanvenero_500_-3.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sanvenero_500_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanvenero_500_-_1.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sanvenero_500_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanvenero_500_-_2.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 853
+  }
+ ]
+}
