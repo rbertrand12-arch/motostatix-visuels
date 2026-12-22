@@ -189,16 +189,79 @@ def commons_images(brand, model, year, n=6):
     return [{"url": u, "page": pg} for sc, u, pg in out[:n] if sc > -2]
 
 
+def _wm_get(url, params):
+    for k in range(5):
+        try:
+            time.sleep(1 + 6 * k)
+            r = CS.get(url, params=params, timeout=30)
+            if r.status_code != 200 or not r.text.startswith("{"):
+                continue
+            js = r.json()
+            if "error" in js:
+                continue
+            return js
+        except Exception:
+            pass
+    return {}
+
+
+def _ok_title(t, brand, model, year):
+    if compact(brand)[:4] not in compact(t):
+        return False
+    if not all(d in digits(t) for d in digits(model)):
+        return False
+    ys = [int(y) for y in re.findall(r"(?<!\d)(19[5-9]\d|20[0-2]\d)(?!\d)", t)]
+    return not (year and ys and min(abs(y - year) for y in ys) > 4)
+
+
+def wiki_images(brand, model, year, n=6):
+    """Photo principale des articles Wikipédia (souvent un profil) + recherche Commons élargie."""
+    out = []
+    for lang in ("en", "fr", "de", "it"):
+        js = _wm_get(f"https://{lang}.wikipedia.org/w/api.php", {
+            "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{brand} {model}",
+            "gsrlimit": 3, "prop": "pageimages", "piprop": "original"})
+        for pg in (js.get("query") or {}).get("pages", {}).values():
+            o = pg.get("original") or {}
+            t = pg.get("title", "")
+            if not o.get("source") or (o.get("width") or 0) < 800 or (o.get("width") or 0) < (o.get("height") or 0):
+                continue
+            if not _ok_title(t, brand, model, 0) or not any(tok in compact(t) for tok in norm(model).split() if len(tok) >= 2):
+                continue
+            out.append((1, o["source"], f"https://{lang}.wikipedia.org/wiki/" + t.replace(" ", "_")))
+    js = _wm_get("https://commons.wikimedia.org/w/api.php", {
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+        "gsrsearch": f'"{norm(brand)} {norm(model)}"', "gsrlimit": 40,
+        "prop": "imageinfo", "iiprop": "url|size|mime", "iiurlwidth": 2000})
+    for pg in (js.get("query") or {}).get("pages", {}).values():
+        t = pg.get("title", ""); ii = (pg.get("imageinfo") or [{}])[0]
+        if ii.get("mime") not in ("image/jpeg", "image/png", "image/webp") or (ii.get("width") or 0) < 800:
+            continue
+        if not _ok_title(t, brand, model, year):
+            continue
+        sc = 0
+        if re.search(r"side|profil|seite|lato|right|left|droite|gauche|lateral", t, re.I): sc += 2
+        if re.search(r"engine|motor |dash|cockpit|detail|tank|logo|wheel|seat|exhaust|rear|front|museum", t, re.I): sc -= 3
+        out.append((sc, ii.get("thumburl") or ii["url"], ii.get("descriptionurl") or ""))
+    seen, res = set(), []
+    for sc, u, pg in sorted(out, key=lambda x: -x[0]):
+        if u in seen or sc <= -2:
+            continue
+        seen.add(u); res.append({"url": u, "page": pg})
+    print("wiki", len(res), flush=True)
+    return res[:n]
+
+
 def main(path):
     items = json.load(open(path))
-    if not any(it.get("ext") or it.get("commons") for it in items):
+    if not any(it.get("ext") or it.get("commons") or it.get("wiki") for it in items):
         return
     kept = []
     for it in items:
-        if not (it.get("ext") or it.get("commons")):
+        if not (it.get("ext") or it.get("commons") or it.get("wiki")):
             kept.append(it); continue
         b, m, y = it["brand"], it.get("search_model", it["model"]), int(it.get("year") or 0)
-        ims = commons_images(b, m, y) if it.get("commons") else mn_images(b, m, y) + ms_images(b, m, y)
+        ims = wiki_images(b, m, y) if it.get("wiki") else commons_images(b, m, y) if it.get("commons") else mn_images(b, m, y) + ms_images(b, m, y)
         print(it["slug"], len(ims), [i["url"].rsplit("/", 1)[-1] for i in ims], flush=True)
         if ims:
             it["images"] = ims
