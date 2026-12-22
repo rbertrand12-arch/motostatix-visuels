@@ -1,0 +1,57 @@
+{
+ "moto_id": "b53c6d1a-634b-490f-877b-cdff37ae03a1",
+ "slug": "honda-transalp-600-v-1990-b53c",
+ "file": "honda-transalp-600-v-1990-b53c--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "87627c9c3ff8e935fa8613e3fec40346866ea9298a81035b3bb3578f7b88722f",
+ "bytes": 91512,
+ "pixel_points": {
+  "peg": {
+   "x": 676.4,
+   "y": 754.3
+  },
+  "grip": {
+   "x": 983.3,
+   "y": 315.0
+  },
+  "seat": {
+   "x": 619.5,
+   "y": 460.5
+  },
+  "rearAxle": {
+   "x": 361.2,
+   "y": 767.6
+  },
+  "frontAxle": {
+   "x": 1293.9,
+   "y": 780.1
+  },
+  "rearGround": {
+   "x": 361.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1293.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.35888386989154,
+  "front_R": 164.91264640533777
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-transalp-600-v-1990-b53c-01.png",
+ "n": 1,
+ "label": "Honda Transalp 600 V (1990)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Honda_Silverwing_fsc600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+ "source_page": "https://en.wikipedia.org/wiki/Honda_Silver_Wing_600",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.05,
+ "ratio": 0.93
+}
