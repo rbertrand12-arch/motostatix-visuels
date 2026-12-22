@@ -1,0 +1,28 @@
+{
+ "id": "bfe931d9-7b88-421f-9e28-1759266c40eb",
+ "slug": "kawasaki-ninja-zx-6rr-2003-bfe9",
+ "label": "Kawasaki Ninja ZX-6RR (2003)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kawa_ZX600F_b1.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Ninja_ZX-6R",
+   "ratio": 0.97,
+   "score": 3.234
+  },
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/2005KawasakiNinjaZX-6R-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2005KawasakiNinjaZX-6R-001.jpg",
+   "ratio": 0.97,
+   "score": -1.957
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/2007KawasakiNinjaZX6R-001.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Kawasaki_Ninja_ZX-6R",
+   "ratio": 0.97,
+   "score": -2.231
+  }
+ ]
+}

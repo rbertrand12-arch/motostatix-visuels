@@ -1,0 +1,21 @@
+{
+ "id": "d2e4eeef-20da-4137-8156-6db381492504",
+ "slug": "kawasaki-vn-1600-classic-tourer-2005-d2e4",
+ "label": "Kawasaki VN 1600 Classic Tourer (2005)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Kawasaki_VN_1600_Classic.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Kawasaki_VN_1600",
+   "ratio": 0.97,
+   "score": 0.231
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Kawasaki_VN_1600_Classic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_VN_1600_Classic.JPG",
+   "ratio": 0.97,
+   "score": 0.231
+  }
+ ]
+}

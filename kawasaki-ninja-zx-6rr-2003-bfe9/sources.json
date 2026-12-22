@@ -1,0 +1,61 @@
+{
+ "slug": "kawasaki-ninja-zx-6rr-2003-bfe9",
+ "id": "bfe931d9-7b88-421f-9e28-1759266c40eb",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/2013_Kawasaki_ZX-6R.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-6R",
+   "rights": "site_tiers_a_verifier",
+   "w": 884,
+   "h": 632
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/W11862_Orvault_VillageMoto_SarahLezito_Equilibre4_20261010_154309268Pxl.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Kawasaki_ZX-6R",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 902
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/2007KawasakiNinjaZX6R-001.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Kawasaki_Ninja_ZX-6R",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kawa_ZX600F_b1.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Ninja_ZX-6R",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1117
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/2005KawasakiNinjaZX-6R-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2005KawasakiNinjaZX-6R-001.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/2007KawasakiNinjaZX6R-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2007KawasakiNinjaZX6R-001.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}
