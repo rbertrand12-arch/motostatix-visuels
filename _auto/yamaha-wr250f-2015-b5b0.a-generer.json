@@ -1,0 +1,28 @@
+{
+ "id": "b5b0a3ad-125d-4ce7-8e32-16d2a5ecde01",
+ "slug": "yamaha-wr250f-2015-b5b0",
+ "label": "Yamaha WR250F (2015)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Yamaha_WR250_R_Merivoimien_vuosip%C3%A4iv%C3%A4_2014_01.JPG/3840px-Yamaha_WR250_R_Merivoimien_vuosip%C3%A4iv%C3%A4_2014_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_WR250_R_Merivoimien_vuosip%C3%A4iv%C3%A4_2014_01.JPG",
+   "ratio": 0.97,
+   "score": 2.371
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/DSC8842_opt_%2829350704197%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Yamaha_WR250F",
+   "ratio": 0.83,
+   "score": 1.236
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/YAMAHA_WR250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:YAMAHA_WR250R.jpg",
+   "ratio": 1.0,
+   "score": -1.899
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "dfedd92e-267a-4ed7-8249-1551fee4d8e8",
+ "slug": "yamaha-tmax-500-2008-dfed",
+ "label": "Yamaha TMax 500 (2008)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Yamaha_500_RDLC.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_RD_500",
+   "ratio": 0.97,
+   "score": 1.793
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Xt500.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Yamaha_XT_500",
+   "ratio": 0.79,
+   "score": 0.004
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/YAMAHA_YZR500_OW20.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_YZR_500",
+   "ratio": 0.97,
+   "score": -0.215
+  }
+ ]
+}
