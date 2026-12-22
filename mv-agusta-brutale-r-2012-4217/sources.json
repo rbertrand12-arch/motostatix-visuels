@@ -1,0 +1,34 @@
+{
+ "slug": "mv-agusta-brutale-r-2012-4217",
+ "id": "42179311-7bfc-45d1-8a24-882993f0e12d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/MV_Agusta_Brutale_800_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/MV_Agusta_Brutale_series",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/MV_Agusta_F4_1000_Brutale.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/MV_Agusta_Brutale",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/MV_Agusta_Brutale_800",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1120
+  }
+ ]
+}

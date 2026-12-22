@@ -1,0 +1,28 @@
+{
+ "id": "42179311-7bfc-45d1-8a24-882993f0e12d",
+ "slug": "mv-agusta-brutale-r-2012-4217",
+ "label": "MV Agusta Brutale R (2012)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/MV_Agusta_Brutale_800",
+   "ratio": 0.97,
+   "score": 2.381
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/MV_Agusta_F4_1000_Brutale.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/MV_Agusta_Brutale",
+   "ratio": 0.97,
+   "score": 2.114
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/MV_Agusta_Brutale_800_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/MV_Agusta_Brutale_series",
+   "ratio": 0.97,
+   "score": 2.102
+  }
+ ]
+}

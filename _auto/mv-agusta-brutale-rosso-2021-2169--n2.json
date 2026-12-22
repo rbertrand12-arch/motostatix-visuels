@@ -1,0 +1,57 @@
+{
+ "moto_id": "216941f6-32f2-464a-959a-4a194bff3ff9",
+ "slug": "mv-agusta-brutale-rosso-2021-2169",
+ "file": "mv-agusta-brutale-rosso-2021-2169--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "24df30c9b69efaba9cc9d9c26f863c1d8d4c51bca302a9681ad8f7914dc9652d",
+ "bytes": 127196,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 690.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 237.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 401.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 708.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 712.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9130434782608695,
+  "rear_R": 232.5481388012618,
+  "front_R": 232.5481388012618
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "mv-agusta-brutale-rosso-2021-2169-02.png",
+ "n": 2,
+ "label": "MV Agusta Brutale Rosso (2021)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/MV_Agusta_Brutale.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+ "source_page": "https://it.wikipedia.org/wiki/MV_Agusta_Brutale",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.116,
+ "ratio": 1.0
+}
