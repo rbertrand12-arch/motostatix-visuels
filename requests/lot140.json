@@ -1,0 +1,68 @@
+[
+ {
+  "id": "fd7f20a6-1821-4263-9ec3-1624ffb4f162",
+  "slug": "fb-mondial-hps-300-2018-fd7f",
+  "brand": "FB",
+  "model": "Mondial HPS 300",
+  "year": 2018,
+  "category": "Roadster",
+  "search_model": "Mondial HPS 300",
+  "bikez": true,
+  "pages": []
+ },
+ {
+  "id": "97721dd6-54c5-46a5-9dfd-6cab5f040a0b",
+  "slug": "norton-f1-1990-9772",
+  "brand": "Norton",
+  "model": "F1",
+  "year": 1990,
+  "category": "Sportive",
+  "search_model": "F1",
+  "bikez": true,
+  "pages": []
+ },
+ {
+  "id": "b3421def-c8cb-411b-9eb4-65337a4ac992",
+  "slug": "yamaha-vmax-1700-2014-b342",
+  "brand": "Yamaha",
+  "model": "VMax 1700",
+  "year": 2014,
+  "category": "Custom",
+  "search_model": "VMax 1700",
+  "bikez": true,
+  "pages": []
+ },
+ {
+  "id": "beb10f4a-4ee7-45af-88bf-610ce849046b",
+  "slug": "yamaha-mw125-2014-beb1",
+  "brand": "Yamaha",
+  "model": "MW125",
+  "year": 2014,
+  "category": "Scooter",
+  "search_model": "MW125",
+  "bikez": true,
+  "pages": []
+ },
+ {
+  "id": "2116a923-2041-4202-bc6b-3ca1a0490b4d",
+  "slug": "voge-525-r-2023-2116",
+  "brand": "Voge",
+  "model": "525 R",
+  "year": 2023,
+  "category": "Roadster",
+  "search_model": "525 R",
+  "bikez": true,
+  "pages": []
+ },
+ {
+  "id": "1cb2c53d-1daf-4cf2-97dc-f6b9e4430df8",
+  "slug": "bmw-rockster-2003-1cb2",
+  "brand": "BMW",
+  "model": "Rockster",
+  "year": 2003,
+  "category": "Roadster",
+  "search_model": "Rockster",
+  "bikez": true,
+  "pages": []
+ }
+]
