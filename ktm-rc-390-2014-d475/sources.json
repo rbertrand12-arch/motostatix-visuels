@@ -1,0 +1,52 @@
+{
+ "slug": "ktm-rc-390-2014-d475",
+ "id": "d47553fa-bede-4ed0-adb6-6160fcbc52a9",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/2015_KTM_RC390_right.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_KTM_RC390_right.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1055
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ktm_duke_390.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/KTM_390_series",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1222
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/KTM_390_Duke.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/KTM_390_Duke",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/KTM_RC390_Photo-1449426468159-d96dbf08f19f_2015.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/KTM_RC_390",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/KTM_RC390_Photo-1449426468159-d96dbf08f19f_2015.jpg/3840px-KTM_RC390_Photo-1449426468159-d96dbf08f19f_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_RC390_Photo-1449426468159-d96dbf08f19f_2015.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  }
+ ]
+}

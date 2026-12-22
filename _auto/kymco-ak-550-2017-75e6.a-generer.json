@@ -1,0 +1,21 @@
+{
+ "id": "75e61467-f5b4-4f54-a508-fc0e4e81bf99",
+ "slug": "kymco-ak-550-2017-75e6",
+ "label": "Kymco AK 550 (2017)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Kymco_AK550.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kymco_AK550",
+   "ratio": 1.0,
+   "score": -2.171
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Kymco_AK550.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kymco_AK550",
+   "ratio": 1.0,
+   "score": -2.171
+  }
+ ]
+}

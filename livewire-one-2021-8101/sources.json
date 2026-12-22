@@ -1,0 +1,43 @@
+{
+ "slug": "livewire-one-2021-8101",
+ "id": "8101ebc3-c3b9-4b1b-9344-533280e28768",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Harley_Davidson_LiveWire_left_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_LiveWire_left_noBG.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Harley_Davidson_LiveWire_right_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_LiveWire_right_noBG.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Harley-Davidson_Panamerica_and_Livewire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Panamerica_and_Livewire.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1440,
+   "h": 1440
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Harley_Davidson_LiveWire_test_on_the_FormulaE_race-track_in_New_York_2019.jpg/3840px-Harley_Davidson_LiveWire_test_on_the_FormulaE_race-track_in_New_York_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_LiveWire_test_on_the_FormulaE_race-track_in_New_York_2019.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  }
+ ]
+}

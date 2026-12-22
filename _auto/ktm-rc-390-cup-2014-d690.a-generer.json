@@ -1,0 +1,21 @@
+{
+ "id": "d690e2e0-cb5f-48b5-834d-d65be7d5a40d",
+ "slug": "ktm-rc-390-cup-2014-d690",
+ "label": "KTM RC 390 Cup (2014)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/KTM_RC390_Photo-1449426468159-d96dbf08f19f_2015.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/KTM_RC_390",
+   "ratio": 0.94,
+   "score": 2.146
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ktm_duke_390.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/KTM_390_series",
+   "ratio": 0.97,
+   "score": 1.746
+  }
+ ]
+}
