@@ -273,7 +273,7 @@ def bikez_images(brand, model, year, n=4):
         page_ok = url
         if out:
             break
-    print("bikez", len(out), page_ok, flush=True)
+    print("bikez", len(out), page_ok, [o["url"] for o in out[:3]], flush=True)
     return out[:n]
 
 
