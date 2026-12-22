@@ -1,0 +1,21 @@
+{
+ "id": "ba64c8bd-72d7-4059-82a1-2f9ac479e7bf",
+ "slug": "triumph-street-triple-rs-2017-ba64",
+ "label": "Triumph Street Triple RS (2017)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Triumph_Street_Triple_675_front_left_threequarter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Triumph_Street_Triple",
+   "ratio": 0.97,
+   "score": 0.961
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Triumph_Street_Triple_675_front_left_threequarter.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Triumph_Street_Triple",
+   "ratio": 0.97,
+   "score": 0.961
+  }
+ ]
+}

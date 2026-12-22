@@ -1,0 +1,28 @@
+{
+ "id": "f15be77f-9914-48f1-b2ab-a43002542fd1",
+ "slug": "triumph-speed-triple-s-rs-2018-f15b",
+ "label": "Triumph Speed Triple S/RS (2018)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Triumph_Street_Triple_675_front_left_threequarter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Triumph_Street_Triple",
+   "ratio": 0.97,
+   "score": 0.961
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Triumph_Street_Triple_675_front_left_threequarter.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Triumph_Street_Triple",
+   "ratio": 0.97,
+   "score": 0.961
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Triumph_T509.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Triumph_Speed_Triple",
+   "ratio": 0.97,
+   "score": -0.269
+  }
+ ]
+}

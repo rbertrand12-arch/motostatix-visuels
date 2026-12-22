@@ -1,0 +1,28 @@
+{
+ "id": "cedd33b5-18f4-4221-8f90-cbdcc9189d58",
+ "slug": "triumph-rocket-iii-classic-2006-cedd",
+ "label": "Triumph Rocket III Classic (2006)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Triumph_Trident_T150_%281969%29_-_14499517602.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BSA_Rocket_3/Triumph_Trident",
+   "ratio": 0.97,
+   "score": 2.486
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rocket_3b.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Triumph_Rocket_III",
+   "ratio": 0.97,
+   "score": 1.835
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rocket_3b.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Triumph_Rocket_III",
+   "ratio": 0.97,
+   "score": 1.835
+  }
+ ]
+}

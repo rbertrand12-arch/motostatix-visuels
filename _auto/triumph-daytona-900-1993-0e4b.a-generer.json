@@ -1,0 +1,28 @@
+{
+ "id": "0e4bcff8-97ef-4ce5-ad32-a442f254ea46",
+ "slug": "triumph-daytona-900-1993-0e4b",
+ "label": "Triumph Daytona 900 (1993)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Triumph_Daytona_Sprint_Special_900cc_RH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Daytona_Sprint_Special_900cc_RH.jpg",
+   "ratio": 0.93,
+   "score": 3.568
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Triumph_Daytona_Sprint_Special_900cc_LH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Daytona_Sprint_Special_900cc_LH.jpg",
+   "ratio": 0.97,
+   "score": 1.485
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Triumph_900_Daytona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_900_Daytona.jpg",
+   "ratio": 1.0,
+   "score": -2.768
+  }
+ ]
+}
