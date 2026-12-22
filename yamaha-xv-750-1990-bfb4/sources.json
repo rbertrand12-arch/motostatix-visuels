@@ -1,0 +1,61 @@
+{
+ "slug": "yamaha-xv-750-1990-bfb4",
+ "id": "bfb46969-fe6f-4b76-a884-8aabbff18df7",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Yamaha_XTZ_750_Super_T%C3%A9n%C3%A9r%C3%A9_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Yamaha_XTZ_750",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/1991_Yamaha_YZE750T_Super_T%C3%A9n%C3%A9r%C3%A9_%28OWC5%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Yamaha_YZE_750",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1071
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/1979_Yamaha_TZ750F_01.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_TZ_750",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Yamaha_XTZ_750_Super_T%C3%A9n%C3%A9r%C3%A9_%282%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_XTZ_750_Super_Ténéré",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/1996_Yamaha_YZF750R.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_YZF_750",
+   "rights": "site_tiers_a_verifier",
+   "w": 1210,
+   "h": 879
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_750SE_1.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1131
+  }
+ ]
+}

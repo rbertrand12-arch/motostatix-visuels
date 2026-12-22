@@ -1,0 +1,34 @@
+{
+ "slug": "yamaha-xv-750-virago-1990-cc67",
+ "id": "cc678db6-1ea5-432e-9637-82a0796114aa",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Virago750.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Yamaha_XV750",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/1979_Yamaha_TZ750F_01.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_TZ_750",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Yamaha_virago_750_donderwolk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_virago_750_donderwolk.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1076,
+   "h": 847
+  }
+ ]
+}
