@@ -1,0 +1,28 @@
+{
+ "id": "b1e62163-451c-4cc3-bc6b-24e43d224030",
+ "slug": "ducati-mh900e-2002-b1e6",
+ "label": "Ducati MH900e (2002)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ducati_MH900_Evoluzione_1591_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_MH900_Evoluzione_1591_right.jpg",
+   "ratio": 0.97,
+   "score": 4.027
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Ducati_MHe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Ducati_MH900e",
+   "ratio": 0.97,
+   "score": 2.937
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Ducati_MHe.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Ducati_MH900e",
+   "ratio": 0.97,
+   "score": 2.937
+  }
+ ]
+}

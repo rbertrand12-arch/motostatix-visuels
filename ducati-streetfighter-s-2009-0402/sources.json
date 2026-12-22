@@ -1,0 +1,43 @@
+{
+ "slug": "ducati-streetfighter-s-2009-0402",
+ "id": "04023821-593f-4246-adeb-279533e2608f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Backfire_Motorcycle_Night%2C_Ballard%2C_Wa%2C_19_Aug_2009_-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Ducati_Streetfighter",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 852
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Backfire_Motorcycle_Night%2C_Ballard%2C_Wa%2C_19_Aug_2009_-4.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Ducati_Streetfighter",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 852
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Backfire_Motorcycle_Night%2C_Ballard%2C_Wa%2C_19_Aug_2009_-4.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Ducati_Streetfighter",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 852
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Backfire_Motorcycle_Night%2C_Ballard%2C_Wa%2C_19_Aug_2009_-4.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Ducati_Streetfighter",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 852
+  }
+ ]
+}

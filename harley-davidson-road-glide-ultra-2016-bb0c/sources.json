@@ -1,0 +1,34 @@
+{
+ "slug": "harley-davidson-road-glide-ultra-2016-bb0c",
+ "id": "bb0c0615-7289-403f-85d8-8e7b8162254f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Harley_Davidson_Tri_Glide_taken_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Harley-Davidson_Tri_Glide_Ultra_Classic",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1004
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Harley_Davidson_Tri_Glide_taken_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Harley-Davidson_Tri_Glide_Ultra_Classic",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1004
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Harley-Davidson_Road_Glide_%28MSP15%29.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Harley_Davidson_Road_Glide",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1065
+  }
+ ]
+}

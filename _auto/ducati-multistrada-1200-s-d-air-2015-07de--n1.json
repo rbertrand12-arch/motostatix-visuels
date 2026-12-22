@@ -1,0 +1,57 @@
+{
+ "moto_id": "07de1302-945c-449c-be25-c36061ce1f18",
+ "slug": "ducati-multistrada-1200-s-d-air-2015-07de",
+ "file": "ducati-multistrada-1200-s-d-air-2015-07de--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "99855e99ff5773381b1ae75be34038ab5b9fdc530859abddeac3e8091048b630",
+ "bytes": 133212,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 669.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 216.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 301.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 693.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 686.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 944.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.6818181818181818,
+  "rear_R": 251.08851880674445,
+  "front_R": 258.8541430997366
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-multistrada-1200-s-d-air-2015-07de-01.png",
+ "n": 1,
+ "label": "Ducati Multistrada 1200 S D Air (2015)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ducati_multistrada_1200_ABS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+ "source_page": "https://en.wikipedia.org/wiki/Ducati_Multistrada_1200",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.161,
+ "ratio": 0.97
+}

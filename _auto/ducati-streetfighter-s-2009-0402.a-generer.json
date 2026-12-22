@@ -1,0 +1,28 @@
+{
+ "id": "04023821-593f-4246-adeb-279533e2608f",
+ "slug": "ducati-streetfighter-s-2009-0402",
+ "label": "Ducati Streetfighter S (2009)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Backfire_Motorcycle_Night%2C_Ballard%2C_Wa%2C_19_Aug_2009_-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Ducati_Streetfighter",
+   "ratio": 0.97,
+   "score": 1.31
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Backfire_Motorcycle_Night%2C_Ballard%2C_Wa%2C_19_Aug_2009_-4.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Ducati_Streetfighter",
+   "ratio": 0.97,
+   "score": 1.31
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Backfire_Motorcycle_Night%2C_Ballard%2C_Wa%2C_19_Aug_2009_-4.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Ducati_Streetfighter",
+   "ratio": 0.97,
+   "score": 1.31
+  }
+ ]
+}
