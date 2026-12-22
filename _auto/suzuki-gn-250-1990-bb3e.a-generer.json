@@ -1,0 +1,21 @@
+{
+ "id": "bb3e28c4-49cb-483a-ab83-4d4044d8ee0a",
+ "slug": "suzuki-gn-250-1990-bb3e",
+ "label": "Suzuki GN 250 (1990)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Suzuki_GN250_Motorcycle.JPG/3840px-Suzuki_GN250_Motorcycle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GN250_Motorcycle.JPG",
+   "ratio": 0.97,
+   "score": 2.743
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Suzuki_GN250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GN250.jpg",
+   "ratio": 0.24,
+   "score": 0.878
+  }
+ ]
+}

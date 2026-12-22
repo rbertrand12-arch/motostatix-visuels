@@ -1,0 +1,34 @@
+{
+ "slug": "suzuki-an-250-1998-68f9",
+ "id": "68f95617-2a38-4c2d-a8a7-4732a0134b9a",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Suzuki_V-Strom_250_in_Athens_on_11-1-2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Suzuki_V-Strom_250",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Suzuki_GT_250.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Suzuki_GT_250",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/SUZUKI_RGV_250.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Suzuki_RGV_250_Gamma",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  }
+ ]
+}

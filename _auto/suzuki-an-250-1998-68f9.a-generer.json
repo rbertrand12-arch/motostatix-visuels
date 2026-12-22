@@ -1,0 +1,28 @@
+{
+ "id": "68f95617-2a38-4c2d-a8a7-4732a0134b9a",
+ "slug": "suzuki-an-250-1998-68f9",
+ "label": "Suzuki AN 250 (1998)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/SUZUKI_RGV_250.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Suzuki_RGV_250_Gamma",
+   "ratio": 0.52,
+   "score": 2.371
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Suzuki_V-Strom_250_in_Athens_on_11-1-2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Suzuki_V-Strom_250",
+   "ratio": 0.76,
+   "score": 2.228
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Suzuki_GT_250.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Suzuki_GT_250",
+   "ratio": 0.97,
+   "score": 0.941
+  }
+ ]
+}

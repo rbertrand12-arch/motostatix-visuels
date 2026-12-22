@@ -1,0 +1,28 @@
+{
+ "id": "9bf08a5f-e2f4-4ac7-8643-6f061b6b8486",
+ "slug": "suzuki-dr-350-s-1991-9bf0",
+ "label": "Suzuki DR 350 S (1991)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Wdog_Suzuki_DR350S.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Suzuki_DR_350",
+   "ratio": 0.89,
+   "score": 2.06
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Suzuki_350_DR.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Suzuki_DR_350",
+   "ratio": 0.97,
+   "score": 1.203
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Suzuki_350_DR.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Suzuki_DR_350",
+   "ratio": 0.97,
+   "score": 1.203
+  }
+ ]
+}
