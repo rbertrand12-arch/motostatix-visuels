@@ -1,0 +1,52 @@
+{
+ "slug": "triumph-tt-600-2000-f3e7",
+ "id": "f3e7c186-f905-4d11-8f8f-83971d4dcb22",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/TT600_front_right.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Triumph_TT600",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Triumph_TT600.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Triumph_TT600",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Triumph_600_Daytona.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Triumph_Daytona_600_/_650",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Triumph_TT600.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Triumph_TT600",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Triumph_TT600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_TT600.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

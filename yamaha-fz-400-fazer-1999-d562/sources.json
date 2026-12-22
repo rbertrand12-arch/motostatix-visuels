@@ -1,0 +1,25 @@
+{
+ "slug": "yamaha-fz-400-fazer-1999-d562",
+ "id": "d562a944-9c38-42e7-9e08-bb3c5d630d8b",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/1997_Yamaha_FZ400.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_FZ_400",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1071
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/YAMAHA_FZ400R_1984_Yamaha_Communication_Plaza.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_FZ_400R",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "f3e7c186-f905-4d11-8f8f-83971d4dcb22",
+ "slug": "triumph-tt-600-2000-f3e7",
+ "label": "Triumph TT 600 (2000)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/TT600_front_right.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Triumph_TT600",
+   "ratio": 0.97,
+   "score": -1.63
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Triumph_TT600.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Triumph_TT600",
+   "ratio": 1.0,
+   "score": -2.974
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Triumph_TT600.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Triumph_TT600",
+   "ratio": 1.0,
+   "score": -2.974
+  }
+ ]
+}
