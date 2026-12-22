@@ -1,0 +1,21 @@
+{
+ "id": "8dacb961-9c40-4e73-adb9-b195a7c6583b",
+ "slug": "ducati-900-super-sport-1990-8dac",
+ "label": "Ducati 900 Super Sport (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ducati_900_SS_1977.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Ducati_900SS_Königswelle",
+   "ratio": 0.32,
+   "score": 1.819
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ducati_900SuperSport.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Ducati_900_SS",
+   "ratio": 0.57,
+   "score": 1.106
+  }
+ ]
+}

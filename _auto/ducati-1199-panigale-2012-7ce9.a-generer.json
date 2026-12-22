@@ -1,0 +1,28 @@
+{
+ "id": "7ce9aa07-8748-47f1-9d21-e4f219e55733",
+ "slug": "ducati-1199-panigale-2012-7ce9",
+ "label": "Ducati 1199 Panigale (2012)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ducati_1199.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Ducati_1199",
+   "ratio": 0.85,
+   "score": 3.834
+  },
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ducati_1199.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Ducati_1199_Panigale",
+   "ratio": 0.85,
+   "score": 3.834
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ducati_1199_Panigale_S_right.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S_right.JPG",
+   "ratio": 0.97,
+   "score": 2.283
+  }
+ ]
+}
