@@ -1,0 +1,61 @@
+{
+ "slug": "honda-cb900-2002-0376",
+ "id": "03767610-f6d9-45bc-8a64-1781c58d5843",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Cb900c1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_CB900C",
+   "rights": "site_tiers_a_verifier",
+   "w": 900,
+   "h": 752
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Honda_IMG_3332.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_CB900F",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1600
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Honda_CB_900_F",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1354
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_CB_900F",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1354
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB900F_01.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1354
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Honda_CB_900_F2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB_900_F2.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

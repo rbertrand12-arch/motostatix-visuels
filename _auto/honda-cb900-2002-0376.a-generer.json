@@ -1,0 +1,28 @@
+{
+ "id": "03767610-f6d9-45bc-8a64-1781c58d5843",
+ "slug": "honda-cb900-2002-0376",
+ "label": "Honda CB900 (2002)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Honda_CB_900_F",
+   "ratio": 0.31,
+   "score": 2.451
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_CB_900F",
+   "ratio": 0.31,
+   "score": 2.451
+  },
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB900F_01.jpg",
+   "ratio": 0.31,
+   "score": 2.451
+  }
+ ]
+}
