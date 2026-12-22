@@ -1,0 +1,28 @@
+{
+ "id": "a2d59d9e-b9fd-423d-91f0-f8e8676595df",
+ "slug": "bmw-r-100-g-s-1990-a2d5",
+ "label": "BMW R 100 G/S (1990)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BMW_R_100_GS_PD.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_100_GS",
+   "ratio": 1.0,
+   "score": 1.984
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/BMW_R100_GS.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/BMW_R100_GS",
+   "ratio": 1.0,
+   "score": 1.454
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/BMW_R100RS.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_100",
+   "ratio": 1.0,
+   "score": 0.426
+  }
+ ]
+}

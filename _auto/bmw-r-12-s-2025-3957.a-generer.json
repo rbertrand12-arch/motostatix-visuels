@@ -1,0 +1,28 @@
+{
+ "id": "3957fd56-e14a-432d-a819-1e060518086f",
+ "slug": "bmw-r-12-s-2025-3957",
+ "label": "BMW R 12 S (2025)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/BMW_motorbike_R_12_%28aka%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_R_12",
+   "ratio": 0.61,
+   "score": 2.63
+  },
+  {
+   "n": 4,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BMW_R12S_2025.jpg/3840px-BMW_R12S_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R12S_2025.jpg",
+   "ratio": 0.97,
+   "score": 2.025
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/BMW_R_12%2C_Baujahr_1940%2C_2006-07-16.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_12",
+   "ratio": 0.97,
+   "score": 1.79
+  }
+ ]
+}

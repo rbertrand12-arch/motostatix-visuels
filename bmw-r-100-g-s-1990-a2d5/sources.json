@@ -1,0 +1,43 @@
+{
+ "slug": "bmw-r-100-g-s-1990-a2d5",
+ "id": "a2d59d9e-b9fd-423d-91f0-f8e8676595df",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/BMW_R100GS.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_R_100_GS",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/BMW_R100RS.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_100",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1035
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BMW_R_100_GS_PD.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_100_GS",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 987
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/BMW_R100_GS.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/BMW_R100_GS",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

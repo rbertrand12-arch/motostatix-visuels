@@ -1,0 +1,34 @@
+{
+ "slug": "bmw-r-1200-cl-2002-7a17",
+ "id": "7a174e2d-6674-4d69-8fe0-fe0a53befea0",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/BMW_R1200C-pjt.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_R_1200_C",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1094
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/BMW_R1200C-pjt.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_1200_C",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1094
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/BMW_R1200C-pjt.jpg/3840px-BMW_R1200C-pjt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R1200C-pjt.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1094
+  }
+ ]
+}

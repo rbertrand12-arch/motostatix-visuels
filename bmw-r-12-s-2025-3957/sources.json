@@ -1,0 +1,43 @@
+{
+ "slug": "bmw-r-12-s-2025-3957",
+ "id": "3957fd56-e14a-432d-a819-1e060518086f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/BMW_motorbike_R_12_%28aka%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_R_12",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1025
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/BMW_R_12%2C_Baujahr_1940%2C_2006-07-16.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_12",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/2024-06_BMW_R12-A_%28bearb_Sp%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_R_12_(2024)",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BMW_R12S_2025.jpg/3840px-BMW_R12S_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R12S_2025.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}
