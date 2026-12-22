@@ -1,0 +1,28 @@
+{
+ "id": "316e23ea-2262-4c5e-955b-f6428f650606",
+ "slug": "bmw-g-650-xmoto-2007-316e",
+ "label": "BMW G 650 Xmoto (2007)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wdog_BMW_G650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wdog_BMW_G650.jpg",
+   "ratio": 0.73,
+   "score": 2.904
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/BMWG650GS_Bw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMWG650GS_Bw.jpg",
+   "ratio": 0.97,
+   "score": 1.053
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/BMW_G650X_Challenge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G650X_Challenge.jpg",
+   "ratio": 0.97,
+   "score": 0.83
+  }
+ ]
+}

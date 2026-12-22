@@ -1,0 +1,61 @@
+{
+ "slug": "bmw-g-650-xmoto-2007-316e",
+ "id": "316e23ea-2262-4c5e-955b-f6428f650606",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/BMW_G_650_Xchallenge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BMW_G650X_series",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/BMW_G_650_Xchallenge.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_G_650_X",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/BMWG650GS_Bw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMWG650GS_Bw.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/BMW_G650X_Challenge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G650X_Challenge.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1152,
+   "h": 1025
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/BMW_G_650_Xchallenge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G_650_Xchallenge.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wdog_BMW_G650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wdog_BMW_G650.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

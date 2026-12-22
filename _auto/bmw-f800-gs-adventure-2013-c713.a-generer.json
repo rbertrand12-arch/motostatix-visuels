@@ -1,0 +1,28 @@
+{
+ "id": "c713795f-9e3a-4133-8627-0e7441e1f07d",
+ "slug": "bmw-f800-gs-adventure-2013-c713",
+ "label": "BMW F800 GS Adventure (2013)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/BMW_F_800_S.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_F_800",
+   "ratio": 0.97,
+   "score": 3.213
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/BMW_F_800_S.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/BMW_F800",
+   "ratio": 0.97,
+   "score": 3.213
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Liesel_14-11-10_BMW_F800GS_V2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/BMW_F800_GS",
+   "ratio": 0.43,
+   "score": 0.883
+  }
+ ]
+}

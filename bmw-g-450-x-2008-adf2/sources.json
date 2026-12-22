@@ -1,0 +1,61 @@
+{
+ "slug": "bmw-g-450-x-2008-adf2",
+ "id": "adf22ae3-276f-4d7c-a30b-89f1d37ecdd7",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BMW_G_450_X_bei_Rund_um_Zschopau_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BMW_G450X",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1041
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BMW_G_450_X_bei_Rund_um_Zschopau_2007.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_G_450_X",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1041
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BMW_G_450_X_bei_Rund_um_Zschopau_2007.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/BMW_G_450_X",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1041
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/BMW_G450X.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/BMW_G_450_X",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BMW_G450X.jpg/3840px-BMW_G450X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G450X.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BMW_G_450_X_bei_Rund_um_Zschopau_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G_450_X_bei_Rund_um_Zschopau_2007.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1041
+  }
+ ]
+}

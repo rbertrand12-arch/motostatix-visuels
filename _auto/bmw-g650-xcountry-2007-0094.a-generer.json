@@ -1,0 +1,21 @@
+{
+ "id": "0094c32e-3938-4f14-b65d-098c05ac9c36",
+ "slug": "bmw-g650-xcountry-2007-0094",
+ "label": "BMW G650 Xcountry (2007)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/BMW_G_650_Xchallenge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BMW_G650X_series",
+   "ratio": 0.97,
+   "score": -4.046
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/BMW_G_650_Xchallenge.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_G_650_X",
+   "ratio": 0.97,
+   "score": -4.046
+  }
+ ]
+}

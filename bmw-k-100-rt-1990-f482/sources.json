@@ -1,0 +1,34 @@
+{
+ "slug": "bmw-k-100-rt-1990-f482",
+ "id": "f4826255-f027-4117-8150-c5c8d556775f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/1991_BMW_K100RS_ABS.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_K_100",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BMW_K100LT_at_Reno_BMW%2C_1991.jpg/3840px-BMW_K100LT_at_Reno_BMW%2C_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K100LT_at_Reno_BMW,_1991.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/BMW_K100_RT_street_bike.jpg/3840px-BMW_K100_RT_street_bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K100_RT_street_bike.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 984
+  }
+ ]
+}

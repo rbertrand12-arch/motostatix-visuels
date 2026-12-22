@@ -1,0 +1,61 @@
+{
+ "slug": "bmw-k-75-s-1990-a83c",
+ "id": "a83ce212-04ef-45bd-893d-1d1fb1fd2588",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bmwk75rt.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_K_75",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 609
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/BMW_K75S.jpg/3840px-BMW_K75S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K75S.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/BMW_K75S_ABS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K75S_ABS.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1358
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/BMW_K75_C_Bj1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K75_C_Bj1986.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/BMW_K_75_QRpedia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K_75_QRpedia.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/BMW_K_75_RT_closeup.jpg/3840px-BMW_K_75_RT_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_K_75_RT_closeup.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}
