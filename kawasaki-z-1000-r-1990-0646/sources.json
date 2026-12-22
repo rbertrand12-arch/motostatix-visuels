@@ -1,0 +1,43 @@
+{
+ "slug": "kawasaki-z-1000-r-1990-0646",
+ "id": "06469483-fd63-4a6d-afec-147954331b18",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kawasaki_Z1000_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_KZ1000",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 977
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kawasaki_Versys1000_Pearl_Stardust_White_right-front_2011_Tokyo_Motor_Show.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Kawasaki_Versys_1000",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1333
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Kawasaki_Z1000_%281977%29_-_15344712220.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Z1000",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1066
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kawasaki_Z1000_-_modified_turn_signals.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Z_1000",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 960
+  }
+ ]
+}

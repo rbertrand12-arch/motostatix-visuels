@@ -1,0 +1,28 @@
+{
+ "id": "3bb46f2b-005e-4d6c-8376-82b6ee476577",
+ "slug": "kawasaki-zr-1000-2003-3bb4",
+ "label": "Kawasaki ZR 1000 (2003)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Kawasaki_Z1000_%281977%29_-_15344712220.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Z1000",
+   "ratio": 0.97,
+   "score": 2.368
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kawasaki_Z1000_-_modified_turn_signals.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Z_1000",
+   "ratio": 0.43,
+   "score": -1.79
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Kawasaki_Ninja_1000SX_Plaza_Edition_%2724.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_1000",
+   "ratio": 0.97,
+   "score": -4.973
+  }
+ ]
+}

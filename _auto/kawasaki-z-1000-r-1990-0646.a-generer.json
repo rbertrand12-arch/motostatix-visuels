@@ -1,0 +1,28 @@
+{
+ "id": "06469483-fd63-4a6d-afec-147954331b18",
+ "slug": "kawasaki-z-1000-r-1990-0646",
+ "label": "Kawasaki Z 1000 R (1990)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Kawasaki_Z1000_%281977%29_-_15344712220.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Z1000",
+   "ratio": 0.97,
+   "score": 2.368
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kawasaki_Versys1000_Pearl_Stardust_White_right-front_2011_Tokyo_Motor_Show.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Kawasaki_Versys_1000",
+   "ratio": 0.97,
+   "score": 2.023
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kawasaki_Z1000_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_KZ1000",
+   "ratio": 0.97,
+   "score": 0.972
+  }
+ ]
+}
