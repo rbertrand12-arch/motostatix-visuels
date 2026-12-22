@@ -1,0 +1,28 @@
+{
+ "id": "21ad2d19-7354-4462-be6f-7e802a9f5c4d",
+ "slug": "aprilia-rs-250-1995-21ad",
+ "label": "Aprilia RS 250 (1995)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Aprilia_RS_250_LD01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Aprilia_RS_250",
+   "ratio": 0.9,
+   "score": 3.912
+  },
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Aprilia_RS250_reggiani_campion_model.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS250_reggiani_campion_model.JPG",
+   "ratio": 0.58,
+   "score": 3.147
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Aprilia_RS250_reggiani_campion_model_1995.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Aprilia_RS250",
+   "ratio": 0.97,
+   "score": 1.698
+  }
+ ]
+}

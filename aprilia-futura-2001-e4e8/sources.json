@@ -1,0 +1,34 @@
+{
+ "slug": "aprilia-futura-2001-e4e8",
+ "id": "e4e8ce74-2045-42d8-8329-dd8f6a0f5171",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/RST_Futura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Aprilia_RST1000_Futura",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Futura.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Aprilia_RST_1000_Futura",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 681
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Futura.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Aprilia_RST_1000_Futura",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 681
+  }
+ ]
+}

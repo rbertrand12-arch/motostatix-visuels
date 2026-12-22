@@ -1,0 +1,52 @@
+{
+ "slug": "aprilia-rs-250-1995-21ad",
+ "id": "21ad2d19-7354-4462-be6f-7e802a9f5c4d",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Aprilia_RS250_reggiani_campion_model_1995.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Aprilia_RS250",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1064
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Aprilia_RS_250_LD01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Aprilia_RS_250",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1026
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Marco_Melandri_-_2002_-_Aprilia_RSV_250.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Aprilia_RSV_250",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1095
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Aprilia_RS250_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS250_01.jpg",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Aprilia_RS250_reggiani_campion_model.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS250_reggiani_campion_model.JPG",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1064
+  }
+ ]
+}

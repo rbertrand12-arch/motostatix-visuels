@@ -1,0 +1,57 @@
+{
+ "moto_id": "91668878-0253-4b21-86cf-bd2cef5b5a70",
+ "slug": "aprilia-af1-125-1990-9166",
+ "file": "aprilia-af1-125-1990-9166--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "41dc1724269f23d4bf103f93b0187fe3ffaa88da5834e20d875d295b84e1f413",
+ "bytes": 126192,
+ "pixel_points": {
+  "peg": {
+   "x": 668.7,
+   "y": 724.0
+  },
+  "grip": {
+   "x": 948.8,
+   "y": 323.1
+  },
+  "seat": {
+   "x": 616.8,
+   "y": 467.0
+  },
+  "rearAxle": {
+   "x": 381.0,
+   "y": 748.5
+  },
+  "frontAxle": {
+   "x": 1232.2,
+   "y": 735.3
+  },
+  "rearGround": {
+   "x": 381.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1232.2,
+   "y": 941.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8831168831168831,
+  "front_fit": 0.9793388429752066,
+  "rear_R": 196.54820290796434,
+  "front_R": 205.90764114167692
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-af1-125-1990-9166-01.png",
+ "n": 1,
+ "label": "Aprilia AF1 125 (1990)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Aprilia_AF1_125_FUTURA_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Aprilia_AF1_125_FUTURA_1990.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.993,
+ "ratio": 0.95
+}
