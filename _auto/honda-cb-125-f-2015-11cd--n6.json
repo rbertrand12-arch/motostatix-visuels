@@ -1,0 +1,57 @@
+{
+ "moto_id": "11cdbe4e-190b-4728-94fc-a05db52c5f0f",
+ "slug": "honda-cb-125-f-2015-11cd",
+ "file": "honda-cb-125-f-2015-11cd--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0666233f7945bc6ed14d914eb76cd43bdcca141464440e4cff52eff4ea12f3dc",
+ "bytes": 167290,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 700.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 247.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 348.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 717.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 722.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 937.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.875,
+  "rear_R": 227.53070307167232,
+  "front_R": 214.4039317406143
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cb-125-f-2015-11cd-06.png",
+ "n": 6,
+ "label": "Honda CB 125 F (2015)",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Honda_CB125.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+ "source_page": "https://it.wikipedia.org/wiki/Honda_CB_125",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.961,
+ "ratio": 0.94
+}

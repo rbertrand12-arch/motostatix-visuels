@@ -1,0 +1,61 @@
+{
+ "slug": "honda-cb-125-f-2015-11cd",
+ "id": "11cdbe4e-190b-4728-94fc-a05db52c5f0f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Honda_CBF125_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_CBF125",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 1024
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E3%83%9B%E3%83%B3%E3%83%80_CG125.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_CG125",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1222
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/CBF125_01.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Honda_CBF_125",
+   "rights": "site_tiers_a_verifier",
+   "w": 1174,
+   "h": 881
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/CBF125_01.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Honda_CBF_125",
+   "rights": "site_tiers_a_verifier",
+   "w": 1174,
+   "h": 881
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/CBF125_01.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_CBF_125",
+   "rights": "site_tiers_a_verifier",
+   "w": 1174,
+   "h": 881
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Honda_CB125.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_CB_125",
+   "rights": "site_tiers_a_verifier",
+   "w": 1419,
+   "h": 912
+  }
+ ]
+}
