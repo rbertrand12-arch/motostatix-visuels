@@ -252,16 +252,41 @@ def wiki_images(brand, model, year, n=6):
     return res[:n]
 
 
+# ---------- bikez.com ----------
+def bikez_images(brand, model, year, n=4):
+    def slug(x):
+        return re.sub(r"[^a-z0-9]+", "_", norm(x)).strip("_")
+    out, page_ok = [], None
+    for y in ([year, year + 1, year - 1, year + 2, year - 2] if year else [0]):
+        url = f"https://bikez.com/motorcycles/{slug(brand)}_{slug(model)}_{y}.php"
+        try:
+            r = S.get(url, timeout=30); time.sleep(0.7)
+        except Exception:
+            continue
+        if r.status_code != 200 or "/pictures/" not in r.text:
+            continue
+        links = re.findall(r'(?:href|src)=["\']([^"\']*/pictures/[^"\']+\.(?:jpg|jpeg|webp|png))', r.text, re.I)
+        full = [l for l in links if "thumb" not in l.lower() and "/small/" not in l.lower()] or links
+        for l in dict.fromkeys(full):
+            u = l if l.startswith("http") else "https://bikez.com" + ("" if l.startswith("/") else "/") + l.lstrip("./")
+            out.append({"url": u, "page": url})
+        page_ok = url
+        if out:
+            break
+    print("bikez", len(out), page_ok, flush=True)
+    return out[:n]
+
+
 def main(path):
     items = json.load(open(path))
-    if not any(it.get("ext") or it.get("commons") or it.get("wiki") for it in items):
+    if not any(it.get("ext") or it.get("commons") or it.get("wiki") or it.get("bikez") for it in items):
         return
     kept = []
     for it in items:
-        if not (it.get("ext") or it.get("commons") or it.get("wiki")):
+        if not (it.get("ext") or it.get("commons") or it.get("wiki") or it.get("bikez")):
             kept.append(it); continue
         b, m, y = it["brand"], it.get("search_model", it["model"]), int(it.get("year") or 0)
-        ims = wiki_images(b, m, y) if it.get("wiki") else commons_images(b, m, y) if it.get("commons") else mn_images(b, m, y) + ms_images(b, m, y)
+        ims = bikez_images(b, m, y) if it.get("bikez") else wiki_images(b, m, y) if it.get("wiki") else commons_images(b, m, y) if it.get("commons") else mn_images(b, m, y) + ms_images(b, m, y)
         print(it["slug"], len(ims), [i["url"].rsplit("/", 1)[-1] for i in ims], flush=True)
         if ims:
             it["images"] = ims
