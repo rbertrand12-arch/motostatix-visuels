@@ -8,7 +8,8 @@
   "category": "Roadster",
   "search_model": "Mondial HPS 300",
   "bikez": true,
-  "pages": []
+  "pages": [],
+  "v": 2
  },
  {
   "id": "97721dd6-54c5-46a5-9dfd-6cab5f040a0b",
@@ -19,7 +20,8 @@
   "category": "Sportive",
   "search_model": "F1",
   "bikez": true,
-  "pages": []
+  "pages": [],
+  "v": 2
  },
  {
   "id": "b3421def-c8cb-411b-9eb4-65337a4ac992",
@@ -30,7 +32,8 @@
   "category": "Custom",
   "search_model": "VMax 1700",
   "bikez": true,
-  "pages": []
+  "pages": [],
+  "v": 2
  },
  {
   "id": "beb10f4a-4ee7-45af-88bf-610ce849046b",
@@ -41,7 +44,8 @@
   "category": "Scooter",
   "search_model": "MW125",
   "bikez": true,
-  "pages": []
+  "pages": [],
+  "v": 2
  },
  {
   "id": "2116a923-2041-4202-bc6b-3ca1a0490b4d",
@@ -52,7 +56,8 @@
   "category": "Roadster",
   "search_model": "525 R",
   "bikez": true,
-  "pages": []
+  "pages": [],
+  "v": 2
  },
  {
   "id": "1cb2c53d-1daf-4cf2-97dc-f6b9e4430df8",
@@ -63,6 +68,7 @@
   "category": "Roadster",
   "search_model": "Rockster",
   "bikez": true,
-  "pages": []
+  "pages": [],
+  "v": 2
  }
 ]
