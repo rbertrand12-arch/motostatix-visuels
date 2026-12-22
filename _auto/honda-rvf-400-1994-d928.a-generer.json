@@ -1,0 +1,28 @@
+{
+ "id": "d9280804-e647-4fb4-854c-b29186841655",
+ "slug": "honda-rvf-400-1994-d928",
+ "label": "Honda RVF 400 (1994)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Vfr400r.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Honda_VFR_400",
+   "ratio": 0.97,
+   "score": 0.134
+  },
+  {
+   "n": 5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Honda_VFR400R_NC21_1986.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_VFR_400",
+   "ratio": 0.25,
+   "score": -0.357
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/1994_Honda_RVF400.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_RVF400",
+   "ratio": 0.97,
+   "score": -3.902
+  }
+ ]
+}

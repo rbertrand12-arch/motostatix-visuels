@@ -1,0 +1,25 @@
+{
+ "slug": "honda-ns-400-r-1990-1909",
+ "id": "1909d6d1-375a-4425-bea9-8bd67e797ea9",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Honda_NS400_R.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Honda_NS_400_R",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 901
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Honda_NS400_R.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_NS_400R",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 901
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "31353eb9-fcf1-4a25-b2a3-bafb5e91ef9d",
+ "slug": "honda-nc-700-d-2012-3135",
+ "label": "Honda NC 700 D (2012)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2012_Honda_NC700D_Integra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_NC700D_Integra",
+   "ratio": 0.96,
+   "score": 3.081
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2012_Honda_NC700SA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_NC700",
+   "ratio": 0.97,
+   "score": 2.082
+  },
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Paris_-_Salon_de_la_moto_2011_-_Honda_-_NC_700_X_-_003.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Honda_NC_700_X",
+   "ratio": 0.97,
+   "score": -0.584
+  }
+ ]
+}
