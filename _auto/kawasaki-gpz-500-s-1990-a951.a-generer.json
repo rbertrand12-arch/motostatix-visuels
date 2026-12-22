@@ -1,0 +1,28 @@
+{
+ "id": "a9510349-0dbe-4b8e-90a1-c5cd414fb4a6",
+ "slug": "kawasaki-gpz-500-s-1990-a951",
+ "label": "Kawasaki GPZ 500 S (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/2009_Kawasaki_Ninja_EX-500_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_500R",
+   "ratio": 1.0,
+   "score": 3.583
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kawasaki_GPZ_500_S_1994_red.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Kawasaki_GPZ_500",
+   "ratio": 0.97,
+   "score": 0.914
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kawasaki_EX_500_gvd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_EX_500_gvd.jpg",
+   "ratio": 0.6,
+   "score": -1.378
+  }
+ ]
+}

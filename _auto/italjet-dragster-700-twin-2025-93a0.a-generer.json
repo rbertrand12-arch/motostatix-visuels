@@ -1,0 +1,28 @@
+{
+ "id": "93a061bd-28b7-44c8-8f66-2afed4a1da8e",
+ "slug": "italjet-dragster-700-twin-2025-93a0",
+ "label": "Italjet Dragster 700 Twin (2025)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Italjet_Dragster_700_Twin_EICMA_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Italjet_Dragster_700_Twin_EICMA_2025.jpg",
+   "ratio": 0.97,
+   "score": 0.78
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Italjet_Dragster_700_Twin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Italjet_Dragster_700_Twin.jpg",
+   "ratio": 0.97,
+   "score": -2.445
+  },
+  {
+   "n": 3,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Italjet_Dragster_700_Twin_2027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Italjet_Dragster_700_Twin_2027.jpg",
+   "ratio": 0.97,
+   "score": -2.822
+  }
+ ]
+}

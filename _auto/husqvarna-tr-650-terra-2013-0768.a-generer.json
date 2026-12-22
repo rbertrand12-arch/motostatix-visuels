@@ -1,0 +1,21 @@
+{
+ "id": "0768919a-adf1-4677-b21a-f56dc1167592",
+ "slug": "husqvarna-tr-650-terra-2013-0768",
+ "label": "Husqvarna TR 650 Terra (2013)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Terra-wiki2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Husqvarna_TR650",
+   "ratio": 0.8,
+   "score": 3.789
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Terra-wiki2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Husqvarna_TR_650",
+   "ratio": 0.8,
+   "score": 3.789
+  }
+ ]
+}
