@@ -1,206 +1,83 @@
 [
  {
-  "catalog_id": "43552772-abb3-4dcc-a9bf-58cd5b3b8dac",
-  "lot": "lot121",
-  "label": "Suzuki TL1000R (1999)",
-  "base": "suzuki-tl1000r-1999-4355-d781548adb36.webp",
-  "sha": "d781548adb36b61a5ed9150db283bdc5a5e384998a48c71b34f48ea21a9c1ee5",
+  "catalog_id": "158a008b-033f-4a0d-bb62-15634ab2cf06",
+  "lot": "lot138",
+  "label": "Yamaha YZF-R6 (2004)",
+  "base": "yamaha-yzf-r6-2004-158a-6ca792a35320.webp",
+  "sha": "6ca792a353205491135ee5167812b10cc53aaeed2350a8a62c0d63b3d144ef12",
   "points": {
    "frontAxle": {
-    "x": 1287.0,
-    "y": 779.5
+    "x": 1272.6,
+    "y": 753.9
    },
    "frontGround": {
-    "x": 1263.6,
-    "y": 940.4
+    "x": 1271.4,
+    "y": 943.5
    },
    "grip": {
-    "x": 1087.1,
-    "y": 387.6
+    "x": 1018.3,
+    "y": 349.3
    },
    "peg": {
-    "x": 602.5,
-    "y": 736.3
+    "x": 572.1,
+    "y": 701.1
    },
    "rearAxle": {
-    "x": 338.6,
-    "y": 773.1
+    "x": 329.0,
+    "y": 741.1
    },
    "rearGround": {
-    "x": 358.9,
+    "x": 338.7,
     "y": 945.0
    },
    "seat": {
     "x": 546.5,
-    "y": 430.8
+    "y": 403.6
    }
   },
-  "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Suzuki_TL1000R.jpg/3840px-Suzuki_TL1000R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Suzuki_TL1000R.jpg",
+  "source_url": "https://www.cyclechaos.com/images/thumb/3/3b/Yamaha-R6-99.jpg/120px-Yamaha-R6-99.jpg",
+  "source_page": "https://www.cyclechaos.com/wiki/Yamaha_YZF-R6",
   "rights": "site_tiers_a_verifier",
   "mirrored": false
  },
  {
-  "catalog_id": "a2d5f209-5bf2-4524-9fa7-f0f51022b4dd",
-  "lot": "lot121",
-  "label": "Italjet Dragster (2020)",
-  "base": "italjet-dragster-2020-a2d5-3abf789b258f.webp",
-  "sha": "3abf789b258ffef75cc9e9878d536be2108c5f277364d36d30e02c7e7ea99924",
+  "catalog_id": "91668878-0253-4b21-86cf-bd2cef5b5a70",
+  "lot": "lot138",
+  "label": "Aprilia AF1 125 (1990)",
+  "base": "aprilia-af1-125-1990-9166-41dc1724269f.webp",
+  "sha": "41dc1724269f23d4bf103f93b0187fe3ffaa88da5834e20d875d295b84e1f413",
   "points": {
    "frontAxle": {
-    "x": 1267.8,
-    "y": 787.5
-   },
-   "frontGround": {
-    "x": 1262.6,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1008.7,
-    "y": 190.9
-   },
-   "peg": {
-    "x": 899.9,
-    "y": 749.1
-   },
-   "rearAxle": {
-    "x": 293.8,
-    "y": 768.3
-   },
-   "rearGround": {
-    "x": 301.1,
-    "y": 942.9
-   },
-   "seat": {
-    "x": 628.0,
-    "y": 365.0
-   }
-  },
-  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Italjet-dragster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Italjet-dragster.jpg",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "c560bd54-f618-4bbb-9098-b46d9b4b5b8d",
-  "lot": "lot121",
-  "label": "Sanvenero 500 (1982)",
-  "base": "sanvenero-500-1982-c560-2562f9fd354e.webp",
-  "sha": "2562f9fd354e61ad48b0d72ef0bfc0b00a88f1ac98a7e469d08be1ac3e988dc9",
-  "points": {
-   "frontAxle": {
-    "x": 1255.0,
-    "y": 771.5
-   },
-   "frontGround": {
-    "x": 1279.2,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 1023.1,
-    "y": 408.4
-   },
-   "peg": {
-    "x": 528.9,
-    "y": 653.1
-   },
-   "rearAxle": {
-    "x": 293.8,
-    "y": 707.5
-   },
-   "rearGround": {
-    "x": 346.5,
-    "y": 935.4
-   },
-   "seat": {
-    "x": 500.1,
-    "y": 408.4
-   }
-  },
-  "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Sanvenero_500_-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Sanvenero_500_-3.jpg",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": true
- },
- {
-  "catalog_id": "d0b365e8-b13a-4c75-8286-c9f22d282988",
-  "lot": "lot121",
-  "label": "Husqvarna 701 Supermoto (2016)",
-  "base": "husqvarna-701-supermoto-2016-d0b3-8ebc1b4cdd27.webp",
-  "sha": "8ebc1b4cdd27fb294b48d139d13ce81f6f2dd5a3a0381fbb2c7c1dd0730a0749",
-  "points": {
-   "frontAxle": {
-    "x": 1253.4,
+    "x": 1274.2,
     "y": 784.3
    },
    "frontGround": {
-    "x": 1239.7,
-    "y": 943.7
+    "x": 1232.2,
+    "y": 941.3
    },
    "grip": {
-    "x": 971.9,
-    "y": 253.3
+    "x": 1072.7,
+    "y": 406.8
    },
    "peg": {
-    "x": 709.6,
-    "y": 737.9
+    "x": 588.1,
+    "y": 763.5
    },
    "rearAxle": {
-    "x": 353.0,
-    "y": 776.3
+    "x": 356.2,
+    "y": 779.5
    },
    "rearGround": {
-    "x": 362.1,
+    "x": 381.0,
     "y": 945.0
    },
    "seat": {
-    "x": 701.6,
-    "y": 410.0
+    "x": 546.5,
+    "y": 458.0
    }
   },
-  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Husqvarna_701_Supermoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Husqvarna_701_Supermoto.jpg",
-  "rights": "site_tiers_a_verifier",
-  "mirrored": false
- },
- {
-  "catalog_id": "e7a86f43-87b1-47cf-919d-3c28b335de1f",
-  "lot": "lot121",
-  "label": "Yamaha XT 500 (1990)",
-  "base": "yamaha-xt-500-1990-e7a8-1c61dc05a4b7.webp",
-  "sha": "1c61dc05a4b742fc940ab98d1b548ef5496a828b4d8ddd1ab7c896bac2e81e68",
-  "points": {
-   "frontAxle": {
-    "x": 1290.2,
-    "y": 741.1
-   },
-   "frontGround": {
-    "x": 1279.9,
-    "y": 945.0
-   },
-   "grip": {
-    "x": 895.2,
-    "y": 152.5
-   },
-   "peg": {
-    "x": 651.2,
-    "y": 735.9
-   },
-   "rearAxle": {
-    "x": 314.6,
-    "y": 739.5
-   },
-   "rearGround": {
-    "x": 347.2,
-    "y": 937.5
-   },
-   "seat": {
-    "x": 584.9,
-    "y": 389.2
-   }
-  },
-  "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yamaha_XT_500_%283%29.jpg/3840px-Yamaha_XT_500_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT_500_(3).jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Aprilia_AF1_125_FUTURA_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Aprilia_AF1_125_FUTURA_1990.jpg",
   "rights": "site_tiers_a_verifier",
   "mirrored": false
  }
