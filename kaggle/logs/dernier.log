@@ -17,14 +17,14 @@ Tesla T4, 15360 MiB
 Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
 
 Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
-/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-
-/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 cartes graphiques : 2
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
 
 [transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
@@ -44,136 +44,194 @@ There are modules in AutoencoderKLQwenImage that should be kept in float32: []. 
 
 /usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py:342: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
   warnings.warn(
-carte 0 : 12.2 Go occupés
+carte 0 : 12.0 Go occupés
 carte 1 : 5.8 Go occupés
 modèle prêt torch.bfloat16
-yamaha-mt-03-2005-7017 1 ÉCHEC 5s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
+mémoire GPU insuffisante en 1024 x 576 : essai plus petit
+mémoire GPU insuffisante en 896 x 512 : essai plus petit
+mémoire GPU insuffisante en 768 x 448 : essai plus petit
+yamaha-mt-03-2005-7017 1 ÉCHEC 32s OutOfMemoryError('CUDA out of memory. Tried to allocate 2.89 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.22 GiB is free. Including non-PyTorch memory, this process has 13.34 GiB memory in 
 Traceback (most recent call last):
-  File "/tmp/ipykernel_23/3116459152.py", line 42, in <cell line: 0>
+  File "/tmp/ipykernel_22/3116459152.py", line 42, in <cell line: 0>
     im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
-  File "/tmp/ipykernel_23/3116459152.py", line 16, in generate
+  File "/tmp/ipykernel_22/3116459152.py", line 23, in generate
+    raise last
+  File "/tmp/ipykernel_22/3116459152.py", line 16, in generate
     out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
     return func(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 742, in __call__
-    latents, image_latents = self.prepare_latents(
-                             ~~~~~~~~~~~~~~~~~~~~^
-        vae_images,
-        ^^^^^^^^^^^
-    ...<7 lines>...
-        latents,
-        ^^^^^^^^
-    )
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 816, in __call__
+    noise_pred = self.transformer(
+                 ~~~~~~~~~~~~~~~~^
+        hidden_states=latent_model_input,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        return_dict=False,
+        ^^^^^^^^^^^^^^^^^^
+    )[0]
     ^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 472, in prepare_latents
-    image_latents = self._encode_vae_image(image=image, generator=generator)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 430, in _encode_vae_image
-    image_latents = retrieve_latents(self.vae.encode(image), generator=generator, sample_mode="argmax")
-                                     ~~~~~~~~~~~~~~~^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/accelerate_utils.py", line 40, in wrapper
-    return method(self, *args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 834, in encode
-    h = self._encode(x)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 794, in _encode
-    return self.tiled_encode(x)
-           ~~~~~~~~~~~~~~~~~^^^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 950, in tiled_encode
-    tile = self.encoder(tile, feat_cache=self._enc_feat_map, feat_idx=self._enc_conv_idx)
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
     return forward_call(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 453, in forward
-    x = self.conv_in(x, feat_cache[idx])
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/peft_utils.py", line 352, in wrapper
+    result = forward_fn(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_qwenimage.py", line 963, in forward
+    encoder_hidden_states, hidden_states = block(
+                                           ~~~~~^
+        hidden_states=hidden_states,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        modulate_index=modulate_index,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
     return forward_call(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 82, in forward
-    return super().forward(x)
-           ~~~~~~~~~~~~~~~^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 723, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 718, in _conv_forward
-    return F.conv3d(
-           ~~~~~~~~^
-        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_qwenimage.py", line 712, in forward
+    attn_output = self.attn(
+        hidden_states=img_modulated,  # Image stream (will be processed as "sample")
+    ...<3 lines>...
+        **joint_attention_kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_processor.py", line 607, in forward
+    return self.processor(
+           ~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<3 lines>...
+        **cross_attention_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
     )
     ^
-RuntimeError: Input type (c10::BFloat16) and bias type (float) should be the same
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_qwenimage.py", line 560, in __call__
+    joint_hidden_states = dispatch_attention_fn(
+        joint_query,
+    ...<6 lines>...
+        parallel_config=self._parallel_config,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py", line 439, in dispatch_attention_fn
+    return backend_fn(**kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py", line 3850, in _native_attention
+    out = torch.nn.functional.scaled_dot_product_attention(
+        query=query,
+    ...<6 lines>...
+        enable_gqa=enable_gqa,
+    )
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.89 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.22 GiB is free. Including non-PyTorch memory, this process has 13.34 GiB memory in use. Of the allocated memory 13.04 GiB is allocated by PyTorch, and 180.08 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
 
 Traceback (most recent call last):
-  File "/tmp/ipykernel_23/3116459152.py", line 42, in <cell line: 0>
+  File "/tmp/ipykernel_22/3116459152.py", line 42, in <cell line: 0>
     im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
-  File "/tmp/ipykernel_23/3116459152.py", line 16, in generate
+  File "/tmp/ipykernel_22/3116459152.py", line 23, in generate
+    raise last
+  File "/tmp/ipykernel_22/3116459152.py", line 16, in generate
     out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
     return func(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 742, in __call__
-    latents, image_latents = self.prepare_latents(
-                             ~~~~~~~~~~~~~~~~~~~~^
-        vae_images,
-        ^^^^^^^^^^^
-    ...<7 lines>...
-        latents,
-        ^^^^^^^^
-    )
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 816, in __call__
+    noise_pred = self.transformer(
+                 ~~~~~~~~~~~~~~~~^
+        hidden_states=latent_model_input,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        return_dict=False,
+        ^^^^^^^^^^^^^^^^^^
+    )[0]
     ^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 472, in prepare_latents
-    image_latents = self._encode_vae_image(image=image, generator=generator)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 430, in _encode_vae_image
-    image_latents = retrieve_latents(self.vae.encode(image), generator=generator, sample_mode="argmax")
-                                     ~~~~~~~~~~~~~~~^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/accelerate_utils.py", line 40, in wrapper
-    return method(self, *args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 834, in encode
-    h = self._encode(x)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 794, in _encode
-    return self.tiled_encode(x)
-           ~~~~~~~~~~~~~~~~~^^^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 950, in tiled_encode
-    tile = self.encoder(tile, feat_cache=self._enc_feat_map, feat_idx=self._enc_conv_idx)
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
     return forward_call(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 453, in forward
-    x = self.conv_in(x, feat_cache[idx])
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/peft_utils.py", line 352, in wrapper
+    result = forward_fn(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_qwenimage.py", line 963, in forward
+    encoder_hidden_states, hidden_states = block(
+                                           ~~~~~^
+        hidden_states=hidden_states,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        modulate_index=modulate_index,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
     return forward_call(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 82, in forward
-    return super().forward(x)
-           ~~~~~~~~~~~~~~~^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 723, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 718, in _conv_forward
-    return F.conv3d(
-           ~~~~~~~~^
-        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_qwenimage.py", line 712, in forward
+    attn_output = self.attn(
+        hidden_states=img_modulated,  # Image stream (will be processed as "sample")
+    ...<3 lines>...
+        **joint_attention_kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_processor.py", line 607, in forward
+    return self.processor(
+           ~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<3 lines>...
+        **cross_attention_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
     )
     ^
-RuntimeError: Input type (c10::BFloat16) and bias type (float) should be the same
-yamaha-mt-03-2005-7017 2 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
-yamaha-tracer-900-2018-5bb5 1 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
-yamaha-tracer-900-2018-5bb5 2 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
-yamaha-yzf-r7-1999-1393 1 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
-yamaha-yzf-r7-1999-1393 2 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_qwenimage.py", line 560, in __call__
+    joint_hidden_states = dispatch_attention_fn(
+        joint_query,
+    ...<6 lines>...
+        parallel_config=self._parallel_config,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py", line 439, in dispatch_attention_fn
+    return backend_fn(**kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py", line 3850, in _native_attention
+    out = torch.nn.functional.scaled_dot_product_attention(
+        query=query,
+    ...<6 lines>...
+        enable_gqa=enable_gqa,
+    )
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.89 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.22 GiB is free. Including non-PyTorch memory, this process has 13.34 GiB memory in use. Of the allocated memory 13.04 GiB is allocated by PyTorch, and 180.08 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+mémoire GPU insuffisante en 1024 x 576 : essai plus petit
+mémoire GPU insuffisante en 896 x 512 : essai plus petit
+mémoire GPU insuffisante en 768 x 448 : essai plus petit
+yamaha-mt-03-2005-7017 2 ÉCHEC 31s OutOfMemoryError('CUDA out of memory. Tried to allocate 2.89 GiB. GPU 0 has a total capacity of 14.56 GiB of which 946.81 MiB is free. Including non-PyTorch memory, this process has 13.63 GiB memory i
+mémoire GPU insuffisante en 1024 x 576 : essai plus petit
+mémoire GPU insuffisante en 896 x 512 : essai plus petit
+mémoire GPU insuffisante en 768 x 448 : essai plus petit
+yamaha-tracer-900-2018-5bb5 1 ÉCHEC 33s OutOfMemoryError('CUDA out of memory. Tried to allocate 2.92 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.26 GiB is free. Including non-PyTorch memory, this process has 13.30 GiB memory in 
+mémoire GPU insuffisante en 1024 x 576 : essai plus petit
+mémoire GPU insuffisante en 896 x 512 : essai plus petit
+mémoire GPU insuffisante en 768 x 448 : essai plus petit
+yamaha-tracer-900-2018-5bb5 2 ÉCHEC 32s OutOfMemoryError('CUDA out of memory. Tried to allocate 2.92 GiB. GPU 0 has a total capacity of 14.56 GiB of which 906.81 MiB is free. Including non-PyTorch memory, this process has 13.67 GiB memory i
+mémoire GPU insuffisante en 1024 x 576 : essai plus petit
+mémoire GPU insuffisante en 896 x 512 : essai plus petit
+mémoire GPU insuffisante en 768 x 448 : essai plus petit
+yamaha-yzf-r7-1999-1393 1 ÉCHEC 32s OutOfMemoryError('CUDA out of memory. Tried to allocate 2.89 GiB. GPU 0 has a total capacity of 14.56 GiB of which 584.81 MiB is free. Including non-PyTorch memory, this process has 13.99 GiB memory i
+mémoire GPU insuffisante en 1024 x 576 : essai plus petit
+mémoire GPU insuffisante en 896 x 512 : essai plus petit
+mémoire GPU insuffisante en 768 x 448 : essai plus petit
+yamaha-yzf-r7-1999-1393 2 ÉCHEC 32s OutOfMemoryError('CUDA out of memory. Tried to allocate 2.89 GiB. GPU 0 has a total capacity of 14.56 GiB of which 202.81 MiB is free. Including non-PyTorch memory, this process has 14.36 GiB memory i
 Trop d'échecs dès le départ : arrêt (voir les messages ci-dessus)
 0 modèles générés
 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
@@ -181,6 +239,6 @@ Trop d'échecs dès le départ : arrêt (voir les messages ci-dessus)
 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
   text = re.sub(r'_', '\_', text) # Escape underscores in display text
 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
-[NbConvertApp] Writing 277315 bytes to __notebook__.ipynb
+[NbConvertApp] Writing 280243 bytes to __notebook__.ipynb
 [NbConvertApp] Converting notebook __notebook__.ipynb to html
-[NbConvertApp] Writing 528474 bytes to __results__.html
+[NbConvertApp] Writing 531012 bytes to __results__.html
