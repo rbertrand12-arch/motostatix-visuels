@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-xt-600-1990-d172",
+ "id": "d17216e2-10cb-4775-970b-5ad5a81eb45a",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Yamaha_XT600_-_instruments.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Yamaha_XT600_-_instruments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XT600_-_instruments.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

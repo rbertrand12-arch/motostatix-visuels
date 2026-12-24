@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-yzf-r6-1999-2f0f",
+ "id": "2f0fbf12-6f7d-4b96-922c-bcf8f5bbcb2d",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Yamaha_YZF-R6,_right_view.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Yamaha_YZF-R6%2C_right_view.jpg/3840px-Yamaha_YZF-R6%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF-R6,_right_view.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Yamaha_YZF-R6%2C_right_view.jpg/3840px-Yamaha_YZF-R6%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF-R6,_right_view.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
