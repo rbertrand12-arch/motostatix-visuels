@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-er-6f-2006-4e04",
+ "id": "4e0452ad-9a7c-477d-8243-649cb1f5f211",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Kawasaki_ER-6f,_red.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kawasaki_ER-6f%2C_red.jpg/3840px-Kawasaki_ER-6f%2C_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ER-6f,_red.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kawasaki_ER-6f%2C_red.jpg/3840px-Kawasaki_ER-6f%2C_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ER-6f,_red.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
