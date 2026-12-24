@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-zx600f-1995-ab7d",
+ "id": "ab7df914-b3dc-43f6-b623-a031d2851faf",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-6R_ZX600F_Front_1995_1997.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kawasaki_Ninja_ZX-6R_ZX600F_Front_1995_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-6R_ZX600F_Front_1995_1997.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kawasaki_Ninja_ZX-6R_ZX600F_Front_1995_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-6R_ZX600F_Front_1995_1997.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

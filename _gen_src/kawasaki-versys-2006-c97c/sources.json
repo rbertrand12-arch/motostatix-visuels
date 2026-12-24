@@ -1,0 +1,20 @@
+{
+ "slug": "kawasaki-versys-2006-c97c",
+ "id": "c97c13ad-f600-4fe6-9750-67a97ffac6f5",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Kawasaki_Versys_1000_(1).jpg"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kawasaki_Versys_1000_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Versys_1000_(1).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

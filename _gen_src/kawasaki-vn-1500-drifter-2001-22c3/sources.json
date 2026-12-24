@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-vn-1500-drifter-2001-22c3",
+ "id": "22c3b45b-950f-4bf7-9aac-e098e1577b77",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Kawasaki_VN_1500_Drifter_DSCF0364.JPG"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kawasaki_VN_1500_Drifter_DSCF0364.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_VN_1500_Drifter_DSCF0364.JPG",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kawasaki_VN_1500_Drifter_DSCF0364.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_VN_1500_Drifter_DSCF0364.JPG",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
