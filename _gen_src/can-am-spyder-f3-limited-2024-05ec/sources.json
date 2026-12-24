@@ -1,0 +1,30 @@
+{
+ "slug": "can-am-spyder-f3-limited-2024-05ec",
+ "id": "05ec9a42-398b-4aca-8e12-db48495bfe71",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Can-Am_Spyder_F3_Limited_-_02.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Can-Am_Spyder_F3_Limited_-_02.jpg/3840px-Can-Am_Spyder_F3_Limited_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Can-Am_Spyder_F3_Limited_-_02.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Can-Am_Spyder_F3_Limited_-_02.jpg/3840px-Can-Am_Spyder_F3_Limited_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Can-Am_Spyder_F3_Limited_-_02.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
