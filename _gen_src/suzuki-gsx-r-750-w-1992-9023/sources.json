@@ -1,0 +1,30 @@
+{
+ "slug": "suzuki-gsx-r-750-w-1992-9023",
+ "id": "90239488-a427-4d6a-9c12-f57156afd891",
+ "pages": [
+  "https://fr.wikipedia.org/wiki/Suzuki_GSX-R_750"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Suzuki_GSX-R_750",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Suzuki_GSX-R_750",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
