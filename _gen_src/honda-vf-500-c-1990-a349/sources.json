@@ -1,0 +1,30 @@
+{
+ "slug": "honda-vf-500-c-1990-a349",
+ "id": "a349a3f4-b378-4730-b9ae-9ab06fdfb1da",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Honda_VF_500_C_(V30_Magna).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Honda_VF_500_C_%28V30_Magna%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VF_500_C_(V30_Magna).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Honda_VF_500_C_%28V30_Magna%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VF_500_C_(V30_Magna).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

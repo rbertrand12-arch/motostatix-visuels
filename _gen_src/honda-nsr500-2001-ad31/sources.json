@@ -1,0 +1,30 @@
+{
+ "slug": "honda-nsr500-2001-ad31",
+ "id": "ad31a562-7636-4147-8688-dbc8024e6e44",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:1999_Honda_NSR500_of_Mick_Doohan.jpeg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/1999_Honda_NSR500_of_Mick_Doohan.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1999_Honda_NSR500_of_Mick_Doohan.jpeg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/1999_Honda_NSR500_of_Mick_Doohan.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1999_Honda_NSR500_of_Mick_Doohan.jpeg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
