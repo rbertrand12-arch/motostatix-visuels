@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-cygnus-x-2007-e27c",
+ "id": "e27c0cde-aef6-4f55-885e-6207a2341ba0",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Yamaha_Cygnus-X_in_Ximending_20120714.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
