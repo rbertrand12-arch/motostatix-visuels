@@ -1,0 +1,30 @@
+{
+ "slug": "honda-ntv-650-1990-d6e8",
+ "id": "d6e8c7e8-2f54-4425-bb36-63fd5cc7901f",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Honda_NTV650_Motorcycle_(1993)_Right_Side_(14584743598).png"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Honda_NTV650_Motorcycle_%281993%29_Right_Side_%2814584743598%29.png/3840px-Honda_NTV650_Motorcycle_%281993%29_Right_Side_%2814584743598%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_NTV650_Motorcycle_(1993)_Right_Side_(14584743598).png",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Honda_NTV650_Motorcycle_%281993%29_Right_Side_%2814584743598%29.png/3840px-Honda_NTV650_Motorcycle_%281993%29_Right_Side_%2814584743598%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_NTV650_Motorcycle_(1993)_Right_Side_(14584743598).png",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

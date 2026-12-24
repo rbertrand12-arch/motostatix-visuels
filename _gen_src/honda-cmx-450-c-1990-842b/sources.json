@@ -1,0 +1,20 @@
+{
+ "slug": "honda-cmx-450-c-1990-842b",
+ "id": "842bf251-c976-4b5a-9d6f-42c3d8236a1c",
+ "pages": [
+  "https://it.wikipedia.org/wiki/Honda_CB_450"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Honda_450cc_Black_Bomber_-_Flickr_-_mick_-_Lumix.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_CB_450",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}
