@@ -1,7 +1,7 @@
 {
- "recolte": false,
+ "recolte": true,
  "lance": "2026-12-24 15:07 UTC",
  "dernier_statut": "complete",
- "dernier_bilan": 0,
- "fin": "2026-12-24 15:05 UTC"
+ "dernier_bilan": 172,
+ "fin": "2026-12-24 23:16 UTC"
 }
