@@ -44,73 +44,31 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 carte 0 : 12.0 Go occupés
 carte 1 : 5.8 Go occupés
 modèle prêt torch.float16
-yamaha-mt-03-2005-7017 1 ÉCHEC RuntimeError('indices should be either on cpu or on the same device as the indexed tensor (cuda:1)')
+/usr/local/lib/python3.13/dist-packages/diffusers/image_processor.py:143: RuntimeWarning: invalid value encountered in cast
+  images = (images * 255).round().astype("uint8")
 Traceback (most recent call last):
   File "/tmp/ipykernel_23/1047621362.py", line 41, in <cell line: 0>
     t = time.time(); im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
                           ~~~~~~~~^^^^^^^^^^^
-  File "/tmp/ipykernel_23/1047621362.py", line 16, in generate
-    out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
-          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-               height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
-    return func(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 720, in __call__
-    prompt_embeds, prompt_embeds_mask = self.encode_prompt(
-                                        ~~~~~~~~~~~~~~~~~~^
-        image=condition_images,
-        ^^^^^^^^^^^^^^^^^^^^^^^
-    ...<5 lines>...
-        max_sequence_length=max_sequence_length,
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 317, in encode_prompt
-    prompt_embeds, prompt_embeds_mask = self._get_qwen_prompt_embeds(prompt, image, device)
-                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 270, in _get_qwen_prompt_embeds
-    split_hidden_states = self._extract_masked_hidden(hidden_states, model_inputs["attention_mask"])
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 223, in _extract_masked_hidden
-    selected = hidden_states[bool_mask]
-               ~~~~~~~~~~~~~^^^^^^^^^^^
-RuntimeError: indices should be either on cpu or on the same device as the indexed tensor (cuda:1)
+  File "/tmp/ipykernel_23/1047621362.py", line 26, in generate
+    raise RuntimeError("image vide")
+RuntimeError: image vide
 
+/usr/local/lib/python3.13/dist-packages/diffusers/image_processor.py:143: RuntimeWarning: invalid value encountered in cast
+  images = (images * 255).round().astype("uint8")
 Traceback (most recent call last):
   File "/tmp/ipykernel_23/1047621362.py", line 41, in <cell line: 0>
     t = time.time(); im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
                           ~~~~~~~~^^^^^^^^^^^
-  File "/tmp/ipykernel_23/1047621362.py", line 16, in generate
-    out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
-          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-               height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
-    return func(*args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 720, in __call__
-    prompt_embeds, prompt_embeds_mask = self.encode_prompt(
-                                        ~~~~~~~~~~~~~~~~~~^
-        image=condition_images,
-        ^^^^^^^^^^^^^^^^^^^^^^^
-    ...<5 lines>...
-        max_sequence_length=max_sequence_length,
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 317, in encode_prompt
-    prompt_embeds, prompt_embeds_mask = self._get_qwen_prompt_embeds(prompt, image, device)
-                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 270, in _get_qwen_prompt_embeds
-    split_hidden_states = self._extract_masked_hidden(hidden_states, model_inputs["attention_mask"])
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 223, in _extract_masked_hidden
-    selected = hidden_states[bool_mask]
-               ~~~~~~~~~~~~~^^^^^^^^^^^
-RuntimeError: indices should be either on cpu or on the same device as the indexed tensor (cuda:1)
-yamaha-mt-03-2005-7017 2 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
-yamaha-tracer-900-2018-5bb5 1 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
-yamaha-tracer-900-2018-5bb5 2 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
-yamaha-yzf-r7-1999-1393 1 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
-yamaha-yzf-r7-1999-1393 2 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
+  File "/tmp/ipykernel_23/1047621362.py", line 26, in generate
+    raise RuntimeError("image vide")
+RuntimeError: image vide
+yamaha-mt-03-2005-7017 1 ÉCHEC RuntimeError('image vide')
+yamaha-mt-03-2005-7017 2 ÉCHEC RuntimeError('image vide')
+yamaha-tracer-900-2018-5bb5 1 ÉCHEC RuntimeError('image vide')
+yamaha-tracer-900-2018-5bb5 2 ÉCHEC RuntimeError('image vide')
+yamaha-yzf-r7-1999-1393 1 ÉCHEC RuntimeError('image vide')
+yamaha-yzf-r7-1999-1393 2 ÉCHEC RuntimeError('image vide')
 Trop d'échecs dès le départ : arrêt (voir les messages ci-dessus)
 0 modèles générés
 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
@@ -118,6 +76,6 @@ Trop d'échecs dès le départ : arrêt (voir les messages ci-dessus)
 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
   text = re.sub(r'_', '\_', text) # Escape underscores in display text
 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
-[NbConvertApp] Writing 274860 bytes to __notebook__.ipynb
+[NbConvertApp] Writing 272473 bytes to __notebook__.ipynb
 [NbConvertApp] Converting notebook __notebook__.ipynb to html
-[NbConvertApp] Writing 523846 bytes to __results__.html
+[NbConvertApp] Writing 523808 bytes to __results__.html
