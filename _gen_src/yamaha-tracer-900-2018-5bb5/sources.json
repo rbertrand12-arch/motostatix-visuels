@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-tracer-900-2018-5bb5",
+ "id": "5bb52f37-0bff-49a9-aa58-b7cb5a6583ba",
+ "pages": [
+  "https://motonomics.com/simulator.php"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://motonomics.com/img/bikes/Yamaha_Tracer900_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://motonomics.com/img/bikes/Yamaha_Tracer900_2018.jpg",
+   "page": "https://motonomics.com/simulator.php",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
