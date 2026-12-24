@@ -1,0 +1,30 @@
+{
+ "slug": "triumph-rocket-iii-classic-2006-cedd",
+ "id": "cedd33b5-18f4-4221-8f90-cbdcc9189d58",
+ "pages": [
+  "https://en.wikipedia.org/wiki/BSA_Rocket_3/Triumph_Trident"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Triumph_Trident_T150_%281969%29_-_14499517602.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BSA_Rocket_3/Triumph_Trident",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Triumph_Trident_T150_%281969%29_-_14499517602.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BSA_Rocket_3/Triumph_Trident",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
