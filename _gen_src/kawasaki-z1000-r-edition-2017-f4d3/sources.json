@@ -1,0 +1,20 @@
+{
+ "slug": "kawasaki-z1000-r-edition-2017-f4d3",
+ "id": "f4d3c827-5ca1-4e51-a6b2-bf34e0009ad6",
+ "pages": [
+  "https://it.wikipedia.org/wiki/Kawasaki_Z_1000"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kawasaki_Z1000_-_modified_turn_signals.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Z_1000",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

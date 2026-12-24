@@ -1,0 +1,20 @@
+{
+ "slug": "kawasaki-z-1000-r-1990-0646",
+ "id": "06469483-fd63-4a6d-afec-147954331b18",
+ "pages": [
+  "https://it.wikipedia.org/wiki/Kawasaki_Z1000"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Kawasaki_Z1000_%281977%29_-_15344712220.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Z1000",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
