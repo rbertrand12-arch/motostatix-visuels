@@ -34,7 +34,8 @@ def save_etat(e, msg):
 
 
 def commit_main(msg):
-    sh(f'cd {ROOT} && git add kaggle/etat.json kaggle/logs && git commit -q -m "{msg}" '
+    LOGS.mkdir(exist_ok=True); (LOGS / ".keep").touch()
+    sh(f'cd {ROOT} && git add -A kaggle/etat.json kaggle/logs && git commit -q -m "{msg}" '
        f'&& (git pull -q --rebase origin main || true) && git push -q origin HEAD:main')
 
 
@@ -106,7 +107,7 @@ def main():
     st = status()
     if st in ("running", "queued"):
         print("Le notebook tourne encore."); return
-    if st in ("complete", "error", "cancel") and not e.get("recolte", True):
+    if st in ("complete", "error", "cancel") and not e.get("recolte", False):
         n = harvest(st)
         e.update(recolte=True, dernier_statut=st, dernier_bilan=n, fin=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()))
         save_etat(e, f"Kaggle : session terminée ({st}, {n} modèles)")
