@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-ninja-zx-7rr-1996-6303",
+ "id": "6303bfa9-90ae-44b5-bb3b-7a57a2e7640d",
+ "pages": [
+  "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-7R"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kawasaki_Ninja_ZX-7R_-_003_-_Flickr_-_mick_-_Lumix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-7R",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kawasaki_Ninja_ZX-7R_-_003_-_Flickr_-_mick_-_Lumix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-7R",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

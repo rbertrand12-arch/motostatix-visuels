@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-vn-1500-a-1990-0095",
+ "id": "00952c87-51f5-4211-b736-697e4a8a8863",
+ "pages": [
+  "https://en.wikipedia.org/wiki/Kawasaki_Vulcan_1500_Drifter"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kawasaki_VN_1500_Drifter_DSCF3971.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Vulcan_1500_Drifter",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kawasaki_VN_1500_Drifter_DSCF3971.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Vulcan_1500_Drifter",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

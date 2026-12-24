@@ -1,0 +1,20 @@
+{
+ "slug": "honda-vt-800-c-1990-ee7c",
+ "id": "ee7c1565-9270-4e77-94f6-b2a2f5cd8595",
+ "pages": [
+  "https://it.wikipedia.org/wiki/Honda_VFR_800"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/2000_VFR800Fi-Y_with_touring_screen.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Honda_VFR_800",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
