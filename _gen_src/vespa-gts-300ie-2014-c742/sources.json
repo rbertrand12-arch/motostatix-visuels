@@ -1,0 +1,20 @@
+{
+ "slug": "vespa-gts-300ie-2014-c742",
+ "id": "c7429af6-d64d-4c62-a813-fbe570732f5e",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Vespa_GTS_300ie.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Vespa_GTS_300ie.jpg/3840px-Vespa_GTS_300ie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vespa_GTS_300ie.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

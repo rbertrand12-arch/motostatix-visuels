@@ -1,0 +1,30 @@
+{
+ "slug": "triumph-t509-1997-8d27",
+ "id": "8d2752fb-2db4-40b0-88a4-7bb0ec8db578",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:The_frontview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_frontview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_frontview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Triumph_T509_Speed_Triple_in_Mission%EF%BC%9AImpossible_2.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

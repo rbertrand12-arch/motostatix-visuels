@@ -1,0 +1,30 @@
+{
+ "slug": "triumph-tiger-1200-2010-1e89",
+ "id": "1e8943e8-a395-4cf3-9319-1cf9a6a9808f",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1200_XRt_(1).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Triumph_Tiger_1200_XRt_%281%29.jpg/3840px-Triumph_Tiger_1200_XRt_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1200_XRt_(1).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Triumph_Tiger_1200_XRt_%281%29.jpg/3840px-Triumph_Tiger_1200_XRt_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_1200_XRt_(1).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

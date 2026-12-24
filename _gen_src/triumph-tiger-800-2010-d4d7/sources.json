@@ -1,0 +1,30 @@
+{
+ "slug": "triumph-tiger-800-2010-d4d7",
+ "id": "d4d7dd4e-2ff9-4a2a-87c7-17dc82d391c8",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_800_MY_2012_side_view.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Triumph_Tiger_800_MY_2012_side_view.jpg/3840px-Triumph_Tiger_800_MY_2012_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_800_MY_2012_side_view.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Triumph_Tiger_800_MY_2012_side_view.jpg/3840px-Triumph_Tiger_800_MY_2012_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_800_MY_2012_side_view.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
