@@ -1,0 +1,30 @@
+{
+ "slug": "morbidelli-t1002v-2025-f8c9",
+ "id": "f8c97ac5-c359-43ea-9704-315cff950a54",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Morbidelli_T1002V_EICMA_2024.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Morbidelli_T1002V_EICMA_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Morbidelli_T1002V_EICMA_2024.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Morbidelli_T1002V_EICMA_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Morbidelli_T1002V_EICMA_2024.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

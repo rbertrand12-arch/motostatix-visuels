@@ -1,0 +1,30 @@
+{
+ "slug": "mv-agusta-f4-1000-s-2004-333d",
+ "id": "333d3c35-3c42-4997-90e5-eb82e58c12f1",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:MV_Agusta_F4_1000_S_1_1.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/MV_Agusta_F4_1000_S_1_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_F4_1000_S_1_1.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/MV_Agusta_F4_1000_S_1_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_F4_1000_S_1_1.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

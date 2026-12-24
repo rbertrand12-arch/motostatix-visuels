@@ -1,0 +1,30 @@
+{
+ "slug": "mv-agusta-rivale-800-2014-fc05",
+ "id": "fc05325b-93ee-4f25-8417-21e91a90b993",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:MV_Agusta_-_Rivale_800_%22urban_camo%22_Special_Edition_(10759920586).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/MV_Agusta_-_Rivale_800_%22urban_camo%22_Special_Edition_%2810759920586%29.jpg/3840px-MV_Agusta_-_Rivale_800_%22urban_camo%22_Special_Edition_%2810759920586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_-_Rivale_800_%22urban_camo%22_Special_Edition_(10759920586).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/MV_Agusta_-_Rivale_800_%22urban_camo%22_Special_Edition_%2810759920586%29.jpg/3840px-MV_Agusta_-_Rivale_800_%22urban_camo%22_Special_Edition_%2810759920586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_-_Rivale_800_%22urban_camo%22_Special_Edition_(10759920586).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

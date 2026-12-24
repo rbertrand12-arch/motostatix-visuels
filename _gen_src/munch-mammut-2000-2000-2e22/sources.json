@@ -1,0 +1,30 @@
+{
+ "slug": "munch-mammut-2000-2000-2e22",
+ "id": "2e22c909-5b3d-4570-80e4-af832058d702",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:M%C3%BCnch_Mammut_2000,_Prototype_(37400128120).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/M%C3%BCnch_Mammut_2000%2C_Prototype_%2837400128120%29.jpg/3840px-M%C3%BCnch_Mammut_2000%2C_Prototype_%2837400128120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnch_Mammut_2000,_Prototype_(37400128120).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/M%C3%BCnch_Mammut_2000%2C_Prototype_%2837400128120%29.jpg/3840px-M%C3%BCnch_Mammut_2000%2C_Prototype_%2837400128120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnch_Mammut_2000,_Prototype_(37400128120).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "mv-agusta-f3-800-2013-037b",
+ "id": "037be6dd-a8e8-40da-94fc-34d8dbf3dcdf",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:MV_Agusta_-_F3_800_Special_Edition_%22Ago%22_(10759967754).jpg"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/MV_Agusta_-_F3_800_Special_Edition_%22Ago%22_%2810759967754%29.jpg/3840px-MV_Agusta_-_F3_800_Special_Edition_%22Ago%22_%2810759967754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_-_F3_800_Special_Edition_%22Ago%22_(10759967754).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

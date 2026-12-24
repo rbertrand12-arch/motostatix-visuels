@@ -1,0 +1,20 @@
+{
+ "slug": "peugeot-xp400-2023-5694",
+ "id": "56942d30-c2cd-420a-8fd9-60bc2239da3b",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Peugeot_XP400_2023.jpg"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Peugeot_XP400_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_XP400_2023.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

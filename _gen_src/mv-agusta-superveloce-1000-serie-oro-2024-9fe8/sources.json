@@ -1,0 +1,30 @@
+{
+ "slug": "mv-agusta-superveloce-1000-serie-oro-2024-9fe8",
+ "id": "9fe8fb13-ba10-4a20-8f48-4a12c4999cb2",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:MV_AGUSTA_SUPERVELOCE_1000_SERIE_ORO_(2024).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/MV_AGUSTA_SUPERVELOCE_1000_SERIE_ORO_%282024%29.jpg/3840px-MV_AGUSTA_SUPERVELOCE_1000_SERIE_ORO_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_AGUSTA_SUPERVELOCE_1000_SERIE_ORO_(2024).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/MV_AGUSTA_SUPERVELOCE_1000_SERIE_ORO_%282024%29.jpg/3840px-MV_AGUSTA_SUPERVELOCE_1000_SERIE_ORO_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_AGUSTA_SUPERVELOCE_1000_SERIE_ORO_(2024).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
