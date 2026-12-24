@@ -1,0 +1,123 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.[0m[31m
+[0mname, memory.total [MiB]
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB
+56 lots, 768 modèles à générer
+Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
+
+Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
+cartes graphiques : 2
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
+
+[transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py:342: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py:342: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
+  warnings.warn(
+carte 0 : 12.0 Go occupés
+carte 1 : 5.8 Go occupés
+modèle prêt torch.float16
+yamaha-mt-03-2005-7017 1 ÉCHEC RuntimeError('indices should be either on cpu or on the same device as the indexed tensor (cuda:1)')
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/1047621362.py", line 41, in <cell line: 0>
+    t = time.time(); im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
+                          ~~~~~~~~^^^^^^^^^^^
+  File "/tmp/ipykernel_23/1047621362.py", line 16, in generate
+    out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 720, in __call__
+    prompt_embeds, prompt_embeds_mask = self.encode_prompt(
+                                        ~~~~~~~~~~~~~~~~~~^
+        image=condition_images,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        max_sequence_length=max_sequence_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 317, in encode_prompt
+    prompt_embeds, prompt_embeds_mask = self._get_qwen_prompt_embeds(prompt, image, device)
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 270, in _get_qwen_prompt_embeds
+    split_hidden_states = self._extract_masked_hidden(hidden_states, model_inputs["attention_mask"])
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 223, in _extract_masked_hidden
+    selected = hidden_states[bool_mask]
+               ~~~~~~~~~~~~~^^^^^^^^^^^
+RuntimeError: indices should be either on cpu or on the same device as the indexed tensor (cuda:1)
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/1047621362.py", line 41, in <cell line: 0>
+    t = time.time(); im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
+                          ~~~~~~~~^^^^^^^^^^^
+  File "/tmp/ipykernel_23/1047621362.py", line 16, in generate
+    out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 720, in __call__
+    prompt_embeds, prompt_embeds_mask = self.encode_prompt(
+                                        ~~~~~~~~~~~~~~~~~~^
+        image=condition_images,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        max_sequence_length=max_sequence_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 317, in encode_prompt
+    prompt_embeds, prompt_embeds_mask = self._get_qwen_prompt_embeds(prompt, image, device)
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 270, in _get_qwen_prompt_embeds
+    split_hidden_states = self._extract_masked_hidden(hidden_states, model_inputs["attention_mask"])
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 223, in _extract_masked_hidden
+    selected = hidden_states[bool_mask]
+               ~~~~~~~~~~~~~^^^^^^^^^^^
+RuntimeError: indices should be either on cpu or on the same device as the indexed tensor (cuda:1)
+yamaha-mt-03-2005-7017 2 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
+yamaha-tracer-900-2018-5bb5 1 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
+yamaha-tracer-900-2018-5bb5 2 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
+yamaha-yzf-r7-1999-1393 1 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
+yamaha-yzf-r7-1999-1393 2 ÉCHEC AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more informa
+Trop d'échecs dès le départ : arrêt (voir les messages ci-dessus)
+0 modèles générés
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 274860 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 523846 bytes to __results__.html
