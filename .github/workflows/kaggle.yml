@@ -1,0 +1,41 @@
+name: Visuels - génération Kaggle pilotée
+
+on:
+  push:
+    branches: [main]
+    paths: ["kaggle/kernel/**", "kaggle/pilote.py", "kaggle/relancer"]
+  schedule:
+    - cron: "41 * * * *"      # toutes les heures : récupère les vues dès qu'une session est finie
+  workflow_dispatch:
+
+concurrency:
+  group: kaggle-pilote
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pilote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q "kaggle>=1.7"
+      - name: Piloter Kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          GH_PUSH: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          [ -n "$KAGGLE_API_TOKEN" ] || unset KAGGLE_API_TOKEN
+          [ -n "$KAGGLE_KEY" ] || unset KAGGLE_KEY
+          git config user.name motostatix-bot
+          git config user.email bot@users.noreply.github.com
+          python3 kaggle/pilote.py
