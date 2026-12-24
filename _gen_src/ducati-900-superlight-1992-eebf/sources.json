@@ -1,0 +1,20 @@
+{
+ "slug": "ducati-900-superlight-1992-eebf",
+ "id": "eebf9096-189d-485e-adfd-dc196317126d",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Ducati_900_Superlight.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ducati_900_Superlight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_900_Superlight.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}
