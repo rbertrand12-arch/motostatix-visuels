@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-yzf-r7-1999-1393",
+ "id": "1393ed44-b8ca-4313-b3d6-bf6429212330",
+ "pages": [
+  "https://www.motorcycle-specs.net/make/yamaha/yzf-r7/2022"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2022-yamaha-yzf-r7-22fb7d3b-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/yamaha/yzf-r7/2022",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motorcycle-specs.net/SpecImages/2022-yamaha-yzf-r7-22fb7d3b-lg.webp",
+   "page": "https://www.motorcycle-specs.net/make/yamaha/yzf-r7/2022",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
