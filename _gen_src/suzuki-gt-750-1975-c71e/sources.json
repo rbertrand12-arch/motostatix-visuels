@@ -1,0 +1,20 @@
+{
+ "slug": "suzuki-gt-750-1975-c71e",
+ "id": "c71e7fa9-dd82-4819-ac58-d65af24f6ef2",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Suzuki_GT_750_S_Vallelunga.jpg"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Suzuki_GT_750_S_Vallelunga.jpg/3840px-Suzuki_GT_750_S_Vallelunga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GT_750_S_Vallelunga.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

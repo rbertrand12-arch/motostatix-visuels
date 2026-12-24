@@ -1,0 +1,30 @@
+{
+ "slug": "suzuki-dr-z400s-2000-643d",
+ "id": "643df630-ac18-4f71-b07c-12ee38e60733",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Suzuki_DR-Z400S_itansha_20110814_2.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suzuki_DR-Z400S_itansha_20110814_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_DR-Z400S_itansha_20110814_2.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suzuki_DR-Z400S_itansha_20110814_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_DR-Z400S_itansha_20110814_2.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
