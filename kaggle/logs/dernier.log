@@ -17,14 +17,14 @@ Tesla T4, 15360 MiB
 Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
 
 Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 cartes graphiques : 2
-/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-
-/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
 
 [transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
@@ -36,39 +36,144 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 
 /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
   deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+There are modules in AutoencoderKLQwenImage that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+There are modules in AutoencoderKLQwenImage that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
 /usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py:342: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
   warnings.warn(
 
 /usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py:342: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!
   warnings.warn(
-carte 0 : 12.0 Go occupés
+carte 0 : 12.2 Go occupés
 carte 1 : 5.8 Go occupés
-modèle prêt torch.float16
-/usr/local/lib/python3.13/dist-packages/diffusers/image_processor.py:143: RuntimeWarning: invalid value encountered in cast
-  images = (images * 255).round().astype("uint8")
+modèle prêt torch.bfloat16
+yamaha-mt-03-2005-7017 1 ÉCHEC 5s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
 Traceback (most recent call last):
-  File "/tmp/ipykernel_23/1047621362.py", line 41, in <cell line: 0>
-    t = time.time(); im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
-                          ~~~~~~~~^^^^^^^^^^^
-  File "/tmp/ipykernel_23/1047621362.py", line 26, in generate
-    raise RuntimeError("image vide")
-RuntimeError: image vide
+  File "/tmp/ipykernel_23/3116459152.py", line 42, in <cell line: 0>
+    im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
+  File "/tmp/ipykernel_23/3116459152.py", line 16, in generate
+    out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 742, in __call__
+    latents, image_latents = self.prepare_latents(
+                             ~~~~~~~~~~~~~~~~~~~~^
+        vae_images,
+        ^^^^^^^^^^^
+    ...<7 lines>...
+        latents,
+        ^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 472, in prepare_latents
+    image_latents = self._encode_vae_image(image=image, generator=generator)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 430, in _encode_vae_image
+    image_latents = retrieve_latents(self.vae.encode(image), generator=generator, sample_mode="argmax")
+                                     ~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/accelerate_utils.py", line 40, in wrapper
+    return method(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 834, in encode
+    h = self._encode(x)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 794, in _encode
+    return self.tiled_encode(x)
+           ~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 950, in tiled_encode
+    tile = self.encoder(tile, feat_cache=self._enc_feat_map, feat_idx=self._enc_conv_idx)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 453, in forward
+    x = self.conv_in(x, feat_cache[idx])
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 82, in forward
+    return super().forward(x)
+           ~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 723, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 718, in _conv_forward
+    return F.conv3d(
+           ~~~~~~~~^
+        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: Input type (c10::BFloat16) and bias type (float) should be the same
 
-/usr/local/lib/python3.13/dist-packages/diffusers/image_processor.py:143: RuntimeWarning: invalid value encountered in cast
-  images = (images * 255).round().astype("uint8")
 Traceback (most recent call last):
-  File "/tmp/ipykernel_23/1047621362.py", line 41, in <cell line: 0>
-    t = time.time(); im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
-                          ~~~~~~~~^^^^^^^^^^^
-  File "/tmp/ipykernel_23/1047621362.py", line 26, in generate
-    raise RuntimeError("image vide")
-RuntimeError: image vide
-yamaha-mt-03-2005-7017 1 ÉCHEC RuntimeError('image vide')
-yamaha-mt-03-2005-7017 2 ÉCHEC RuntimeError('image vide')
-yamaha-tracer-900-2018-5bb5 1 ÉCHEC RuntimeError('image vide')
-yamaha-tracer-900-2018-5bb5 2 ÉCHEC RuntimeError('image vide')
-yamaha-yzf-r7-1999-1393 1 ÉCHEC RuntimeError('image vide')
-yamaha-yzf-r7-1999-1393 2 ÉCHEC RuntimeError('image vide')
+  File "/tmp/ipykernel_23/3116459152.py", line 42, in <cell line: 0>
+    im = generate(src, seed); im.save(f"{dst}/{k:02d}.jpg", quality=95)
+  File "/tmp/ipykernel_23/3116459152.py", line 16, in generate
+    out = pipe(image=[img], prompt=PROMPT, true_cfg_scale=1.0, num_inference_steps=4,
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               height=h, width=w, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 742, in __call__
+    latents, image_latents = self.prepare_latents(
+                             ~~~~~~~~~~~~~~~~~~~~^
+        vae_images,
+        ^^^^^^^^^^^
+    ...<7 lines>...
+        latents,
+        ^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 472, in prepare_latents
+    image_latents = self._encode_vae_image(image=image, generator=generator)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py", line 430, in _encode_vae_image
+    image_latents = retrieve_latents(self.vae.encode(image), generator=generator, sample_mode="argmax")
+                                     ~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/accelerate_utils.py", line 40, in wrapper
+    return method(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 834, in encode
+    h = self._encode(x)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 794, in _encode
+    return self.tiled_encode(x)
+           ~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 950, in tiled_encode
+    tile = self.encoder(tile, feat_cache=self._enc_feat_map, feat_idx=self._enc_conv_idx)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 453, in forward
+    x = self.conv_in(x, feat_cache[idx])
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 82, in forward
+    return super().forward(x)
+           ~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 723, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 718, in _conv_forward
+    return F.conv3d(
+           ~~~~~~~~^
+        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: Input type (c10::BFloat16) and bias type (float) should be the same
+yamaha-mt-03-2005-7017 2 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
+yamaha-tracer-900-2018-5bb5 1 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
+yamaha-tracer-900-2018-5bb5 2 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
+yamaha-yzf-r7-1999-1393 1 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
+yamaha-yzf-r7-1999-1393 2 ÉCHEC 2s RuntimeError('Input type (c10::BFloat16) and bias type (float) should be the same')
 Trop d'échecs dès le départ : arrêt (voir les messages ci-dessus)
 0 modèles générés
 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
@@ -76,6 +181,6 @@ Trop d'échecs dès le départ : arrêt (voir les messages ci-dessus)
 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
   text = re.sub(r'_', '\_', text) # Escape underscores in display text
 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
-[NbConvertApp] Writing 272473 bytes to __notebook__.ipynb
+[NbConvertApp] Writing 277315 bytes to __notebook__.ipynb
 [NbConvertApp] Converting notebook __notebook__.ipynb to html
-[NbConvertApp] Writing 523808 bytes to __results__.html
+[NbConvertApp] Writing 528474 bytes to __results__.html
