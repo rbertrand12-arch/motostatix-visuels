@@ -1,0 +1,58 @@
+{
+ "moto_id": "fcbd44fa-0f52-433c-b92c-8da5cee8e0d4",
+ "slug": "yamaha-tdm850-1991-fcbd",
+ "file": "yamaha-tdm850-1991-fcbd--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b27e690f811ef1a551a88c3769f2150e5bde19dbaa15cceb9bbc72b49c71a27d",
+ "bytes": 109700,
+ "pixel_points": {
+  "peg": {
+   "x": 632.0,
+   "y": 780.7
+  },
+  "grip": {
+   "x": 903.6,
+   "y": 391.8
+  },
+  "seat": {
+   "x": 581.6,
+   "y": 520.6
+  },
+  "rearAxle": {
+   "x": 352.9,
+   "y": 803.6
+  },
+  "frontAxle": {
+   "x": 1178.6,
+   "y": 792.4
+  },
+  "rearGround": {
+   "x": 352.9,
+   "y": 938.3
+  },
+  "frontGround": {
+   "x": 1178.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9393939393939394,
+  "front_fit": 0.8378378378378378,
+  "rear_R": 134.6256000220883,
+  "front_R": 152.57568002503342
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-tdm850-1991-fcbd-01.png",
+ "n": 1,
+ "label": "Yamaha TDM850 (1991) — visuel généré",
+ "source_url": "https://www.cyclechaos.com/images/7/78/Yamaha-tdm850-1996-1999-0.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Yamaha_TDM850",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": true,
+ "score": 3.908,
+ "ratio": 1.0,
+ "generated": true
+}

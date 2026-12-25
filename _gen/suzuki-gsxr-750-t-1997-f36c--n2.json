@@ -1,0 +1,58 @@
+{
+ "moto_id": "f36cc678-4417-4de5-8a66-9630f93bbbb6",
+ "slug": "suzuki-gsxr-750-t-1997-f36c",
+ "file": "suzuki-gsxr-750-t-1997-f36c--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "66f39354bd5ae95201bbb389ac76934c5106e9cec6e9bb3321f16ab817f4bfad",
+ "bytes": 113602,
+ "pixel_points": {
+  "peg": {
+   "x": 639.8,
+   "y": 757.7
+  },
+  "grip": {
+   "x": 946.6,
+   "y": 318.4
+  },
+  "seat": {
+   "x": 582.9,
+   "y": 463.9
+  },
+  "rearAxle": {
+   "x": 324.5,
+   "y": 777.3
+  },
+  "frontAxle": {
+   "x": 1257.2,
+   "y": 777.3
+  },
+  "rearGround": {
+   "x": 324.5,
+   "y": 939.9
+  },
+  "frontGround": {
+   "x": 1257.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8571428571428571,
+  "front_fit": 0.9861111111111112,
+  "rear_R": 162.64892337874656,
+  "front_R": 167.7317022343324
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-gsxr-750-t-1997-f36c-02.png",
+ "n": 2,
+ "label": "Suzuki GSXR 750 T (1997) — visuel généré",
+ "source_url": "https://www.cyclechaos.com/images/thumb/8/86/Suzuki-GSXR-750-88.jpg/120px-Suzuki-GSXR-750-88.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": true,
+ "score": 3.92,
+ "ratio": 0.97,
+ "generated": true
+}
