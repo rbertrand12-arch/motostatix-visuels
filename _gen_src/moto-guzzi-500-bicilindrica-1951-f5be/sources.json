@@ -1,0 +1,30 @@
+{
+ "slug": "moto-guzzi-500-bicilindrica-1951-f5be",
+ "id": "f5beeb91-7a56-4243-aaec-f8fd4892c807",
+ "pages": [
+  "https://it.wikipedia.org/wiki/Moto_Guzzi_500_Bicilindrica"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Moto_Guzzi_500_GP_bicilindrica_%281951%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Moto_Guzzi_500_Bicilindrica",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Moto_Guzzi_500_GP_bicilindrica_%281951%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Moto_Guzzi_500_Bicilindrica",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

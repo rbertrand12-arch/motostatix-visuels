@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-vulcan-900-custom-2015-1a24",
+ "id": "1a2448c9-bab8-450c-8385-9c2b3817f5a8",
+ "pages": [
+  "https://fr.wikipedia.org/wiki/Kawasaki_Vulcan_900_Classic"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kawasaki_Vulcan_900_%2811498857165%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Kawasaki_Vulcan_900_Classic",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kawasaki_Vulcan_900_%2811498857165%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Kawasaki_Vulcan_900_Classic",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
