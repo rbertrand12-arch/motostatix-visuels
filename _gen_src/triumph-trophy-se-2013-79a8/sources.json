@@ -1,0 +1,30 @@
+{
+ "slug": "triumph-trophy-se-2013-79a8",
+ "id": "79a807fd-ace5-4e98-b803-3fb27014cc0a",
+ "pages": [
+  "https://www.motoplanete.com/triumph/4293/1200-TROPHY-2013/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motoplanete.com/triumph/triumph-1200-trophy-2013-fiche-1.jpg",
+   "page": "https://www.motoplanete.com/triumph/4293/1200-TROPHY-2013/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motoplanete.com/triumph/triumph-1200-trophy-2013-fiche-1.jpg",
+   "page": "https://www.motoplanete.com/triumph/4293/1200-TROPHY-2013/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
