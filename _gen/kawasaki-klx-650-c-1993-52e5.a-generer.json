@@ -1,0 +1,21 @@
+{
+ "id": "52e51ad6-fce7-4edb-a7d4-4b71f4518bfa",
+ "slug": "kawasaki-klx-650-c-1993-52e5",
+ "label": "Kawasaki KLX 650 C (1993)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kawasaki_Versys_2007_WP.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Versys_650",
+   "ratio": 1.0,
+   "score": 0.33
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kawasaki_Versys_2007_WP.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Versys_650",
+   "ratio": 1.0,
+   "score": -8.931
+  }
+ ]
+}

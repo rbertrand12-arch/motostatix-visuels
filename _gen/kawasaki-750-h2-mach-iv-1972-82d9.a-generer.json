@@ -1,0 +1,21 @@
+{
+ "id": "82d96080-e8e2-44f6-8354-962ab44eb855",
+ "slug": "kawasaki-750-h2-mach-iv-1972-82d9",
+ "label": "Kawasaki 750 H2 Mach IV (1972)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kawasaki_750_Mach_IV_H2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Kawasaki_750_H2",
+   "ratio": 0.97,
+   "score": 0.946
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kawasaki_750_Mach_IV_H2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Kawasaki_750_H2",
+   "ratio": 0.97,
+   "score": 0.042
+  }
+ ]
+}
