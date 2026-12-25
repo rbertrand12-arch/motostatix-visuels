@@ -1,0 +1,58 @@
+{
+ "moto_id": "37430b07-c819-4247-a3f3-b532a91f82b2",
+ "slug": "suzuki-gsx-r750r-1990-3743",
+ "file": "suzuki-gsx-r750r-1990-3743--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f0d0973b42b38dc699f88d203a78e9f0aef06810bcee2c0d464aedc208df4415",
+ "bytes": 76324,
+ "pixel_points": {
+  "peg": {
+   "x": 665.4,
+   "y": 729.4
+  },
+  "grip": {
+   "x": 937.0,
+   "y": 340.5
+  },
+  "seat": {
+   "x": 615.0,
+   "y": 469.3
+  },
+  "rearAxle": {
+   "x": 386.3,
+   "y": 745.1
+  },
+  "frontAxle": {
+   "x": 1212.0,
+   "y": 748.4
+  },
+  "rearGround": {
+   "x": 386.3,
+   "y": 941.7
+  },
+  "frontGround": {
+   "x": 1212.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9545454545454546,
+  "front_fit": 1.0,
+  "rear_R": 196.59611431797023,
+  "front_R": 196.59611431797023
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-gsx-r750r-1990-3743-01.png",
+ "n": 1,
+ "label": "Suzuki GSX-R750R (1990) — visuel généré",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/GSX-R750H.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+ "source_page": "https://it.wikipedia.org/wiki/Suzuki_GSX-R750",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": true,
+ "score": 4.036,
+ "ratio": 1.0,
+ "generated": true
+}

@@ -1,0 +1,21 @@
+{
+ "id": "33c30ace-c489-4090-8b02-9739780a1262",
+ "slug": "suzuki-address-125-2023-33c3",
+ "label": "Suzuki Address 125 (2023)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Japan-Mobility-Show-2025-RuinDig_2481.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Suzuki_Access_125",
+   "ratio": 0.97,
+   "score": -1.548
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Japan-Mobility-Show-2025-RuinDig_2481.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Suzuki_Access_125",
+   "ratio": 1.0,
+   "score": -2.493
+  }
+ ]
+}
