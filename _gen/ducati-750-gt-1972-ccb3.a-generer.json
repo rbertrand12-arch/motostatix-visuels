@@ -1,0 +1,21 @@
+{
+ "id": "ccb36584-57a9-45d2-b23d-2e9da337e6c6",
+ "slug": "ducati-750-gt-1972-ccb3",
+ "label": "Ducati 750 GT (1972)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ducati_750_GT_rosso_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_750_GT_rosso_r.jpg",
+   "ratio": 0.24,
+   "score": -2.741
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ducati_750_GT_rosso_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_750_GT_rosso_r.jpg",
+   "ratio": 0.97,
+   "score": -4.717
+  }
+ ]
+}

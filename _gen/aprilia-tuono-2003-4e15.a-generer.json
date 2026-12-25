@@ -1,0 +1,21 @@
+{
+ "id": "4e151022-22ff-441f-b410-a75072af7d59",
+ "slug": "aprilia-tuono-2003-4e15",
+ "label": "Aprilia TUONO (2003)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aprilia_Tuono_1000R_black.jpg/3840px-Aprilia_Tuono_1000R_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_1000R_black.jpg",
+   "ratio": 0.91,
+   "score": 1.179
+  },
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aprilia_Tuono_1000R_black.jpg/3840px-Aprilia_Tuono_1000R_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Tuono_1000R_black.jpg",
+   "ratio": 1.0,
+   "score": -6.298
+  }
+ ]
+}
