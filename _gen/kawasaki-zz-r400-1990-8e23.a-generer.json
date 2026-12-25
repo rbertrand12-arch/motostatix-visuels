@@ -1,0 +1,21 @@
+{
+ "id": "8e236912-7d2a-4086-ba14-a83a82f385e8",
+ "slug": "kawasaki-zz-r400-1990-8e23",
+ "label": "Kawasaki ZZ-R400 (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/ZZR400_N7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_ZZ-R400",
+   "ratio": 1.0,
+   "score": 0.101
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/ZZR400_N7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_ZZ-R400",
+   "ratio": 0.47,
+   "score": -1.836
+  }
+ ]
+}
