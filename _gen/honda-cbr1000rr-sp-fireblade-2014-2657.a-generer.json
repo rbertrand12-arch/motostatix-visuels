@@ -1,0 +1,21 @@
+{
+ "id": "26570c62-e847-4b3a-a533-dbfd83c6b7b9",
+ "slug": "honda-cbr1000rr-sp-fireblade-2014-2657",
+ "label": "Honda CBR1000RR SP Fireblade (2014)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2023_Honda_CBR1000RR-R_Fireblade_SP_30th_Anniversary_Edition_%2820241102%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_CBR1000RR",
+   "ratio": 0.7,
+   "score": 2.86
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2023_Honda_CBR1000RR-R_Fireblade_SP_30th_Anniversary_Edition_%2820241102%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Honda_CBR1000RR",
+   "ratio": 0.97,
+   "score": 2.491
+  }
+ ]
+}
