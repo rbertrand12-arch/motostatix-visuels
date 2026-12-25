@@ -1,0 +1,21 @@
+{
+ "id": "1eb666e1-f99f-4439-a02a-5c2895d6b338",
+ "slug": "kawasaki-vn800-classic-1996-1eb6",
+ "label": "Kawasaki VN800 Classic (1996)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Kawasaki_vulcan_800A.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Kawasaki_VN_800",
+   "ratio": 1.0,
+   "score": 0.364
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Kawasaki_vulcan_800A.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Kawasaki_VN_800",
+   "ratio": 1.0,
+   "score": 0.344
+  }
+ ]
+}

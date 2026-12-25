@@ -1,0 +1,21 @@
+{
+ "id": "aa560aab-d68e-4d33-9013-4e800a72f850",
+ "slug": "ktm-gs-125-1998-aa56",
+ "label": "KTM GS 125 (1998)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/KTM-Duke-125-01_amended_2022-12-01_%28bearb_Sp%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/KTM_125_Duke",
+   "ratio": 0.97,
+   "score": 1.918
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/KTM-Duke-125-01_amended_2022-12-01_%28bearb_Sp%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/KTM_125_Duke",
+   "ratio": 1.0,
+   "score": 1.288
+  }
+ ]
+}

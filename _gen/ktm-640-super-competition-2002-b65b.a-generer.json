@@ -1,0 +1,21 @@
+{
+ "id": "b65bf3e4-b55a-435c-ae7f-c80dbb8be8fe",
+ "slug": "ktm-640-super-competition-2002-b65b",
+ "label": "KTM 640 Super Competition (2002)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/KTM_640_LC4_Enduro_1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/KTM_640_LC4_Enduro",
+   "ratio": 1.0,
+   "score": -2.99
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/KTM_640_LC4_Enduro_1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/KTM_640_LC4_Enduro",
+   "ratio": 1.0,
+   "score": -8.161
+  }
+ ]
+}
