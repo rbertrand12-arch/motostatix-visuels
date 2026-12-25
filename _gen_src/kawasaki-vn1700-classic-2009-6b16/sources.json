@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-vn1700-classic-2009-6b16",
+ "id": "6b164b16-08fe-4e27-9060-683f952ba5b2",
+ "pages": [
+  "https://www.motoplanete.com/kawasaki/80/VN-1700-Classic-2009/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://farm5.staticflickr.com/4241/35153726766_3789a68518_b.jpg",
+   "page": "https://www.motoplanete.com/kawasaki/80/VN-1700-Classic-2009/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://farm5.staticflickr.com/4241/35153726766_3789a68518_b.jpg",
+   "page": "https://www.motoplanete.com/kawasaki/80/VN-1700-Classic-2009/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

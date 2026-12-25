@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-yz250-1996-83c3",
+ "id": "83c3fdcb-3ca8-4595-ba97-986b1f469e7f",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Yamaha_YZ250"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/6/65/Yamaha-yz250-2003-2003-0_lKQcu8V.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_YZ250",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

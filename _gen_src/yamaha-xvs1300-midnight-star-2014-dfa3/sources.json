@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-xvs1300-midnight-star-2014-dfa3",
+ "id": "dfa3cd19-7ec7-42f8-a1ce-871366bd5895",
+ "pages": [
+  "https://www.motoplanete.com/yamaha/4886/XVS-950-Midnight-Star-2014/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://farm5.staticflickr.com/4204/34592465833_4977ab51ed_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/4886/XVS-950-Midnight-Star-2014/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://farm5.staticflickr.com/4204/34592465833_4977ab51ed_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/4886/XVS-950-Midnight-Star-2014/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

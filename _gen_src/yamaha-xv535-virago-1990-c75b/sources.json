@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-xv535-virago-1990-c75b",
+ "id": "c75ba3b7-2b86-450c-a412-31d3d83a82ed",
+ "pages": [
+  "https://www.motoplanete.com/yamaha/3033/535-VIRAGO-1990/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://farm5.staticflickr.com/4288/35017231342_e4e4136a45_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/3033/535-VIRAGO-1990/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://farm5.staticflickr.com/4288/35017231342_e4e4136a45_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/3033/535-VIRAGO-1990/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

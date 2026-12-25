@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-z800-2012-6efd",
+ "id": "6efd921f-b50a-4a05-a43f-665cbbec9292",
+ "pages": [
+  "https://www.motoplanete.com/kawasaki/4368/Z-800-2013/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://farm5.staticflickr.com/4244/34927067695_5889dd33ac_b.jpg",
+   "page": "https://www.motoplanete.com/kawasaki/4368/Z-800-2013/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://farm5.staticflickr.com/4244/34927067695_5889dd33ac_b.jpg",
+   "page": "https://www.motoplanete.com/kawasaki/4368/Z-800-2013/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

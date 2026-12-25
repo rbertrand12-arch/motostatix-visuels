@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-xt350-1990-7a51",
+ "id": "7a511a08-9692-44c3-b9c0-933468baf4b9",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Yamaha_XT350"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/6/67/1987-Yamaha-XT350-White-Red-62-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_XT350",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

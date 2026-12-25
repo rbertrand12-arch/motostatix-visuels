@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-xvz1300-royal-star-1996-3867",
+ "id": "3867b2a9-ee96-45bc-b4d0-093132f075f8",
+ "pages": [
+  "https://www.motoplanete.com/yamaha/2606/1300-ROYAL-STAR-1996/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motoplanete.com/yamaha/zoom-700px/Yamaha-XVZ-1300-Royal-Star-1996-700px.webp",
+   "page": "https://www.motoplanete.com/yamaha/2606/1300-ROYAL-STAR-1996/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motoplanete.com/yamaha/zoom-700px/Yamaha-XVZ-1300-Royal-Star-1996-700px.webp",
+   "page": "https://www.motoplanete.com/yamaha/2606/1300-ROYAL-STAR-1996/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

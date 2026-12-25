@@ -1,0 +1,20 @@
+{
+ "slug": "royal-enfield-classic-2016-b6d3",
+ "id": "b6d32090-c157-46da-9015-3dbb7886f4e1",
+ "pages": [
+  "https://www.totalmotorcycle.com/motorcycles/2016/2016-royal-enfield-classic-500"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/10/2016-Royal-Enfield-Classic-500a-small.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcycles/2016/2016-royal-enfield-classic-500",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}
