@@ -1,0 +1,58 @@
+{
+ "moto_id": "c2a407e4-311e-43cc-bf54-2a14eed0c23c",
+ "slug": "yamaha-xt600e-1991-c2a4",
+ "file": "yamaha-xt600e-1991-c2a4--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d67d8717c99a045d37867f918de84745423de77384665b658071f564abfa33f5",
+ "bytes": 67298,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 664.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 211.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 370.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 684.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 685.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9117647058823529,
+  "front_fit": 0.7424242424242424,
+  "rear_R": 252.07286257928115,
+  "front_R": 259.8689304941043
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xt600e-1991-c2a4-02.png",
+ "n": 2,
+ "label": "Yamaha XT600E (1991) — visuel généré",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/yamaha/1991-yamaha-XT600E/",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": true,
+ "score": 3.642,
+ "ratio": 0.97,
+ "generated": true
+}

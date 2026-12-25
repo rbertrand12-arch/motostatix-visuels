@@ -1,0 +1,58 @@
+{
+ "moto_id": "5b63d8bb-34c1-4d83-91ad-a819f0d61ae1",
+ "slug": "yamaha-xv1100-virago-1990-5b63",
+ "file": "yamaha-xv1100-virago-1990-5b63--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f7a6f8976ab42ada7bebfcd9a06963afb56cd2bf783b7a132efb38f6339385d4",
+ "bytes": 101464,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 762.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 329.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 465.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 761.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 782.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.26229213483143,
+  "front_R": 162.05662921348312
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xv1100-virago-1990-5b63-01.png",
+ "n": 1,
+ "label": "Yamaha XV1100 Virago (1990) — visuel généré",
+ "source_url": "https://farm5.staticflickr.com/4288/35017231342_e4e4136a45_b.jpg",
+ "source_page": "https://www.motoplanete.com/yamaha/3033/535-VIRAGO-1990/contact.html",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": true,
+ "score": 4.039,
+ "ratio": 0.91,
+ "generated": true
+}
