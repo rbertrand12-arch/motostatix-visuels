@@ -1,0 +1,20 @@
+{
+ "slug": "suzuki-sv1000s-2003-3fff",
+ "id": "3fff3046-a97d-4fa9-abfc-c3090e7718c2",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Suzuki_SV1000S"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/thumb/3/3a/2003-suzuki-sv1000s-4.jpg/120px-2003-suzuki-sv1000s-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Suzuki_SV1000S",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}
