@@ -1,0 +1,21 @@
+{
+ "id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+ "slug": "mv-agusta-lucky-explorer-9-5-2023-ae4f",
+ "label": "MV Agusta Lucky Explorer 9.5 (2023)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/MV_Agusta_Lucky_Explorer_9.5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Lucky_Explorer_9.5_(1).jpg",
+   "ratio": 1.0,
+   "score": 1.938
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/MV_Agusta_Lucky_Explorer_9.5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Lucky_Explorer_9.5_(1).jpg",
+   "ratio": 1.0,
+   "score": -0.855
+  }
+ ]
+}

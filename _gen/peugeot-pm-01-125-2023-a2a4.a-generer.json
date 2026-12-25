@@ -1,0 +1,21 @@
+{
+ "id": "a2a4fdce-154b-4f83-8904-eb5ce6ec42d9",
+ "slug": "peugeot-pm-01-125-2023-a2a4",
+ "label": "Peugeot PM-01 125 (2023)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Peugeot_PM-01_125_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_PM-01_125_2023.jpg",
+   "ratio": 0.97,
+   "score": 0.407
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Peugeot_PM-01_125_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_PM-01_125_2023.jpg",
+   "ratio": 1.0,
+   "score": 0.315
+  }
+ ]
+}
