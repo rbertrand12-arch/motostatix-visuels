@@ -1,0 +1,30 @@
+{
+ "slug": "honda-transalp-xl650v-2007-d6b0",
+ "id": "d6b0a5c2-5a0f-4220-89f1-c39d98880f97",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Honda-Transalp-XL650V-%26-XL700V.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Honda-Transalp-XL650V-%26-XL700V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda-Transalp-XL650V-%26-XL700V.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Honda-Transalp-XL650V-%26-XL700V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda-Transalp-XL650V-%26-XL700V.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
