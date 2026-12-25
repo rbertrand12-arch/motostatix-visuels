@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-xv-750-w-1990-ad7c",
+ "id": "ad7cf222-3a58-4d89-a47c-fb7a7ae8d609",
+ "pages": [
+  "https://it.wikipedia.org/wiki/Yamaha_YZF_750"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/1996_Yamaha_YZF750R.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_YZF_750",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
