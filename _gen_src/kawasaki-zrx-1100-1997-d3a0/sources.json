@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-zrx-1100-1997-d3a0",
+ "id": "d3a09a9d-601a-4417-8c8a-a7f4697182c1",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Kawasaki_ZRX_1100_Eddie_Lawson.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kawasaki_ZRX_1100_Eddie_Lawson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ZRX_1100_Eddie_Lawson.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kawasaki_ZRX_1100_Eddie_Lawson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ZRX_1100_Eddie_Lawson.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
