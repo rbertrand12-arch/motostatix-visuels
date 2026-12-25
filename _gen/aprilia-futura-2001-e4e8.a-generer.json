@@ -1,0 +1,21 @@
+{
+ "id": "e4e8ce74-2045-42d8-8329-dd8f6a0f5171",
+ "slug": "aprilia-futura-2001-e4e8",
+ "label": "Aprilia FUTURA (2001)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/RST_Futura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Aprilia_RST1000_Futura",
+   "ratio": 1.0,
+   "score": 0.013
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/RST_Futura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Aprilia_RST1000_Futura",
+   "ratio": 0.75,
+   "score": -0.805
+  }
+ ]
+}
