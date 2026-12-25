@@ -1,0 +1,20 @@
+{
+ "slug": "honda-rvf750-r-1994-fff0",
+ "id": "fff01677-cf31-4b62-b9e6-a1674f612992",
+ "pages": [
+  "https://de.wikipedia.org/wiki/Honda_RVF_750"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/1995_Honda_RVF750R_RC45.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://de.wikipedia.org/wiki/Honda_RVF_750",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
