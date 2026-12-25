@@ -1,0 +1,30 @@
+{
+ "slug": "honda-gl1500se-gold-wing-1997-4866",
+ "id": "486617b3-834c-45cd-b9d3-18fb17e7ddd9",
+ "pages": [
+  "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/1997-honda-GL1500SEGoldWing/"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/1997-honda-GL1500SEGoldWing/",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.totalmotorcycle.com/wp-content/uploads/2026/04/2027a-768x385.jpg",
+   "page": "https://www.totalmotorcycle.com/motorcyclespecshandbook/honda/1997-honda-GL1500SEGoldWing/",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

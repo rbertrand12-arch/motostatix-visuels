@@ -1,0 +1,30 @@
+{
+ "slug": "honda-xl600v-transalp-1990-3384",
+ "id": "3384449c-df39-4e8d-8909-36bfec716ae0",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Honda_XL600V_Transalp"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/4/44/1989-Honda-Transalp-XL600V-White-5207-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL600V_Transalp",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.cyclechaos.com/images/4/44/1989-Honda-Transalp-XL600V-White-5207-4.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Honda_XL600V_Transalp",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
