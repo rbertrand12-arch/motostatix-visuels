@@ -1,0 +1,21 @@
+{
+ "id": "6303bfa9-90ae-44b5-bb3b-7a57a2e7640d",
+ "slug": "kawasaki-ninja-zx-7rr-1996-6303",
+ "label": "Kawasaki Ninja ZX-7RR (1996)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kawasaki_Ninja_ZX-7R_-_003_-_Flickr_-_mick_-_Lumix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-7R",
+   "ratio": 0.37,
+   "score": -1.603
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kawasaki_Ninja_ZX-7R_-_003_-_Flickr_-_mick_-_Lumix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-7R",
+   "ratio": 0.75,
+   "score": -2.324
+  }
+ ]
+}

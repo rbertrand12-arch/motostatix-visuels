@@ -1,0 +1,21 @@
+{
+ "id": "69672154-3ebb-4dcb-a4f5-f60b7414bbe2",
+ "slug": "kawasaki-gt-750-1992-6967",
+ "label": "Kawasaki GT 750 (1992)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kawasaki_750_Mach_IV_H2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_750_H2",
+   "ratio": 0.97,
+   "score": 0.946
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kawasaki_750_Mach_IV_H2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_750_H2",
+   "ratio": 0.97,
+   "score": 0.042
+  }
+ ]
+}
