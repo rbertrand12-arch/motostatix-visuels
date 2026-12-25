@@ -1,0 +1,30 @@
+{
+ "slug": "ducati-monster-1100-evo-2011-3878",
+ "id": "3878e5f4-25b0-4d91-b808-89bc48e7e6e4",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Ducati_Monster_1100_Evo_sideview_in_D%C3%BCsseldorf_Media_Harbour.jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ducati_Monster_1100_Evo_sideview_in_D%C3%BCsseldorf_Media_Harbour.jpg/3840px-Ducati_Monster_1100_Evo_sideview_in_D%C3%BCsseldorf_Media_Harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Monster_1100_Evo_sideview_in_D%C3%BCsseldorf_Media_Harbour.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ducati_Monster_1100_Evo_sideview_in_D%C3%BCsseldorf_Media_Harbour.jpg/3840px-Ducati_Monster_1100_Evo_sideview_in_D%C3%BCsseldorf_Media_Harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Monster_1100_Evo_sideview_in_D%C3%BCsseldorf_Media_Harbour.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

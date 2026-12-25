@@ -1,0 +1,30 @@
+{
+ "slug": "fior-500-1988-3861",
+ "id": "3861c85a-febb-4226-b906-361da58e3558",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Collana_d%27oro_con_pendagli_granulati_a_forma_di_pigne,_fior_di_loto_e_testine,_500-450_ca_ca.JPG"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Collana_d%27oro_con_pendagli_granulati_a_forma_di_pigne%2C_fior_di_loto_e_testine%2C_500-450_ca_ca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Collana_d%27oro_con_pendagli_granulati_a_forma_di_pigne,_fior_di_loto_e_testine,_500-450_ca_ca.JPG",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Collana_d%27oro_con_pendagli_granulati_a_forma_di_pigne%2C_fior_di_loto_e_testine%2C_500-450_ca_ca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Collana_d%27oro_con_pendagli_granulati_a_forma_di_pigne,_fior_di_loto_e_testine,_500-450_ca_ca.JPG",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
