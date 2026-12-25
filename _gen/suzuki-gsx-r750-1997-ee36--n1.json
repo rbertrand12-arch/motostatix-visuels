@@ -1,0 +1,58 @@
+{
+ "moto_id": "ee36634b-ee30-4f0e-ba6e-9b2f9c35d693",
+ "slug": "suzuki-gsx-r750-1997-ee36",
+ "file": "suzuki-gsx-r750-1997-ee36--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0c41de0716db051c54c3bc2aef01c241607ed4378f9f8c391d8d72aff9c8a929",
+ "bytes": 105590,
+ "pixel_points": {
+  "peg": {
+   "x": 636.4,
+   "y": 769.3
+  },
+  "grip": {
+   "x": 925.2,
+   "y": 355.9
+  },
+  "seat": {
+   "x": 582.9,
+   "y": 492.8
+  },
+  "rearAxle": {
+   "x": 339.8,
+   "y": 780.2
+  },
+  "frontAxle": {
+   "x": 1217.4,
+   "y": 795.2
+  },
+  "rearGround": {
+   "x": 339.8,
+   "y": 940.0
+  },
+  "frontGround": {
+   "x": 1217.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 159.784775324586,
+  "front_R": 149.79822686679938
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-gsx-r750-1997-ee36-01.png",
+ "n": 1,
+ "label": "Suzuki GSX-R750 (1997) — visuel généré",
+ "source_url": "https://www.cyclechaos.com/images/thumb/b/b6/Suzuki-GSXR750-89-LE.jpg/120px-Suzuki-GSXR750-89-LE.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Suzuki_GSX-R750",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": true,
+ "score": 3.956,
+ "ratio": 0.86,
+ "generated": true
+}
