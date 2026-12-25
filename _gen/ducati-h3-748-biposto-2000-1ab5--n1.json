@@ -1,0 +1,58 @@
+{
+ "moto_id": "1ab519c9-4b39-424b-becf-8ed28fe96b3c",
+ "slug": "ducati-h3-748-biposto-2000-1ab5",
+ "file": "ducati-h3-748-biposto-2000-1ab5--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d85b181a7ccc9c158eee6b396d981388b73424ad63e4f5030804fa336da3981c",
+ "bytes": 96842,
+ "pixel_points": {
+  "peg": {
+   "x": 617.7,
+   "y": 732.5
+  },
+  "grip": {
+   "x": 924.6,
+   "y": 293.2
+  },
+  "seat": {
+   "x": 560.8,
+   "y": 438.7
+  },
+  "rearAxle": {
+   "x": 302.5,
+   "y": 750.5
+  },
+  "frontAxle": {
+   "x": 1235.1,
+   "y": 753.7
+  },
+  "rearGround": {
+   "x": 302.5,
+   "y": 941.8
+  },
+  "frontGround": {
+   "x": 1235.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.3210092307692,
+  "front_R": 191.3210092307692
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-h3-748-biposto-2000-1ab5-01.png",
+ "n": 1,
+ "label": "Ducati H3 748 Biposto (2000) — visuel généré",
+ "source_url": "https://www.cyclechaos.com/images/3/37/Ducati-748-1995-1999-1.jpg",
+ "source_page": "https://www.cyclechaos.com/wiki/Ducati_748",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": true,
+ "score": 4.147,
+ "ratio": 1.0,
+ "generated": true
+}
