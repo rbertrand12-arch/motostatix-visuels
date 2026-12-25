@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-tzr250r-1991-5183",
+ "id": "51836252-afc4-42f5-bc1e-88aa3d396dff",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:1991_Yamaha_TZR250R_(3rd_gen).JPG"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1991_Yamaha_TZR250R_%283rd_gen%29.JPG/3840px-1991_Yamaha_TZR250R_%283rd_gen%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1991_Yamaha_TZR250R_(3rd_gen).JPG",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
