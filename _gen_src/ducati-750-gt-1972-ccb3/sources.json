@@ -1,0 +1,30 @@
+{
+ "slug": "ducati-750-gt-1972-ccb3",
+ "id": "ccb36584-57a9-45d2-b23d-2e9da337e6c6",
+ "pages": [
+  "https://www.motoplanete.com/ducati/11512/750-GT-1971/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motoplanete.com/ducati/galerie/Ducati-750-GT-1971/7.webp",
+   "page": "https://www.motoplanete.com/ducati/11512/750-GT-1971/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motoplanete.com/ducati/galerie/Ducati-750-GT-1971/7.webp",
+   "page": "https://www.motoplanete.com/ducati/11512/750-GT-1971/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

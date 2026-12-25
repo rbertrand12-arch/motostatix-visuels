@@ -1,0 +1,30 @@
+{
+ "slug": "ktm-1190-rc8-2008-b40d",
+ "id": "b40d5834-43aa-4b81-a28a-2739bb88a1bb",
+ "pages": [
+  "https://www.motoplanete.com/ktm/965/RC8-1190-2008/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://farm5.staticflickr.com/4267/35047457671_0896bbf5f3_b.jpg",
+   "page": "https://www.motoplanete.com/ktm/965/RC8-1190-2008/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://farm5.staticflickr.com/4267/35047457671_0896bbf5f3_b.jpg",
+   "page": "https://www.motoplanete.com/ktm/965/RC8-1190-2008/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

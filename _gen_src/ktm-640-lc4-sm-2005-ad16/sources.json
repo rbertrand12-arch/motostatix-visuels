@@ -1,0 +1,20 @@
+{
+ "slug": "ktm-640-lc4-sm-2005-ad16",
+ "id": "ad16af0b-6f0e-4e6d-a8e1-99b90c328198",
+ "pages": [
+  "https://www.motoplanete.com/ktm/2511/640-SUPERMOTO-2005/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/ktm/2511/640-SUPERMOTO-2005/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}
