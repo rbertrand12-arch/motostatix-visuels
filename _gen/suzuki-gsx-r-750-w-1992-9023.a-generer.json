@@ -1,0 +1,21 @@
+{
+ "id": "90239488-a427-4d6a-9c12-f57156afd891",
+ "slug": "suzuki-gsx-r-750-w-1992-9023",
+ "label": "Suzuki GSX-R 750 W (1992)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Suzuki_GSX-R_750",
+   "ratio": 0.97,
+   "score": 1.438
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/Suzuki_GSX-R_750",
+   "ratio": 0.61,
+   "score": -0.408
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "d2456316-fa2a-4e85-9f63-d12fcdef2621",
+ "slug": "suzuki-an-650-2002-d245",
+ "label": "Suzuki AN 650 (2002)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Red_2005_Suzuki_V-Strom_650.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Suzuki_V-Strom_650",
+   "ratio": 0.97,
+   "score": -6.783
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Red_2005_Suzuki_V-Strom_650.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/Suzuki_V-Strom_650",
+   "ratio": 1.0,
+   "score": -12.198
+  }
+ ]
+}
