@@ -1,0 +1,21 @@
+{
+ "id": "0aac6233-551c-42b2-be39-94db3f012ebd",
+ "slug": "triumph-rocket-3-storm-gt-2024-0aac",
+ "label": "Triumph Rocket 3 Storm GT (2024)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Black_Triumph_Rocket_3_R.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Triumph_Rocket_3",
+   "ratio": 0.7,
+   "score": 0.234
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Black_Triumph_Rocket_3_R.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Triumph_Rocket_3",
+   "ratio": 0.97,
+   "score": -1.252
+  }
+ ]
+}
