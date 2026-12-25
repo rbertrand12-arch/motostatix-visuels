@@ -1,0 +1,21 @@
+{
+ "id": "4d99c29e-7139-4112-838b-61fb5c031e3a",
+ "slug": "kawasaki-versys-1000-2015-4d99",
+ "label": "Kawasaki Versys 1000 (2015)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kawasaki_Versys_1000_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Versys_1000_(1).jpg",
+   "ratio": 0.59,
+   "score": -2.734
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kawasaki_Versys_1000_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Versys_1000_(1).jpg",
+   "ratio": 1.0,
+   "score": -8.054
+  }
+ ]
+}
