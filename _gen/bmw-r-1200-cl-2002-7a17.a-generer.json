@@ -1,0 +1,21 @@
+{
+ "id": "7a174e2d-6674-4d69-8fe0-fe0a53befea0",
+ "slug": "bmw-r-1200-cl-2002-7a17",
+ "label": "BMW R 1200 CL (2002)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/BMW_R1200C-pjt.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_R_1200_C",
+   "ratio": 1.0,
+   "score": -0.03
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/BMW_R1200C-pjt.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_R_1200_C",
+   "ratio": 0.94,
+   "score": -3.214
+  }
+ ]
+}

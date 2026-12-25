@@ -1,0 +1,21 @@
+{
+ "id": "adf22ae3-276f-4d7c-a30b-89f1d37ecdd7",
+ "slug": "bmw-g-450-x-2008-adf2",
+ "label": "BMW G 450 X (2008)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BMW_G_450_X_bei_Rund_um_Zschopau_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BMW_G450X",
+   "ratio": 1.0,
+   "score": -4.03
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BMW_G_450_X_bei_Rund_um_Zschopau_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://en.wikipedia.org/wiki/BMW_G450X",
+   "ratio": 0.86,
+   "score": -6.453
+  }
+ ]
+}
