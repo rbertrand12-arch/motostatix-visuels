@@ -1,0 +1,21 @@
+{
+ "id": "0e8020d8-e7fc-4f60-88b4-01ebb72fe0d4",
+ "slug": "ktm-660-smc-2005-0e80",
+ "label": "KTM 660 SMC (2005)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/KTM_660_SMC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_660_SMC.jpg",
+   "ratio": 1.0,
+   "score": 0.127
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/KTM_660_SMC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_660_SMC.jpg",
+   "ratio": 1.0,
+   "score": -0.672
+  }
+ ]
+}
