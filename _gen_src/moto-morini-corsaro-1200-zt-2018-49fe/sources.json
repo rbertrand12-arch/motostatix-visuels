@@ -1,0 +1,20 @@
+{
+ "slug": "moto-morini-corsaro-1200-zt-2018-49fe",
+ "id": "49fe0784-dc6f-4dc7-a2b7-931956f8e0d5",
+ "pages": [
+  "https://www.motoplanete.com/morini/7029/1200-CORSARO-ZZ-2018/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://farm5.staticflickr.com/4210/34363861513_20c941866c_b.jpg",
+   "page": "https://www.motoplanete.com/morini/7029/1200-CORSARO-ZZ-2018/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

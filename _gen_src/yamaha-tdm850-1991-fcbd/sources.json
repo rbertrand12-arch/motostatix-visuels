@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-tdm850-1991-fcbd",
+ "id": "fcbd44fa-0f52-433c-b92c-8da5cee8e0d4",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Yamaha_TDM850"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/7/78/Yamaha-tdm850-1996-1999-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_TDM850",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

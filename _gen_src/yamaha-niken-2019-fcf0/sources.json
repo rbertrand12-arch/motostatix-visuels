@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-niken-2019-fcf0",
+ "id": "fcf06c84-3c2c-4917-95dc-7a6462a0db8f",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Yamaha_Niken"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.cyclechaos.com/images/thumb/5/57/Yamaha-Niken-GT-02.jpg/120px-Yamaha-Niken-GT-02.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Yamaha_Niken",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

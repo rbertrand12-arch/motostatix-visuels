@@ -1,0 +1,20 @@
+{
+ "slug": "aprilia-rsv-1000-r-2000-079a",
+ "id": "079a78c6-472e-426a-be97-3fdba8636830",
+ "pages": [
+  "https://www.motoplanete.com/aprilia/563/RSV-1000-R-2000/contact.html"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/aprilia/563/RSV-1000-R-2000/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

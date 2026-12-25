@@ -1,0 +1,20 @@
+{
+ "slug": "triumph-tiger-1050-2007-0fef",
+ "id": "0fefdd25-dc9a-40a2-ae52-0b087c6d1ae1",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Triumph_Tiger_1050"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/a/a5/Triumph-tiger-1050-2008-2008-0.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Triumph_Tiger_1050",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

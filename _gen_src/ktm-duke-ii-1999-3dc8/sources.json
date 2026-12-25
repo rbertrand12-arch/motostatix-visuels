@@ -1,0 +1,30 @@
+{
+ "slug": "ktm-duke-ii-1999-3dc8",
+ "id": "3dc8a02c-3af7-4129-969b-e1265acafc5a",
+ "pages": [
+  "https://www.motoplanete.com/ktm/2518/640-DUKE-II-1999/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/ktm/2518/640-DUKE-II-1999/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/ktm/2518/640-DUKE-II-1999/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

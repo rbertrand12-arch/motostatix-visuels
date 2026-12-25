@@ -1,0 +1,20 @@
+{
+ "slug": "yamaha-xv-1100-virago-1992-a4d4",
+ "id": "a4d46d87-79f7-432f-9e93-8a9cb9927f40",
+ "pages": [
+  "https://www.motoplanete.com/yamaha/3035/535-VIRAGO-1992/contact.html"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://farm5.staticflickr.com/4288/35017231342_e4e4136a45_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/3035/535-VIRAGO-1992/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

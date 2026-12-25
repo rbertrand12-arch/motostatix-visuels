@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-750-h2-mach-iv-1972-82d9",
+ "id": "82d96080-e8e2-44f6-8354-962ab44eb855",
+ "pages": [
+  "https://www.motoplanete.com/kawasaki/5958/H2-750-Mach-IV-1972/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motoplanete.com/kawasaki/zoom-700px/Kawasaki-750-H2-Mach-IV-1972-700px.webp",
+   "page": "https://www.motoplanete.com/kawasaki/5958/H2-750-Mach-IV-1972/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motoplanete.com/kawasaki/zoom-700px/Kawasaki-750-H2-Mach-IV-1972-700px.webp",
+   "page": "https://www.motoplanete.com/kawasaki/5958/H2-750-Mach-IV-1972/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

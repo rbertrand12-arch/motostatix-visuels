@@ -1,0 +1,30 @@
+{
+ "slug": "yamaha-niken-gt-2019-8e1b",
+ "id": "8e1bf6c4-c6bb-42c7-a491-c3bf5b2ef04e",
+ "pages": [
+  "https://www.motoplanete.com/yamaha/7394/Niken-900-GT-2019/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://farm5.staticflickr.com/4826/31969382528_611792f878_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/7394/Niken-900-GT-2019/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://farm5.staticflickr.com/4826/31969382528_611792f878_b.jpg",
+   "page": "https://www.motoplanete.com/yamaha/7394/Niken-900-GT-2019/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
