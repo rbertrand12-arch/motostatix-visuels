@@ -1,0 +1,30 @@
+{
+ "slug": "mv-agusta-lxp-orioli-2024-2951",
+ "id": "295115e1-4afc-498a-9d94-aba97b0ed458",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:MV_AGUSTA_LXP_ORIOLI_(2024).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/MV_AGUSTA_LXP_ORIOLI_%282024%29.jpg/3840px-MV_AGUSTA_LXP_ORIOLI_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_AGUSTA_LXP_ORIOLI_(2024).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/MV_AGUSTA_LXP_ORIOLI_%282024%29.jpg/3840px-MV_AGUSTA_LXP_ORIOLI_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_AGUSTA_LXP_ORIOLI_(2024).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

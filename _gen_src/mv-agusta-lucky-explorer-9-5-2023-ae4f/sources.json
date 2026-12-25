@@ -1,0 +1,30 @@
+{
+ "slug": "mv-agusta-lucky-explorer-9-5-2023-ae4f",
+ "id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:MV_Agusta_Lucky_Explorer_9.5_(1).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/MV_Agusta_Lucky_Explorer_9.5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Lucky_Explorer_9.5_(1).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/MV_Agusta_Lucky_Explorer_9.5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Lucky_Explorer_9.5_(1).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

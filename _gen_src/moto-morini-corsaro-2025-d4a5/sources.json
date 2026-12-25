@@ -1,0 +1,20 @@
+{
+ "slug": "moto-morini-corsaro-2025-d4a5",
+ "id": "d4a52c3b-17f2-4903-a1ef-95d00b0d57b8",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Moto_Morini_Corsaro_-_EICMA_2024.jpg"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Moto_Morini_Corsaro_-_EICMA_2024.jpg/3840px-Moto_Morini_Corsaro_-_EICMA_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moto_Morini_Corsaro_-_EICMA_2024.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

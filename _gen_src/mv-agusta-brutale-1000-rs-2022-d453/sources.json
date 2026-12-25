@@ -1,0 +1,20 @@
+{
+ "slug": "mv-agusta-brutale-1000-rs-2022-d453",
+ "id": "d453049a-85ff-4c8a-ab8e-d93c3785f96b",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:2024_MV_Agusta_Brutale_1000_RS_(1).jpg"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/2024_MV_Agusta_Brutale_1000_RS_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_MV_Agusta_Brutale_1000_RS_(1).jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  }
+ ],
+ "generated": true
+}

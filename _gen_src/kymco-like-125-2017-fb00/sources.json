@@ -1,0 +1,20 @@
+{
+ "slug": "kymco-like-125-2017-fb00",
+ "id": "fb004bdb-b677-4345-a8a6-c9b9d89881ce",
+ "pages": [
+  "https://commons.wikimedia.org/wiki/File:Kymco_Like_125_Xperience_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Kymco_Like_125_Xperience_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg/3840px-Kymco_Like_125_Xperience_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kymco_Like_125_Xperience_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
