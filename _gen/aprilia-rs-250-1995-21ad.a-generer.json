@@ -1,0 +1,21 @@
+{
+ "id": "21ad2d19-7354-4462-be6f-7e802a9f5c4d",
+ "slug": "aprilia-rs-250-1995-21ad",
+ "label": "Aprilia RS 250 (1995)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Aprilia_RS_250_LD01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS_250_LD01.jpg",
+   "ratio": 1.0,
+   "score": -4.524
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Aprilia_RS_250_LD01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS_250_LD01.jpg",
+   "ratio": 0.57,
+   "score": -5.6
+  }
+ ]
+}
