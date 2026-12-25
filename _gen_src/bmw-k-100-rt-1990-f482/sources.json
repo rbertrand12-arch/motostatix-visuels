@@ -1,0 +1,20 @@
+{
+ "slug": "bmw-k-100-rt-1990-f482",
+ "id": "f4826255-f027-4117-8150-c5c8d556775f",
+ "pages": [
+  "https://fr.wikipedia.org/wiki/BMW_K_100"
+ ],
+ "images": [
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/1991_BMW_K100RS_ABS.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://fr.wikipedia.org/wiki/BMW_K_100",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
