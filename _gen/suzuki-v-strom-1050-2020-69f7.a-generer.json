@@ -1,0 +1,21 @@
+{
+ "id": "69f70d43-4e69-47e0-ac08-441c088c855c",
+ "slug": "suzuki-v-strom-1050-2020-69f7",
+ "label": "Suzuki V-Strom 1050 (2020)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Suzuki_V-Strom_1050_resized.jpg/1920px-Suzuki_V-Strom_1050_resized.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_V-Strom_1050_resized.jpg",
+   "ratio": 1.0,
+   "score": 3.467
+  },
+  {
+   "n": 2,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Suzuki_V-Strom_1050_resized.jpg/1920px-Suzuki_V-Strom_1050_resized.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_V-Strom_1050_resized.jpg",
+   "ratio": 0.2,
+   "score": 0.273
+  }
+ ]
+}
