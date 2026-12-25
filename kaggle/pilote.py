@@ -119,6 +119,8 @@ def main():
         print("Dernière session en erreur, en attente d'une correction."); return
     if EVENT != "push" and (st not in ("complete", "absent") or e.get("dernier_bilan") == 0):
         return
+    if (KDIR / "pause").exists():
+        print("Pilote en pause (fichier kaggle/pause) : pas de nouvelle session."); return
     push()
     e.update(recolte=False, lance=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()))
     save_etat(e, "Kaggle : nouvelle session lancée")
