@@ -1,0 +1,58 @@
+{
+ "moto_id": "f7547055-5bf8-4920-b73c-7680918ee6bc",
+ "slug": "honda-hornet-900-2002-f754",
+ "file": "honda-hornet-900-2002-f754--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2a9d1ee50f2339ce5b766826d65a8e3be67c9e23f8decfae47227d3e1be01bf6",
+ "bytes": 70922,
+ "pixel_points": {
+  "peg": {
+   "x": 662.2,
+   "y": 727.0
+  },
+  "grip": {
+   "x": 933.9,
+   "y": 338.1
+  },
+  "seat": {
+   "x": 611.8,
+   "y": 414.5
+  },
+  "rearAxle": {
+   "x": 383.1,
+   "y": 741.0
+  },
+  "frontAxle": {
+   "x": 1208.8,
+   "y": 747.6
+  },
+  "rearGround": {
+   "x": 383.1,
+   "y": 938.4
+  },
+  "frontGround": {
+   "x": 1208.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.37936576943625,
+  "front_R": 197.37936576943625
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-hornet-900-2002-f754-01.png",
+ "n": 1,
+ "label": "Honda Hornet 900 (2002) — visuel généré",
+ "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Honda_Hornet_900_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Honda_Hornet_900_2.jpg",
+ "rights": "visuel généré (IA) à partir de la photo source",
+ "mirrored": false,
+ "score": 4.105,
+ "ratio": 1.0,
+ "generated": true
+}

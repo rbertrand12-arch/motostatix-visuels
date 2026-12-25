@@ -1,0 +1,21 @@
+{
+ "id": "a349a3f4-b378-4730-b9ae-9ab06fdfb1da",
+ "slug": "honda-vf-500-c-1990-a349",
+ "label": "Honda VF 500 C (1990)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Honda_VF_500_C_%28V30_Magna%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VF_500_C_(V30_Magna).jpg",
+   "ratio": 1.0,
+   "score": -3.448
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Honda_VF_500_C_%28V30_Magna%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VF_500_C_(V30_Magna).jpg",
+   "ratio": 0.7,
+   "score": -8.734
+  }
+ ]
+}
