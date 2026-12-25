@@ -1,0 +1,21 @@
+{
+ "id": "cad83a38-c68b-40b0-bea2-2ac68f8b29c0",
+ "slug": "yamaha-tenere-700-rally-2025-cad8",
+ "label": "Yamaha Ténéré 700 Rally (2025)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/2007_Yamaha_Raptor.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_Raptor_700",
+   "ratio": 0.97,
+   "score": -3.431
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/2007_Yamaha_Raptor.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_Raptor_700",
+   "ratio": 0.97,
+   "score": -4.663
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "66873798-2b37-4aa5-8ee5-418d99eaaca8",
+ "slug": "yamaha-tenere-700-rally-2020-6687",
+ "label": "Yamaha Ténéré 700 Rally (2020)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/2007_Yamaha_Raptor.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_Raptor_700",
+   "ratio": 0.97,
+   "score": -3.431
+  },
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/2007_Yamaha_Raptor.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Yamaha_Raptor_700",
+   "ratio": 0.97,
+   "score": -4.663
+  }
+ ]
+}
