@@ -1,0 +1,30 @@
+{
+ "slug": "ducati-h3-748-biposto-2000-1ab5",
+ "id": "1ab519c9-4b39-424b-becf-8ed28fe96b3c",
+ "pages": [
+  "https://www.cyclechaos.com/wiki/Ducati_748"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.cyclechaos.com/images/3/37/Ducati-748-1995-1999-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_748",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.cyclechaos.com/images/3/37/Ducati-748-1995-1999-1.jpg",
+   "page": "https://www.cyclechaos.com/wiki/Ducati_748",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}

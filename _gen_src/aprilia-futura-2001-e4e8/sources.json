@@ -1,0 +1,30 @@
+{
+ "slug": "aprilia-futura-2001-e4e8",
+ "id": "e4e8ce74-2045-42d8-8329-dd8f6a0f5171",
+ "pages": [
+  "https://www.motoplanete.com/aprilia/342/RST-1000-FUTURA-2001/contact.html"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/aprilia/342/RST-1000-FUTURA-2001/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motoplanete.com/newsmpb/images/anchors/Fin-Moto-Net-index-news-6b0f3a25db174.webp",
+   "page": "https://www.motoplanete.com/aprilia/342/RST-1000-FUTURA-2001/contact.html",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
