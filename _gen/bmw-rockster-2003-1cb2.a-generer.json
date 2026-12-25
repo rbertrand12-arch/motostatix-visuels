@@ -1,0 +1,21 @@
+{
+ "id": "1cb2c53d-1daf-4cf2-97dc-f6b9e4430df8",
+ "slug": "bmw-rockster-2003-1cb2",
+ "label": "BMW Rockster (2003)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/BMW_R1150R_Rockster.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R1150R_Rockster.JPG",
+   "ratio": 1.0,
+   "score": 1.896
+  },
+  {
+   "n": 2,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/BMW_R1150R_Rockster.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_R1150R_Rockster.JPG",
+   "ratio": 1.0,
+   "score": 1.5
+  }
+ ]
+}
