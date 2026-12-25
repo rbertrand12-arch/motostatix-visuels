@@ -1,0 +1,30 @@
+{
+ "slug": "kawasaki-klx-650-c-1993-52e5",
+ "id": "52e51ad6-fce7-4edb-a7d4-4b71f4518bfa",
+ "pages": [
+  "https://it.wikipedia.org/wiki/Kawasaki_Versys_650"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kawasaki_Versys_2007_WP.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Versys_650",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 1
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kawasaki_Versys_2007_WP.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=original",
+   "page": "https://it.wikipedia.org/wiki/Kawasaki_Versys_650",
+   "rights": "visuel généré (IA) à partir de la photo source",
+   "generated": true,
+   "model": "Qwen-Image-Edit-2511 + Lightning + Multiple-Angles",
+   "seed": 2
+  }
+ ],
+ "generated": true
+}
