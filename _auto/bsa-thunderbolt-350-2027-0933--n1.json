@@ -1,0 +1,59 @@
+{
+ "moto_id": "09338445-7851-5de0-8d32-cf4849ce411b",
+ "slug": "bsa-thunderbolt-350-2027-0933",
+ "file": "bsa-thunderbolt-350-2027-0933--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "234edbe8447e8f877e7e8a8befad794e962a001544f6d1573a23eff1503b89e1",
+ "bytes": 113906,
+ "pixel_points": {
+  "peg": {
+   "x": 686.7,
+   "y": 736.2
+  },
+  "grip": {
+   "x": 966.7,
+   "y": 335.2
+  },
+  "seat": {
+   "x": 634.7,
+   "y": 392.0
+  },
+  "rearAxle": {
+   "x": 398.9,
+   "y": 823.1
+  },
+  "frontAxle": {
+   "x": 1250.2,
+   "y": 685.1
+  },
+  "rearGround": {
+   "x": 398.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1250.2,
+   "y": 916.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8095238095238095,
+  "front_fit": 1.0,
+  "rear_R": 121.949687010496,
+  "front_R": 231.06256486199246
+ },
+ "warnings": [
+  "rayons de roues très différents"
+ ],
+ "flipped": true,
+ "source_file": "bsa-thunderbolt-350-2027-0933-01.png",
+ "n": 1,
+ "label": "BSA Thunderbolt 350 (2027)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/389568/1440x960/2026-bsa-thunderbolt-1.jpg",
+ "source_page": "https://www.motorcyclenews.com/news/new-bikes/2025/november/bsa-thunderbolt-adventure-bike/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.982,
+ "ratio": 0.53
+}

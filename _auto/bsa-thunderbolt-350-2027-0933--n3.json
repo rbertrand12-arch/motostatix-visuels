@@ -1,0 +1,59 @@
+{
+ "moto_id": "09338445-7851-5de0-8d32-cf4849ce411b",
+ "slug": "bsa-thunderbolt-350-2027-0933",
+ "file": "bsa-thunderbolt-350-2027-0933--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6b6a4377aacb3a3a1f3cc1b4816bfe8d96e36d7a2e0b00387e0c20d161205f91",
+ "bytes": 124960,
+ "pixel_points": {
+  "peg": {
+   "x": 626.5,
+   "y": 668.2
+  },
+  "grip": {
+   "x": 933.4,
+   "y": 229.0
+  },
+  "seat": {
+   "x": 569.7,
+   "y": 384.0
+  },
+  "rearAxle": {
+   "x": 311.3,
+   "y": 704.2
+  },
+  "frontAxle": {
+   "x": 1244.0,
+   "y": 671.5
+  },
+  "rearGround": {
+   "x": 311.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1244.0,
+   "y": 919.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.22105263157894736,
+  "front_fit": 0.8061674008810573,
+  "rear_R": 240.78824265426348,
+  "front_R": 248.23530170542628
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": true,
+ "source_file": "bsa-thunderbolt-350-2027-0933-03.png",
+ "n": 3,
+ "label": "BSA Thunderbolt 350 (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2025/nouveaute/trail-bsa-thunderbolt-350-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2025/trail-bsa-thunderbolt-350.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.944,
+ "ratio": 0.97
+}

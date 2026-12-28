@@ -1,0 +1,57 @@
+{
+ "moto_id": "cf53336f-ff49-5b95-8050-5fffe1a6a88a",
+ "slug": "fantic-imola-125-2027-cf53",
+ "file": "fantic-imola-125-2027-cf53--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "170e7f461cf77c6e02a0e6d92792d6e8b733f4684118017c52c56b54340cc773",
+ "bytes": 106428,
+ "pixel_points": {
+  "peg": {
+   "x": 750.5,
+   "y": 744.5
+  },
+  "grip": {
+   "x": 957.0,
+   "y": 448.8
+  },
+  "seat": {
+   "x": 712.2,
+   "y": 546.8
+  },
+  "rearAxle": {
+   "x": 538.3,
+   "y": 743.2
+  },
+  "frontAxle": {
+   "x": 1166.0,
+   "y": 772.1
+  },
+  "rearGround": {
+   "x": 538.3,
+   "y": 910.9
+  },
+  "frontGround": {
+   "x": 1166.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7575757575757576,
+  "front_fit": 1.0,
+  "rear_R": 167.66641293563478,
+  "front_R": 172.85197209859254
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "fantic-imola-125-2027-cf53-01.png",
+ "n": 1,
+ "label": "Fantic Imola 125 (2027)",
+ "source_url": "https://motorraditalia.it/wp-content/uploads/2026/11/Fantic-Imola-500_004.jpg",
+ "source_page": "https://motorraditalia.it/news/fantic-imola-500-125-2027-motore-sospensioni-prezzi/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.396,
+ "ratio": 0.97
+}

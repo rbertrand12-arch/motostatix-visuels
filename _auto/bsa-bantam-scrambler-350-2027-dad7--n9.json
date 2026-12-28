@@ -1,0 +1,57 @@
+{
+ "moto_id": "dad7f7a3-718a-54e7-9738-9098eb140e7a",
+ "slug": "bsa-bantam-scrambler-350-2027-dad7",
+ "file": "bsa-bantam-scrambler-350-2027-dad7--n9.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4fa7c17b3baf338e7c12440d78144eaafa0da16cc87c9a53d20b0182f2167607",
+ "bytes": 83156,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 732.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 279.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 464.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 763.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 181.9681032258064,
+  "front_R": 202.6462967741935
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bsa-bantam-scrambler-350-2027-dad7-09.png",
+ "n": 9,
+ "label": "BSA Bantam Scrambler 350 (2027)",
+ "source_url": "https://www.motorcycles.news/wp-content/uploads/2026/11/bsa-bantam-bobber-350-sp-2027-studio-rechts-768x512.jpg",
+ "source_page": "https://www.motorcycles.news/en/motorcycle/bsa-bantam-scrambler-350-2027/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.113,
+ "ratio": 0.9
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "09338445-7851-5de0-8d32-cf4849ce411b",
+ "slug": "bsa-thunderbolt-350-2027-0933",
+ "file": "bsa-thunderbolt-350-2027-0933--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "43e80428b25670910efef4f5399bb7ef50aa66779fae27efeff2fc306feb7ff1",
+ "bytes": 100600,
+ "pixel_points": {
+  "peg": {
+   "x": 625.1,
+   "y": 724.9
+  },
+  "grip": {
+   "x": 905.2,
+   "y": 324.0
+  },
+  "seat": {
+   "x": 573.2,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 337.4,
+   "y": 740.5
+  },
+  "frontAxle": {
+   "x": 1188.6,
+   "y": 745.1
+  },
+  "rearGround": {
+   "x": 337.4,
+   "y": 928.1
+  },
+  "frontGround": {
+   "x": 1188.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9333333333333333,
+  "front_fit": 1.0,
+  "rear_R": 187.6267221272836,
+  "front_R": 199.93011374218744
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bsa-thunderbolt-350-2027-0933-05.png",
+ "n": 5,
+ "label": "BSA Thunderbolt 350 (2027)",
+ "source_url": "https://www.motoplanete.com/BSA/galerie/BSA-350-Thunderbolt/BSA-350-Thunderbolt-8.webp",
+ "source_page": "https://www.motoplanete.com/bsa/11826/350-Thunderbolt-2026/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.953,
+ "ratio": 0.94
+}

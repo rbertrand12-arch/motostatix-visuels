@@ -1,0 +1,57 @@
+{
+ "moto_id": "b84f590a-4471-589b-a839-f2c615a65043",
+ "slug": "kymco-x-town-s-350-2027-b84f",
+ "file": "kymco-x-town-s-350-2027-b84f--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "87b069f977cfa06862ba0d1369d299fd557a965a5df0e73b7a03637ec6c379f1",
+ "bytes": 102986,
+ "pixel_points": {
+  "peg": {
+   "x": 849.0,
+   "y": 743.4
+  },
+  "grip": {
+   "x": 894.3,
+   "y": 396.7
+  },
+  "seat": {
+   "x": 668.2,
+   "y": 451.0
+  },
+  "rearAxle": {
+   "x": 412.0,
+   "y": 752.8
+  },
+  "frontAxle": {
+   "x": 1165.5,
+   "y": 794.3
+  },
+  "rearGround": {
+   "x": 412.0,
+   "y": 872.9
+  },
+  "frontGround": {
+   "x": 1165.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 120.13872468787142,
+  "front_R": 150.71949097205686
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kymco-x-town-s-350-2027-b84f-01.png",
+ "n": 1,
+ "label": "Kymco X-Town S 350 (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-kymco-x-town-s-350-statique_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-kymco-x-town-s-350.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.172,
+ "ratio": 0.8
+}

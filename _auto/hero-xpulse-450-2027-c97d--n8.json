@@ -1,0 +1,57 @@
+{
+ "moto_id": "c97d8729-3a23-5feb-a887-874ff604d5e2",
+ "slug": "hero-xpulse-450-2027-c97d",
+ "file": "hero-xpulse-450-2027-c97d--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8d71dab3fa16719191cdf2530e23d6da895ee58497edf537d283917f615228ec",
+ "bytes": 123668,
+ "pixel_points": {
+  "peg": {
+   "x": 651.4,
+   "y": 739.4
+  },
+  "grip": {
+   "x": 931.5,
+   "y": 338.5
+  },
+  "seat": {
+   "x": 599.5,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 363.7,
+   "y": 750.4
+  },
+  "frontAxle": {
+   "x": 1215.0,
+   "y": 764.2
+  },
+  "rearGround": {
+   "x": 363.7,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1215.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.34970462072067,
+  "front_R": 180.79452899599855
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "hero-xpulse-450-2027-c97d-08.png",
+ "n": 8,
+ "label": "Hero Xpulse 450 (2027)",
+ "source_url": "https://cdn-img.moto.it/images/53087398/2000x/xpulse4.jpg?quality=75&format=webp&width=1200",
+ "source_page": "https://www.moto.it/news/hero-xpulse-450-la-piccola-adventure-indiana-punta-in-alto-gallery.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.153,
+ "ratio": 0.94
+}

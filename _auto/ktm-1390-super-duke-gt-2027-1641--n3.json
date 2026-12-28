@@ -1,0 +1,57 @@
+{
+ "moto_id": "1641bb54-17e0-5c4a-9d8c-ae66935e7ff2",
+ "slug": "ktm-1390-super-duke-gt-2027-1641",
+ "file": "ktm-1390-super-duke-gt-2027-1641--n3.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e069fed87c44b88f4339236a3b82bf6ded456635d9d79038ae51690962f9c135",
+ "bytes": 161412,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 690.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 237.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 401.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 734.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 687.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 905.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7878787878787878,
+  "front_fit": 0.9760765550239234,
+  "rear_R": 210.84007709696604,
+  "front_R": 217.36090422367636
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-1390-super-duke-gt-2027-1641-03.png",
+ "n": 3,
+ "label": "KTM 1390 Super Duke GT (2027)",
+ "source_url": "https://images5.1000ps.net/biebp-bb_W1573438-ktm-1390-super-duke-gt-2027-639305065831845620.jpg",
+ "source_page": "https://www.1000ps.at/modellnews-id-3015068-ktm-neuheiten-2027-neue-gt-rally-und-factory-technik",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.61,
+ "ratio": 0.97
+}

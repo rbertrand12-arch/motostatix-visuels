@@ -1,0 +1,59 @@
+{
+ "moto_id": "e77b796d-a3ac-5a05-b7dc-cbbb48815025",
+ "slug": "kymco-cv-x45-2027-e77b",
+ "file": "kymco-cv-x45-2027-e77b--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d0a538bcd4d0d3042965a43c213d85dc5f2698babea979d433dacfbaad9d6423",
+ "bytes": 94020,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 841.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 399.5
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 550.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 892.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 868.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5757575757575758,
+  "front_fit": 0.23711340206185566,
+  "rear_R": 52.519035047792435,
+  "front_R": 77.02791807009557
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": false,
+ "source_file": "kymco-cv-x45-2027-e77b-03.png",
+ "n": 3,
+ "label": "Kymco CV-X45 (2027)",
+ "source_url": "https://cdn-img.moto.it/images/50835089/HOR_WIDE/2000x/screenshot-2026-06-12-alle-09-00-02.jpg?quality=75&format=webp&width=2040",
+ "source_page": "https://www.moto.it/news/kymco-cv-x45.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.058,
+ "ratio": 0.68
+}

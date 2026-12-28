@@ -1,0 +1,57 @@
+{
+ "moto_id": "e7010e5a-9081-5f04-b29a-32c38966afd5",
+ "slug": "bsa-bantam-bobber-350-2027-e701",
+ "file": "bsa-bantam-bobber-350-2027-e701--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "03090410ad4ae6e3d0670b0da8212173d24860c88ffbd16f71c1e0a56eb1eac4",
+ "bytes": 83056,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 751.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 318.3
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 466.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 758.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 762.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.50482758620686,
+  "front_R": 182.36027586206893
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bsa-bantam-bobber-350-2027-e701-03.png",
+ "n": 3,
+ "label": "BSA Bantam Bobber 350 (2027)",
+ "source_url": "https://www.motorcycles.news/wp-content/uploads/2026/11/bsa-bantam-bobber-350-2027-studio-rechts-768x512.jpg",
+ "source_page": "https://www.motorcycles.news/en/motorcycle/bsa-bantam-bobber-350-sp-2027/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.233,
+ "ratio": 0.98
+}

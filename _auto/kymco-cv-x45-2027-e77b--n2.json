@@ -1,0 +1,57 @@
+{
+ "moto_id": "e77b796d-a3ac-5a05-b7dc-cbbb48815025",
+ "slug": "kymco-cv-x45-2027-e77b",
+ "file": "kymco-cv-x45-2027-e77b--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e5a39dcae0f23c8cf751b168f1184a5dc36f9ee1d8de15007f3391ed768d51ae",
+ "bytes": 83908,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 726.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 284.4
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 455.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 757.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 772.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.80405797101446,
+  "front_R": 172.53233954451343
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kymco-cv-x45-2027-e77b-02.png",
+ "n": 2,
+ "label": "Kymco CV-X45 (2027)",
+ "source_url": "https://image.carnews.com/2026/11/20261110_cv-45x_06-1.jpg",
+ "source_page": "https://www.carnews.com/motorcycle/939609",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.143,
+ "ratio": 0.93
+}

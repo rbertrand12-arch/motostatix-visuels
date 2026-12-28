@@ -1,0 +1,57 @@
+{
+ "moto_id": "b84f590a-4471-589b-a839-f2c615a65043",
+ "slug": "kymco-x-town-s-350-2027-b84f",
+ "file": "kymco-x-town-s-350-2027-b84f--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f31f8f6214b495f8773685b60bd88379c0c9a3e5acf91faf675728cd85649568",
+ "bytes": 107258,
+ "pixel_points": {
+  "peg": {
+   "x": 848.1,
+   "y": 743.7
+  },
+  "grip": {
+   "x": 893.3,
+   "y": 397.1
+  },
+  "seat": {
+   "x": 667.3,
+   "y": 453.0
+  },
+  "rearAxle": {
+   "x": 411.0,
+   "y": 755.5
+  },
+  "frontAxle": {
+   "x": 1164.6,
+   "y": 792.2
+  },
+  "rearGround": {
+   "x": 411.0,
+   "y": 873.0
+  },
+  "frontGround": {
+   "x": 1164.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 117.52007093337767,
+  "front_R": 152.77609221339097
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kymco-x-town-s-350-2027-b84f-02.png",
+ "n": 2,
+ "label": "Kymco X-Town S 350 (2027)",
+ "source_url": "https://nieuwsmotor.nl/wp-content/uploads/2026/11/Kymco_X-Town-1.jpg?v=1793782246",
+ "source_page": "https://nieuwsmotor.nl/nieuws/persberichten/nieuw-2027-kymco-onthult-de-cv-x45-adventure-motorfiets-en-x-town-s-350-touring-scooter/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.104,
+ "ratio": 0.77
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "514f3878-de1d-5b6c-87de-0f54e255fc99",
+ "slug": "ducati-desertx-rally-2027-514f",
+ "file": "ducati-desertx-rally-2027-514f--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7b35f99f85f6a202a954086c37dd9b873841ea1cde7755f82edd47984f5c250f",
+ "bytes": 160526,
+ "pixel_points": {
+  "peg": {
+   "x": 628.8,
+   "y": 745.3
+  },
+  "grip": {
+   "x": 935.7,
+   "y": 306.0
+  },
+  "seat": {
+   "x": 571.9,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 313.6,
+   "y": 775.1
+  },
+  "frontAxle": {
+   "x": 1246.2,
+   "y": 754.6
+  },
+  "rearGround": {
+   "x": 313.6,
+   "y": 943.9
+  },
+  "frontGround": {
+   "x": 1246.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8372093023255814,
+  "front_fit": 0.9896907216494846,
+  "rear_R": 168.7930713689095,
+  "front_R": 190.4332087238979
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-desertx-rally-2027-514f-01.png",
+ "n": 1,
+ "label": "Ducati DesertX Rally (2027)",
+ "source_url": "https://images5.1000ps.net/biebp-bb_W1571647-ducati-desertx-rally-2027-639304384753212680.jpg",
+ "source_page": "https://www.1000ps.de/modellnews-id-3015057-ducati-neuheiten-2027-alle-neuen-modelle-im-ueberblick",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.815,
+ "ratio": 0.89
+}
