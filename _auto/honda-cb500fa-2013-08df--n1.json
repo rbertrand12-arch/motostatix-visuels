@@ -1,0 +1,57 @@
+{
+ "moto_id": "08df96aa-2d1d-481a-b018-80d51d09b289",
+ "slug": "honda-cb500fa-2013-08df",
+ "file": "honda-cb500fa-2013-08df--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cfa1d0f3a320cbb8fcf4458808430c21a4acacf7af20c7effee5d5abc9152171",
+ "bytes": 115282,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 715.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 262.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 408.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 735.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 944.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 208.59201522359652,
+  "front_R": 208.59201522359652
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cb500fa-2013-08df-01.png",
+ "n": 1,
+ "label": "Honda CB500FA (2013)",
+ "source_url": "https://fooqs.com/environment/cache/images/productGfx_38875_0_0/Honda-CB-500-F-2013-2014-white-fooqs-motorcycle-decals-aufkleber-oem-autocollants-adesivi-naklejk-nalepky-adhesivos-nalepkyeber.jpg",
+ "source_page": "https://fooqs.com/environment/cache/images/productGfx_38875_0_0/Honda-CB-500-F-2013-2014-white-fooqs-motorcycle-decals-aufkleber-oem-autocollants-adesivi-naklejk-nalepky-adhesivos-nalepkyeber.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.284,
+ "ratio": 1.0
+}

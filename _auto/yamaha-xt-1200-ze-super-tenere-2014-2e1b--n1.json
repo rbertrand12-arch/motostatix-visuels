@@ -1,0 +1,57 @@
+{
+ "moto_id": "2e1b89e7-9ad8-46ba-aa03-7d4237256af5",
+ "slug": "yamaha-xt-1200-ze-super-tenere-2014-2e1b",
+ "file": "yamaha-xt-1200-ze-super-tenere-2014-2e1b--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f2d503ec8b37f9728fddc81ad12a4667bc9ecfcf5d4ed925e8f71a74a7ffa8fc",
+ "bytes": 129062,
+ "pixel_points": {
+  "peg": {
+   "x": 634.8,
+   "y": 721.2
+  },
+  "grip": {
+   "x": 941.6,
+   "y": 281.9
+  },
+  "seat": {
+   "x": 577.9,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 319.5,
+   "y": 745.0
+  },
+  "frontAxle": {
+   "x": 1252.2,
+   "y": 736.5
+  },
+  "rearGround": {
+   "x": 319.5,
+   "y": 930.7
+  },
+  "frontGround": {
+   "x": 1252.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.68099479326185,
+  "front_R": 208.53404030627868
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xt-1200-ze-super-tenere-2014-2e1b-01.png",
+ "n": 1,
+ "label": "Yamaha XT 1200 ZE Super Ténéré (2014)",
+ "source_url": "https://i0.wp.com/www.cycleworld.com/wp-content/uploads/2026/10/2014-Yamaha-Super-Tenere-ES-Left-Studio.jpg?resize=1024%2C683&ssl=1",
+ "source_page": "https://i0.wp.com/www.cycleworld.com/wp-content/uploads/2026/10/2014-Yamaha-Super-Tenere-ES-Left-Studio.jpg?resize=1024%2C683&ssl=1",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.983,
+ "ratio": 0.86
+}
