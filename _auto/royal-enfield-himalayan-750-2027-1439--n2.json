@@ -1,0 +1,57 @@
+{
+ "moto_id": "143903f3-1f44-58e5-8394-ee8ebf4e6a76",
+ "slug": "royal-enfield-himalayan-750-2027-1439",
+ "file": "royal-enfield-himalayan-750-2027-1439--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "187f0e5be26601ba291d2b39216f75816909825783c92d0dd249f1c3c7ec8b15",
+ "bytes": 129988,
+ "pixel_points": {
+  "peg": {
+   "x": 629.4,
+   "y": 713.7
+  },
+  "grip": {
+   "x": 936.2,
+   "y": 274.4
+  },
+  "seat": {
+   "x": 572.5,
+   "y": 435.0
+  },
+  "rearAxle": {
+   "x": 314.1,
+   "y": 720.8
+  },
+  "frontAxle": {
+   "x": 1246.8,
+   "y": 745.7
+  },
+  "rearGround": {
+   "x": 314.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1246.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9101123595505618,
+  "front_fit": 1.0,
+  "rear_R": 224.17769590504446,
+  "front_R": 199.26906302670616
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-himalayan-750-2027-1439-02.png",
+ "n": 2,
+ "label": "Royal Enfield Himalayan 750 (2027)",
+ "source_url": "https://www.motoplanete.com/royal-enfield/millesimes/Royal-Enfield_Himalayan_750/2027_3_noir.webp",
+ "source_page": "https://www.motoplanete.com/royal-enfield/12551/Himalayan-750-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.992,
+ "ratio": 0.89
+}

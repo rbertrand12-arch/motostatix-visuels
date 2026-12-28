@@ -1,0 +1,57 @@
+{
+ "moto_id": "e99b71a8-860c-5cae-b8e9-dd3c49270683",
+ "slug": "qj-motor-srk-421-naked-2027-e99b",
+ "file": "qj-motor-srk-421-naked-2027-e99b--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e788172185af3d5b399d7ba626c8f444353810ef8fd79240b4b04135aa736a7d",
+ "bytes": 121606,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 721.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 268.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 384.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 744.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 739.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.68891344383056,
+  "front_R": 205.41100552486185
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-srk-421-naked-2027-e99b-04.png",
+ "n": 4,
+ "label": "QJ Motor SRK 421 Naked (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/roadster-qjmotor-srk-421-naked-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/roadster-qjmotor-srk-421-naked.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.662,
+ "ratio": 0.98
+}

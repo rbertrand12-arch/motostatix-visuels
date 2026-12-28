@@ -1,0 +1,57 @@
+{
+ "moto_id": "502852f2-c16f-5dff-8407-9332e5167751",
+ "slug": "qj-motor-fort-600-2027-5028",
+ "file": "qj-motor-fort-600-2027-5028--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c1d26a68b73892cd8909ccd53c6a725f87ae2910781ba97b7453680aae251058",
+ "bytes": 83404,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 750.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 308.0
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 477.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 780.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 796.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 164.24814234875444,
+  "front_R": 148.27957295373665
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-fort-600-2027-5028-02.png",
+ "n": 2,
+ "label": "QJ Motor Fort 600 (2027)",
+ "source_url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/maxi-scooter-qjmotor-fort-600_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/maxi-scooter-qjmotor-fort-600.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.553,
+ "ratio": 0.9
+}

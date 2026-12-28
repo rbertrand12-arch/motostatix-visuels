@@ -1,0 +1,57 @@
+{
+ "moto_id": "145974ec-f934-5352-a552-ba8380cc37d2",
+ "slug": "qj-motor-rino-900-2027-1459",
+ "file": "qj-motor-rino-900-2027-1459--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3b99d9f9e48ee653da905c163a9934adb14bef799350541ba7ddad3489788697",
+ "bytes": 107760,
+ "pixel_points": {
+  "peg": {
+   "x": 645.4,
+   "y": 693.9
+  },
+  "grip": {
+   "x": 952.2,
+   "y": 254.6
+  },
+  "seat": {
+   "x": 588.5,
+   "y": 435.0
+  },
+  "rearAxle": {
+   "x": 330.1,
+   "y": 707.4
+  },
+  "frontAxle": {
+   "x": 1262.8,
+   "y": 719.6
+  },
+  "rearGround": {
+   "x": 330.1,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1262.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9528301886792453,
+  "front_fit": 0.9556650246305419,
+  "rear_R": 235.16279007222585,
+  "front_R": 225.36434048588308
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-rino-900-2027-1459-01.png",
+ "n": 1,
+ "label": "QJ Motor Rino 900 (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-routier-qjmotor-rino-900-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/trail-routier-qjmotor-rino-900.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.135,
+ "ratio": 0.96
+}

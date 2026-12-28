@@ -1,0 +1,28 @@
+{
+ "id": "dcd4e235-39b6-5474-b3d1-85860d6d282d",
+ "slug": "piaggio-typhoon-125-2027-dcd4",
+ "label": "Piaggio Typhoon 125 (2027)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-piaggio-typhoon-gris_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+   "ratio": 0.97,
+   "score": 3.165
+  },
+  {
+   "n": 4,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-piaggio-typhoon-blanc_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+   "ratio": 0.89,
+   "score": 1.373
+  },
+  {
+   "n": 1,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-piaggio-typhoon-bleu_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+   "ratio": 0.97,
+   "score": 0.371
+  }
+ ]
+}

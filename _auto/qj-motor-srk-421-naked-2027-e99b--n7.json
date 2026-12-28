@@ -1,0 +1,57 @@
+{
+ "moto_id": "e99b71a8-860c-5cae-b8e9-dd3c49270683",
+ "slug": "qj-motor-srk-421-naked-2027-e99b",
+ "file": "qj-motor-srk-421-naked-2027-e99b--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f366fa825e35d268ce8adf04fef1fe0d8d2a834b7e304acf7c86775394632de5",
+ "bytes": 123174,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 713.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 260.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 381.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 733.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 734.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 210.4984216216216,
+  "front_R": 210.4984216216216
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-srk-421-naked-2027-e99b-07.png",
+ "n": 7,
+ "label": "QJ Motor SRK 421 Naked (2027)",
+ "source_url": "https://www.motoplanete.com/Qianjiang/galerie/QJ-Motor_SRK_421_Naked/QJ-Motor_SRK_421_Naked_8.webp",
+ "source_page": "https://www.motoplanete.com/qj-motor/12658/SRK-421-Naked-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.274,
+ "ratio": 1.0
+}

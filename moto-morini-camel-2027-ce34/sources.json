@@ -1,0 +1,45 @@
+{
+ "slug": "moto-morini-camel-2027-ce34",
+ "id": "ce341f26-1df5-53e3-8e51-b4a84b065659",
+ "pages": [
+  "https://www.lerepairedesmotards.com/actualites/2026/trail-moto-morini-camel.php"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-moto-morini-camel-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-moto-morini-camel.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-moto-morini-camel-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-moto-morini-camel.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-moto-morini-camel-avant_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-moto-morini-camel.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-moto-morini-camel-arriere_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-moto-morini-camel.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  }
+ ]
+}

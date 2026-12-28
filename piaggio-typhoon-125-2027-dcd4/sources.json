@@ -1,0 +1,46 @@
+{
+ "slug": "piaggio-typhoon-125-2027-dcd4",
+ "id": "dcd4e235-39b6-5474-b3d1-85860d6d282d",
+ "pages": [
+  "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+  "https://www.1000ps.com/fr-fr/article/3014925/"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-piaggio-typhoon-bleu_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-piaggio-typhoon-gris_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-piaggio-typhoon-bleu_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-piaggio-typhoon-blanc_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/scooter-piaggio-typhoon.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  }
+ ]
+}
