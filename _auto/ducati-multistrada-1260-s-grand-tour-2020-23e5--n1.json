@@ -1,0 +1,57 @@
+{
+ "moto_id": "23e5e968-5beb-44d8-990f-6e150561a020",
+ "slug": "ducati-multistrada-1260-s-grand-tour-2020-23e5",
+ "file": "ducati-multistrada-1260-s-grand-tour-2020-23e5--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c3bf7b631cf7d1c7d679c6e7607aa2030fcba7d1553b969b4734e639eeb94809",
+ "bytes": 130190,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 713.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 260.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 424.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 729.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 930.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9940119760479041,
+  "front_fit": 0.872093023255814,
+  "rear_R": 201.45206340454854,
+  "front_R": 206.75343349414194
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-multistrada-1260-s-grand-tour-2020-23e5-01.png",
+ "n": 1,
+ "label": "Ducati Multistrada 1260 S Grand Tour (2020)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2020/5-Ducati/9916-Multistrada_1260_S_Grand_Tour/4-637074401044184820.jpg?format=webp&quality=80&trim.threshold=80&trim.percentpadding=1&scale=both&width=1168&height=664&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://images5.1000ps.net/images_bikekat/2020/5-Ducati/9916-Multistrada_1260_S_Grand_Tour/4-637074401044184820.jpg?format=webp&quality=80&trim.threshold=80&trim.percentpadding=1&scale=both&width=1168&height=664&bgcolor=rgba_39_42_44_0&mode=pad",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.338,
+ "ratio": 0.97
+}

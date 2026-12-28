@@ -1,0 +1,57 @@
+{
+ "moto_id": "7e5de502-1b94-4878-90dd-0099a37eb1a9",
+ "slug": "triumph-bonneville-t120-ace-2019-7e5d",
+ "file": "triumph-bonneville-t120-ace-2019-7e5d--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "12b381b884a7e9f50abc08536803dffe944be6145f3c76b061bdfdd301138f21",
+ "bytes": 110018,
+ "pixel_points": {
+  "peg": {
+   "x": 651.1,
+   "y": 742.5
+  },
+  "grip": {
+   "x": 948.7,
+   "y": 316.3
+  },
+  "seat": {
+   "x": 595.9,
+   "y": 432.0
+  },
+  "rearAxle": {
+   "x": 345.3,
+   "y": 757.1
+  },
+  "frontAxle": {
+   "x": 1250.0,
+   "y": 765.8
+  },
+  "rearGround": {
+   "x": 345.3,
+   "y": 921.9
+  },
+  "frontGround": {
+   "x": 1250.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 164.75535359999995,
+  "front_R": 179.20757759999995
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-bonneville-t120-ace-2019-7e5d-01.png",
+ "n": 1,
+ "label": "Triumph Bonneville T120 Ace (2019)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/06/26/11790172/media.jpg?size=1200x628",
+ "source_page": "https://cdn-fastly.motorcycle.com/media/2023/06/26/11790172/media.jpg?size=1200x628",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.96,
+ "ratio": 0.92
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "8372ea37-cf9c-4488-8497-351b41975ff0",
+ "slug": "triumph-tiger-1200-alpine-2020-8372",
+ "file": "triumph-tiger-1200-alpine-2020-8372--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0cd12962eb7a841ad96e4262c3c3be3dc3f9364f4f8a7246cd8aad5ffe06b5ee",
+ "bytes": 137232,
+ "pixel_points": {
+  "peg": {
+   "x": 634.7,
+   "y": 736.5
+  },
+  "grip": {
+   "x": 941.6,
+   "y": 297.2
+  },
+  "seat": {
+   "x": 577.8,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 319.5,
+   "y": 753.3
+  },
+  "frontAxle": {
+   "x": 1252.2,
+   "y": 758.9
+  },
+  "rearGround": {
+   "x": 319.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1252.2,
+   "y": 943.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.663878422939,
+  "front_R": 184.97792917562717
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-1200-alpine-2020-8372-01.png",
+ "n": 1,
+ "label": "Triumph Tiger 1200 Alpine (2020)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2021/37-Triumph/10052-Tiger_1200_Alpine_Edition/001-637431010701333532-triumph-tiger-1200-alpine-edition.jpg",
+ "source_page": "https://images5.1000ps.net/images_bikekat/2021/37-Triumph/10052-Tiger_1200_Alpine_Edition/001-637431010701333532-triumph-tiger-1200-alpine-edition.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.17,
+ "ratio": 0.97
+}

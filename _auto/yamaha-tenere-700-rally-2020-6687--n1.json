@@ -1,0 +1,57 @@
+{
+ "moto_id": "66873798-2b37-4aa5-8ee5-418d99eaaca8",
+ "slug": "yamaha-tenere-700-rally-2020-6687",
+ "file": "yamaha-tenere-700-rally-2020-6687--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fc08f1ca1e5ee8ea2db7db695fc9b0786285ff3b1690dc52fd5eb14e93ec1741",
+ "bytes": 121468,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 718.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 265.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 738.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.94550835322195,
+  "front_R": 206.53517899761334
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tenere-700-rally-2020-6687-01.png",
+ "n": 1,
+ "label": "Yamaha Ténéré 700 Rally (2020)",
+ "source_url": "https://www.team-menduni.com/6494-vhc_defaut/moto-trail-tenere-700-2020.jpg",
+ "source_page": "https://www.team-menduni.com/6494-vhc_defaut/moto-trail-tenere-700-2020.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.171,
+ "ratio": 0.98
+}

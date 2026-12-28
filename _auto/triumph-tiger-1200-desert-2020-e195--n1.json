@@ -1,0 +1,57 @@
+{
+ "moto_id": "e195d768-05fc-46b2-8dd7-fc7e8c1de0db",
+ "slug": "triumph-tiger-1200-desert-2020-e195",
+ "file": "triumph-tiger-1200-desert-2020-e195--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f2ab13ab108d1a1ede9b7bc15d80b33fcca9a93f37be42bae2fc42397ece8752",
+ "bytes": 148342,
+ "pixel_points": {
+  "peg": {
+   "x": 631.9,
+   "y": 753.3
+  },
+  "grip": {
+   "x": 938.8,
+   "y": 314.0
+  },
+  "seat": {
+   "x": 575.0,
+   "y": 421.5
+  },
+  "rearAxle": {
+   "x": 316.7,
+   "y": 764.9
+  },
+  "frontAxle": {
+   "x": 1249.4,
+   "y": 780.9
+  },
+  "rearGround": {
+   "x": 316.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1249.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.1332463519313,
+  "front_R": 164.12140223175962
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-1200-desert-2020-e195-01.png",
+ "n": 1,
+ "label": "Triumph Tiger 1200 Desert (2020)",
+ "source_url": "https://www.motoplanete.com/triumph/zoom-700px/Triumph-Tiger-1200-desert-Edition-2021-700px.webp",
+ "source_page": "https://www.motoplanete.com/triumph/zoom-700px/Triumph-Tiger-1200-desert-Edition-2021-700px.webp",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.159,
+ "ratio": 0.91
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "5ba75cee-9158-4712-905a-1c027108b6ae",
+ "slug": "honda-gl1800bd-2020-5ba7",
+ "file": "honda-gl1800bd-2020-5ba7--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "574ab74634b276cdc86fcd1f32909ff648ad4fe73480a1716ba920dd0b58baa9",
+ "bytes": 89820,
+ "pixel_points": {
+  "peg": {
+   "x": 662.4,
+   "y": 751.3
+  },
+  "grip": {
+   "x": 969.2,
+   "y": 312.0
+  },
+  "seat": {
+   "x": 605.5,
+   "y": 538.0
+  },
+  "rearAxle": {
+   "x": 347.1,
+   "y": 777.6
+  },
+  "frontAxle": {
+   "x": 1279.8,
+   "y": 764.2
+  },
+  "rearGround": {
+   "x": 347.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1279.8,
+   "y": 942.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.4488186714542,
+  "front_R": 178.61207324955114
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl1800bd-2020-5ba7-01.png",
+ "n": 1,
+ "label": "Honda GL1800BD (2020)",
+ "source_url": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/touring/goldwing/gl1800_dct_2026/nh-389m_matte_bullet_silver/26YM_Goldwing_DCT_NH-389M_Mat%20Bullet%20Silver_Black%20Trim_Black%20Head_RHS.png",
+ "source_page": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/touring/goldwing/gl1800_dct_2026/nh-389m_matte_bullet_silver/26YM_Goldwing_DCT_NH-389M_Mat%20Bullet%20Silver_Black%20Trim_Black%20Head_RHS.png",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.123,
+ "ratio": 0.94
+}

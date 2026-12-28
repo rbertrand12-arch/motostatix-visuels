@@ -1,0 +1,59 @@
+{
+ "moto_id": "ee3acda6-42a3-4502-87ce-a06b24927c14",
+ "slug": "triumph-bonneville-t120-diamond-2019-ee3a",
+ "file": "triumph-bonneville-t120-diamond-2019-ee3a--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "62c29a849d4fca640beb49cfa73bcfbc428e0c352cd4cc7fed86bde68ac12b95",
+ "bytes": 150066,
+ "pixel_points": {
+  "peg": {
+   "x": 838.1,
+   "y": 743.3
+  },
+  "grip": {
+   "x": 1057.6,
+   "y": 429.1
+  },
+  "seat": {
+   "x": 797.5,
+   "y": 533.2
+  },
+  "rearAxle": {
+   "x": 612.6,
+   "y": 763.3
+  },
+  "frontAxle": {
+   "x": 1279.8,
+   "y": 751.3
+  },
+  "rearGround": {
+   "x": 612.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1279.8,
+   "y": 938.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.21212121212121213,
+  "front_fit": 1.0,
+  "rear_R": 181.6532705037041,
+  "front_R": 187.2714128904166
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": false,
+ "source_file": "triumph-bonneville-t120-diamond-2019-ee3a-01.png",
+ "n": 1,
+ "label": "Triumph Bonneville T120 Diamond (2019)",
+ "source_url": "https://www.motoplanete.com/triumph/zoom-700px/Triumph-1200-Bonneville-T120-Diamond-2019-700px.webp",
+ "source_page": "https://www.motoplanete.com/triumph/zoom-700px/Triumph-1200-Bonneville-T120-Diamond-2019-700px.webp",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.008,
+ "ratio": 0.97
+}
