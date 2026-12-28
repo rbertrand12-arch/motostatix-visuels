@@ -1,0 +1,57 @@
+{
+ "moto_id": "8101ebc3-c3b9-4b1b-9344-533280e28768",
+ "slug": "livewire-one-2021-8101",
+ "file": "livewire-one-2021-8101--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e0e022b572db83c6cfeffe81c08b4925da44292944d238b42ab441e7ae92a491",
+ "bytes": 111068,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 728.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 275.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 445.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 740.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 756.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.36471838469708,
+  "front_R": 185.97189373007436
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "livewire-one-2021-8101-01.png",
+ "n": 1,
+ "label": "LiveWire One (2021)",
+ "source_url": "https://livewire.widen.net/content/6llv8rck5l/web/2023_LiveWire_ONE_Nimbus-Gray_000_M.webp?w=2048&q=100",
+ "source_page": "https://livewire.widen.net/content/6llv8rck5l/web/2023_LiveWire_ONE_Nimbus-Gray_000_M.webp?w=2048&q=100",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.102,
+ "ratio": 0.91
+}

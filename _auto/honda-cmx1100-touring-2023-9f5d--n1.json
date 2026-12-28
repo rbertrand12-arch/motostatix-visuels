@@ -1,0 +1,57 @@
+{
+ "moto_id": "9f5d1539-0347-40fe-b111-85df9091d6d0",
+ "slug": "honda-cmx1100-touring-2023-9f5d",
+ "file": "honda-cmx1100-touring-2023-9f5d--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "dff3fb1f8f06fdcec6a70785021c56657972ff2087ff5ab9313ef82afa81ff37",
+ "bytes": 115354,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 737.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 305.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 499.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 741.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.01098827470682,
+  "front_R": 191.12608375209376
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cmx1100-touring-2023-9f5d-01.png",
+ "n": 1,
+ "label": "Honda CMX1100 Touring (2023)",
+ "source_url": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/street/cmx1100_rebel/cmx1100_rebel_t_dct_2026/nh-c65m_iridium_grey_metallic/25YM_CMX1100%20Rebel%20Tour_Studio_DCT_IRIDIUM%20GRAY%20METALLIC_RHS.png",
+ "source_page": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/street/cmx1100_rebel/cmx1100_rebel_t_dct_2026/nh-c65m_iridium_grey_metallic/25YM_CMX1100%20Rebel%20Tour_Studio_DCT_IRIDIUM%20GRAY%20METALLIC_RHS.png",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.156,
+ "ratio": 0.94
+}

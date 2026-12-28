@@ -1,0 +1,57 @@
+{
+ "moto_id": "f3a475f4-bb7f-472e-bb52-36fbdbf2ce6b",
+ "slug": "qj-motor-srt-800-sx-2024-f3a4",
+ "file": "qj-motor-srt-800-sx-2024-f3a4--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "dd2470878127185e20bf2240b301f48fabb0f2a62bfce4bfc2cf9b96ee68c367",
+ "bytes": 112618,
+ "pixel_points": {
+  "peg": {
+   "x": 634.6,
+   "y": 731.5
+  },
+  "grip": {
+   "x": 923.3,
+   "y": 318.2
+  },
+  "seat": {
+   "x": 581.0,
+   "y": 451.5
+  },
+  "rearAxle": {
+   "x": 338.0,
+   "y": 754.0
+  },
+  "frontAxle": {
+   "x": 1215.5,
+   "y": 745.9
+  },
+  "rearGround": {
+   "x": 338.0,
+   "y": 936.9
+  },
+  "frontGround": {
+   "x": 1215.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.95744601789673,
+  "front_R": 199.10075007829937
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-srt-800-sx-2024-f3a4-01.png",
+ "n": 1,
+ "label": "QJ Motor SRT 800 SX (2024)",
+ "source_url": "https://www.motoconcess.com/nas/commun/annonces/e3053eb2402501a427f3e63ebe3f2b4a77b03922/photo-annonce-qj-motor-srt-800-sx-et-touring_67af7de0277a6256095190.png",
+ "source_page": "https://www.motoconcess.com/nas/commun/annonces/e3053eb2402501a427f3e63ebe3f2b4a77b03922/photo-annonce-qj-motor-srt-800-sx-et-touring_67af7de0277a6256095190.png",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.089,
+ "ratio": 0.92
+}

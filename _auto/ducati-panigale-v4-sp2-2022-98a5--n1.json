@@ -1,0 +1,57 @@
+{
+ "moto_id": "98a5f544-e600-4b93-82a0-43286e6f2b33",
+ "slug": "ducati-panigale-v4-sp2-2022-98a5",
+ "file": "ducati-panigale-v4-sp2-2022-98a5--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b11fcd33d1acd98cb138fdd73586f476c8d2e47a4214bf4c2e1c6a9cb1f00007",
+ "bytes": 152390,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 692.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 239.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 713.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 711.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.98989898989899,
+  "rear_R": 231.07674232309742,
+  "front_R": 231.07674232309742
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-panigale-v4-sp2-2022-98a5-01.png",
+ "n": 1,
+ "label": "Ducati Panigale V4 SP2 (2022)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2023/5-Ducati/11128-Panigale_V4_SP2/009-638089403809199269-ducati-panigale-v4-sp2.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://images5.1000ps.net/images_bikekat/2023/5-Ducati/11128-Panigale_V4_SP2/009-638089403809199269-ducati-panigale-v4-sp2.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.237,
+ "ratio": 1.0
+}

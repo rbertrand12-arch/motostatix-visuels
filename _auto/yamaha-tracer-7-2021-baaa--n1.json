@@ -1,0 +1,57 @@
+{
+ "moto_id": "baaae822-d9e9-495d-8fa5-d7e3c3e39f04",
+ "slug": "yamaha-tracer-7-2021-baaa",
+ "file": "yamaha-tracer-7-2021-baaa--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c4f05766c1d75eaef5d066ce1a8b8b06cafb0ac49a96d13520e2da5db279e81e",
+ "bytes": 119316,
+ "pixel_points": {
+  "peg": {
+   "x": 638.2,
+   "y": 750.1
+  },
+  "grip": {
+   "x": 935.9,
+   "y": 323.9
+  },
+  "seat": {
+   "x": 583.1,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 332.5,
+   "y": 773.4
+  },
+  "frontAxle": {
+   "x": 1237.2,
+   "y": 764.8
+  },
+  "rearGround": {
+   "x": 332.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1237.2,
+   "y": 939.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.64443745138337,
+  "front_R": 174.5051780755731
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tracer-7-2021-baaa-01.png",
+ "n": 1,
+ "label": "Yamaha Tracer 7 (2021)",
+ "source_url": "https://www.motoplanete.com/yamaha/images-wysiwyg/Yamaha-700-Tracer-7-III-2025-fiche-1.webp",
+ "source_page": "https://www.motoplanete.com/yamaha/images-wysiwyg/Yamaha-700-Tracer-7-III-2025-fiche-1.webp",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.212,
+ "ratio": 0.98
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "4b65ddeb-8ee0-45c5-ae72-524f9f70d665",
+ "slug": "qj-motor-srk-550-2024-4b65",
+ "file": "qj-motor-srk-550-2024-4b65--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "453b5b662450d3f0388aff4a9101b3616beed920d6525497c40ce4cfe2ddeabd",
+ "bytes": 122858,
+ "pixel_points": {
+  "peg": {
+   "x": 648.7,
+   "y": 710.9
+  },
+  "grip": {
+   "x": 955.5,
+   "y": 271.6
+  },
+  "seat": {
+   "x": 591.8,
+   "y": 433.0
+  },
+  "rearAxle": {
+   "x": 333.4,
+   "y": 723.9
+  },
+  "frontAxle": {
+   "x": 1266.1,
+   "y": 737.1
+  },
+  "rearGround": {
+   "x": 333.4,
+   "y": 942.8
+  },
+  "frontGround": {
+   "x": 1266.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 218.93610451689386,
+  "front_R": 207.87872550088912
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-srk-550-2024-4b65-01.png",
+ "n": 1,
+ "label": "QJ Motor SRK 550 (2024)",
+ "source_url": "https://qjmotor-benelux.com/wp-content/uploads/2025/01/SRK550-%E9%BB%91%E9%87%91-1-scaled.jpg",
+ "source_page": "https://qjmotor-benelux.com/wp-content/uploads/2025/01/SRK550-%E9%BB%91%E9%87%91-1-scaled.jpg",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.146,
+ "ratio": 0.95
+}

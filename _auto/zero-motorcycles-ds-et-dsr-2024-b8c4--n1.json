@@ -1,0 +1,57 @@
+{
+ "moto_id": "b8c468b2-7fa5-44eb-bf35-924ab3187951",
+ "slug": "zero-motorcycles-ds-et-dsr-2024-b8c4",
+ "file": "zero-motorcycles-ds-et-dsr-2024-b8c4--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9c8d042b9f20d022eed049d119dbd793c888eb78514c65cb8060c1faa7977c84",
+ "bytes": 90908,
+ "pixel_points": {
+  "peg": {
+   "x": 631.0,
+   "y": 740.1
+  },
+  "grip": {
+   "x": 937.8,
+   "y": 300.8
+  },
+  "seat": {
+   "x": 574.1,
+   "y": 433.0
+  },
+  "rearAxle": {
+   "x": 315.7,
+   "y": 766.7
+  },
+  "frontAxle": {
+   "x": 1248.4,
+   "y": 752.6
+  },
+  "rearGround": {
+   "x": 315.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1248.4,
+   "y": 942.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.28076941649894,
+  "front_R": 189.5406074849094
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zero-motorcycles-ds-et-dsr-2024-b8c4-01.png",
+ "n": 1,
+ "label": "Zero Motorcycles DS et DSR (2024)",
+ "source_url": "https://www.go2roues.com/wp-content/uploads/2026/07/ZERO-DS-SAGE-COTE-DROIT.png",
+ "source_page": "https://www.go2roues.com/wp-content/uploads/2026/07/ZERO-DS-SAGE-COTE-DROIT.png",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.183,
+ "ratio": 0.94
+}
