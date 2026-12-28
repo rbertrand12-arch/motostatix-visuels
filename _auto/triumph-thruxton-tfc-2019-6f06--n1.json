@@ -1,0 +1,57 @@
+{
+ "moto_id": "6f0679cc-ee1c-4988-a6eb-0fdb5dcfe5fb",
+ "slug": "triumph-thruxton-tfc-2019-6f06",
+ "file": "triumph-thruxton-tfc-2019-6f06--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c07b4ec8ac18421cea65c5d7d582b8040804164a4ff427f099f8bd41fe2f5ae0",
+ "bytes": 92816,
+ "pixel_points": {
+  "peg": {
+   "x": 656.1,
+   "y": 726.5
+  },
+  "grip": {
+   "x": 963.0,
+   "y": 287.2
+  },
+  "seat": {
+   "x": 599.2,
+   "y": 392.0
+  },
+  "rearAxle": {
+   "x": 340.9,
+   "y": 740.6
+  },
+  "frontAxle": {
+   "x": 1273.6,
+   "y": 751.6
+  },
+  "rearGround": {
+   "x": 340.9,
+   "y": 943.4
+  },
+  "frontGround": {
+   "x": 1273.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.8620386745964,
+  "front_R": 193.3528806117247
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-thruxton-tfc-2019-6f06-01.png",
+ "n": 1,
+ "label": "Triumph Thruxton Tfc (2019)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2020/37-Triumph/9678-Thruxton_TFC/001-637118377451065682.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://images5.1000ps.net/images_bikekat/2020/37-Triumph/9678-Thruxton_TFC/001-637118377451065682.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.142,
+ "ratio": 0.95
+}

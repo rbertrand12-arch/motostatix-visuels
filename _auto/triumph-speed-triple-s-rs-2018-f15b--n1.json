@@ -1,0 +1,57 @@
+{
+ "moto_id": "f15be77f-9914-48f1-b2ab-a43002542fd1",
+ "slug": "triumph-speed-triple-s-rs-2018-f15b",
+ "file": "triumph-speed-triple-s-rs-2018-f15b--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "471b0a5b429da69328ea7568021e0281c32f13edbfcde74276199dd75f2b8024",
+ "bytes": 127870,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 731.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 278.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 389.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 747.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 755.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.65356697556862,
+  "front_R": 187.93289974726198
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-speed-triple-s-rs-2018-f15b-01.png",
+ "n": 1,
+ "label": "Triumph Speed Triple S/RS (2018)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2020/37-Triumph/6899-Speed_Triple_S/001-637118374552529186.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://images5.1000ps.net/images_bikekat/2020/37-Triumph/6899-Speed_Triple_S/001-637118374552529186.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.131,
+ "ratio": 0.95
+}

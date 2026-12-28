@@ -1,0 +1,57 @@
+{
+ "moto_id": "e5141f16-260c-47d1-8ccd-0754635510d1",
+ "slug": "honda-gl1800-goldwing-tour-2018-e514",
+ "file": "honda-gl1800-goldwing-tour-2018-e514--n1.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b9952cf4449d2e550cd124efd74af73e128564ef557679eec9c0d9c7046f2723",
+ "bytes": 101136,
+ "pixel_points": {
+  "peg": {
+   "x": 691.9,
+   "y": 752.9
+  },
+  "grip": {
+   "x": 998.7,
+   "y": 313.6
+  },
+  "seat": {
+   "x": 635.0,
+   "y": 537.0
+  },
+  "rearAxle": {
+   "x": 376.6,
+   "y": 779.6
+  },
+  "frontAxle": {
+   "x": 1309.3,
+   "y": 765.3
+  },
+  "rearGround": {
+   "x": 376.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1309.3,
+   "y": 941.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 165.37055319148934,
+  "front_R": 176.39525673758862
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl1800-goldwing-tour-2018-e514-01.png",
+ "n": 1,
+ "label": "Honda GL1800 GoldWing Tour (2018)",
+ "source_url": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/touring/goldwing/gl1800_tour_dct_2027/nh-b01_graphite_black/27YM_GOLDWING_Tour_DCT_AirBag_NH-B01_GraphiteBlack_RHS.png",
+ "source_page": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/touring/goldwing/gl1800_tour_dct_2027/nh-b01_graphite_black/27YM_GOLDWING_Tour_DCT_AirBag_NH-B01_GraphiteBlack_RHS.png",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.129,
+ "ratio": 0.94
+}
