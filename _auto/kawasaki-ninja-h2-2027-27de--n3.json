@@ -1,0 +1,57 @@
+{
+ "moto_id": "27de1ed2-d750-5e8b-9a2b-7e488ceecae1",
+ "slug": "kawasaki-ninja-h2-2027-27de",
+ "file": "kawasaki-ninja-h2-2027-27de--n3.webp",
+ "category": "Hypersport",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f56485df33c38ab982cd3420241d8d7a2eefb048eb0676b3e47e295dfafc4379",
+ "bytes": 149562,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 719.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 267.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 386.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 735.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 744.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.35049776453053,
+  "front_R": 200.61853949329355
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-ninja-h2-2027-27de-03.png",
+ "n": 3,
+ "label": "Kawasaki Ninja H2 (2027)",
+ "source_url": "https://www.motoplanete.com/kawasaki/millesimes/kawasaki-1000-H2-Carbon/2027_1_gris.webp",
+ "source_page": "https://www.motoplanete.com/kawasaki/12392/Ninja-H2-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.231,
+ "ratio": 0.97
+}

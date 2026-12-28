@@ -1,0 +1,57 @@
+{
+ "moto_id": "4818fe52-6de3-52a7-8b29-aa7bb66339b0",
+ "slug": "kove-350-rally-2027-4818",
+ "file": "kove-350-rally-2027-4818--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0afc095e7582ceca36c669cc220f34776a6c489a93ed302923240ac6ae8a7cf5",
+ "bytes": 130864,
+ "pixel_points": {
+  "peg": {
+   "x": 662.5,
+   "y": 702.6
+  },
+  "grip": {
+   "x": 934.2,
+   "y": 313.7
+  },
+  "seat": {
+   "x": 612.1,
+   "y": 423.0
+  },
+  "rearAxle": {
+   "x": 383.4,
+   "y": 718.8
+  },
+  "frontAxle": {
+   "x": 1209.1,
+   "y": 721.1
+  },
+  "rearGround": {
+   "x": 383.4,
+   "y": 936.0
+  },
+  "frontGround": {
+   "x": 1209.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6212121212121212,
+  "front_fit": 0.8,
+  "rear_R": 217.2020528085181,
+  "front_R": 223.91964207063722
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kove-350-rally-2027-4818-04.png",
+ "n": 4,
+ "label": "Kove 350 Rally (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-kove-125-rally_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/trails-kove-125-350-rally.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.614,
+ "ratio": 0.97
+}

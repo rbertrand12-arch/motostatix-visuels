@@ -1,0 +1,57 @@
+{
+ "moto_id": "ec8e1684-e93e-5a6d-b2cf-53e41ac803e3",
+ "slug": "kove-650rr-2027-ec8e",
+ "file": "kove-650rr-2027-ec8e--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4853e612633c734b17b3cf77e743397de8f80a41933c318e4bc5a44291af1d0e",
+ "bytes": 139772,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 702.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 249.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 392.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 716.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 729.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 228.0993917981072,
+  "front_R": 215.96644542586748
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kove-650rr-2027-ec8e-01.png",
+ "n": 1,
+ "label": "Kove 650RR (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/sportive-kove-650rr-blanc_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/sportive-kove-650rr.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.228,
+ "ratio": 0.96
+}

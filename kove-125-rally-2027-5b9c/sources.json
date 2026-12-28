@@ -1,0 +1,45 @@
+{
+ "slug": "kove-125-rally-2027-5b9c",
+ "id": "5b9c56be-b85d-53fc-9814-6c5a5acb0405",
+ "pages": [
+  "https://www.lerepairedesmotards.com/actualites/2026/trails-kove-125-350-rally.php"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-kove-125-rally_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trails-kove-125-350-rally.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trails-kove-125-350-rally-statique_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trails-kove-125-350-rally.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trails-kove-125-350-rally-statique_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trails-kove-125-350-rally.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-kove-350-rally_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trails-kove-125-350-rally.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  }
+ ]
+}
