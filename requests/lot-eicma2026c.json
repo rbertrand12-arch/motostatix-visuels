@@ -1,0 +1,35 @@
+[
+ {
+  "id": "c69552b7-26e7-527c-bd4a-f45a2a105bdb",
+  "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
+  "brand": "Benda",
+  "model": "Dark Flag 600 Ultra EC",
+  "year": 2027,
+  "category": "Custom",
+  "images": [
+   {
+    "url": "https://cdn.zyrosite.com/cdn-ecommerce/store_01KJ5AK1AEGMXTKVF5V63AZVVJ/assets/9a19bdfb-01e2-4cbb-bb38-41223702f92e.png",
+    "page": "https://ccmoto.shop/benda-dark-flag-600"
+   },
+   {
+    "url": "https://bendamotorcyclerussia.ru/assets/cache_image/assets/img/catalog/DarkFlag_600/00_0x746_c2c.webp",
+    "page": "https://bendamotorcyclerussia.ru/catalog/darkflag-600"
+   },
+   {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1600,fit=crop/cdn-ecommerce/store_01KJ5AK1AEGMXTKVF5V63AZVVJ/assets/9a19bdfb-01e2-4cbb-bb38-41223702f92e.png",
+    "page": "https://ccmoto.shop/benda-dark-flag-600"
+   },
+   {
+    "url": "https://ts4.mm.bing.net/th?id=OIP.Gq3N7Sn7QevZLbdXOE_jiAHaEL&w=1600&h=900",
+    "page": "https://bendamotorcyclerussia.ru/catalog/darkflag-600"
+   }
+  ],
+  "pages": [
+   "https://bendamotorcyclerussia.ru/catalog/darkflag-600",
+   "https://ccmoto.shop/benda-dark-flag-600"
+  ],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ }
+]
