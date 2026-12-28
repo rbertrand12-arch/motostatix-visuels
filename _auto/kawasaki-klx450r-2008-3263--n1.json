@@ -1,0 +1,59 @@
+{
+ "moto_id": "326344c9-f7ef-4e6e-8479-b7ddb6759541",
+ "slug": "kawasaki-klx450r-2008-3263",
+ "file": "kawasaki-klx450r-2008-3263--n1.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4a3dbefe414074fa029e6a307ffadcaba7b1ae4ccf5c0eda258d2e3441d1ec53",
+ "bytes": 152682,
+ "pixel_points": {
+  "peg": {
+   "x": 772.6,
+   "y": 819.0
+  },
+  "grip": {
+   "x": 866.2,
+   "y": 685.1
+  },
+  "seat": {
+   "x": 755.3,
+   "y": 729.4
+  },
+  "rearAxle": {
+   "x": 676.5,
+   "y": 823.0
+  },
+  "frontAxle": {
+   "x": 960.8,
+   "y": 826.9
+  },
+  "rearGround": {
+   "x": 676.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 960.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.42424242424242425,
+  "rear_R": 121.99969978235258,
+  "front_R": 118.06422559582508
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": false,
+ "source_file": "kawasaki-klx450r-2008-3263-01.png",
+ "n": 1,
+ "label": "Kawasaki KLX450R (2008)",
+ "source_url": "https://decomotos.com/cdn/shop/collections/KLX450-2008_8f20839a-5de7-43c9-8b7a-7372c11928c5_1200x1200.jpg?v=1730283766",
+ "source_page": "https://decomotos.com/cdn/shop/collections/KLX450-2008_8f20839a-5de7-43c9-8b7a-7372c11928c5_1200x1200.jpg?v=1730283766",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 1.778,
+ "ratio": 0.97
+}
