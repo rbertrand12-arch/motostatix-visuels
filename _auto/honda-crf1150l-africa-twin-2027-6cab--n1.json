@@ -1,0 +1,57 @@
+{
+ "moto_id": "6cab694e-49b7-5834-adea-d32a29ed85c9",
+ "slug": "honda-crf1150l-africa-twin-2027-6cab",
+ "file": "honda-crf1150l-africa-twin-2027-6cab--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "24572315696053273528922659bb94dbf82fb9a698b23045db37575a41b9eb77",
+ "bytes": 116466,
+ "pixel_points": {
+  "peg": {
+   "x": 634.6,
+   "y": 738.9
+  },
+  "grip": {
+   "x": 941.4,
+   "y": 299.6
+  },
+  "seat": {
+   "x": 577.7,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 319.3,
+   "y": 769.8
+  },
+  "frontAxle": {
+   "x": 1252.0,
+   "y": 747.2
+  },
+  "rearGround": {
+   "x": 319.3,
+   "y": 942.2
+  },
+  "frontGround": {
+   "x": 1252.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 172.40631854545452,
+  "front_R": 197.84331636363632
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf1150l-africa-twin-2027-6cab-01.png",
+ "n": 1,
+ "label": "Honda CRF1150L Africa Twin (2027)",
+ "source_url": "https://www.motoplanete.com/honda/millesimes/Honda_CRF_1150_L_Africa_Twin/2027_1_beige-noir.webp",
+ "source_page": "https://www.motoplanete.com/honda/12473/CRF-1150-L-Africa-Twin-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.082,
+ "ratio": 0.87
+}

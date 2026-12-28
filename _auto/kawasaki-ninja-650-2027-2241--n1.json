@@ -1,0 +1,57 @@
+{
+ "moto_id": "22410f5e-49b6-5627-8b68-acc03e226570",
+ "slug": "kawasaki-ninja-650-2027-2241",
+ "file": "kawasaki-ninja-650-2027-2241--n1.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "afbc04bbe3d1560ecc83376289436dc6f2cadea27511f22b16c163d20f5e08ce",
+ "bytes": 127600,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 720.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 267.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 405.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 734.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 747.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.6584835820895,
+  "front_R": 198.04771343283576
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-ninja-650-2027-2241-01.png",
+ "n": 1,
+ "label": "Kawasaki Ninja 650 (2027)",
+ "source_url": "https://www.motoplanete.com/kawasaki/millesimes/Kawasaki-650-Ninja/2027_1_vert.webp",
+ "source_page": "https://www.motoplanete.com/kawasaki/12428/Ninja-650-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.205,
+ "ratio": 0.96
+}

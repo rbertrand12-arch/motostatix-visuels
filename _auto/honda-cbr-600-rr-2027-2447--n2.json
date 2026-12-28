@@ -1,0 +1,57 @@
+{
+ "moto_id": "2447fe6d-8f16-5ae9-9965-b89ff8bc30ca",
+ "slug": "honda-cbr-600-rr-2027-2447",
+ "file": "honda-cbr-600-rr-2027-2447--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6a1694bab605e869047e88116239a902405873b1438c5f429ab57e5472cefe76",
+ "bytes": 121630,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 717.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 264.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 375.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 726.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 749.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 219.02870159453298,
+  "front_R": 195.66564009111613
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr-600-rr-2027-2447-02.png",
+ "n": 2,
+ "label": "Honda CBR 600 RR (2027)",
+ "source_url": "https://www.motoplanete.com/honda/millesimes/CBR-600-RR/2027_2_noir.webp",
+ "source_page": "https://www.motoplanete.com/honda/12480/CBR-600-RR-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.134,
+ "ratio": 0.89
+}

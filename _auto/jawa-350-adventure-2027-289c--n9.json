@@ -1,0 +1,57 @@
+{
+ "moto_id": "289ccb04-217b-5509-9dd7-5b3a0da3a1b6",
+ "slug": "jawa-350-adventure-2027-289c",
+ "file": "jawa-350-adventure-2027-289c--n9.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cfa653cd6b98f9c70733481daf53d6e79e00971edfee3ef025b209fd10eb18cb",
+ "bytes": 111906,
+ "pixel_points": {
+  "peg": {
+   "x": 622.8,
+   "y": 720.9
+  },
+  "grip": {
+   "x": 929.7,
+   "y": 281.6
+  },
+  "seat": {
+   "x": 565.9,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 307.6,
+   "y": 751.1
+  },
+  "frontAxle": {
+   "x": 1240.3,
+   "y": 729.9
+  },
+  "rearGround": {
+   "x": 307.6,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1240.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.50287330798474,
+  "front_R": 215.14520334600755
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "jawa-350-adventure-2027-289c-09.png",
+ "n": 9,
+ "label": "Jawa 350 Adventure (2027)",
+ "source_url": "https://www.motoplanete.com/Jawa/galerie/Jawa_350_CL_Adventure/Jawa_350_CL_Adventure_3.webp",
+ "source_page": "https://www.motoplanete.com/jawa/12598/350-Adventure-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.114,
+ "ratio": 0.89
+}

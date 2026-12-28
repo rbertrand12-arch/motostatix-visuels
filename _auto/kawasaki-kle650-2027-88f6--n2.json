@@ -1,0 +1,57 @@
+{
+ "moto_id": "88f6cbc8-3933-53de-b68b-e3acfce4a86b",
+ "slug": "kawasaki-kle650-2027-88f6",
+ "file": "kawasaki-kle650-2027-88f6--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "85b54e409c5ba4c5927019bda1b0f41ad06929879bbff002667a3d63b539081e",
+ "bytes": 116110,
+ "pixel_points": {
+  "peg": {
+   "x": 641.1,
+   "y": 761.0
+  },
+  "grip": {
+   "x": 929.8,
+   "y": 347.7
+  },
+  "seat": {
+   "x": 587.6,
+   "y": 456.0
+  },
+  "rearAxle": {
+   "x": 344.5,
+   "y": 793.4
+  },
+  "frontAxle": {
+   "x": 1222.1,
+   "y": 765.5
+  },
+  "rearGround": {
+   "x": 344.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1222.1,
+   "y": 943.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 151.5799178984727,
+  "front_R": 178.17288595083633
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-kle650-2027-88f6-02.png",
+ "n": 2,
+ "label": "Kawasaki KLE650 (2027)",
+ "source_url": "https://www.motoplanete.com/kawasaki/millesimes/Kawasaki_KLE_650_SE/2027_1_blanc-gris.webp",
+ "source_page": "https://www.motoplanete.com/kawasaki/12514/KLE-650-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.061,
+ "ratio": 0.85
+}

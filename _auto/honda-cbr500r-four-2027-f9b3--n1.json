@@ -1,0 +1,57 @@
+{
+ "moto_id": "f9b3311c-9bdf-55ad-91cf-e2eab3c8647f",
+ "slug": "honda-cbr500r-four-2027-f9b3",
+ "file": "honda-cbr500r-four-2027-f9b3--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5a847355ecc1a7db884ee39f8a575980e4bf652edb437d0e456af2050d03810b",
+ "bytes": 114302,
+ "pixel_points": {
+  "peg": {
+   "x": 650.0,
+   "y": 735.1
+  },
+  "grip": {
+   "x": 947.7,
+   "y": 309.0
+  },
+  "seat": {
+   "x": 594.8,
+   "y": 453.0
+  },
+  "rearAxle": {
+   "x": 344.2,
+   "y": 757.6
+  },
+  "frontAxle": {
+   "x": 1248.9,
+   "y": 750.7
+  },
+  "rearGround": {
+   "x": 344.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1248.9,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.41881834942876,
+  "front_R": 192.93113653617667
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr500r-four-2027-f9b3-01.png",
+ "n": 1,
+ "label": "Honda CBR500R Four (2027)",
+ "source_url": "https://www.motoplanete.com/honda/millesimes/Honda-CBR-500-R-Four/2027_1_rouge.webp",
+ "source_page": "https://www.motoplanete.com/honda/12481/CBR-500-R-Four-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 0.97
+}

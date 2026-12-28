@@ -1,0 +1,57 @@
+{
+ "moto_id": "5dd580e0-dd52-5174-ba7e-74ed2a607ff6",
+ "slug": "honda-crf1150l-africa-twin-adventure-sports-2027-5dd5",
+ "file": "honda-crf1150l-africa-twin-adventure-sports-2027-5dd5--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "50a73757909e919e5797027b4f1c2d5896debe2656fe6d44a04c6d7b43e145ad",
+ "bytes": 133622,
+ "pixel_points": {
+  "peg": {
+   "x": 640.4,
+   "y": 756.6
+  },
+  "grip": {
+   "x": 947.3,
+   "y": 317.3
+  },
+  "seat": {
+   "x": 583.5,
+   "y": 441.0
+  },
+  "rearAxle": {
+   "x": 325.2,
+   "y": 767.9
+  },
+  "frontAxle": {
+   "x": 1257.9,
+   "y": 784.5
+  },
+  "rearGround": {
+   "x": 325.2,
+   "y": 942.2
+  },
+  "frontGround": {
+   "x": 1257.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.3604301483679,
+  "front_R": 160.5223007715133
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf1150l-africa-twin-adventure-sports-2027-5dd5-01.png",
+ "n": 1,
+ "label": "Honda CRF1150L Africa Twin Adventure Sports (2027)",
+ "source_url": "https://www.motoplanete.com/honda/millesimes/Honda_CRF_1150_L_Africa_Twin_Adventure_Sports/2027_1_bleu-blanc-rouge.webp",
+ "source_page": "https://www.motoplanete.com/honda/12521/CRF-1150-L-Africa-Twin-Adventure-Sports-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.16,
+ "ratio": 0.92
+}
