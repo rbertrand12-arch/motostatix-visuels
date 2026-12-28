@@ -1,0 +1,57 @@
+{
+ "moto_id": "49e9860e-9f0d-590e-b5a4-0d7c7ca15844",
+ "slug": "zontes-703t-2027-49e9",
+ "file": "zontes-703t-2027-49e9--n1.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "057ccd483171274d26b65e37f22b1e0f506a312938fdbc66e1d3df2c747d0bc8",
+ "bytes": 115332,
+ "pixel_points": {
+  "peg": {
+   "x": 640.4,
+   "y": 743.1
+  },
+  "grip": {
+   "x": 938.1,
+   "y": 316.9
+  },
+  "seat": {
+   "x": 585.3,
+   "y": 439.0
+  },
+  "rearAxle": {
+   "x": 334.7,
+   "y": 756.8
+  },
+  "frontAxle": {
+   "x": 1239.4,
+   "y": 767.3
+  },
+  "rearGround": {
+   "x": 334.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1239.4,
+   "y": 944.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.16431306218482,
+  "front_R": 176.7604153008403
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zontes-703t-2027-49e9-01.png",
+ "n": 1,
+ "label": "Zontes 703T (2027)",
+ "source_url": "https://www.motorcycles.news/wp-content/uploads/2026/08/zontes-703t-2027-10-2048x1318.jpg",
+ "source_page": "https://www.motorcycles.news/en/motorcycle/zontes-703t-2027/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.161,
+ "ratio": 0.94
+}

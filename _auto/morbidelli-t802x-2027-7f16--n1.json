@@ -1,0 +1,59 @@
+{
+ "moto_id": "7f16885b-98c6-5ed8-91dd-b88356cd9bed",
+ "slug": "morbidelli-t802x-2027-7f16",
+ "file": "morbidelli-t802x-2027-7f16--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6e8c3e5589ff5b1cda833006fdc85ec8f8780ef5e27fb32ed4da27faab6f4742",
+ "bytes": 115482,
+ "pixel_points": {
+  "peg": {
+   "x": 633.7,
+   "y": 754.3
+  },
+  "grip": {
+   "x": 860.0,
+   "y": 430.4
+  },
+  "seat": {
+   "x": 591.8,
+   "y": 537.7
+  },
+  "rearAxle": {
+   "x": 401.3,
+   "y": 795.2
+  },
+  "frontAxle": {
+   "x": 1089.0,
+   "y": 742.4
+  },
+  "rearGround": {
+   "x": 401.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1089.0,
+   "y": 839.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9194630872483222,
+  "front_fit": 1.0,
+  "rear_R": 149.78250566706038,
+  "front_R": 96.91809190221554
+ },
+ "warnings": [
+  "rayons de roues très différents"
+ ],
+ "flipped": true,
+ "source_file": "morbidelli-t802x-2027-7f16-01.png",
+ "n": 1,
+ "label": "Morbidelli T802X (2027)",
+ "source_url": "https://www.gpone.com/sites/default/files/images/2026/article/foto/11/Moto%20-%20EICMA/generic/morbidelli-t802x-isaurus-blue-jpg-1793790539.jpg",
+ "source_page": "https://www.gpone.com/it/2026/11/04/moto-eicma/morbidelli-a-eicma-2026-cala-il-tris-delle-on-off-t802.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 1.363,
+ "ratio": 0.63
+}

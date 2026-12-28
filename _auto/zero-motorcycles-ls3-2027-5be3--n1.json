@@ -1,0 +1,57 @@
+{
+ "moto_id": "5be387d5-f8bd-5ab1-a2bf-46bab8dfd0f4",
+ "slug": "zero-motorcycles-ls3-2027-5be3",
+ "file": "zero-motorcycles-ls3-2027-5be3--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e1e234e55bec26c7547363ddcdbbb9bbf391638e1e5dbef761504ee7d76b04f0",
+ "bytes": 80812,
+ "pixel_points": {
+  "peg": {
+   "x": 880.6,
+   "y": 763.1
+  },
+  "grip": {
+   "x": 930.1,
+   "y": 383.3
+  },
+  "seat": {
+   "x": 682.4,
+   "y": 464.0
+  },
+  "rearAxle": {
+   "x": 401.7,
+   "y": 805.4
+  },
+  "frontAxle": {
+   "x": 1227.4,
+   "y": 786.8
+  },
+  "rearGround": {
+   "x": 401.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1227.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 139.55555157219294,
+  "front_R": 158.1629584484853
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zero-motorcycles-ls3-2027-5be3-01.png",
+ "n": 1,
+ "label": "Zero Motorcycles LS3 (2027)",
+ "source_url": "https://cdn.cleanrider.com/uploads/2026/11/zero-ls3-scooter-electrique-midnight-blue.jpg",
+ "source_page": "https://www.cleanrider.com/actus/zero-ls3-nouveau-scooter-electrique-125-salon-eicma-2026/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.024,
+ "ratio": 0.88
+}

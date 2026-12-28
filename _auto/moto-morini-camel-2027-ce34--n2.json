@@ -1,0 +1,57 @@
+{
+ "moto_id": "ce341f26-1df5-53e3-8e51-b4a84b065659",
+ "slug": "moto-morini-camel-2027-ce34",
+ "file": "moto-morini-camel-2027-ce34--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b6edee5cc876a8e3f2be80d04c9c65c71c6be794ee6c2986c4ba48ebeffaf963",
+ "bytes": 116312,
+ "pixel_points": {
+  "peg": {
+   "x": 659.5,
+   "y": 704.0
+  },
+  "grip": {
+   "x": 948.3,
+   "y": 290.6
+  },
+  "seat": {
+   "x": 606.0,
+   "y": 453.0
+  },
+  "rearAxle": {
+   "x": 362.9,
+   "y": 725.3
+  },
+  "frontAxle": {
+   "x": 1240.5,
+   "y": 719.5
+  },
+  "rearGround": {
+   "x": 362.9,
+   "y": 943.8
+  },
+  "frontGround": {
+   "x": 1240.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.985981308411215,
+  "rear_R": 218.52023019452182,
+  "front_R": 225.49428009434698
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "moto-morini-camel-2027-ce34-02.png",
+ "n": 2,
+ "label": "Moto Morini Camel (2027)",
+ "source_url": "https://cdn.red-live.it/wp-content/uploads/2026/10/Moto-Morini-Camel-07.jpeg",
+ "source_page": "https://red-live.it/moto/moto-morini-camel-adventure-ruota-21-caratteristiche-foto-anteprima/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.145,
+ "ratio": 0.97
+}

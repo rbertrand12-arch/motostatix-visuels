@@ -1,0 +1,57 @@
+{
+ "moto_id": "b44ce7be-76aa-569c-9afc-3de3554fc88d",
+ "slug": "yamaha-xenter-e-2027-b44c",
+ "file": "yamaha-xenter-e-2027-b44c--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "11ee933d1846a84efaa990a15d8f85f180bf34c7af08746d4827864f7bc2fce2",
+ "bytes": 60086,
+ "pixel_points": {
+  "peg": {
+   "x": 777.3,
+   "y": 808.0
+  },
+  "grip": {
+   "x": 794.9,
+   "y": 673.1
+  },
+  "seat": {
+   "x": 706.9,
+   "y": 714.2
+  },
+  "rearAxle": {
+   "x": 607.3,
+   "y": 850.4
+  },
+  "frontAxle": {
+   "x": 900.4,
+   "y": 789.0
+  },
+  "rearGround": {
+   "x": 607.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 900.4,
+   "y": 883.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6212121212121212,
+  "front_fit": 0.6060606060606061,
+  "rear_R": 94.5586996929206,
+  "front_R": 94.5586996929206
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xenter-e-2027-b44c-02.png",
+ "n": 2,
+ "label": "Yamaha Xenter E (2027)",
+ "source_url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/ETW050/2027-Yamaha-ETW050-EU-Platinum_Silver-Action-001-03.jpg",
+ "source_page": "https://www.yamaha-motor.eu/gb/en/scooters/urban-mobility/pdp/xenter-e/",
+ "rights": "presse_constructeur_editorial",
+ "mirrored": true,
+ "score": 1.01,
+ "ratio": 1.0
+}

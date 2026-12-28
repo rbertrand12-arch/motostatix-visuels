@@ -1,0 +1,57 @@
+{
+ "moto_id": "b44ce7be-76aa-569c-9afc-3de3554fc88d",
+ "slug": "yamaha-xenter-e-2027-b44c",
+ "file": "yamaha-xenter-e-2027-b44c--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "006c115db171d1e1354a5c94770954226034b57b5eb20bb858d8de579af3588d",
+ "bytes": 85302,
+ "pixel_points": {
+  "peg": {
+   "x": 820.9,
+   "y": 753.2
+  },
+  "grip": {
+   "x": 858.5,
+   "y": 464.4
+  },
+  "seat": {
+   "x": 670.2,
+   "y": 552.3
+  },
+  "rearAxle": {
+   "x": 456.8,
+   "y": 788.9
+  },
+  "frontAxle": {
+   "x": 1084.5,
+   "y": 767.8
+  },
+  "rearGround": {
+   "x": 456.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1084.5,
+   "y": 894.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9545454545454546,
+  "rear_R": 156.14014498636237,
+  "front_R": 126.60011755651004
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xenter-e-2027-b44c-03.png",
+ "n": 3,
+ "label": "Yamaha Xenter E (2027)",
+ "source_url": "https://images5.1000ps.net/b-f_W3014909-yamaha-rw350-2027-adventure-roller-mit-neuer-antriebsidee-639288703928143090.jpg?format=webp&quality=80&trim.threshold=80&trim.percentpadding=1&scale=both&mode=crop&width=706&height=472&bgcolor=rgba_39_42_44_0",
+ "source_page": "https://www.1000ps.com/it-it/articolo/3014966/yamaha-xenter-e-2027-scooter-elettrico-a-ruota-alta",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.198,
+ "ratio": 0.81
+}

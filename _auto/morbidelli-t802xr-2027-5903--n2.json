@@ -1,0 +1,57 @@
+{
+ "moto_id": "5903b654-9133-5506-a32a-69ca57dca95d",
+ "slug": "morbidelli-t802xr-2027-5903",
+ "file": "morbidelli-t802xr-2027-5903--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "eaff36816911e26ddc2913a2ffc82058c51f1b6c83dac2cfbb176b991b327ab4",
+ "bytes": 102830,
+ "pixel_points": {
+  "peg": {
+   "x": 636.9,
+   "y": 732.8
+  },
+  "grip": {
+   "x": 943.8,
+   "y": 293.5
+  },
+  "seat": {
+   "x": 580.0,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 321.7,
+   "y": 749.2
+  },
+  "frontAxle": {
+   "x": 1254.3,
+   "y": 755.5
+  },
+  "rearGround": {
+   "x": 321.7,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1254.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.69632650112865,
+  "front_R": 189.48553679458237
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "morbidelli-t802xr-2027-5903-02.png",
+ "n": 2,
+ "label": "Morbidelli T802XR (2027)",
+ "source_url": "https://www.moto1pro.com/sites/default/files/styles/featured_img_min_480/public/1_morbidelli_eicma_2026_0.jpg?itok=W915nzkq",
+ "source_page": "https://www.moto1pro.com/actualidad/morbidelli-2027-gama-completa-con-las-nuevas-trail-t802x-xr-y-rally-de-95-cv",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.215,
+ "ratio": 0.98
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "6358364d-2626-5cc5-98e9-422905996c1e",
+ "slug": "yamaha-nmax-e-2027-6358",
+ "file": "yamaha-nmax-e-2027-6358--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3f2f09b8d87aea428eb700a03e1d03c496f892c0ba9347d57219c60395ecbce6",
+ "bytes": 92798,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 751.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 309.2
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 432.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 784.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 795.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 155.72622765469822,
+  "front_R": 149.84976623376622
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-nmax-e-2027-6358-01.png",
+ "n": 1,
+ "label": "Yamaha NMAX E (2027)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2027/4-Yamaha/13953-NMAX_E/002-639292865413895971-yamaha-nmax-e.jpg",
+ "source_page": "https://www.1000ps.com/en-us/model/13953/yamaha-nmax-e/2027",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.086,
+ "ratio": 0.96
+}

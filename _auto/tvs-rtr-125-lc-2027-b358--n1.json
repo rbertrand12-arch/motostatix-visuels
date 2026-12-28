@@ -1,0 +1,57 @@
+{
+ "moto_id": "b3589176-7016-5800-94c8-009f4f23dac6",
+ "slug": "tvs-rtr-125-lc-2027-b358",
+ "file": "tvs-rtr-125-lc-2027-b358--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "735e22210c21b243a651f0fd34cf8fd64e29b62b68861961269672c7e52b86d5",
+ "bytes": 115210,
+ "pixel_points": {
+  "peg": {
+   "x": 648.6,
+   "y": 723.8
+  },
+  "grip": {
+   "x": 937.3,
+   "y": 310.5
+  },
+  "seat": {
+   "x": 595.1,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 352.0,
+   "y": 732.8
+  },
+  "frontAxle": {
+   "x": 1229.6,
+   "y": 751.7
+  },
+  "rearGround": {
+   "x": 352.0,
+   "y": 937.2
+  },
+  "frontGround": {
+   "x": 1229.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.39557216955941,
+  "front_R": 193.28711716034422
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "tvs-rtr-125-lc-2027-b358-01.png",
+ "n": 1,
+ "label": "TVS RTR 125 LC (2027)",
+ "source_url": "https://asset.autocarindia.com/static/features/images/20261113_085325_8f6ccc45.jpg",
+ "source_page": "https://www.autocarindia.com/auto-features/7-things-to-know-about-tvs-rtr-125-lc-441307",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.086,
+ "ratio": 0.95
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "b44ce7be-76aa-569c-9afc-3de3554fc88d",
+ "slug": "yamaha-xenter-e-2027-b44c",
+ "file": "yamaha-xenter-e-2027-b44c--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4e23b19dbb6ed0c6e79920dc377f6f3f6e441cc8df10fbd2ef79726ff8169097",
+ "bytes": 107474,
+ "pixel_points": {
+  "peg": {
+   "x": 664.0,
+   "y": 883.3
+  },
+  "grip": {
+   "x": 685.1,
+   "y": 721.4
+  },
+  "seat": {
+   "x": 579.5,
+   "y": 770.7
+  },
+  "rearAxle": {
+   "x": 459.9,
+   "y": 897.4
+  },
+  "frontAxle": {
+   "x": 811.8,
+   "y": 897.4
+  },
+  "rearGround": {
+   "x": 459.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 811.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5652173913043478,
+  "rear_R": 47.63860013222099,
+  "front_R": 47.63860013222099
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xenter-e-2027-b44c-09.png",
+ "n": 9,
+ "label": "Yamaha Xenter E (2027)",
+ "source_url": "https://images5.1000ps.net/biebp-bb_W1494696-yamaha-xenter-e-2027-28-639292484348512820.jpg?format=webp&quality=80&width=1984",
+ "source_page": "https://www.1000ps.com/it-it/articolo/3014966/yamaha-xenter-e-2027-scooter-elettrico-a-ruota-alta",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.048,
+ "ratio": 1.0
+}

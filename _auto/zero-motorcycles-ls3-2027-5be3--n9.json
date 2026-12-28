@@ -1,0 +1,59 @@
+{
+ "moto_id": "5be387d5-f8bd-5ab1-a2bf-46bab8dfd0f4",
+ "slug": "zero-motorcycles-ls3-2027-5be3",
+ "file": "zero-motorcycles-ls3-2027-5be3--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7f755788cb77e7ca56b76672fbf127a46f6fc0f7199b6b30b4513baecf1e5da9",
+ "bytes": 87240,
+ "pixel_points": {
+  "peg": {
+   "x": 958.2,
+   "y": 820.8
+  },
+  "grip": {
+   "x": 999.4,
+   "y": 504.4
+  },
+  "seat": {
+   "x": 793.1,
+   "y": 573.0
+  },
+  "rearAxle": {
+   "x": 559.3,
+   "y": 835.1
+  },
+  "frontAxle": {
+   "x": 1247.0,
+   "y": 861.5
+  },
+  "rearGround": {
+   "x": 559.3,
+   "y": 916.1
+  },
+  "frontGround": {
+   "x": 1247.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.19696969696969696,
+  "front_fit": 0.8823529411764706,
+  "rear_R": 80.99306436875409,
+  "front_R": 83.4980045038702
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": false,
+ "source_file": "zero-motorcycles-ls3-2027-5be3-09.png",
+ "n": 9,
+ "label": "Zero Motorcycles LS3 (2027)",
+ "source_url": "https://cdn1.urbaanews.com/wp-content/uploads/2026/11/zero-ls3-scooter-electrique-urbaanews-6.webp",
+ "source_page": "https://urbaanews.com/zero-ls3-scooter-electrique-2027/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.688,
+ "ratio": 0.97
+}

@@ -1,52 +1,47 @@
 [
  {
-  "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
-  "pages": 1,
-  "images": 0
- },
- {
-  "slug": "bsa-bantam-bobber-350-2027-e701",
-  "pages": 1,
-  "images": 10
- },
- {
-  "slug": "bsa-bantam-scrambler-350-2027-dad7",
+  "slug": "morbidelli-t802x-2027-7f16",
   "pages": 2,
   "images": 10
  },
  {
-  "slug": "bsa-thunderbolt-350-2027-0933",
+  "slug": "morbidelli-t802xr-2027-5903",
   "pages": 1,
-  "images": 10
+  "images": 6
  },
  {
-  "slug": "ducati-desertx-rally-2027-514f",
-  "pages": 1,
-  "images": 10
- },
- {
-  "slug": "fantic-imola-125-2027-cf53",
-  "pages": 3,
-  "images": 10
- },
- {
-  "slug": "hero-xpulse-450-2027-c97d",
-  "pages": 1,
-  "images": 10
- },
- {
-  "slug": "ktm-1390-super-duke-gt-2027-1641",
+  "slug": "moto-morini-camel-2027-ce34",
   "pages": 0,
   "images": 3
  },
  {
-  "slug": "kymco-cv-x45-2027-e77b",
-  "pages": 1,
-  "images": 9
+  "slug": "tvs-rtr-125-lc-2027-b358",
+  "pages": 0,
+  "images": 3
  },
  {
-  "slug": "kymco-x-town-s-350-2027-b84f",
+  "slug": "yamaha-nmax-e-2027-6358",
+  "pages": 1,
+  "images": 1
+ },
+ {
+  "slug": "yamaha-xenter-e-2027-b44c",
   "pages": 2,
   "images": 10
+ },
+ {
+  "slug": "zero-motorcycles-ls3-2027-5be3",
+  "pages": 3,
+  "images": 10
+ },
+ {
+  "slug": "zontes-703r-2027-4927",
+  "pages": 0,
+  "images": 1
+ },
+ {
+  "slug": "zontes-703t-2027-49e9",
+  "pages": 0,
+  "images": 1
  }
 ]

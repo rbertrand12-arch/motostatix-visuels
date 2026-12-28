@@ -1,0 +1,59 @@
+{
+ "moto_id": "5903b654-9133-5506-a32a-69ca57dca95d",
+ "slug": "morbidelli-t802xr-2027-5903",
+ "file": "morbidelli-t802xr-2027-5903--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1f09ccc0b42b93e6b3e8cf18e54db359fa73c3c9efc7aa73bf3091f9a56a153d",
+ "bytes": 111886,
+ "pixel_points": {
+  "peg": {
+   "x": 634.2,
+   "y": 753.2
+  },
+  "grip": {
+   "x": 860.5,
+   "y": 429.2
+  },
+  "seat": {
+   "x": 592.3,
+   "y": 536.5
+  },
+  "rearAxle": {
+   "x": 401.8,
+   "y": 787.9
+  },
+  "frontAxle": {
+   "x": 1089.6,
+   "y": 747.3
+  },
+  "rearGround": {
+   "x": 401.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1089.6,
+   "y": 839.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 157.05396415489216,
+  "front_R": 92.06611691838506
+ },
+ "warnings": [
+  "rayons de roues très différents"
+ ],
+ "flipped": true,
+ "source_file": "morbidelli-t802xr-2027-5903-05.png",
+ "n": 5,
+ "label": "Morbidelli T802XR (2027)",
+ "source_url": "https://media.morbidelli.com/mbpmoto.com/media/37893/conversions/T802X_ISB_0028-hd.png",
+ "source_page": "https://www.morbidelli.com/be-fr/news/new-in-2027-morbidelli-t802",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 1.389,
+ "ratio": 0.58
+}
