@@ -1,0 +1,45 @@
+{
+ "slug": "fantic-caballero-500-supermoto-2027-7cc2",
+ "id": "7cc223e8-449b-5c35-95c9-7a033386b9e4",
+ "pages": [
+  "https://www.lerepairedesmotards.com/actualites/2026/supermotard-fantic-caballero-500-supermoto.php"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/supermotard-fantic-caballero-500-supermoto-profil_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/supermotard-fantic-caballero-500-supermoto.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/supermotard-fantic-caballero-500-supermoto-statique_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/supermotard-fantic-caballero-500-supermoto.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/supermotard-fantic-caballero-500-supermoto-statique_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/supermotard-fantic-caballero-500-supermoto.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/supermotard-fantic-caballero-500-supermoto-reservoir_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/supermotard-fantic-caballero-500-supermoto.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  }
+ ]
+}

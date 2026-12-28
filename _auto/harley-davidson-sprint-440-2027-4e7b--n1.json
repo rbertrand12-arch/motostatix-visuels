@@ -1,0 +1,57 @@
+{
+ "moto_id": "4e7b28d5-4440-5e95-85a7-6ad6ac522f7d",
+ "slug": "harley-davidson-sprint-440-2027-4e7b",
+ "file": "harley-davidson-sprint-440-2027-4e7b--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a19d2f156e30af582c8a7fb8c7e223efd4344602bec203caea02e150dbd5b998",
+ "bytes": 107056,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 721.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 288.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 493.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 744.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 717.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 195.22094545454544,
+  "front_R": 227.27214545454544
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-sprint-440-2027-4e7b-01.png",
+ "n": 1,
+ "label": "Harley-Davidson Sprint 440 (2027)",
+ "source_url": "https://www.motoplanete.com/harley-davidson/millesimes/Harley-Davidson_Sprint_440/2027_1_noir.webp",
+ "source_page": "https://www.motoplanete.com/harley-davidson/12539/Sprint-440-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.046,
+ "ratio": 0.86
+}

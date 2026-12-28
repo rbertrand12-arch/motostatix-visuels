@@ -1,0 +1,57 @@
+{
+ "moto_id": "0c1dc212-d02d-5019-bc1b-f5ee6e8cdb56",
+ "slug": "fantic-imola-500-2027-0c1d",
+ "file": "fantic-imola-500-2027-0c1d--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d0814c4e491e55af415957b25955d9899b38eb10919fb0600dd57fd8e86ccdda",
+ "bytes": 128366,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 689.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 237.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 375.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 705.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 714.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9420289855072463,
+  "rear_R": 235.4782040816326,
+  "front_R": 230.57240816326527
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "fantic-imola-500-2027-0c1d-01.png",
+ "n": 1,
+ "label": "Fantic Imola 500 (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/sportives-fantic-imola-500-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/sportives-fantic-imola-125-500.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.152,
+ "ratio": 0.98
+}

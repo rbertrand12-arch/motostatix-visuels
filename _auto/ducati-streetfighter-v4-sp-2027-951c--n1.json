@@ -1,0 +1,57 @@
+{
+ "moto_id": "951cd242-b334-5f78-a817-85688f5f7cfc",
+ "slug": "ducati-streetfighter-v4-sp-2027-951c",
+ "file": "ducati-streetfighter-v4-sp-2027-951c--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "09ca81aca89d1c3e3f64f600c3f9650cd5dd8450b312d3ee354b34ba068259ce",
+ "bytes": 114676,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 731.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 278.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 402.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 737.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 765.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 207.66901775147926,
+  "front_R": 179.22120710059167
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-streetfighter-v4-sp-2027-951c-01.png",
+ "n": 1,
+ "label": "Ducati Streetfighter V4 SP (2027)",
+ "source_url": "https://www.motoplanete.com/ducati/millesimes/Ducati-Streetfighter-V4-SP/2027_1_noir-gris.webp",
+ "source_page": "https://www.motoplanete.com/ducati/12559/Streetfighter-V4-SP-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.084,
+ "ratio": 0.86
+}

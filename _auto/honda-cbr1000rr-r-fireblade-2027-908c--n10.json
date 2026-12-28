@@ -1,0 +1,57 @@
+{
+ "moto_id": "908c8807-99fc-5dc1-8c2f-13d9c8db6bd5",
+ "slug": "honda-cbr1000rr-r-fireblade-2027-908c",
+ "file": "honda-cbr1000rr-r-fireblade-2027-908c--n10.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d97dc1f3822d1719fef6b2d583d08e0306b3eb21a806dff8e083fea454555cb5",
+ "bytes": 122214,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 705.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 253.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 397.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 709.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 235.4782040816326,
+  "front_R": 201.1376326530612
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr1000rr-r-fireblade-2027-908c-10.png",
+ "n": 10,
+ "label": "Honda CBR1000RR-R Fireblade (2027)",
+ "source_url": "https://www.motoplanete.com/honda/galerie/Honda-CBR-1000-RR-R-Fireblade-2027/Honda_CBR_1000_RR-R_Fireblade_3.webp",
+ "source_page": "https://www.motoplanete.com/honda/12479/CBR-1000-RR-R-Fireblade-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.059,
+ "ratio": 0.85
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "b0c9b41f-1cde-5fb6-ae09-55a1bad7ef83",
+ "slug": "honda-adv125-2027-b0c9",
+ "file": "honda-adv125-2027-b0c9--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e2670f0679777af835ef03fcd00bf474a7b307ff6e84a7aee226b2705e2a6457",
+ "bytes": 91086,
+ "pixel_points": {
+  "peg": {
+   "x": 871.6,
+   "y": 732.2
+  },
+  "grip": {
+   "x": 925.9,
+   "y": 316.1
+  },
+  "seat": {
+   "x": 654.5,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 346.9,
+   "y": 773.8
+  },
+  "frontAxle": {
+   "x": 1251.6,
+   "y": 763.0
+  },
+  "rearGround": {
+   "x": 346.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1251.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.16120423783778,
+  "front_R": 182.02858228468463
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-adv125-2027-b0c9-02.png",
+ "n": 2,
+ "label": "Honda ADV125 (2027)",
+ "source_url": "https://www.motoplanete.com/honda/millesimes/Honda_ADV_125/2027-1-blanc.webp",
+ "source_page": "https://www.motoplanete.com/honda/12628/ADV-125-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.204,
+ "ratio": 0.94
+}

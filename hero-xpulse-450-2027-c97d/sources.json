@@ -1,0 +1,45 @@
+{
+ "slug": "hero-xpulse-450-2027-c97d",
+ "id": "c97d8729-3a23-5feb-a887-874ff604d5e2",
+ "pages": [
+  "https://www.lerepairedesmotards.com/actualites/2026/trail-hero-xpulse-450.php"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-hero-xpulse-450-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-hero-xpulse-450.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-hero-xpulse-450-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-hero-xpulse-450.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-hero-xpulse-450-avant_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-hero-xpulse-450.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-hero-xpulse-450-arriere_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-hero-xpulse-450.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "4e7b28d5-4440-5e95-85a7-6ad6ac522f7d",
+ "slug": "harley-davidson-sprint-440-2027-4e7b",
+ "file": "harley-davidson-sprint-440-2027-4e7b--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "28eb43c13134e4a0fb10149ec494f5fcd4261bd141d9e93a6cc33c73ffa412ee",
+ "bytes": 128766,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 857.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 425.0
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 626.9
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 862.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 872.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.6212121212121212,
+  "rear_R": 75.27175757575756,
+  "front_R": 72.84363636363635
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-sprint-440-2027-4e7b-04.png",
+ "n": 4,
+ "label": "Harley-Davidson Sprint 440 (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/cruiser-harley-davidson-sprint-440-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/cruiser-harley-davidson-sprint-440.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.545,
+ "ratio": 0.97
+}

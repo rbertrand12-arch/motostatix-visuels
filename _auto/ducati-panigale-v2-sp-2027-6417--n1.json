@@ -1,0 +1,57 @@
+{
+ "moto_id": "6417a68b-3116-5083-9c23-09068a5b22b0",
+ "slug": "ducati-panigale-v2-sp-2027-6417",
+ "file": "ducati-panigale-v2-sp-2027-6417--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ef02ece4eb919f76bcf5ad77401f8b9bf5fbb431843f5866dcb30d66eccc41d9",
+ "bytes": 112014,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 725.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 272.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 735.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 756.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.54063836017565,
+  "front_R": 188.64688726207902
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-panigale-v2-sp-2027-6417-01.png",
+ "n": 1,
+ "label": "Ducati Panigale V2 SP (2027)",
+ "source_url": "https://www.motoplanete.com/ducati/millesimes/Ducati_890_Panigale_V2_SP/2027_1_noir.webp",
+ "source_page": "https://www.motoplanete.com/ducati/12531/Panigale-V2-SP-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.141,
+ "ratio": 0.92
+}
