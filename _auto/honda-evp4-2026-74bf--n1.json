@@ -1,0 +1,57 @@
+{
+ "moto_id": "74bf2ad6-3a8f-4be9-9e46-4227c2c12919",
+ "slug": "honda-evp4-2026-74bf",
+ "file": "honda-evp4-2026-74bf--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0d9d718426696372d908f61786c4e51a135b1c6be24f6636179e4a544152ddb4",
+ "bytes": 74366,
+ "pixel_points": {
+  "peg": {
+   "x": 899.5,
+   "y": 706.5
+  },
+  "grip": {
+   "x": 953.8,
+   "y": 290.3
+  },
+  "seat": {
+   "x": 682.4,
+   "y": 434.0
+  },
+  "rearAxle": {
+   "x": 374.8,
+   "y": 743.2
+  },
+  "frontAxle": {
+   "x": 1279.5,
+   "y": 742.1
+  },
+  "rearGround": {
+   "x": 374.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1279.5,
+   "y": 943.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8975609756097561,
+  "front_fit": 0.9609756097560975,
+  "rear_R": 201.76968269352517,
+  "front_R": 201.76968269352517
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-evp4-2026-74bf-01.png",
+ "n": 1,
+ "label": "Honda EVP4 (2026)",
+ "source_url": "https://listing-images.motoscout24.ch/listing/102/21003102/1887207181.webp?w=1920&q=90",
+ "source_page": "https://listing-images.motoscout24.ch/listing/102/21003102/1887207181.webp?w=1920&q=90",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.473,
+ "ratio": 1.0
+}

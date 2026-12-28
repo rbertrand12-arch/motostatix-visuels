@@ -1,0 +1,57 @@
+{
+ "moto_id": "0aeb88b1-df27-41c4-b4e8-09a424f90d07",
+ "slug": "maeving-rm2-2026-0aeb",
+ "file": "maeving-rm2-2026-0aeb--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e9cf35e7586bab1b29badea8991194dfb65f7cf85a8465ae47926fc628a9c440",
+ "bytes": 129004,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 701.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 248.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 408.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 723.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 720.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 221.89292307692304,
+  "front_R": 224.35839999999996
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "maeving-rm2-2026-0aeb-01.png",
+ "n": 1,
+ "label": "Maeving RM2 (2026)",
+ "source_url": "https://maeving.com/cdn/shop/files/Bike_Carousel_RM2_EmberRed_Square.png?v=1759917640&width=1200",
+ "source_page": "https://maeving.com/cdn/shop/files/Bike_Carousel_RM2_EmberRed_Square.png?v=1759917640&width=1200",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.277,
+ "ratio": 0.99
+}

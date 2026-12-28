@@ -1,0 +1,57 @@
+{
+ "moto_id": "83d3a717-c139-4a2a-8d0f-6193c44cc03b",
+ "slug": "bmw-r-12-g-s-2025-83d3",
+ "file": "bmw-r-12-g-s-2025-83d3--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "786d5c5d917948537a1310218301c9801b8d15a0e10d5c0d28585b1ff147f794",
+ "bytes": 113706,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 749.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 316.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 438.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 775.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 169.1591111111111,
+  "front_R": 201.80385185185182
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-12-g-s-2025-83d3-01.png",
+ "n": 1,
+ "label": "BMW R 12 G/S (2025)",
+ "source_url": "https://www.motoplanete.com/bmw/images-wysiwyg/BMW-R-12-G-S-2025-fiche-1.webp",
+ "source_page": "https://www.motoplanete.com/bmw/images-wysiwyg/BMW-R-12-G-S-2025-fiche-1.webp",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.033,
+ "ratio": 0.84
+}

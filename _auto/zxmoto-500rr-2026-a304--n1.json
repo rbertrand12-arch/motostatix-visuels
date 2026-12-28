@@ -1,0 +1,57 @@
+{
+ "moto_id": "a304ac6e-7c82-49a6-8f40-f92337be4f4a",
+ "slug": "zxmoto-500rr-2026-a304",
+ "file": "zxmoto-500rr-2026-a304--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fe3566e6d95d0791cc3a2fe38645dc91791460d90c419a63887f9e4ba66f0d81",
+ "bytes": 123610,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 704.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 251.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 724.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 725.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 937.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 220.74998675496687,
+  "front_R": 212.2596026490066
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zxmoto-500rr-2026-a304-01.png",
+ "n": 1,
+ "label": "ZXMOTO 500RR (2026)",
+ "source_url": "https://zxmoto-france.fr/wp-content/uploads/2026/05/500RR_RED_R.png",
+ "source_page": "https://zxmoto-france.fr/wp-content/uploads/2026/05/500RR_RED_R.png",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.143,
+ "ratio": 0.96
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "7ff11182-a743-456b-81d5-acc28e8e713b",
+ "slug": "ducati-multistrada-v2-890-2025-7ff1",
+ "file": "ducati-multistrada-v2-890-2025-7ff1--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "47f5efbf9fc8ffad65c3616482730d14d797e220ae901fd516a09e9fe1e1c0e8",
+ "bytes": 114632,
+ "pixel_points": {
+  "peg": {
+   "x": 627.1,
+   "y": 740.4
+  },
+  "grip": {
+   "x": 934.0,
+   "y": 301.1
+  },
+  "seat": {
+   "x": 570.2,
+   "y": 453.0
+  },
+  "rearAxle": {
+   "x": 311.9,
+   "y": 759.1
+  },
+  "frontAxle": {
+   "x": 1244.6,
+   "y": 760.8
+  },
+  "rearGround": {
+   "x": 311.9,
+   "y": 939.9
+  },
+  "frontGround": {
+   "x": 1244.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.7406426325411,
+  "front_R": 184.15084343692865
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-multistrada-v2-890-2025-7ff1-01.png",
+ "n": 1,
+ "label": "Ducati Multistrada V2 (890) (2025)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2025/5-Ducati/10840-Multistrada_V2/005-638690855149719756-ducati-multistrada-v2.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://images5.1000ps.net/images_bikekat/2025/5-Ducati/10840-Multistrada_V2/005-638690855149719756-ducati-multistrada-v2.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.138,
+ "ratio": 0.98
+}

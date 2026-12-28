@@ -1,0 +1,57 @@
+{
+ "moto_id": "595d4538-51da-4823-9727-fe71de944599",
+ "slug": "morbidelli-t502x-2026-595d",
+ "file": "morbidelli-t502x-2026-595d--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5a5fbd013655d5d6a1c00af44d23633025719571c45b02e4eb1170c16ac3da60",
+ "bytes": 113986,
+ "pixel_points": {
+  "peg": {
+   "x": 644.8,
+   "y": 717.6
+  },
+  "grip": {
+   "x": 933.6,
+   "y": 304.2
+  },
+  "seat": {
+   "x": 591.3,
+   "y": 443.0
+  },
+  "rearAxle": {
+   "x": 348.2,
+   "y": 750.2
+  },
+  "frontAxle": {
+   "x": 1225.8,
+   "y": 721.7
+  },
+  "rearGround": {
+   "x": 348.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1225.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.966183574879227,
+  "rear_R": 194.75120852421108,
+  "front_R": 223.2513853814127
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "morbidelli-t502x-2026-595d-01.png",
+ "n": 1,
+ "label": "Morbidelli T502X (2026)",
+ "source_url": "https://media.morbidelli.com/mbpmoto.com/media/25896/conversions/T502X_BLUE_WEB_31-hd.png",
+ "source_page": "https://media.morbidelli.com/mbpmoto.com/media/25896/conversions/T502X_BLUE_WEB_31-hd.png",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.966,
+ "ratio": 0.87
+}

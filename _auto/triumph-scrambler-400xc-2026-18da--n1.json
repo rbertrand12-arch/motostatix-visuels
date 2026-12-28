@@ -1,0 +1,57 @@
+{
+ "moto_id": "18daf292-2ee1-4355-ae55-503378d3f900",
+ "slug": "triumph-scrambler-400xc-2026-18da",
+ "file": "triumph-scrambler-400xc-2026-18da--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0e0abc6e0f10c95c19016d7df4bc83a6ed8e0311e7e4f9d31a0695cf84d80117",
+ "bytes": 126390,
+ "pixel_points": {
+  "peg": {
+   "x": 624.8,
+   "y": 729.1
+  },
+  "grip": {
+   "x": 931.7,
+   "y": 289.8
+  },
+  "seat": {
+   "x": 568.0,
+   "y": 439.0
+  },
+  "rearAxle": {
+   "x": 309.6,
+   "y": 751.5
+  },
+  "frontAxle": {
+   "x": 1242.3,
+   "y": 745.8
+  },
+  "rearGround": {
+   "x": 309.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1242.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.46818773993806,
+  "front_R": 199.24335752321977
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-scrambler-400xc-2026-18da-01.png",
+ "n": 1,
+ "label": "Triumph Scrambler 400XC (2026)",
+ "source_url": "https://media.triumphmotorcycles.co.uk/image/upload/t_/c_limit,w_3840/f_auto/q_auto:eco/v1/Scrambler%20900_MY26_Mineral%20Grey_RHS_yj3msd.png?_a=BAVMn6ID0",
+ "source_page": "https://media.triumphmotorcycles.co.uk/image/upload/t_/c_limit,w_3840/f_auto/q_auto:eco/v1/Scrambler%20900_MY26_Mineral%20Grey_RHS_yj3msd.png?_a=BAVMn6ID0",
+ "rights": "presse_constructeur_editorial",
+ "mirrored": false,
+ "score": 4.135,
+ "ratio": 0.97
+}
