@@ -1,0 +1,57 @@
+{
+ "moto_id": "26c574df-12fb-4ccb-8167-53f50edc3cfd",
+ "slug": "ducati-multistrada-v4-s-grand-tour-2024-26c5",
+ "file": "ducati-multistrada-v4-s-grand-tour-2024-26c5--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ab0a7b4c2e954c06d8d7c1012a2508655df52a92a4360a5dde45858aecfafde1",
+ "bytes": 142294,
+ "pixel_points": {
+  "peg": {
+   "x": 643.1,
+   "y": 741.8
+  },
+  "grip": {
+   "x": 950.0,
+   "y": 302.5
+  },
+  "seat": {
+   "x": 586.2,
+   "y": 440.0
+  },
+  "rearAxle": {
+   "x": 327.9,
+   "y": 762.2
+  },
+  "frontAxle": {
+   "x": 1260.6,
+   "y": 760.5
+  },
+  "rearGround": {
+   "x": 327.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1260.6,
+   "y": 943.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.8139952087114,
+  "front_R": 182.8139952087114
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-multistrada-v4-s-grand-tour-2024-26c5-01.png",
+ "n": 1,
+ "label": "Ducati Multistrada V4 S Grand Tour (2024)",
+ "source_url": "https://images.caradisiac.com/images/4/4/4/3/204443/S0-ducati-multistrada-v4-s-grand-tour-le-voyage-toute-option-770591.jpg",
+ "source_page": "https://images.caradisiac.com/images/4/4/4/3/204443/S0-ducati-multistrada-v4-s-grand-tour-le-voyage-toute-option-770591.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.234,
+ "ratio": 1.0
+}

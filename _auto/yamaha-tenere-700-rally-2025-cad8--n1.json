@@ -1,0 +1,57 @@
+{
+ "moto_id": "cad83a38-c68b-40b0-bea2-2ac68f8b29c0",
+ "slug": "yamaha-tenere-700-rally-2025-cad8",
+ "file": "yamaha-tenere-700-rally-2025-cad8--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "51b73cbcd58315eda09c061881ee3d9e384c9119ecc363245b2717a44565ff5b",
+ "bytes": 111824,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 769.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 316.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 787.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 792.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 152.82691390728476,
+  "front_R": 152.82691390728476
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tenere-700-rally-2025-cad8-01.png",
+ "n": 1,
+ "label": "Yamaha Ténéré 700 Rally (2025)",
+ "source_url": "https://www.planet-racing.fr/30738-large_default/yamaha-tenere-700-rally-edition.jpg",
+ "source_page": "https://www.planet-racing.fr/30738-large_default/yamaha-tenere-700-rally-edition.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.179,
+ "ratio": 1.0
+}

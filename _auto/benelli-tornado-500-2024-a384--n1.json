@@ -1,0 +1,59 @@
+{
+ "moto_id": "a3840073-1c1c-440b-914f-c8b1efe0815b",
+ "slug": "benelli-tornado-500-2024-a384",
+ "file": "benelli-tornado-500-2024-a384--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "adaf3b0c68c588c3c76bfb8f0f6a91b2859ab7cb8a2df596cde05b34b105c8c7",
+ "bytes": 120712,
+ "pixel_points": {
+  "peg": {
+   "x": 688.4,
+   "y": 827.0
+  },
+  "grip": {
+   "x": 968.5,
+   "y": 426.1
+  },
+  "seat": {
+   "x": 636.5,
+   "y": 558.9
+  },
+  "rearAxle": {
+   "x": 400.7,
+   "y": 873.9
+  },
+  "frontAxle": {
+   "x": 1252.0,
+   "y": 815.9
+  },
+  "rearGround": {
+   "x": 400.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1252.0,
+   "y": 889.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.3939393939393939,
+  "front_fit": 0.5652173913043478,
+  "rear_R": 71.084835687362,
+  "front_R": 73.45433021027407
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": true,
+ "source_file": "benelli-tornado-500-2024-a384-01.png",
+ "n": 1,
+ "label": "Benelli Tornado 500 (2024)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2023/nouveaute/sportive-benelli-tornado-500-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/img/actu/2023/nouveaute/sportive-benelli-tornado-500-profil_hd.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.938,
+ "ratio": 0.97
+}
