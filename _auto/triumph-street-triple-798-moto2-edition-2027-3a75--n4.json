@@ -1,0 +1,57 @@
+{
+ "moto_id": "3a7563eb-9768-523a-970b-6f1821058bcb",
+ "slug": "triumph-street-triple-798-moto2-edition-2027-3a75",
+ "file": "triumph-street-triple-798-moto2-edition-2027-3a75--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "41c293c1468ac8ea9735939291e28af6e7ad9e5da2a85d91098f79d059adc6f0",
+ "bytes": 132230,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 717.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 264.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 373.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 733.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 211.8439167686658,
+  "front_R": 202.42863157894732
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-street-triple-798-moto2-edition-2027-3a75-04.png",
+ "n": 4,
+ "label": "Triumph Street Triple 798 Moto2 Edition (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/roadster-triumph-street-triple-798-moto2-edition-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/roadster-triumph-street-triple-798-moto2-edition.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.223,
+ "ratio": 0.96
+}

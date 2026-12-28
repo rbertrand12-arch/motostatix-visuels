@@ -1,0 +1,57 @@
+{
+ "moto_id": "dbdaab98-126c-5b20-bdfe-3da8e9d03d83",
+ "slug": "triumph-street-triple-798-rs-2027-dbda",
+ "file": "triumph-street-triple-798-rs-2027-dbda--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f81645f44846214fd12ca7974c735db47ff523a634be25b18a641be6d3b6bf2c",
+ "bytes": 128578,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 725.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 272.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 376.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 737.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 754.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 207.5155299334811,
+  "front_R": 190.4594589800443
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-street-triple-798-rs-2027-dbda-02.png",
+ "n": 2,
+ "label": "Triumph Street Triple 798 RS (2027)",
+ "source_url": "https://www.motoplanete.com/triumph/millesimes/Triumph_798_Street_Triple_RS/2027_2_bleu.webp",
+ "source_page": "https://www.motoplanete.com/triumph/12535/798-Street-Triple-RS-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.171,
+ "ratio": 0.92
+}

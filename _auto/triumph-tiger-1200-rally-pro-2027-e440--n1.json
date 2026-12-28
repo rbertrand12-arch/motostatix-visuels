@@ -1,0 +1,57 @@
+{
+ "moto_id": "e440e902-86a9-5d45-8880-8a345dda7ab8",
+ "slug": "triumph-tiger-1200-rally-pro-2027-e440",
+ "file": "triumph-tiger-1200-rally-pro-2027-e440--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3e84c2db32e7518e6fcaa93936ce4b6c81b7290679e93a400f000e188f251644",
+ "bytes": 123680,
+ "pixel_points": {
+  "peg": {
+   "x": 626.8,
+   "y": 750.1
+  },
+  "grip": {
+   "x": 933.7,
+   "y": 310.8
+  },
+  "seat": {
+   "x": 569.9,
+   "y": 423.0
+  },
+  "rearAxle": {
+   "x": 311.5,
+   "y": 775.8
+  },
+  "frontAxle": {
+   "x": 1244.2,
+   "y": 763.5
+  },
+  "rearGround": {
+   "x": 311.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1244.2,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 169.20782747622528,
+  "front_R": 180.12446150694947
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-1200-rally-pro-2027-e440-01.png",
+ "n": 1,
+ "label": "Triumph Tiger 1200 Rally Pro (2027)",
+ "source_url": "https://www.motoplanete.com/triumph/millesimes/Triumph-Tiger-1200-Rally-Pro/2027_2_vert.webp",
+ "source_page": "https://www.motoplanete.com/triumph/12516/Tiger-1200-Rally-Pro-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.195,
+ "ratio": 0.94
+}

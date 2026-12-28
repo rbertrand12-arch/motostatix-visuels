@@ -1,0 +1,57 @@
+{
+ "moto_id": "77b2ec71-88e9-59a1-9d40-fa688c286160",
+ "slug": "triumph-tiger-1200-gt-explorer-2027-77b2",
+ "file": "triumph-tiger-1200-gt-explorer-2027-77b2--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b34722d281e1d35c7c15457e80f188adb4cbe0b08473959f8a934473291470d0",
+ "bytes": 122632,
+ "pixel_points": {
+  "peg": {
+   "x": 627.2,
+   "y": 747.4
+  },
+  "grip": {
+   "x": 934.0,
+   "y": 308.1
+  },
+  "seat": {
+   "x": 570.3,
+   "y": 424.0
+  },
+  "rearAxle": {
+   "x": 311.9,
+   "y": 769.7
+  },
+  "frontAxle": {
+   "x": 1244.6,
+   "y": 764.2
+  },
+  "rearGround": {
+   "x": 311.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1244.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.3073564757709,
+  "front_R": 180.78571136563872
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-1200-gt-explorer-2027-77b2-01.png",
+ "n": 1,
+ "label": "Triumph Tiger 1200 GT Explorer (2027)",
+ "source_url": "https://www.motoplanete.com/triumph/millesimes/Triumph-Tiger-1200-GT-Explorer/2027_1_noir-jaune.webp",
+ "source_page": "https://www.motoplanete.com/triumph/12513/Tiger-1200-GT-Explorer-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.248,
+ "ratio": 0.97
+}

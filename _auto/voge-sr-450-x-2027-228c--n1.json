@@ -1,0 +1,57 @@
+{
+ "moto_id": "228c15ed-5687-5f20-b7f5-ff05dc0eda9d",
+ "slug": "voge-sr-450-x-2027-228c",
+ "file": "voge-sr-450-x-2027-228c--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e0bcab8d3698a4b7006fb982885786e232ef0dbbcc2a8174dfec19fdb9afd989",
+ "bytes": 108124,
+ "pixel_points": {
+  "peg": {
+   "x": 861.9,
+   "y": 752.9
+  },
+  "grip": {
+   "x": 916.1,
+   "y": 336.7
+  },
+  "seat": {
+   "x": 644.7,
+   "y": 455.0
+  },
+  "rearAxle": {
+   "x": 337.1,
+   "y": 789.0
+  },
+  "frontAxle": {
+   "x": 1241.8,
+   "y": 789.0
+  },
+  "rearGround": {
+   "x": 337.1,
+   "y": 942.4
+  },
+  "frontGround": {
+   "x": 1241.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 153.31814433659602,
+  "front_R": 155.96156061826147
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-sr-450-x-2027-228c-01.png",
+ "n": 1,
+ "label": "Voge SR 450 X (2027)",
+ "source_url": "https://www.motoplanete.com/Voge-china-motorcycle/millesimes/Voge_SR_450_X/2027_3_gris.webp",
+ "source_page": "https://www.motoplanete.com/voge/12590/SR-450-X-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.252,
+ "ratio": 0.98
+}

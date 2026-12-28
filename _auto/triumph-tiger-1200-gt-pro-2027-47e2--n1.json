@@ -1,0 +1,57 @@
+{
+ "moto_id": "47e241a1-2846-59f7-a27b-607566f32f3d",
+ "slug": "triumph-tiger-1200-gt-pro-2027-47e2",
+ "file": "triumph-tiger-1200-gt-pro-2027-47e2--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "65704050101ee30ff4acf1e43e44c52274cded1de3cf78e10e7fff6393b91c98",
+ "bytes": 122208,
+ "pixel_points": {
+  "peg": {
+   "x": 627.2,
+   "y": 747.8
+  },
+  "grip": {
+   "x": 934.0,
+   "y": 308.5
+  },
+  "seat": {
+   "x": 570.3,
+   "y": 423.0
+  },
+  "rearAxle": {
+   "x": 311.9,
+   "y": 774.9
+  },
+  "frontAxle": {
+   "x": 1244.6,
+   "y": 759.8
+  },
+  "rearGround": {
+   "x": 311.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1244.6,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.07875011764702,
+  "front_R": 183.79477835294114
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-1200-gt-pro-2027-47e2-01.png",
+ "n": 1,
+ "label": "Triumph Tiger 1200 GT Pro (2027)",
+ "source_url": "https://www.motoplanete.com/triumph/millesimes/Triumph-Tiger-1200-GT-Pro/2027_1_noir-jaune.webp",
+ "source_page": "https://www.motoplanete.com/triumph/12512/Tiger-1200-GT-Pro-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.172,
+ "ratio": 0.93
+}
