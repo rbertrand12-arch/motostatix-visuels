@@ -86,7 +86,7 @@ for f in sorted(os.listdir(picks)):
                 m = P.run(r["cut"], out, tag, it["id"], it["category"], flip=bool(left), already_cut=True)
             except Exception:
                 continue
-            if not ok(m):
+            if not ok(m) and not it.get("fourni"):   # photos fournies par l'utilisateur : gardées, contrôle visuel ensuite
                 for ext in (".webp", ".json"):
                     try:
                         os.remove(os.path.join(out, tag + ext))
