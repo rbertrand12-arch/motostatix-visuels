@@ -1,0 +1,57 @@
+{
+ "moto_id": "aa0db9e6-23e5-5ed1-ac63-f7f6a9459f01",
+ "slug": "yamaha-rw700-2027-aa0d",
+ "file": "yamaha-rw700-2027-aa0d--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ffc5c1f68eec11fe96055def533324e9b9934a12349c167d5269b8587aa216cf",
+ "bytes": 101440,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 747.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 305.0
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 452.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 788.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 783.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 150.8291764705882,
+  "front_R": 162.00170806100215
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-rw700-2027-aa0d-01.png",
+ "n": 1,
+ "label": "Yamaha RW700 (2027)",
+ "source_url": "https://www.motoplanete.com/yamaha/millesimes/Yamaha_RW_700/2027_1_bleu.webp",
+ "source_page": "https://www.motoplanete.com/yamaha/12526/RW-700-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.155,
+ "ratio": 0.93
+}
