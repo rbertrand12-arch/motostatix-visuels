@@ -1,0 +1,57 @@
+{
+ "moto_id": "c69552b7-26e7-527c-bd4a-f45a2a105bdb",
+ "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
+ "file": "benda-dark-flag-600-ultra-ec-2027-c695--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "827f42df2a8d901da3775d48f53bb24489477f284df90893af871abd2c82ab7e",
+ "bytes": 82032,
+ "pixel_points": {
+  "peg": {
+   "x": 936.1,
+   "y": 800.1
+  },
+  "grip": {
+   "x": 948.6,
+   "y": 517.6
+  },
+  "seat": {
+   "x": 716.4,
+   "y": 649.4
+  },
+  "rearAxle": {
+   "x": 546.9,
+   "y": 780.7
+  },
+  "frontAxle": {
+   "x": 1174.6,
+   "y": 832.1
+  },
+  "rearGround": {
+   "x": 546.9,
+   "y": 890.3
+  },
+  "frontGround": {
+   "x": 1174.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6818181818181818,
+  "front_fit": 0.9230769230769231,
+  "rear_R": 109.55874879130532,
+  "front_R": 112.94716370237661
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "benda-dark-flag-600-ultra-ec-2027-c695-05.png",
+ "n": 5,
+ "label": "Benda Dark Flag 600 Ultra EC (2027)",
+ "source_url": "https://cdn.zyrosite.com/cdn-ecommerce/store_01KJ5AK1AEGMXTKVF5V63AZVVJ/assets/e5ed8349-fdf3-4813-b35a-a9b51a90109f.jpg",
+ "source_page": "https://ccmoto.shop/benda-dark-flag-600",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 1.387,
+ "ratio": 0.97
+}

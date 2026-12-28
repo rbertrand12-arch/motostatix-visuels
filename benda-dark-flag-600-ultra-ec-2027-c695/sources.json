@@ -1,0 +1,55 @@
+{
+ "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
+ "id": "c69552b7-26e7-527c-bd4a-f45a2a105bdb",
+ "pages": [
+  "https://bendamotorcyclerussia.ru/catalog/darkflag-600",
+  "https://ccmoto.shop/benda-dark-flag-600"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://bendamotorcyclerussia.ru/assets/cache_image/assets/img/catalog/DarkFlag_600/00_0x746_c2c.webp",
+   "page": "https://bendamotorcyclerussia.ru/catalog/darkflag-600",
+   "rights": "site_tiers_a_verifier",
+   "w": 1324,
+   "h": 746
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://ts4.mm.bing.net/th?id=OIP.Gq3N7Sn7QevZLbdXOE_jiAHaEL&w=1600&h=900",
+   "page": "https://bendamotorcyclerussia.ru/catalog/darkflag-600",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://bendamotorcyclerussia.ru/assets/img/catalog/gaz0709.webp",
+   "page": "https://bendamotorcyclerussia.ru/catalog/darkflag-600",
+   "rights": "site_tiers_a_verifier",
+   "w": 820,
+   "h": 462
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://cdn.zyrosite.com/cdn-ecommerce/store_01KJ5AK1AEGMXTKVF5V63AZVVJ/assets/71ceb054-2f24-47ec-ba33-69ad9992a730.jpg",
+   "page": "https://ccmoto.shop/benda-dark-flag-600",
+   "rights": "site_tiers_a_verifier",
+   "w": 1008,
+   "h": 756
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://cdn.zyrosite.com/cdn-ecommerce/store_01KJ5AK1AEGMXTKVF5V63AZVVJ/assets/e5ed8349-fdf3-4813-b35a-a9b51a90109f.jpg",
+   "page": "https://ccmoto.shop/benda-dark-flag-600",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

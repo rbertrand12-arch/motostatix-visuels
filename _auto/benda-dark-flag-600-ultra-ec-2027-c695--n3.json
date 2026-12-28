@@ -1,0 +1,59 @@
+{
+ "moto_id": "c69552b7-26e7-527c-bd4a-f45a2a105bdb",
+ "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
+ "file": "benda-dark-flag-600-ultra-ec-2027-c695--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "08d6da050c62152b65d06438b0cfac6dbb95c3010771b91a9983dbaa7f9f7cba",
+ "bytes": 50160,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 836.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 403.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 605.7
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 865.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 826.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 908.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8484848484848485,
+  "front_fit": 0.19444444444444445,
+  "rear_R": 79.19308167467396,
+  "front_R": 81.64235224193193
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": false,
+ "source_file": "benda-dark-flag-600-ultra-ec-2027-c695-03.png",
+ "n": 3,
+ "label": "Benda Dark Flag 600 Ultra EC (2027)",
+ "source_url": "https://bendamotorcyclerussia.ru/assets/img/catalog/gaz0709.webp",
+ "source_page": "https://bendamotorcyclerussia.ru/catalog/darkflag-600",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 1.198,
+ "ratio": 0.97
+}
