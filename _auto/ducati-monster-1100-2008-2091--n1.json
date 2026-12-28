@@ -1,0 +1,57 @@
+{
+ "moto_id": "20917d0d-071d-450d-befe-a2b407b0f212",
+ "slug": "ducati-monster-1100-2008-2091",
+ "file": "ducati-monster-1100-2008-2091--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "836b004df2257b02b3b56b4c004d1a0d79308f261d5dfe84544770cbb7596c2d",
+ "bytes": 135686,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 726.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 273.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 401.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 739.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.42103937007872,
+  "front_R": 191.80245669291338
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-monster-1100-2008-2091-01.png",
+ "n": 1,
+ "label": "Ducati Monster 1100 (2008)",
+ "source_url": "https://images.genialmotor.it/MIVV2K18/DUCATI_MONSTER_1100_D025L9_1.jpg",
+ "source_page": "https://images.genialmotor.it/MIVV2K18/DUCATI_MONSTER_1100_D025L9_1.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.177,
+ "ratio": 0.94
+}

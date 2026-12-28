@@ -1,0 +1,57 @@
+{
+ "moto_id": "6a95db0a-31ee-4a7b-849c-906d65322603",
+ "slug": "honda-nc700s-2012-6a95",
+ "file": "honda-nc700s-2012-6a95--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "57d004e293fa0e251b817b17543c583263a19937c0b544009b132060087780d2",
+ "bytes": 143996,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 726.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 273.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 444.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 740.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 752.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.1952814545454,
+  "front_R": 190.20930327272725
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nc700s-2012-6a95-01.png",
+ "n": 1,
+ "label": "Honda NC700S (2012)",
+ "source_url": "https://media.motoservices.com/media/cache/slider_lg/media/vehicle/883/HONDA_NC700S_DCT-sta.jpg",
+ "source_page": "https://media.motoservices.com/media/cache/slider_lg/media/vehicle/883/HONDA_NC700S_DCT-sta.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.15,
+ "ratio": 0.93
+}

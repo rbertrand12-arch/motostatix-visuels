@@ -1,0 +1,57 @@
+{
+ "moto_id": "2d614f35-7555-4c40-bb37-59830fb6b97b",
+ "slug": "triumph-tiger-explorer-2011-2d61",
+ "file": "triumph-tiger-explorer-2011-2d61--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ce3d79f136f4b33d7a2e91caad4f41184cf576b27b5f8fc09e047575f718e62c",
+ "bytes": 148272,
+ "pixel_points": {
+  "peg": {
+   "x": 630.9,
+   "y": 717.5
+  },
+  "grip": {
+   "x": 937.8,
+   "y": 278.2
+  },
+  "seat": {
+   "x": 574.0,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 315.7,
+   "y": 745.4
+  },
+  "frontAxle": {
+   "x": 1248.4,
+   "y": 728.7
+  },
+  "rearGround": {
+   "x": 315.7,
+   "y": 936.7
+  },
+  "frontGround": {
+   "x": 1248.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.32100923076916,
+  "front_R": 216.2759234782608
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-explorer-2011-2d61-01.png",
+ "n": 1,
+ "label": "Triumph Tiger Explorer (2011)",
+ "source_url": "https://www.motorcyclenews.com/wp-images/4324/1statics_061.jpg",
+ "source_page": "https://www.motorcyclenews.com/wp-images/4324/1statics_061.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.018,
+ "ratio": 0.88
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "756f6861-0666-4298-b170-231413693175",
+ "slug": "triumph-bonneville-865-2009-756f",
+ "file": "triumph-bonneville-865-2009-756f--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "589a921feec3ad9f84a3f545ee8e23ac090708b2561801610f92e77c835900c0",
+ "bytes": 136154,
+ "pixel_points": {
+  "peg": {
+   "x": 635.6,
+   "y": 748.5
+  },
+  "grip": {
+   "x": 942.5,
+   "y": 309.2
+  },
+  "seat": {
+   "x": 578.7,
+   "y": 450.0
+  },
+  "rearAxle": {
+   "x": 320.4,
+   "y": 782.6
+  },
+  "frontAxle": {
+   "x": 1253.1,
+   "y": 753.5
+  },
+  "rearGround": {
+   "x": 320.4,
+   "y": 928.3
+  },
+  "frontGround": {
+   "x": 1253.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 145.73279999999997,
+  "front_R": 191.5345371428571
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-bonneville-865-2009-756f-01.png",
+ "n": 1,
+ "label": "Triumph Bonneville 865 (2009)",
+ "source_url": "https://www.motoplanete.com/triumph/zoom-700px/865-bonneville-2012-700px.webp",
+ "source_page": "https://www.motoplanete.com/triumph/zoom-700px/865-bonneville-2012-700px.webp",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.812,
+ "ratio": 0.76
+}
