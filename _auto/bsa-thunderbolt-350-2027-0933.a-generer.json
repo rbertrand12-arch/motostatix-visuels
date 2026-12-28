@@ -1,0 +1,28 @@
+{
+ "id": "09338445-7851-5de0-8d32-cf4849ce411b",
+ "slug": "bsa-thunderbolt-350-2027-0933",
+ "label": "BSA Thunderbolt 350 (2027)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/bsa-350-thunderbolt-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+   "ratio": 0.97,
+   "score": 0.742
+  },
+  {
+   "n": 2,
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/bsa-350-thunderbolt-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+   "ratio": 0.97,
+   "score": 0.742
+  },
+  {
+   "n": 4,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/bsa-350-scrambler_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+   "ratio": 0.97,
+   "score": 0.045
+  }
+ ]
+}

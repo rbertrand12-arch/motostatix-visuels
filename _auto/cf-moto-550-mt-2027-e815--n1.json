@@ -1,0 +1,57 @@
+{
+ "moto_id": "e81555f7-869d-5140-bfaa-2e0cad7c80cd",
+ "slug": "cf-moto-550-mt-2027-e815",
+ "file": "cf-moto-550-mt-2027-e815--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f13d47860b5beba80f8c293039b2fb6769264454f7dcd4cf3bcd07bd57bcbf5a",
+ "bytes": 117882,
+ "pixel_points": {
+  "peg": {
+   "x": 640.9,
+   "y": 751.2
+  },
+  "grip": {
+   "x": 929.7,
+   "y": 337.9
+  },
+  "seat": {
+   "x": 587.4,
+   "y": 459.0
+  },
+  "rearAxle": {
+   "x": 344.3,
+   "y": 772.9
+  },
+  "frontAxle": {
+   "x": 1221.9,
+   "y": 766.3
+  },
+  "rearGround": {
+   "x": 344.3,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1221.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.78418105485025,
+  "front_R": 178.6665278727664
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "cf-moto-550-mt-2027-e815-01.png",
+ "n": 1,
+ "label": "CF Moto 550 MT (2027)",
+ "source_url": "https://www.motoplanete.com/CF-Moto/millesimes/CFMOTO_550_MT/2027_1_gris.webp",
+ "source_page": "https://www.motoplanete.com/cfmoto/12536/550-MT-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.219,
+ "ratio": 0.96
+}

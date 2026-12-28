@@ -1,0 +1,28 @@
+{
+ "id": "514f3878-de1d-5b6c-87de-0f54e255fc99",
+ "slug": "ducati-desertx-rally-2027-514f",
+ "label": "Ducati DesertX Rally (2027)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-ducati-desertx-rally-jante_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-ducati-desertx-rally.php",
+   "ratio": 1.0,
+   "score": 2.048
+  },
+  {
+   "n": 3,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-ducati-desertx-rally-avant_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-ducati-desertx-rally.php",
+   "ratio": 0.94,
+   "score": 1.942
+  },
+  {
+   "n": 1,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/trail-ducati-desertx-rally-statique_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/trail-ducati-desertx-rally.php",
+   "ratio": 0.61,
+   "score": 1.658
+  }
+ ]
+}

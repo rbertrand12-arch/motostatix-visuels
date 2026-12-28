@@ -1,52 +1,52 @@
 [
  {
-  "slug": "aprilia-rsv4-obscure-spe-ed-2027-60b6",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "aprilia-sxr-125-2027-99d8",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "benda-capra-700-2027-6271",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "benda-vinster-700-2027-1df9",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "benda-vinster-x-700-2027-02d7",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "bmw-f-450-rr-2027-1c90",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "bmw-m-1000-rs-2027-91c8",
-  "pages": 2,
-  "images": 10
- },
- {
-  "slug": "bsa-bantam-bobber-350-2027-e701",
-  "pages": 2,
-  "images": 4
- },
- {
-  "slug": "bsa-bantam-scrambler-350-2027-dad7",
+  "slug": "bsa-thunderbolt-350-2027-0933",
   "pages": 1,
   "images": 4
+ },
+ {
+  "slug": "cf-moto-550-mt-2027-e815",
+  "pages": 2,
+  "images": 10
+ },
+ {
+  "slug": "cf-moto-550-mt-x-2027-b31c",
+  "pages": 2,
+  "images": 10
+ },
+ {
+  "slug": "cf-moto-v4-sr-rr-2027-72b0",
+  "pages": 2,
+  "images": 10
+ },
+ {
+  "slug": "ducati-desertx-rally-2027-514f",
+  "pages": 1,
+  "images": 6
+ },
+ {
+  "slug": "ducati-diavel-v4-2027-cfc7",
+  "pages": 2,
+  "images": 10
+ },
+ {
+  "slug": "ducati-diavel-v4-s-2027-2eae",
+  "pages": 2,
+  "images": 10
+ },
+ {
+  "slug": "ducati-panigale-v4-2027-375e",
+  "pages": 2,
+  "images": 10
+ },
+ {
+  "slug": "ducati-panigale-v4-s-2027-e719",
+  "pages": 2,
+  "images": 10
+ },
+ {
+  "slug": "ducati-panigale-v4-sp-2027-cd6e",
+  "pages": 2,
+  "images": 10
  }
 ]

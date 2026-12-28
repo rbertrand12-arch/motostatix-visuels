@@ -1,0 +1,57 @@
+{
+ "moto_id": "e719d849-68c4-5168-9663-a6238dbcf88a",
+ "slug": "ducati-panigale-v4-s-2027-e719",
+ "file": "ducati-panigale-v4-s-2027-e719--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "336463715dbcd201641c983085c23ba2c6d5f3dcdd332e6699a2845531aeeb07",
+ "bytes": 114352,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 722.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 269.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 397.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 728.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 756.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 216.17013722627732,
+  "front_R": 188.09609343065688
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-panigale-v4-s-2027-e719-01.png",
+ "n": 1,
+ "label": "Ducati Panigale V4 S (2027)",
+ "source_url": "https://www.motoplanete.com/ducati/millesimes/Ducati-1100-Panigale-V4-S/2027_1_rouge.webp",
+ "source_page": "https://www.motoplanete.com/ducati/12472/1100-Panigale-V4-S-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.099,
+ "ratio": 0.87
+}

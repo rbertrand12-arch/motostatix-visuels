@@ -1,0 +1,57 @@
+{
+ "moto_id": "2eaedd85-9343-5557-94d3-cabb4cbbe58c",
+ "slug": "ducati-diavel-v4-s-2027-2eae",
+ "file": "ducati-diavel-v4-s-2027-2eae--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4c6ad9108f6a247f4073ca30bcb4f3062a6139ca5a9a805f94d194cb5cbf5517",
+ "bytes": 111282,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 759.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 326.4
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 479.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.42936082474225,
+  "front_R": 172.7649366715758
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-diavel-v4-s-2027-2eae-01.png",
+ "n": 1,
+ "label": "Ducati Diavel V4 S (2027)",
+ "source_url": "https://www.motoplanete.com/ducati/millesimes/Ducati_1160_Diavel_V4_S/2027_1_rouge.webp",
+ "source_page": "https://www.motoplanete.com/ducati/12533/Diavel-V4-S-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.238,
+ "ratio": 0.97
+}

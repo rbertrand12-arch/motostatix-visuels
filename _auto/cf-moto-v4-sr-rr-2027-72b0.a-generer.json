@@ -1,0 +1,28 @@
+{
+ "id": "72b004ed-775a-57fd-85ca-2cf5f6aba727",
+ "slug": "cf-moto-v4-sr-rr-2027-72b0",
+ "label": "CF Moto V4 SR-RR (2027)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/sportive-cfmoto-v4sr-rr-statique_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/sportive-cfmoto-v4sr-rr.php",
+   "ratio": 0.97,
+   "score": 3.441
+  },
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/CF-Moto/zoom-700px/12527-V4-SR-RR-2027-1000px.webp",
+   "page": "https://www.motoplanete.com/cfmoto/12527/V4SR-RR-2027/contact.html",
+   "ratio": 0.97,
+   "score": 3.347
+  },
+  {
+   "n": 9,
+   "url": "https://www.motoplanete.com/CF-Moto/galerie/CFMOTO_V4_SR-RR/CFMOTO_V4_SR-RR_10.webp",
+   "page": "https://www.motoplanete.com/cfmoto/12527/V4SR-RR-2027/contact.html",
+   "ratio": 0.84,
+   "score": 3.29
+  }
+ ]
+}
