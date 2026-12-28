@@ -1,0 +1,28 @@
+{
+ "id": "91c80e83-fb32-5214-a825-fb56f83d32f2",
+ "slug": "bmw-m-1000-rs-2027-91c8",
+ "label": "BMW M 1000 RS (2027)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.motoplanete.com/bmw/zoom-700px/12518-M-1000-RS-2027-1000px.webp",
+   "page": "https://www.motoplanete.com/bmw/12518/M-1000-RS-2027/contact.html",
+   "ratio": 0.84,
+   "score": 3.873
+  },
+  {
+   "n": 1,
+   "url": "https://www.motoplanete.com/bmw/millesimes/BMW-M-1000-RS/2027_1_carbone.webp",
+   "page": "https://www.motoplanete.com/bmw/12518/M-1000-RS-2027/contact.html",
+   "ratio": 0.97,
+   "score": 3.589
+  },
+  {
+   "n": 4,
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/roadster-bmw-m-1000-rs-statique_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/roadster-bmw-m-1000-rs.php",
+   "ratio": 0.7,
+   "score": 3.527
+  }
+ ]
+}

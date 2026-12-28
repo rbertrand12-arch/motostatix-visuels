@@ -1,0 +1,57 @@
+{
+ "moto_id": "1c908704-d92a-5871-b637-3b06a6d27ae2",
+ "slug": "bmw-f-450-rr-2027-1c90",
+ "file": "bmw-f-450-rr-2027-1c90--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d55b4e9f3b2e8e406568d74f5b019be8999c116676d0d29c13d4d2cb66fe6ea5",
+ "bytes": 128878,
+ "pixel_points": {
+  "peg": {
+   "x": 632.9,
+   "y": 750.4
+  },
+  "grip": {
+   "x": 921.7,
+   "y": 337.1
+  },
+  "seat": {
+   "x": 579.4,
+   "y": 451.5
+  },
+  "rearAxle": {
+   "x": 336.3,
+   "y": 766.9
+  },
+  "frontAxle": {
+   "x": 1213.9,
+   "y": 770.8
+  },
+  "rearGround": {
+   "x": 336.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1213.9,
+   "y": 943.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.09467133891758,
+  "front_R": 172.9325069522823
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-f-450-rr-2027-1c90-02.png",
+ "n": 2,
+ "label": "BMW F 450 RR (2027)",
+ "source_url": "https://www.motoplanete.com/bmw/millesimes/BMW_F_450_RR/2027_1_rouge.webp",
+ "source_page": "https://www.motoplanete.com/bmw/12466/F-450-RR-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.241,
+ "ratio": 0.97
+}

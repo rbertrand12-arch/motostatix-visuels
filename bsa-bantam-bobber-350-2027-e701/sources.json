@@ -1,0 +1,46 @@
+{
+ "slug": "bsa-bantam-bobber-350-2027-e701",
+ "id": "e7010e5a-9081-5f04-b29a-32c38966afd5",
+ "pages": [
+  "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+  "https://motodigital.io/en/magazine/eicma-2026-retro-motorcycles"
+ ],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/bsa-350-bobber_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "http://www.lerepairedesmotards.com/img/actu/2026/nouveaute/bsa-350-thunderbolt-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/bsa-350-thunderbolt-salon_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/bsa-350-scrambler_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2026/bsa-350-bobber-scrambler-thunderbolt.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  }
+ ]
+}

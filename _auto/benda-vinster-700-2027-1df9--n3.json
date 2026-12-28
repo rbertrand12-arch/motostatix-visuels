@@ -1,0 +1,57 @@
+{
+ "moto_id": "1df98053-333d-56a4-af0e-290bebd9e947",
+ "slug": "benda-vinster-700-2027-1df9",
+ "file": "benda-vinster-700-2027-1df9--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8ad0ebb9ef9ba264954131f9c27120f2df9a0b4e39265b4d62bcda104db07e68",
+ "bytes": 129698,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 678.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 225.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 426.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 702.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 695.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9035087719298246,
+  "front_fit": 0.6060606060606061,
+  "rear_R": 241.69122416918424,
+  "front_R": 249.1662104836951
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "benda-vinster-700-2027-1df9-03.png",
+ "n": 3,
+ "label": "Benda Vinster 700 (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/roadsters-benda-vinster-700-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/roadsters-benda-vinster-700-x.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.649,
+ "ratio": 0.97
+}

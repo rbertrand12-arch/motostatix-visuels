@@ -1,0 +1,57 @@
+{
+ "moto_id": "99d83309-2c94-5301-b7be-2ab4591be05d",
+ "slug": "aprilia-sxr-125-2027-99d8",
+ "file": "aprilia-sxr-125-2027-99d8--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "36712241bd1677a97947eed5891b9564d3af3ca1bb74729b87b99ed6d9ea55a1",
+ "bytes": 111064,
+ "pixel_points": {
+  "peg": {
+   "x": 874.1,
+   "y": 739.0
+  },
+  "grip": {
+   "x": 930.0,
+   "y": 310.0
+  },
+  "seat": {
+   "x": 650.2,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 333.1,
+   "y": 779.3
+  },
+  "frontAxle": {
+   "x": 1265.8,
+   "y": 773.4
+  },
+  "rearGround": {
+   "x": 333.1,
+   "y": 943.8
+  },
+  "frontGround": {
+   "x": 1265.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 164.55776786389413,
+  "front_R": 171.6102436294896
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-sxr-125-2027-99d8-03.png",
+ "n": 3,
+ "label": "Aprilia SXR 125 (2027)",
+ "source_url": "https://www.motoplanete.com/aprilia/galerie/Aprilia_SXR_125/Aprilia_SXR_125_1.webp",
+ "source_page": "https://www.motoplanete.com/aprilia/12556/SXR-125-2027/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.22,
+ "ratio": 0.96
+}

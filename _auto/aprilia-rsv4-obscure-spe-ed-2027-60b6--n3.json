@@ -1,0 +1,57 @@
+{
+ "moto_id": "60b6b9ef-83d7-5f5b-86e7-2b58fc461c7c",
+ "slug": "aprilia-rsv4-obscure-spe-ed-2027-60b6",
+ "file": "aprilia-rsv4-obscure-spe-ed-2027-60b6--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6c4ec023f03029d5719a6b6ad8beb28c04b68a399a2c18aa5d736ce8258639f6",
+ "bytes": 131976,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 698.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 245.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 707.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 730.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9722222222222222,
+  "front_fit": 1.0,
+  "rear_R": 237.80574889589903,
+  "front_R": 213.5398561514195
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-rsv4-obscure-spe-ed-2027-60b6-03.png",
+ "n": 3,
+ "label": "Aprilia RSV4 Obscure Spe.Ed (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/sportive-aprilia-rsv4-obscure-spe-ed-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2026/sportive-aprilia-rsv4-obscure-spe-ed.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.082,
+ "ratio": 0.9
+}
