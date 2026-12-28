@@ -1,0 +1,57 @@
+{
+ "moto_id": "315761da-f9f7-42bd-a73b-7177cad38833",
+ "slug": "triumph-tiger-xcx-2015-3157",
+ "file": "triumph-tiger-xcx-2015-3157--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "28cbeae162b538110b0a153271fbeb2ed375a175041349ba2bd7145cb8c7a80e",
+ "bytes": 108620,
+ "pixel_points": {
+  "peg": {
+   "x": 626.9,
+   "y": 743.9
+  },
+  "grip": {
+   "x": 924.5,
+   "y": 317.8
+  },
+  "seat": {
+   "x": 571.7,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 321.1,
+   "y": 763.9
+  },
+  "frontAxle": {
+   "x": 1225.8,
+   "y": 761.9
+  },
+  "rearGround": {
+   "x": 321.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1225.8,
+   "y": 943.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 181.13873440870506,
+  "front_R": 181.13873440870506
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-xcx-2015-3157-01.png",
+ "n": 1,
+ "label": "Triumph Tiger Xcx (2015)",
+ "source_url": "https://media.motoservices.com/media/cache/vehicle_detail/media/vehicle/1842/tiger800-cn3-rhs-lucerne-blue.png",
+ "source_page": "https://media.motoservices.com/media/cache/vehicle_detail/media/vehicle/1842/tiger800-cn3-rhs-lucerne-blue.png",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.265,
+ "ratio": 1.0
+}

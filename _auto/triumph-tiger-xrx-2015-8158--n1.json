@@ -1,0 +1,57 @@
+{
+ "moto_id": "8158589b-bd2b-4314-88c8-bb522120a377",
+ "slug": "triumph-tiger-xrx-2015-8158",
+ "file": "triumph-tiger-xrx-2015-8158--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "68b5313bd8505e4ec94c49eda3391e76d37311bcead2c2945372b311435f2383",
+ "bytes": 160948,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 741.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 288.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 421.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 753.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 191.87762323157108,
+  "front_R": 174.69455249441546
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-xrx-2015-8158-01.png",
+ "n": 1,
+ "label": "Triumph Tiger Xrx (2015)",
+ "source_url": "https://m.media-amazon.com/images/I/715EkHFGM7L._AC_UF1000,1000_QL80_.jpg",
+ "source_page": "https://m.media-amazon.com/images/I/715EkHFGM7L._AC_UF1000,1000_QL80_.jpg",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.556,
+ "ratio": 0.91
+}
