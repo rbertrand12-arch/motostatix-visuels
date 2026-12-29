@@ -1,0 +1,57 @@
+{
+ "moto_id": "f03d81b3-3661-41e8-aa60-d6ed7d15b73a",
+ "slug": "kawasaki-vulcan-1700-nomad-2015-f03d",
+ "file": "kawasaki-vulcan-1700-nomad-2015-f03d--n10.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a1a021f54799c69d2b30b04f1a491755f6eaac19884ef4b9fbbed48bf67467b2",
+ "bytes": 97336,
+ "pixel_points": {
+  "peg": {
+   "x": 940.3,
+   "y": 769.0
+  },
+  "grip": {
+   "x": 958.9,
+   "y": 349.3
+  },
+  "seat": {
+   "x": 613.8,
+   "y": 533.0
+  },
+  "rearAxle": {
+   "x": 362.0,
+   "y": 782.6
+  },
+  "frontAxle": {
+   "x": 1294.7,
+   "y": 774.1
+  },
+  "rearGround": {
+   "x": 362.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1294.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 162.39274666666665,
+  "front_R": 170.93973333333332
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vulcan-1700-nomad-2015-f03d-10.png",
+ "n": 10,
+ "label": "Kawasaki Vulcan 1700 Nomad (2015)",
+ "source_url": "https://cache4.pakwheels.com/system/bike_model_pictures/2901/original/Right_Side.png?1741241946",
+ "source_page": "https://www.pakwheels.com/bikes/kawasaki/vulcan-1700-nomad/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.169,
+ "ratio": 0.95
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "a4d42897-99c0-4abb-90c2-72e4319be866",
+ "slug": "kawasaki-vulcan-1700-voyager-2015-a4d4",
+ "file": "kawasaki-vulcan-1700-voyager-2015-a4d4--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bfa6a8b68cbdb67f37cff2bb3d13495a581213943d906a606b4d318736ffac8b",
+ "bytes": 128084,
+ "pixel_points": {
+  "peg": {
+   "x": 962.2,
+   "y": 750.3
+  },
+  "grip": {
+   "x": 980.8,
+   "y": 330.6
+  },
+  "seat": {
+   "x": 635.7,
+   "y": 529.0
+  },
+  "rearAxle": {
+   "x": 383.9,
+   "y": 762.9
+  },
+  "frontAxle": {
+   "x": 1316.6,
+   "y": 756.4
+  },
+  "rearGround": {
+   "x": 383.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1316.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.14507340608844,
+  "front_R": 188.57372305571508
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-vulcan-1700-voyager-2015-a4d4-08.png",
+ "n": 8,
+ "label": "Kawasaki Vulcan 1700 Voyager (2015)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2015/6-Kawasaki/8104-Vulcan_1700_Voyager/3.jpg?format=webp&quality=80&trim.threshold=80&trim.percentpadding=1&scale=both&width=1388&height=980&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://www.1000ps.com/es-es/comparativa/177484/kawasaki-vulcan-s-2021-vs-kawasaki-vulcan-1700-voyager-2015",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.243,
+ "ratio": 0.97
+}

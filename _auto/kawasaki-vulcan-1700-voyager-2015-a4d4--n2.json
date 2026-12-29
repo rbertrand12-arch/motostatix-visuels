@@ -1,0 +1,57 @@
+{
+ "moto_id": "a4d42897-99c0-4abb-90c2-72e4319be866",
+ "slug": "kawasaki-vulcan-1700-voyager-2015-a4d4",
+ "file": "kawasaki-vulcan-1700-voyager-2015-a4d4--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e2afb66cafa525d7387dce6197d7977641621c0acb3811e6b6a9cc30afcd1494",
+ "bytes": 124610,
+ "pixel_points": {
+  "peg": {
+   "x": 947.0,
+   "y": 758.9
+  },
+  "grip": {
+   "x": 965.6,
+   "y": 339.2
+  },
+  "seat": {
+   "x": 620.5,
+   "y": 531.0
+  },
+  "rearAxle": {
+   "x": 368.7,
+   "y": 770.2
+  },
+  "frontAxle": {
+   "x": 1301.4,
+   "y": 766.2
+  },
+  "rearGround": {
+   "x": 368.7,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1301.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.68835137254896,
+  "front_R": 178.8163681045751
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vulcan-1700-voyager-2015-a4d4-02.png",
+ "n": 2,
+ "label": "Kawasaki Vulcan 1700 Voyager (2015)",
+ "source_url": "https://storage.kawasaki.eu/public/kawasaki.eu/en-EU/model/15_VN1700B_GRY_RS_OR_001.png",
+ "source_page": "https://www.kawasaki.be/nl/products/cruiser/2015/vulcan_1700_voyager/overview?Uid=08D9CV5dCVBaCgtRWVkNXAsMXgpbDVxcC15aCltcWA1YCVg",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.172,
+ "ratio": 0.95
+}

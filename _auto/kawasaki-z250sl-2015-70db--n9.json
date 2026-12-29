@@ -1,0 +1,57 @@
+{
+ "moto_id": "70dbb2d0-ef0c-4ad1-844f-6cba7f582149",
+ "slug": "kawasaki-z250sl-2015-70db",
+ "file": "kawasaki-z250sl-2015-70db--n9.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f6493903f3e0b3b8dd32f2a34e3af448a34f787551a2323eaaec81051388e165",
+ "bytes": 130952,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 702.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 249.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 380.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 714.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 730.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 228.64550318471333,
+  "front_R": 214.35515923566874
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-z250sl-2015-70db-09.png",
+ "n": 9,
+ "label": "Kawasaki Z250SL (2015)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/news/gallery/2015-kawasaki-z250sl-spells-naked-fun-the-sfw-way-photo-gallery_1.jpg",
+ "source_page": "https://www.autoevolution.com/news/2015-kawasaki-z250sl-spells-naked-fun-but-not-the-nsfw-way-photo-gallery-89461.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.154,
+ "ratio": 0.94
+}

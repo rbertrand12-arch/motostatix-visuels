@@ -1,0 +1,57 @@
+{
+ "moto_id": "f03d81b3-3661-41e8-aa60-d6ed7d15b73a",
+ "slug": "kawasaki-vulcan-1700-nomad-2015-f03d",
+ "file": "kawasaki-vulcan-1700-nomad-2015-f03d--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "57dcb551b3b1d66a4dc75b93de0d9b20a673eb7e5a18cf41b46679a174c28e5b",
+ "bytes": 147682,
+ "pixel_points": {
+  "peg": {
+   "x": 944.4,
+   "y": 744.5
+  },
+  "grip": {
+   "x": 963.0,
+   "y": 324.8
+  },
+  "seat": {
+   "x": 617.9,
+   "y": 528.0
+  },
+  "rearAxle": {
+   "x": 366.1,
+   "y": 760.1
+  },
+  "frontAxle": {
+   "x": 1298.8,
+   "y": 747.6
+  },
+  "rearGround": {
+   "x": 366.1,
+   "y": 944.0
+  },
+  "frontGround": {
+   "x": 1298.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.995575221238938,
+  "rear_R": 183.95117066255776,
+  "front_R": 197.3642768567026
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vulcan-1700-nomad-2015-f03d-04.png",
+ "n": 4,
+ "label": "Kawasaki Vulcan 1700 Nomad (2015)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2015/6-Kawasaki/8103-Vulcan_1700_Nomad/3.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-kawasaki-vulcan-s-2021-vs-kawasaki-vulcan-1700-nomad-2015-177483",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.163,
+ "ratio": 0.93
+}

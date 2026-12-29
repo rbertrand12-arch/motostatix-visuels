@@ -1,0 +1,57 @@
+{
+ "moto_id": "4d99c29e-7139-4112-838b-61fb5c031e3a",
+ "slug": "kawasaki-versys-1000-2015-4d99",
+ "file": "kawasaki-versys-1000-2015-4d99--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "58bb03b9dd53535d9bfc4a161c5055b5c8ee69a3150201f08293fa386e41bdf0",
+ "bytes": 132588,
+ "pixel_points": {
+  "peg": {
+   "x": 662.6,
+   "y": 743.8
+  },
+  "grip": {
+   "x": 969.5,
+   "y": 304.5
+  },
+  "seat": {
+   "x": 605.7,
+   "y": 430.0
+  },
+  "rearAxle": {
+   "x": 347.4,
+   "y": 762.2
+  },
+  "frontAxle": {
+   "x": 1280.0,
+   "y": 764.6
+  },
+  "rearGround": {
+   "x": 347.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1280.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.78847678391958,
+  "front_R": 180.4450347738693
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-versys-1000-2015-4d99-01.png",
+ "n": 1,
+ "label": "Kawasaki Versys 1000 (2015)",
+ "source_url": "https://ic4.maxabout.us/autos/tw_india/K/2020/5/kawasaki-versys-1000-side-view-2.jpg",
+ "source_page": "https://autos.maxabout.com/bikes/compare/fj-09-2016-vs-versys-1000-new-2015",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.269,
+ "ratio": 0.99
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "9628bf52-f2b4-4c71-b7f3-9b5bf2980477",
+ "slug": "mv-agusta-brutale-800-dragster-rr-2015-9628",
+ "file": "mv-agusta-brutale-800-dragster-rr-2015-9628--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "def914e77ea62ca459487511931780c148e237a5d31ad1d2a3a13908a8fef2a1",
+ "bytes": 130578,
+ "pixel_points": {
+  "peg": {
+   "x": 650.4,
+   "y": 765.1
+  },
+  "grip": {
+   "x": 913.9,
+   "y": 387.8
+  },
+  "seat": {
+   "x": 601.6,
+   "y": 512.8
+  },
+  "rearAxle": {
+   "x": 379.7,
+   "y": 784.3
+  },
+  "frontAxle": {
+   "x": 1180.6,
+   "y": 779.5
+  },
+  "rearGround": {
+   "x": 379.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1180.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 160.67340304642283,
+  "front_R": 165.54229404782959
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "mv-agusta-brutale-800-dragster-rr-2015-9628-07.png",
+ "n": 7,
+ "label": "MV Agusta Brutale 800 Dragster RR (2015)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/03/20/10760947/2015-mv-agusta-brutale-800-dragster-rr-quick-ride-review-video.jpg?size=704x978&nocrop=1",
+ "source_page": "https://www.motorcycle.com/manufacturer/mv-agusta/2015-mv-agusta-brutale-800-dragster-rr-quick-ride-review-video.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.076,
+ "ratio": 0.91
+}

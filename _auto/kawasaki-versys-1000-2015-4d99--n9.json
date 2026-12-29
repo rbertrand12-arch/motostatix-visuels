@@ -1,0 +1,57 @@
+{
+ "moto_id": "4d99c29e-7139-4112-838b-61fb5c031e3a",
+ "slug": "kawasaki-versys-1000-2015-4d99",
+ "file": "kawasaki-versys-1000-2015-4d99--n9.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ddb6da0a23178230b5add6ae0518417d37f6ec37fedccf298354d038713e5a09",
+ "bytes": 119524,
+ "pixel_points": {
+  "peg": {
+   "x": 652.5,
+   "y": 730.9
+  },
+  "grip": {
+   "x": 959.4,
+   "y": 291.6
+  },
+  "seat": {
+   "x": 595.6,
+   "y": 437.0
+  },
+  "rearAxle": {
+   "x": 337.3,
+   "y": 755.0
+  },
+  "frontAxle": {
+   "x": 1270.0,
+   "y": 746.0
+  },
+  "rearGround": {
+   "x": 337.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1270.0,
+   "y": 943.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.00427826565723,
+  "front_R": 197.70715441156227
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-versys-1000-2015-4d99-09.png",
+ "n": 9,
+ "label": "Kawasaki Versys 1000 (2015)",
+ "source_url": "https://www.totalmotorcycle.com/motorcycles/2015/2015-Kawasaki-Versys-1000-ABS4.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2015/2015-Kawasaki-Versys-1000-ABS",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.211,
+ "ratio": 0.96
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "f03d81b3-3661-41e8-aa60-d6ed7d15b73a",
+ "slug": "kawasaki-vulcan-1700-nomad-2015-f03d",
+ "file": "kawasaki-vulcan-1700-nomad-2015-f03d--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0755c352e661a26b17b7ed108802bfc7afa53d4cc795f9aa1534cf27b7a88739",
+ "bytes": 129566,
+ "pixel_points": {
+  "peg": {
+   "x": 936.0,
+   "y": 744.4
+  },
+  "grip": {
+   "x": 954.7,
+   "y": 324.7
+  },
+  "seat": {
+   "x": 609.6,
+   "y": 529.0
+  },
+  "rearAxle": {
+   "x": 357.7,
+   "y": 749.0
+  },
+  "frontAxle": {
+   "x": 1290.4,
+   "y": 758.5
+  },
+  "rearGround": {
+   "x": 357.7,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1290.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.62170491139236,
+  "front_R": 186.53798399999994
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-vulcan-1700-nomad-2015-f03d-01.png",
+ "n": 1,
+ "label": "Kawasaki Vulcan 1700 Nomad (2015)",
+ "source_url": "https://d1j5r50obvimnh.cloudfront.net/wp/wp-content/uploads/2013/09/2014-Kawasaki-Vulcan-1700-Nomad-ABS-Side.jpg",
+ "source_page": "https://www.chapmoto.com/blog/2013/11/02/motorcycle-maniac-2014-kawasaki-vulcan-1700-nomad-review/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.627,
+ "ratio": 0.96
+}

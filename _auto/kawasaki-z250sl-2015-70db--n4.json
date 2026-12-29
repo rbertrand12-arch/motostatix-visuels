@@ -1,0 +1,57 @@
+{
+ "moto_id": "70dbb2d0-ef0c-4ad1-844f-6cba7f582149",
+ "slug": "kawasaki-z250sl-2015-70db",
+ "file": "kawasaki-z250sl-2015-70db--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "faa3d6c289e0adbf555aa615d419b7666637de1045acbcaf57043693e161d920",
+ "bytes": 135862,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 709.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 256.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 386.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 720.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 739.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 224.70169425511193,
+  "front_R": 202.23152482960074
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-z250sl-2015-70db-04.png",
+ "n": 4,
+ "label": "Kawasaki Z250SL (2015)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/4336/twofifty003.jpg",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/kawasaki/z250sl/2015/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.049,
+ "ratio": 0.9
+}

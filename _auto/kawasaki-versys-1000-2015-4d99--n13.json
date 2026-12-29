@@ -1,0 +1,57 @@
+{
+ "moto_id": "4d99c29e-7139-4112-838b-61fb5c031e3a",
+ "slug": "kawasaki-versys-1000-2015-4d99",
+ "file": "kawasaki-versys-1000-2015-4d99--n13.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7c9f7918b41e1a4fcf68fbc57ccbf758465881e236b664673d50533d9ff24a69",
+ "bytes": 143166,
+ "pixel_points": {
+  "peg": {
+   "x": 662.4,
+   "y": 747.8
+  },
+  "grip": {
+   "x": 969.3,
+   "y": 308.5
+  },
+  "seat": {
+   "x": 605.6,
+   "y": 430.0
+  },
+  "rearAxle": {
+   "x": 347.2,
+   "y": 761.0
+  },
+  "frontAxle": {
+   "x": 1279.9,
+   "y": 773.8
+  },
+  "rearGround": {
+   "x": 347.2,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1279.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 182.16599999999997,
+  "front_R": 171.23603999999997
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-versys-1000-2015-4d99-13.png",
+ "n": 13,
+ "label": "Kawasaki Versys 1000 (2015)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/143941/versys-1000-left-side-view.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/kawasaki-bikes/versys-1000/images/versys-left-side-view-549247/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.088,
+ "ratio": 0.92
+}

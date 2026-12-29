@@ -1,0 +1,57 @@
+{
+ "moto_id": "1a2448c9-bab8-450c-8385-9c2b3817f5a8",
+ "slug": "kawasaki-vulcan-900-custom-2015-1a24",
+ "file": "kawasaki-vulcan-900-custom-2015-1a24--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1922cae07d3d45d577cac6033233d363ed98343b31182d8ba0d85bcdf9333e25",
+ "bytes": 98924,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 748.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 315.6
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 532.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 765.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 176.8863396226415,
+  "front_R": 195.02852830188675
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-vulcan-900-custom-2015-1a24-01.png",
+ "n": 1,
+ "label": "Kawasaki Vulcan 900 Custom (2015)",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2015-Kawasaki-Vulcan-900-Custom-SE3-small.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2015/2015-Kawasaki-Vulcan-900-Custom-SE",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.181,
+ "ratio": 0.95
+}

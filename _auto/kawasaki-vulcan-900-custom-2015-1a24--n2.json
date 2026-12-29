@@ -1,0 +1,57 @@
+{
+ "moto_id": "1a2448c9-bab8-450c-8385-9c2b3817f5a8",
+ "slug": "kawasaki-vulcan-900-custom-2015-1a24",
+ "file": "kawasaki-vulcan-900-custom-2015-1a24--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cdccd667a4ea653b3eef41b551cacba3c459c631668fed18edf1fdf2f47c30f6",
+ "bytes": 113874,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 760.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 327.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 536.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 773.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 765.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.20516770186333,
+  "front_R": 175.18668322981364
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vulcan-900-custom-2015-1a24-02.png",
+ "n": 2,
+ "label": "Kawasaki Vulcan 900 Custom (2015)",
+ "source_url": "https://imgcdn.zigwheels.my/large/gallery/exterior/61/902/kawasaki-vn-900-custom-right-side-viewfull-image-948136.jpg",
+ "source_page": "https://reviewmotors.co/cobra-swept-exhaust-kawasaki-vulcan-900-customs/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.171,
+ "ratio": 0.98
+}
