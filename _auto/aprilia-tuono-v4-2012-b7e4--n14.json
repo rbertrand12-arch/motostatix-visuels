@@ -1,0 +1,57 @@
+{
+ "moto_id": "b7e42fd3-0740-4a60-a4d0-2c64c1ae5b15",
+ "slug": "aprilia-tuono-v4-2012-b7e4",
+ "file": "aprilia-tuono-v4-2012-b7e4--n14.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "504772a4688c69a31c7ec2f338fd622ce09af09147b5c80b78ef1198d23ef4b4",
+ "bytes": 145988,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 713.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 260.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 721.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 746.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 221.9490842824601,
+  "front_R": 198.58602277904325
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "aprilia-tuono-v4-2012-b7e4-14.png",
+ "n": 14,
+ "label": "Aprilia Tuono V4 (2012)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/APRILIATuonoV4R-2861_4.jpg",
+ "source_page": "https://www.autoevolution.com/moto/aprilia-tuono-v4-r-2011.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.11,
+ "ratio": 0.89
+}

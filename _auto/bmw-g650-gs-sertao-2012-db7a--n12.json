@@ -1,0 +1,57 @@
+{
+ "moto_id": "db7a6532-ec70-4db8-9477-b7bbeb0adf0e",
+ "slug": "bmw-g650-gs-sertao-2012-db7a",
+ "file": "bmw-g650-gs-sertao-2012-db7a--n12.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2c997e4454d628b7ad5bb99105133d9d15f45c6339e59bd29e62f757dbd83db8",
+ "bytes": 134612,
+ "pixel_points": {
+  "peg": {
+   "x": 633.4,
+   "y": 714.9
+  },
+  "grip": {
+   "x": 931.1,
+   "y": 288.8
+  },
+  "seat": {
+   "x": 578.2,
+   "y": 423.0
+  },
+  "rearAxle": {
+   "x": 327.6,
+   "y": 743.8
+  },
+  "frontAxle": {
+   "x": 1232.3,
+   "y": 724.0
+  },
+  "rearGround": {
+   "x": 327.6,
+   "y": 944.0
+  },
+  "frontGround": {
+   "x": 1232.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.12001232811053,
+  "front_R": 220.96584694562205
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-g650-gs-sertao-2012-db7a-12.png",
+ "n": 12,
+ "label": "BMW G650 GS Sertao (2012)",
+ "source_url": "https://fichatecnica.motosblog.com.br/fotos/BMW_G_650_GS_Sertao_2012_693bb7a778.jpg",
+ "source_page": "https://fichatecnica.motosblog.com.br/FichaTecnica/BMW/G_650_GS_Sertao_2012",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.097,
+ "ratio": 0.91
+}

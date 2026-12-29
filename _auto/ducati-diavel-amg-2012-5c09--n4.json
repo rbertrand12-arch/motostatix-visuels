@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c090b82-a59e-4c41-806a-0877395e9f5c",
+ "slug": "ducati-diavel-amg-2012-5c09",
+ "file": "ducati-diavel-amg-2012-5c09--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5f132bbd655bfebbe709d4b95d69bc1027fc98f3b3472befee72bfe0672634eb",
+ "bytes": 106978,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 743.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 311.2
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 473.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 752.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 755.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9790209790209791,
+  "rear_R": 192.87447787610617,
+  "front_R": 184.36530973451323
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-diavel-amg-2012-5c09-04.png",
+ "n": 4,
+ "label": "Ducati Diavel Amg (2012)",
+ "source_url": "https://i0.wp.com/www.bike-urious.com/wp-content/uploads/Ducati-Diavel-AMG-Right-Side.jpg?ssl=1",
+ "source_page": "https://www.bike-urious.com/power-cruiser-2013-ducati-diavel-amg/ducati-diavel-amg-right-side/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.154,
+ "ratio": 0.96
+}

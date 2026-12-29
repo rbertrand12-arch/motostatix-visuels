@@ -1,0 +1,57 @@
+{
+ "moto_id": "5459b61d-13cf-4a44-b172-cf1f201f75f7",
+ "slug": "husqvarna-tr-650-strada-2012-5459",
+ "file": "husqvarna-tr-650-strada-2012-5459--n12.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6407bc9d30f8d55303caa386e35fa0e09e4d7d6dae0062f9b961336419ffabc9",
+ "bytes": 104790,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 697.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 244.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 371.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 728.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 706.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 214.13221413276227,
+  "front_R": 238.83977730192714
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-tr-650-strada-2012-5459-12.png",
+ "n": 12,
+ "label": "Husqvarna TR 650 Strada (2012)",
+ "source_url": "https://www.totalmotorcycle.com/wp-content/uploads/2016/12/2012-Husqvarna-Strada650b-small.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2012models/2012-Husqvarna-Strada650",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.121,
+ "ratio": 0.9
+}

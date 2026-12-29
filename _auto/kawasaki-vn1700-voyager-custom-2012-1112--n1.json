@@ -1,0 +1,57 @@
+{
+ "moto_id": "1112d188-c4b2-4b4d-b51c-d77c355685e0",
+ "slug": "kawasaki-vn1700-voyager-custom-2012-1112",
+ "file": "kawasaki-vn1700-voyager-custom-2012-1112--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a105d7b85a7c99a34900da84b4f3c6f6adad4b27171f67028a9b5c9abd7eb305",
+ "bytes": 132284,
+ "pixel_points": {
+  "peg": {
+   "x": 934.8,
+   "y": 752.1
+  },
+  "grip": {
+   "x": 953.5,
+   "y": 332.4
+  },
+  "seat": {
+   "x": 608.4,
+   "y": 540.0
+  },
+  "rearAxle": {
+   "x": 356.6,
+   "y": 764.8
+  },
+  "frontAxle": {
+   "x": 1289.3,
+   "y": 758.1
+  },
+  "rearGround": {
+   "x": 356.6,
+   "y": 944.0
+  },
+  "frontGround": {
+   "x": 1289.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 179.2152119008264,
+  "front_R": 186.9233930578512
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-vn1700-voyager-custom-2012-1112-01.png",
+ "n": 1,
+ "label": "Kawasaki VN1700 Voyager Custom (2012)",
+ "source_url": "https://moto.zombdrive.com/images/kawasaki-vulcan-vn1700-voyager-custom-2012-2.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/2012-kawasaki-vulcan-vn1700-voyager-custom.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.204,
+ "ratio": 0.96
+}

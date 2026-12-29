@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c090b82-a59e-4c41-806a-0877395e9f5c",
+ "slug": "ducati-diavel-amg-2012-5c09",
+ "file": "ducati-diavel-amg-2012-5c09--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0cbdc420bb0ee6f06c5090d9560e551f817ba1319c120d9ae7409fe539f85661",
+ "bytes": 99354,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 691.6
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 258.9
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 470.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 708.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 693.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 937.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9279661016949152,
+  "front_fit": 0.7967914438502673,
+  "rear_R": 236.2442066590126,
+  "front_R": 243.55072851444598
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-diavel-amg-2012-5c09-02.png",
+ "n": 2,
+ "label": "Ducati Diavel Amg (2012)",
+ "source_url": "https://route21africa.com/wp-content/uploads/2020/01/2012-DUCATI-DIAVEL-AMG-sideview-on-grass.jpg",
+ "source_page": "https://www.route21africa.com/2012-ducati-diavel-amg/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.896,
+ "ratio": 0.97
+}

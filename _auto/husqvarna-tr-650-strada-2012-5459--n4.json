@@ -1,0 +1,57 @@
+{
+ "moto_id": "5459b61d-13cf-4a44-b172-cf1f201f75f7",
+ "slug": "husqvarna-tr-650-strada-2012-5459",
+ "file": "husqvarna-tr-650-strada-2012-5459--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9a4ff06f17e4c300648ee9436a260e96be94be01f211e0ebf5b5af62e0068d95",
+ "bytes": 128784,
+ "pixel_points": {
+  "peg": {
+   "x": 637.6,
+   "y": 725.7
+  },
+  "grip": {
+   "x": 935.3,
+   "y": 299.5
+  },
+  "seat": {
+   "x": 582.4,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 331.8,
+   "y": 743.6
+  },
+  "frontAxle": {
+   "x": 1236.5,
+   "y": 745.7
+  },
+  "rearGround": {
+   "x": 331.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1236.5,
+   "y": 938.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.3998268963093,
+  "front_R": 192.91983418488573
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-tr-650-strada-2012-5459-04.png",
+ "n": 4,
+ "label": "Husqvarna TR 650 Strada (2012)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/HUSQVARNATR650Strada-2924_1.jpg",
+ "source_page": "https://www.autoevolution.com/moto/husqvarna-tr-650-strada-2012.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.146,
+ "ratio": 0.96
+}

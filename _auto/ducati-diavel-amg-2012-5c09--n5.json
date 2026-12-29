@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c090b82-a59e-4c41-806a-0877395e9f5c",
+ "slug": "ducati-diavel-amg-2012-5c09",
+ "file": "ducati-diavel-amg-2012-5c09--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bd01fe5c0292eb65ad3ac34b0b083e1f0adf60d2393306c459c55e18d2bd485d",
+ "bytes": 75370,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 692.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 259.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 465.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 694.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 709.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7772277227722773,
+  "front_fit": 0.7382198952879581,
+  "rear_R": 249.0114342012667,
+  "front_R": 235.4782040816326
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-diavel-amg-2012-5c09-05.png",
+ "n": 5,
+ "label": "Ducati Diavel Amg (2012)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/03/06/9281929/media.jpg?size=1200x628",
+ "source_page": "https://www.motorcycle.com/specs/ducati/standard/2012/diavel/amg/detail.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.77,
+ "ratio": 0.95
+}

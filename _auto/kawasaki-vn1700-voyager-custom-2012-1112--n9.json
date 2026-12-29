@@ -1,0 +1,57 @@
+{
+ "moto_id": "1112d188-c4b2-4b4d-b51c-d77c355685e0",
+ "slug": "kawasaki-vn1700-voyager-custom-2012-1112",
+ "file": "kawasaki-vn1700-voyager-custom-2012-1112--n9.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0fe8885c13260c27e843d1642ced72f849e59050842c34b55af52b3f3556823e",
+ "bytes": 97828,
+ "pixel_points": {
+  "peg": {
+   "x": 934.9,
+   "y": 761.9
+  },
+  "grip": {
+   "x": 953.6,
+   "y": 342.2
+  },
+  "seat": {
+   "x": 608.5,
+   "y": 538.0
+  },
+  "rearAxle": {
+   "x": 356.6,
+   "y": 770.2
+  },
+  "frontAxle": {
+   "x": 1289.3,
+   "y": 772.2
+  },
+  "rearGround": {
+   "x": 356.6,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1289.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 172.79307991578943,
+  "front_R": 172.79307991578943
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn1700-voyager-custom-2012-1112-09.png",
+ "n": 9,
+ "label": "Kawasaki VN1700 Voyager Custom (2012)",
+ "source_url": "https://storage.kawasaki.eu/public/kawasaki.eu/en-EU/model/13VN1700K_40ABLKDRS2CG_C_001.png",
+ "source_page": "https://www.kawasaki.it/it/products/cruiser___custom/2012/vn1700_voyager_custom_/overview?Uid=0612WlhZXFhZWV5ZWl1cXVxaUFFeWF9RRgEcRSE8",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.257,
+ "ratio": 1.0
+}

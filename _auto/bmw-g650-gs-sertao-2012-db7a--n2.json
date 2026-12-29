@@ -1,0 +1,57 @@
+{
+ "moto_id": "db7a6532-ec70-4db8-9477-b7bbeb0adf0e",
+ "slug": "bmw-g650-gs-sertao-2012-db7a",
+ "file": "bmw-g650-gs-sertao-2012-db7a--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7e69a0c3ce4b4cad363f6ac91bcda10422d2d0a3798b57d4b19f44d28133e943",
+ "bytes": 132660,
+ "pixel_points": {
+  "peg": {
+   "x": 634.5,
+   "y": 713.7
+  },
+  "grip": {
+   "x": 932.2,
+   "y": 287.5
+  },
+  "seat": {
+   "x": 579.3,
+   "y": 421.0
+  },
+  "rearAxle": {
+   "x": 328.7,
+   "y": 741.7
+  },
+  "frontAxle": {
+   "x": 1233.4,
+   "y": 723.6
+  },
+  "rearGround": {
+   "x": 328.7,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1233.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.27012734149048,
+  "front_R": 221.39714007563953
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-g650-gs-sertao-2012-db7a-02.png",
+ "n": 2,
+ "label": "BMW G650 GS Sertao (2012)",
+ "source_url": "https://maintenanceschedule.com/wp-content/uploads/2021/07/BMW-G-650-GS-sertao-rhs.jpg",
+ "source_page": "https://maintenanceschedule.com/bmw-g-650-gs-maitnenance/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.105,
+ "ratio": 0.91
+}
