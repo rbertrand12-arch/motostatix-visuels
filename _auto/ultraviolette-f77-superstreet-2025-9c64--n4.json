@@ -1,0 +1,57 @@
+{
+ "moto_id": "9c640291-78f4-4998-bb46-52ce26282254",
+ "slug": "ultraviolette-f77-superstreet-2025-9c64",
+ "file": "ultraviolette-f77-superstreet-2025-9c64--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7e7b4c6c9c8705804ff03d6624d53d0b2cf79c1357d57194f970557e49a528a1",
+ "bytes": 135580,
+ "pixel_points": {
+  "peg": {
+   "x": 623.2,
+   "y": 764.3
+  },
+  "grip": {
+   "x": 920.9,
+   "y": 338.2
+  },
+  "seat": {
+   "x": 568.0,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 317.4,
+   "y": 789.5
+  },
+  "frontAxle": {
+   "x": 1222.1,
+   "y": 777.1
+  },
+  "rearGround": {
+   "x": 317.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1222.1,
+   "y": 943.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 155.49689759999995,
+  "front_R": 166.09895879999996
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ultraviolette-f77-superstreet-2025-9c64-04.png",
+ "n": 4,
+ "label": "Ultraviolette F77 SuperStreet (2025)",
+ "source_url": "https://cdn.cleanrider.com/cdn-cgi/image/width=1200/https://cdn.cleanrider.com/uploads/2025/02/ultraviolette-superstreet-01.jpg",
+ "source_page": "https://www.cleanrider.com/actus/ultraviolette-f77-superstreet-cette-moto-electrique-indienne-coute-moins-de-4-000-euros/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.173,
+ "ratio": 1.0
+}

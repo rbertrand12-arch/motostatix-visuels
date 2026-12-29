@@ -1,0 +1,57 @@
+{
+ "moto_id": "8e1ef801-167a-4005-8fce-2b6e9fa77048",
+ "slug": "bmw-ce-02-2024-8e1e",
+ "file": "bmw-ce-02-2024-8e1e--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c2fd86023e2dc6b3f3674a6ffeec89a0c2d0ed0a6a786564072ad7c9b197c3b8",
+ "bytes": 85580,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 700.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 257.7
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 382.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 749.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 727.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.56056916996044,
+  "front_R": 217.89748616600787
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-ce-02-2024-8e1e-01.png",
+ "n": 1,
+ "label": "BMW CE 02 (2024)",
+ "source_url": "https://www.bike-ev.com/wp-content/uploads/2026/02/bmw-ce-02-side-profile-specs-768x432.jpg",
+ "source_page": "https://www.bike-ev.com/reviews/bmw-ce-02-review-2024-real-range-costs/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.132,
+ "ratio": 0.95
+}

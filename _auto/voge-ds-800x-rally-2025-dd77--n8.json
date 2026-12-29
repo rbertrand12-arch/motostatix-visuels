@@ -1,0 +1,57 @@
+{
+ "moto_id": "dd771831-b5cb-4c0c-954f-9d087ee87a28",
+ "slug": "voge-ds-800x-rally-2025-dd77",
+ "file": "voge-ds-800x-rally-2025-dd77--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3afc5004ae84437cb828fd20e7df664509555083cbed49df421a2ccc9a29a183",
+ "bytes": 167776,
+ "pixel_points": {
+  "peg": {
+   "x": 648.4,
+   "y": 726.4
+  },
+  "grip": {
+   "x": 955.2,
+   "y": 287.1
+  },
+  "seat": {
+   "x": 591.5,
+   "y": 424.0
+  },
+  "rearAxle": {
+   "x": 333.1,
+   "y": 746.9
+  },
+  "frontAxle": {
+   "x": 1265.8,
+   "y": 745.0
+  },
+  "rearGround": {
+   "x": 333.1,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1265.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9902912621359223,
+  "front_fit": 0.7696969696969697,
+  "rear_R": 193.96648778761056,
+  "front_R": 199.96545132743358
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-ds-800x-rally-2025-dd77-08.png",
+ "n": 8,
+ "label": "Voge DS 800X Rally (2025)",
+ "source_url": "https://vogefrance.fr/wp-content/uploads/2025/07/voge-ds800x-rally-2.jpg",
+ "source_page": "https://vogefrance.fr/product/ds800xrally/",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 3.834,
+ "ratio": 0.97
+}

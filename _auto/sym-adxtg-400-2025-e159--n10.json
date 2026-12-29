@@ -1,0 +1,57 @@
+{
+ "moto_id": "e159957b-04a8-4d92-afd3-8885dcdd9822",
+ "slug": "sym-adxtg-400-2025-e159",
+ "file": "sym-adxtg-400-2025-e159--n10.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4ffa996170b8f5ea68c5deb56375a63dfd83643c02a6b7f945e621e2c29983d6",
+ "bytes": 85610,
+ "pixel_points": {
+  "peg": {
+   "x": 867.1,
+   "y": 734.9
+  },
+  "grip": {
+   "x": 921.4,
+   "y": 318.8
+  },
+  "seat": {
+   "x": 650.0,
+   "y": 480.0
+  },
+  "rearAxle": {
+   "x": 342.4,
+   "y": 765.4
+  },
+  "frontAxle": {
+   "x": 1247.1,
+   "y": 776.9
+  },
+  "rearGround": {
+   "x": 342.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1247.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.927536231884058,
+  "front_fit": 1.0,
+  "rear_R": 179.6043651649419,
+  "front_R": 168.14025675015836
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "sym-adxtg-400-2025-e159-10.png",
+ "n": 10,
+ "label": "SYM Adxtg 400 (2025)",
+ "source_url": "https://www.theuth.co/wp-content/uploads/2025/07/1753194342_505_SYM-ADXTG-400-2025-Technical-sheet-photos-and-price.jpg",
+ "source_page": "https://www.theuth.co/sym-adxtg-400-2025-technical-sheet-photos-and-price/15483/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.048,
+ "ratio": 0.94
+}

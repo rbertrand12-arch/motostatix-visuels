@@ -1,0 +1,57 @@
+{
+ "moto_id": "e159957b-04a8-4d92-afd3-8885dcdd9822",
+ "slug": "sym-adxtg-400-2025-e159",
+ "file": "sym-adxtg-400-2025-e159--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b5141d1e47534a2fc6c07d07e23c42624a8ccfea1e35c37cd3bc2af6304e1663",
+ "bytes": 121100,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 767.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 324.7
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 439.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 806.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 804.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 138.3505035971223,
+  "front_R": 138.3505035971223
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "sym-adxtg-400-2025-e159-02.png",
+ "n": 2,
+ "label": "SYM Adxtg 400 (2025)",
+ "source_url": "https://imgcdn.zigwheels.my/large/gallery/exterior/70/2615/sym-adxtg-400-right-side-viewfull-image-686503.jpg",
+ "source_page": "https://www.zigwheels.my/ms/new-motorcycles/sym/adxtg-400/colors",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.177,
+ "ratio": 1.0
+}

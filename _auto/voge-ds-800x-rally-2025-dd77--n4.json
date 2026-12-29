@@ -1,0 +1,57 @@
+{
+ "moto_id": "dd771831-b5cb-4c0c-954f-9d087ee87a28",
+ "slug": "voge-ds-800x-rally-2025-dd77",
+ "file": "voge-ds-800x-rally-2025-dd77--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b86e6b13e6ba273ae7c1263a6f0b4c3ac010ce0038d44c4f16ff749387fb098d",
+ "bytes": 115930,
+ "pixel_points": {
+  "peg": {
+   "x": 637.1,
+   "y": 723.7
+  },
+  "grip": {
+   "x": 944.0,
+   "y": 284.4
+  },
+  "seat": {
+   "x": 580.3,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 321.9,
+   "y": 741.1
+  },
+  "frontAxle": {
+   "x": 1254.6,
+   "y": 745.4
+  },
+  "rearGround": {
+   "x": 321.9,
+   "y": 940.7
+  },
+  "frontGround": {
+   "x": 1254.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 199.55226195348834,
+  "front_R": 199.55226195348834
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "voge-ds-800x-rally-2025-dd77-04.png",
+ "n": 4,
+ "label": "Voge DS 800X Rally (2025)",
+ "source_url": "https://www.motoplanete.com/Voge-china-motorcycle/galerie/Voge-DS-800-X-Rally/19.webp",
+ "source_page": "https://www.motoplanete.es/voge/11455/DS-800-X-Rally-2025/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.26,
+ "ratio": 1.0
+}

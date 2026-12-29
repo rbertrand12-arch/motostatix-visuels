@@ -1,0 +1,57 @@
+{
+ "moto_id": "e5aa8a72-524b-4b98-b888-285ccb7f8885",
+ "slug": "qj-motor-srk-600-rs-2025-e5aa",
+ "file": "qj-motor-srk-600-rs-2025-e5aa--n14.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ad1a5bdfe7e8623833ed499312698ce7d25e9a71c2780e836688f8486676fe0c",
+ "bytes": 119412,
+ "pixel_points": {
+  "peg": {
+   "x": 654.9,
+   "y": 732.8
+  },
+  "grip": {
+   "x": 961.8,
+   "y": 293.5
+  },
+  "seat": {
+   "x": 598.0,
+   "y": 416.5
+  },
+  "rearAxle": {
+   "x": 339.7,
+   "y": 754.9
+  },
+  "frontAxle": {
+   "x": 1272.4,
+   "y": 749.8
+  },
+  "rearGround": {
+   "x": 339.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1272.4,
+   "y": 939.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.0862608695652,
+  "front_R": 190.0862608695652
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-srk-600-rs-2025-e5aa-14.png",
+ "n": 14,
+ "label": "QJ Motor SRK 600 RS (2025)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2025/669-QJ_Motor/12956-SRK_600_RS/001-638737577515241334-qj-motor-srk-600-rs.jpg?format=webp&quality=80&trim.threshold=80&trim.percentpadding=1&scale=both&width=1132&height=800&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://www.1000ps.com/sk-sk/porovnanie/488753/qj-motor-srk-600-rs-2025-vs-qj-motor-srk-800-rr-2026",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.261,
+ "ratio": 1.0
+}

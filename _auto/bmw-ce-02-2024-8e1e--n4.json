@@ -1,0 +1,57 @@
+{
+ "moto_id": "8e1ef801-167a-4005-8fce-2b6e9fa77048",
+ "slug": "bmw-ce-02-2024-8e1e",
+ "file": "bmw-ce-02-2024-8e1e--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a604c01c368d0c718326ed5720259dc4142dca886dbb2d3db5e6da4f8c93d470",
+ "bytes": 92402,
+ "pixel_points": {
+  "peg": {
+   "x": 851.0,
+   "y": 738.8
+  },
+  "grip": {
+   "x": 902.1,
+   "y": 347.3
+  },
+  "seat": {
+   "x": 646.7,
+   "y": 477.0
+  },
+  "rearAxle": {
+   "x": 357.3,
+   "y": 764.4
+  },
+  "frontAxle": {
+   "x": 1208.5,
+   "y": 781.4
+  },
+  "rearGround": {
+   "x": 357.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1208.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.64371607558144,
+  "front_R": 163.60185606845113
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-ce-02-2024-8e1e-04.png",
+ "n": 4,
+ "label": "BMW CE 02 (2024)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/174445/ce-02-right-side-view-3.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/bmw-bikes/ce-02/images/ce-right-side-view-719897/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.064,
+ "ratio": 0.91
+}

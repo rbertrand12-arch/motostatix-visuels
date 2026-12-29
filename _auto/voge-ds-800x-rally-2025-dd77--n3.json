@@ -1,0 +1,57 @@
+{
+ "moto_id": "dd771831-b5cb-4c0c-954f-9d087ee87a28",
+ "slug": "voge-ds-800x-rally-2025-dd77",
+ "file": "voge-ds-800x-rally-2025-dd77--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d68aee1ca034ecb1e94e428261aeaf51cdbef711f206d5e564bee1dbca8feb3d",
+ "bytes": 110272,
+ "pixel_points": {
+  "peg": {
+   "x": 638.4,
+   "y": 718.8
+  },
+  "grip": {
+   "x": 945.3,
+   "y": 279.5
+  },
+  "seat": {
+   "x": 581.5,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 323.2,
+   "y": 724.6
+  },
+  "frontAxle": {
+   "x": 1255.9,
+   "y": 752.1
+  },
+  "rearGround": {
+   "x": 323.2,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1255.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9569377990430622,
+  "front_fit": 1.0,
+  "rear_R": 218.10595052307687,
+  "front_R": 192.85157730461535
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-ds-800x-rally-2025-dd77-03.png",
+ "n": 3,
+ "label": "Voge DS 800X Rally (2025)",
+ "source_url": "https://sukoharjonews.com/wp-content/uploads/2025/07/15-voge-ds800x-rally-2025-3.jpg",
+ "source_page": "https://sukoharjonews.com/voge-ds800x-rally-2025-akan-segera-diluncurkan-cek-spesifikasi-dan-harganya/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.015,
+ "ratio": 0.88
+}

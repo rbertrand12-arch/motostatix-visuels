@@ -1,0 +1,57 @@
+{
+ "moto_id": "dd771831-b5cb-4c0c-954f-9d087ee87a28",
+ "slug": "voge-ds-800x-rally-2025-dd77",
+ "file": "voge-ds-800x-rally-2025-dd77--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "342710e85c957fbdf86aa3a91360720b7ff4c299f67512bc4ff8aace11ac1065",
+ "bytes": 180682,
+ "pixel_points": {
+  "peg": {
+   "x": 666.5,
+   "y": 709.5
+  },
+  "grip": {
+   "x": 973.3,
+   "y": 270.2
+  },
+  "seat": {
+   "x": 609.6,
+   "y": 450.0
+  },
+  "rearAxle": {
+   "x": 351.2,
+   "y": 750.6
+  },
+  "frontAxle": {
+   "x": 1283.9,
+   "y": 707.6
+  },
+  "rearGround": {
+   "x": 351.2,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1283.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8271604938271605,
+  "front_fit": 0.93,
+  "rear_R": 193.0602911328671,
+  "front_R": 237.41197963636358
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-ds-800x-rally-2025-dd77-02.png",
+ "n": 2,
+ "label": "Voge DS 800X Rally (2025)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/14/55/56/81/voge-ds-800-rally-2025-estatica-6-grande.jpeg",
+ "source_page": "https://www.motociclismo.es/fotos-voge-ds-800x-rally_72316_113.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.653,
+ "ratio": 0.81
+}

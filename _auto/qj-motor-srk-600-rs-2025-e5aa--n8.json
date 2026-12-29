@@ -1,0 +1,57 @@
+{
+ "moto_id": "e5aa8a72-524b-4b98-b888-285ccb7f8885",
+ "slug": "qj-motor-srk-600-rs-2025-e5aa",
+ "file": "qj-motor-srk-600-rs-2025-e5aa--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "65a934855838495b215eb328502199dc1e2cf636c145bccec8caf318d6470df1",
+ "bytes": 118456,
+ "pixel_points": {
+  "peg": {
+   "x": 657.4,
+   "y": 731.9
+  },
+  "grip": {
+   "x": 946.1,
+   "y": 318.6
+  },
+  "seat": {
+   "x": 603.9,
+   "y": 450.0
+  },
+  "rearAxle": {
+   "x": 360.8,
+   "y": 749.3
+  },
+  "frontAxle": {
+   "x": 1238.4,
+   "y": 751.4
+  },
+  "rearGround": {
+   "x": 360.8,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1238.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.61211272656112,
+  "front_R": 193.61211272656112
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "qj-motor-srk-600-rs-2025-e5aa-08.png",
+ "n": 8,
+ "label": "QJ Motor SRK 600 RS (2025)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/14/38/82/59/qjmotor-srk-600-2025-estudio-3.png",
+ "source_page": "https://www.motociclismo.es/fotos-qjmotor-srk-600-2025_72139_113.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.221,
+ "ratio": 1.0
+}

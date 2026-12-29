@@ -1,0 +1,57 @@
+{
+ "moto_id": "e5aa8a72-524b-4b98-b888-285ccb7f8885",
+ "slug": "qj-motor-srk-600-rs-2025-e5aa",
+ "file": "qj-motor-srk-600-rs-2025-e5aa--n15.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "174569cf8b3fa1b9a35811d37ed75a95b86048a79dfbba9789e38960bbbc4f6a",
+ "bytes": 124868,
+ "pixel_points": {
+  "peg": {
+   "x": 651.5,
+   "y": 728.8
+  },
+  "grip": {
+   "x": 958.3,
+   "y": 289.5
+  },
+  "seat": {
+   "x": 594.6,
+   "y": 418.0
+  },
+  "rearAxle": {
+   "x": 336.2,
+   "y": 747.0
+  },
+  "frontAxle": {
+   "x": 1268.9,
+   "y": 749.9
+  },
+  "rearGround": {
+   "x": 336.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1268.9,
+   "y": 942.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 198.0418877751756,
+  "front_R": 192.21712637002338
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "qj-motor-srk-600-rs-2025-e5aa-15.png",
+ "n": 15,
+ "label": "QJ Motor SRK 600 RS (2025)",
+ "source_url": "https://www.motoplanete.com/Qianjiang/galerie/QJ-motor-SRK-600-RS/12.webp",
+ "source_page": "https://www.motoplanete.com/qj-motor/11168/SRK-600-RS-2025/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.203,
+ "ratio": 0.96
+}
