@@ -42,7 +42,7 @@ def rights_of(url, page=None):
     if any(o in host for o in OFFICIAL):
         return "site_constructeur"
     return "site_tiers_a_verifier"
-MAX_PER_MOTO = 10
+MAX_PER_MOTO = 15
 MIN_W = 700
 S = requests.Session()
 S.headers.update(UA)

@@ -279,7 +279,7 @@ def bikez_images(brand, model, year, n=4):
 
 # ---------- Recherche d'images (Bing Images) ----------
 _BAD = re.compile(r"alamy|shutterstock|istock|gettyimages|dreamstime|depositphotos|123rf|ebay|aliexpress|amazon|etsy|pinterest|pinimg|"
-                  r"poster|toy|diecast|maisto|lego|sticker|decal|manual|helmet|casque|exhaust-only|spare|parts|wallpaper|vector|drawing|blueprint", re.I)
+                  r"brochure|catalog(?!ue-moto)|cmsnl|fairing|\bseat\b|poster|toy|diecast|maisto|lego|sticker|decal|manual|helmet|casque|exhaust-only|spare|parts|wallpaper|vector|drawing|blueprint", re.I)
 _SIDE = re.compile(r"profil|side|seiten|lateral|laterale|rechts|right|studio|rhs", re.I)
 _BLOCK = [0]
 
@@ -310,12 +310,28 @@ def _bing(q, lang):
     return out
 
 
-def bing_images(brand, model, year, n=9):
+def simplify(model):
+    """Nom commercial probable d'un code usine : GSX-R1000K1 -> GSX-R1000, MT125A -> MT125."""
+    m = re.sub(r"(?<=\d)\s?(?:K\d{1,2}|L\d|U[A-Z]{0,2}\d?|[A-Z]{1,2}\d?|Rseu)$", "", model.strip(), flags=re.I).strip()
+    return m if m != model and len(compact(m)) >= 4 and re.search(r"[a-z]", m, re.I) else None
+
+
+def bing_images(brand, model, year, n=15):
+    r = _bing_images(brand, model, year, n)
+    s2 = simplify(model)
+    if len(r) < 5 and s2:
+        have = {x["url"] for x in r}
+        # nom simplifié : le millésime doit être cité et très proche
+        r += [x for x in _bing_images(brand, s2, year, n, strict=True) if x["url"] not in have]
+    return r[:n]
+
+
+def _bing_images(brand, model, year, n, strict=False):
     nm = norm(model)
     want = digits(model)
     words = [t for t in nm.split() if not t.isdigit() and len(t) >= 2]
     qs = [(f"{brand} {model} {year} side view studio", "en-US,en"), (f"{brand} {model} {year} profil droit moto", "fr-FR,fr"),
-          (f"{brand} {model} {year} Seitenansicht", "de-DE,de")]
+          (f"{brand} {model} {year} Seitenansicht", "de-DE,de"), (f"{brand} {model} right side", "en-US,en")]
     res = {}
     for q, lang in qs:
         for rank, (u, pg, t) in enumerate(_bing(q, lang)[:35]):
@@ -332,6 +348,8 @@ def bing_images(brand, model, year, n=9):
             ys = [int(y) for y in re.findall(r"(?<!\d)(19[5-9]\d|20[0-2]\d)(?!\d)", f"{t} {u}")]
             near = min((abs(y - year) for y in ys), default=None) if year else None
             if near is not None and near > 3:
+                continue
+            if strict and (near is None or near > 1):
                 continue
             res[u] = (2 * full + 2 * bool(_SIDE.search(f"{t} {u}")) + (2 if near == 0 else 1 if near == 1 else 0) - rank / 20, u, pg)
     top = sorted(res.values(), reverse=True)[:n]
