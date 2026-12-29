@@ -1,0 +1,43 @@
+{
+ "slug": "lightning-strike-2020-85bc",
+ "id": "85bc4a14-79ab-4ae4-ac21-3dfe909d94b8",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://images.pexels.com/photos/2226190/pexels-photo-2226190.jpeg?cs=srgb&dl=pexels-frank-cone-140140-2226190.jpg&fm=jpg",
+   "page": "https://www.pexels.com/search/lightning strike/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1060
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://cdn.britannica.com/37/190637-050-E76719D7/Lightning-farm-field-energy-tree-Weather-electricity.jpg",
+   "page": "https://rdsic.edu.vn/blog/blog-2/lightning-never-strikes-twice-vi-cb.html",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://media.cnn.com/api/v1/images/stellar/prod/220820141904-lightning-strike-how-to-survive.jpg?c=16x9&q=h_833,w_1480,c_fill",
+   "page": "https://www.cnn.com/travel/article/lightning-strike-how-to-survive/index.html",
+   "rights": "site_tiers_a_verifier",
+   "w": 1480,
+   "h": 833
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://cosmosatyourdoorstep.com/wp-content/uploads/2018/04/lightning_3762193048-1.jpg",
+   "page": "https://cosmosatyourdoorstep.com/2018/04/25/how-lightning-strikes/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1035
+  }
+ ]
+}

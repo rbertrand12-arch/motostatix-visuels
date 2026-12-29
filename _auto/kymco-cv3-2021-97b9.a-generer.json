@@ -1,0 +1,28 @@
+{
+ "id": "97b96d86-040c-4f80-a050-619bfe87a255",
+ "slug": "kymco-cv3-2021-97b9",
+ "label": "Kymco CV3 (2021)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.kymco.es/storage/app/media/products/DTX 125 E5 Plus/menus y slider/DTX 125_1024x1024_OK.png",
+   "page": "https://www.kymco.es/scooters/cv3",
+   "ratio": 0.51,
+   "score": 1.428
+  },
+  {
+   "n": 3,
+   "url": "https://www.kymco.es/storage/app/media/products/Agility S 125 CBS Euro5 plus/Slider color/agility-s-125-cbsazul1024x1024-1.png",
+   "page": "https://www.kymco.es/scooters/cv3",
+   "ratio": 0.6,
+   "score": 1.354
+  },
+  {
+   "n": 2,
+   "url": "https://www.kymco.es/storage/app/media/products/DTX 350 Euro 5 plus/1024x1024_Desplegable-min.png",
+   "page": "https://www.kymco.es/scooters/cv3",
+   "ratio": 0.55,
+   "score": 1.154
+  }
+ ]
+}
