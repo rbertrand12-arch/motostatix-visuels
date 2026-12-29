@@ -1,0 +1,40 @@
+[
+ {
+  "id": "4fcec4fa-6029-4214-afaf-3ea631566709",
+  "slug": "sym-cruisym-400-2026-4fce",
+  "brand": "SYM",
+  "model": "Cruisym 400",
+  "year": 2026,
+  "category": "Scooter",
+  "images": [],
+  "pages": [
+   "https://newatlas.com/motorcycles/sym-cruisym-400/",
+   "https://www.visordown.com/news/sym-cruisym-400-specs-details-and-features",
+   "https://www.quotidianomotori.com/moto/sym-cruisym-400/",
+   "https://www.eicma.it/?p=68209",
+   "https://scoota.com.au/?p=8482",
+   "https://www.insella.it/primo_contatto/sym-cruisym-400-2026"
+  ],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": false
+ },
+ {
+  "id": "c9365514-b2cb-47b1-9b65-405527e9b13f",
+  "slug": "tvs-rtx-300-2026-c936",
+  "brand": "TVS",
+  "model": "RTX 300",
+  "year": 2026,
+  "category": "Trail",
+  "images": [],
+  "pages": [
+   "https://www.bikedekho.com/tvs/apache-rtx-300/colors",
+   "https://www.autocarindia.com/auto-images/tvs-apache-rtx-300-colours-image-gallery-439393",
+   "https://www.91wheels.com/bikes/tvs/rtsx/colours",
+   "https://www.carbike360.com/bikes/tvs/apache-rtx-300/images"
+  ],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": false
+ }
+]
