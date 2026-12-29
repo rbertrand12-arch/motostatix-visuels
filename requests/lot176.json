@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2116a923-2041-4202-bc6b-3ca1a0490b4d",
+  "slug": "voge-525-r-2023-2116",
+  "brand": "Voge",
+  "model": "525 R",
+  "year": 2023,
+  "category": "Roadster",
+  "images": [],
+  "pages": [],
+  "bing": true,
+  "no_mp": true,
+  "spec_sites": false
+ },
+ {
+  "id": "f6e34694-af5b-4fc3-ab68-fa8797ea90b1",
+  "slug": "voge-sr1-2023-f6e3",
+  "brand": "Voge",
+  "model": "SR1",
+  "year": 2023,
+  "category": "Scooter",
+  "images": [],
+  "pages": [],
+  "bing": true,
+  "no_mp": true,
+  "spec_sites": false
+ },
+ {
+  "id": "1cb5c74e-d7fb-4f31-8529-3a0a61d9ca66",
+  "slug": "voge-sr4-max-2023-1cb5",
+  "brand": "Voge",
+  "model": "SR4 Max",
+  "year": 2023,
+  "category": "Scooter",
+  "images": [],
+  "pages": [],
+  "bing": true,
+  "no_mp": true,
+  "spec_sites": false
+ },
+ {
+  "id": "e7d6f40f-7e7e-4576-b0c3-f1f9e1e6fbd3",
+  "slug": "yamaha-booster-2023-e7d6",
+  "brand": "Yamaha",
+  "model": "Booster",
+  "year": 2023,
+  "category": "Scooter",
+  "images": [],
+  "pages": [],
+  "bing": true,
+  "no_mp": true,
+  "spec_sites": false
+ }
+]

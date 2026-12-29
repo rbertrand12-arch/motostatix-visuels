@@ -303,7 +303,9 @@ def _bing(q, lang):
             out.append((j["murl"], j.get("purl", ""), re.sub(r"[\ue000\ue001]", "", j.get("t", ""))))
     if not out:
         _BLOCK[0] += 1
-        print("bing vide", r.status_code, len(r.text), flush=True)
+        print("bing vide", r.status_code, len(r.text), "titre:", re.findall(r"<title>(.*?)</title>", r.text)[:1],
+              "controle:", bool(re.search(r"captcha|unusual traffic|challenge|verify you are", r.text, re.I)),
+              "murl:", r.text.count("murl"), "iusc:", r.text.count("iusc"), re.sub(r"<[^>]+>|\\s+", " ", re.sub(r"(?s)<(script|style).*?</\\1>", "", r.text))[:400], flush=True)
     else:
         _BLOCK[0] = 0
     time.sleep(1.5)
