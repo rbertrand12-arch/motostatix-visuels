@@ -1,0 +1,57 @@
+{
+ "moto_id": "643df630-ac18-4f71-b07c-12ee38e60733",
+ "slug": "suzuki-dr-z400s-2000-643d",
+ "file": "suzuki-dr-z400s-2000-643d--n8.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e65e3821e9f54c7f218dd363cea3b4c3931996c1275056b768dbb06868dc6140",
+ "bytes": 120212,
+ "pixel_points": {
+  "peg": {
+   "x": 689.1,
+   "y": 845.8
+  },
+  "grip": {
+   "x": 977.8,
+   "y": 432.4
+  },
+  "seat": {
+   "x": 635.6,
+   "y": 569.3
+  },
+  "rearAxle": {
+   "x": 392.5,
+   "y": 865.5
+  },
+  "frontAxle": {
+   "x": 1270.0,
+   "y": 862.9
+  },
+  "rearGround": {
+   "x": 392.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1270.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5757575757575758,
+  "front_fit": 0.5652173913043478,
+  "rear_R": 79.47785168857357,
+  "front_R": 82.12711341152603
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-dr-z400s-2000-643d-08.png",
+ "n": 8,
+ "label": "Suzuki DR-Z400S (2000)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/03/07/10058035/2000-suzuki-drz400s.jpg?size=1200x628",
+ "source_page": "https://www.motorcycle.com/classifieds/suzuki/2000-suzuki-drz400s-MC131960125C3/detail.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.978,
+ "ratio": 0.97
+}

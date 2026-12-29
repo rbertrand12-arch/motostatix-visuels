@@ -1,0 +1,57 @@
+{
+ "moto_id": "643df630-ac18-4f71-b07c-12ee38e60733",
+ "slug": "suzuki-dr-z400s-2000-643d",
+ "file": "suzuki-dr-z400s-2000-643d--n4.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "be2f49e0d7f3f8109684cc103efe8c690621d7d509ec048f73a160e77558a1a2",
+ "bytes": 119658,
+ "pixel_points": {
+  "peg": {
+   "x": 656.6,
+   "y": 705.6
+  },
+  "grip": {
+   "x": 963.5,
+   "y": 266.3
+  },
+  "seat": {
+   "x": 599.7,
+   "y": 355.0
+  },
+  "rearAxle": {
+   "x": 341.4,
+   "y": 740.5
+  },
+  "frontAxle": {
+   "x": 1274.1,
+   "y": 709.9
+  },
+  "rearGround": {
+   "x": 341.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1274.1,
+   "y": 940.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9853479853479854,
+  "rear_R": 204.4761159940209,
+  "front_R": 230.50034893871447
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-dr-z400s-2000-643d-04.png",
+ "n": 4,
+ "label": "Suzuki DR-Z400S (2000)",
+ "source_url": "https://windburnedeyes.com/wp-content/uploads/2025/02/Suzuki-DR-Z400S-2000.jpg",
+ "source_page": "https://windburnedeyes.com/a-detailed-history-of-the-suzuki-drz/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.474,
+ "ratio": 0.89
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "yamaha-sg04-2000-4ac1",
+ "id": "4ac1750f-d9dd-4240-99c8-a79640a2ce54",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f012ee42-89bd-4aa4-acd6-79c7781e57a6?rule=$_59.AUTO",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/yamaha-yp250-majesty-250-4uc-viele-extras-no-sg04-fuer-ersatzteile/2493862570-306-1595",
+   "rights": "site_tiers_a_verifier",
+   "w": 960,
+   "h": 432
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b2759bc6-d0c8-4a62-b781-a491f0f9d5d2?rule=$_59.JPG",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/yamaha-yp250-majesty-250-4uc-viele-extras-no-sg04-fuer-ersatzteile/2493862570-306-1595",
+   "rights": "site_tiers_a_verifier",
+   "w": 960,
+   "h": 432
+  }
+ ]
+}

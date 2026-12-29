@@ -1,0 +1,57 @@
+{
+ "moto_id": "f3e7c186-f905-4d11-8f8f-83971d4dcb22",
+ "slug": "triumph-tt-600-2000-f3e7",
+ "file": "triumph-tt-600-2000-f3e7--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d596d87f552626fcfebab47a3211e5e37eeadff9d1717aed715eae40cdc1949b",
+ "bytes": 145708,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 719.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 266.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 398.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 728.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 751.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 216.58783639596913,
+  "front_R": 193.7891167753408
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tt-600-2000-f3e7-07.png",
+ "n": 7,
+ "label": "Triumph TT 600 (2000)",
+ "source_url": "https://moto.zombdrive.com/images1280_/triumph-tt-600-2000-1.jpg",
+ "source_page": "https://moto.zombdrive.com/triumph/2000-triumph-tt-600.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.137,
+ "ratio": 0.89
+}

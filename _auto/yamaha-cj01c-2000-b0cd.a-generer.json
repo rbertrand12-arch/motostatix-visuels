@@ -1,0 +1,28 @@
+{
+ "id": "b0cdbe5d-dbb9-4f0b-b33f-080a20b89798",
+ "slug": "yamaha-cj01c-2000-b0cd",
+ "label": "Yamaha CJ01C (2000)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://auctions.afimg.jp/n518778631/ya/image/n518778631.1.jpg",
+   "page": "https://aucview.aucfan.com/yahoo/n518778631/",
+   "ratio": 0.97,
+   "score": 1.93
+  },
+  {
+   "n": 2,
+   "url": "https://www.agpl.net/324852/yamaha-426-yzf-yz-f-te-de-fourche-inferieur-type-cj01c-20002002.jpg",
+   "page": "https://www.agpl.net/tes-de-fourche/192777-yamaha-426-yzf-yz-f-te-de-fourche-inferieur-type-cj01c-20002002-3666016646266.html",
+   "ratio": 0.97,
+   "score": 1.049
+  },
+  {
+   "n": 1,
+   "url": "https://www.agpl.net/324927/yamaha-426-yzf-yz-f-commodo-droit-coupe-circuit-type-cj01c-20002002.jpg",
+   "page": "https://www.agpl.net/commodos/192806-yamaha-426-yzf-yz-f-commodo-droit-coupe-circuit-type-cj01c-20002002-3666016645993.html",
+   "ratio": 0.24,
+   "score": 0.902
+  }
+ ]
+}

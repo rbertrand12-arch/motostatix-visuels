@@ -1,0 +1,57 @@
+{
+ "moto_id": "2e22c909-5b3d-4570-80e4-af832058d702",
+ "slug": "m-nch-mammut-2000-2000-2e22",
+ "file": "m-nch-mammut-2000-2000-2e22--n14.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9f7e9f5c966318ccce0e18753c757b022e155bc4ae4024d1c039165029fdded4",
+ "bytes": 128672,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 710.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 258.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 462.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 712.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 232.8247547169811,
+  "front_R": 193.51667924528297
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "m-nch-mammut-2000-2000-2e22-14.png",
+ "n": 14,
+ "label": "Münch Mammut 2000 (2000)",
+ "source_url": "https://bringatrailer.com/wp-content/uploads/2024/09/2001_munch_mammut-2000_Munch-BaTMammut-Blk-4-34370-scaled.jpg?w=940",
+ "source_page": "https://bringatrailer.com/listing/munch-mammut-2000/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.411,
+ "ratio": 0.83
+}

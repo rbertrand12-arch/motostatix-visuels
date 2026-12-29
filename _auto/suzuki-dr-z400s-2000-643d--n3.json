@@ -1,0 +1,57 @@
+{
+ "moto_id": "643df630-ac18-4f71-b07c-12ee38e60733",
+ "slug": "suzuki-dr-z400s-2000-643d",
+ "file": "suzuki-dr-z400s-2000-643d--n3.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d2fab19f69e0d20b82cbf080a696f6c82b61af6d67e516d5d1add43e55e7a473",
+ "bytes": 115928,
+ "pixel_points": {
+  "peg": {
+   "x": 658.4,
+   "y": 744.0
+  },
+  "grip": {
+   "x": 965.2,
+   "y": 304.7
+  },
+  "seat": {
+   "x": 601.5,
+   "y": 450.2
+  },
+  "rearAxle": {
+   "x": 343.1,
+   "y": 759.1
+  },
+  "frontAxle": {
+   "x": 1275.8,
+   "y": 768.0
+  },
+  "rearGround": {
+   "x": 343.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1275.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.8741477580071,
+  "front_R": 177.02299786476868
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-dr-z400s-2000-643d-03.png",
+ "n": 3,
+ "label": "Suzuki DR-Z400S (2000)",
+ "source_url": "https://www.motoplanete.com/suzuki/galerie/DRZ-400-S/4.jpg",
+ "source_page": "https://www.motoplanete.com/suzuki/3303/DR-Z-400-S-2000/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.211,
+ "ratio": 0.95
+}

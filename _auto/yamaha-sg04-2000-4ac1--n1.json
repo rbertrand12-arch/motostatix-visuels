@@ -1,0 +1,57 @@
+{
+ "moto_id": "4ac1750f-d9dd-4240-99c8-a79640a2ce54",
+ "slug": "yamaha-sg04-2000-4ac1",
+ "file": "yamaha-sg04-2000-4ac1--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3a7eede9ca3f0c82c054a760a1947555406c1254f407ec5d73be92d65d6fdd1a",
+ "bytes": 82592,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 719.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 276.8
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 411.4
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 757.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 757.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9057971014492754,
+  "front_fit": 0.7886178861788617,
+  "rear_R": 181.77574793698423,
+  "front_R": 187.39767828555074
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-sg04-2000-4ac1-01.png",
+ "n": 1,
+ "label": "Yamaha SG04 (2000)",
+ "source_url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f012ee42-89bd-4aa4-acd6-79c7781e57a6?rule=$_59.AUTO",
+ "source_page": "https://www.kleinanzeigen.de/s-anzeige/yamaha-yp250-majesty-250-4uc-viele-extras-no-sg04-fuer-ersatzteile/2493862570-306-1595",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.259,
+ "ratio": 0.97
+}

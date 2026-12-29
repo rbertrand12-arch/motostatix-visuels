@@ -1,0 +1,28 @@
+{
+ "id": "e02a94c9-2e38-4f73-b201-e927afb044be",
+ "slug": "suzuki-rj17a-2000-e02a",
+ "label": "Suzuki RJ17A (2000)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://img.motopodbor.com/content/bc/e3/d9b127c105d2107b0765105ac136.jpg",
+   "page": "https://motopodbor.com/2390432",
+   "ratio": 0.97,
+   "score": 3.808
+  },
+  {
+   "n": 8,
+   "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0310/users/91667253c6ef4c83c14c882acdbf0367474040a9/i-img1000x815-1665536767wjtii91522.jpg",
+   "page": "https://auctions.yahoo.co.jp/jp/auction/j1066934142",
+   "ratio": 0.76,
+   "score": 3.563
+  },
+  {
+   "n": 7,
+   "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0310/users/91667253c6ef4c83c14c882acdbf0367474040a9/i-img1000x497-1665536767wces6z32360.jpg",
+   "page": "https://auctions.yahoo.co.jp/jp/auction/j1066934142",
+   "ratio": 0.97,
+   "score": 3.436
+  }
+ ]
+}
