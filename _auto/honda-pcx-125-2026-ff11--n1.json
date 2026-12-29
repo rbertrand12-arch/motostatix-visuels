@@ -1,0 +1,57 @@
+{
+ "moto_id": "ff1105c0-15d6-4c62-94b7-2b82a2ca0de9",
+ "slug": "honda-pcx-125-2026-ff11",
+ "file": "honda-pcx-125-2026-ff11--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f43a2f22f269566d423376334552ffe5ddaca3e3cf93d091be8ce1cbb37b76f2",
+ "bytes": 108176,
+ "pixel_points": {
+  "peg": {
+   "x": 881.2,
+   "y": 734.2
+  },
+  "grip": {
+   "x": 937.1,
+   "y": 305.1
+  },
+  "seat": {
+   "x": 657.3,
+   "y": 406.0
+  },
+  "rearAxle": {
+   "x": 340.2,
+   "y": 769.1
+  },
+  "frontAxle": {
+   "x": 1272.9,
+   "y": 773.9
+  },
+  "rearGround": {
+   "x": 340.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1272.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.93375751937978,
+  "front_R": 171.11365457364334
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-pcx-125-2026-ff11-01.png",
+ "n": 1,
+ "label": "Honda PCX 125 (2026)",
+ "source_url": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/scooter/pcx/pcx125_dx_2025/pb-426p_pearl_darl_ash_blue_two/25YM_PCX-125_ED_Studio_Disk_PEARL-DARK-ASH-BLUE-2_RHS.png",
+ "source_page": "https://moto.honda.fr/",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.172,
+ "ratio": 0.97
+}

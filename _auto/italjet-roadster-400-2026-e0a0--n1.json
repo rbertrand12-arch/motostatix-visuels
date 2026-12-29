@@ -1,0 +1,57 @@
+{
+ "moto_id": "e0a0c821-143f-4455-8cc7-a28f3d3a90b6",
+ "slug": "italjet-roadster-400-2026-e0a0",
+ "file": "italjet-roadster-400-2026-e0a0--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ffaae78b555622d692dffb6f2e2491cadc3ccdae5238ff31856facbdd3bfa08f",
+ "bytes": 118246,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 718.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 275.7
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 468.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 776.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8109243697478992,
+  "front_fit": 1.0,
+  "rear_R": 208.31672617853556,
+  "front_R": 165.88183751253757
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "italjet-roadster-400-2026-e0a0-01.png",
+ "n": 1,
+ "label": "Italjet Roadster 400 (2026)",
+ "source_url": "https://cdn.shopify.com/s/files/1/0817/0032/3676/files/Roadster_Ivory.jpg?v=1794307053&width=1400",
+ "source_page": "https://cdn.shopify.com/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.683,
+ "ratio": 0.8
+}
