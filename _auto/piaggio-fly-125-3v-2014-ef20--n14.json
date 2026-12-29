@@ -1,0 +1,57 @@
+{
+ "moto_id": "ef207d8d-7c19-493d-9081-4d3852bcb22d",
+ "slug": "piaggio-fly-125-3v-2014-ef20",
+ "file": "piaggio-fly-125-3v-2014-ef20--n14.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fd2b5581a536c0772e3c1d477bf57b15699ff8d27f5ade76c3691879e139476b",
+ "bytes": 92912,
+ "pixel_points": {
+  "peg": {
+   "x": 859.9,
+   "y": 747.3
+  },
+  "grip": {
+   "x": 914.2,
+   "y": 331.1
+  },
+  "seat": {
+   "x": 642.8,
+   "y": 430.0
+  },
+  "rearAxle": {
+   "x": 335.2,
+   "y": 778.1
+  },
+  "frontAxle": {
+   "x": 1239.9,
+   "y": 788.8
+  },
+  "rearGround": {
+   "x": 335.2,
+   "y": 939.6
+  },
+  "frontGround": {
+   "x": 1239.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 161.55521828571426,
+  "front_R": 156.1700443428571
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "piaggio-fly-125-3v-2014-ef20-14.png",
+ "n": 14,
+ "label": "Piaggio Fly 125 3V (2014)",
+ "source_url": "https://www.motorcular.com/files/1000x1000_17_fly_latsx_rosso_-1-_47385718.jpg",
+ "source_page": "https://www.motorcular.com/tr/modelTanitim/piaggio/fly-125-3v/857",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.199,
+ "ratio": 0.97
+}

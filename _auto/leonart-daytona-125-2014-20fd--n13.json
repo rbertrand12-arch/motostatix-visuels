@@ -1,0 +1,57 @@
+{
+ "moto_id": "20fde9fc-8461-45b1-8ccf-7fe28ab9e75e",
+ "slug": "leonart-daytona-125-2014-20fd",
+ "file": "leonart-daytona-125-2014-20fd--n13.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3c696195b7dab6366daaed782ba84a78a1d9775027e49918e112998b7db748cc",
+ "bytes": 96648,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 762.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 329.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 550.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 770.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 773.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.6127244094488,
+  "front_R": 171.6127244094488
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "leonart-daytona-125-2014-20fd-13.png",
+ "n": 13,
+ "label": "Leonart Daytona 125 (2014)",
+ "source_url": "https://moto.zombdrive.com/images800_/leonart-daytona-125-2012-3.jpg",
+ "source_page": "https://moto.zombdrive.com/leonart/2012-leonart-daytona-125.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.143,
+ "ratio": 0.97
+}

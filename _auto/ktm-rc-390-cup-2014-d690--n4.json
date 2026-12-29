@@ -1,0 +1,57 @@
+{
+ "moto_id": "d690e2e0-cb5f-48b5-834d-d65be7d5a40d",
+ "slug": "ktm-rc-390-cup-2014-d690",
+ "file": "ktm-rc-390-cup-2014-d690--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ab87378bd96c78d00f1a2454801ef6cf277f3bc98a17e70b9841fc156d41b127",
+ "bytes": 120920,
+ "pixel_points": {
+  "peg": {
+   "x": 619.0,
+   "y": 756.1
+  },
+  "grip": {
+   "x": 925.9,
+   "y": 316.8
+  },
+  "seat": {
+   "x": 562.1,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 303.8,
+   "y": 775.7
+  },
+  "frontAxle": {
+   "x": 1236.5,
+   "y": 775.7
+  },
+  "rearGround": {
+   "x": 303.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1236.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 169.32343479576394,
+  "front_R": 169.32343479576394
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-rc-390-cup-2014-d690-04.png",
+ "n": 4,
+ "label": "KTM RC 390 Cup (2014)",
+ "source_url": "https://www.bikeit.gr/images/stories/new_models/ktm/2014/rc390_cup/K-web.jpg",
+ "source_page": "https://www.bikeit.gr/nea-montela-ktm/item/4336-ktm-rc-390-cup-2014",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.179,
+ "ratio": 1.0
+}

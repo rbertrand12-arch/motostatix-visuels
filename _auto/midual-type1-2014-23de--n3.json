@@ -1,0 +1,57 @@
+{
+ "moto_id": "23deb432-c8e1-4cc6-8c8f-3384fb5a7f26",
+ "slug": "midual-type1-2014-23de",
+ "file": "midual-type1-2014-23de--n3.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1e19cdc23ff9845bdce01f590921e05df10a0d30b6534650bc77298f66a7b9ca",
+ "bytes": 140462,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 698.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 245.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 722.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 713.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.6711409395973155,
+  "rear_R": 222.58535489361697,
+  "front_R": 229.4694380346567
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "midual-type1-2014-23de-03.png",
+ "n": 3,
+ "label": "Midual Type1 (2014)",
+ "source_url": "https://motoplus.ca/wp-content/uploads/2014/09/Midual-Type1-01-950x673.jpg",
+ "source_page": "https://motoplus.ca/aucune/2014/09/haute-couture-mecanique/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.723,
+ "ratio": 0.97
+}

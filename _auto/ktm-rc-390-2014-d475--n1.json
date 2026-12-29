@@ -1,0 +1,57 @@
+{
+ "moto_id": "d47553fa-bede-4ed0-adb6-6160fcbc52a9",
+ "slug": "ktm-rc-390-2014-d475",
+ "file": "ktm-rc-390-2014-d475--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2bfbd16a3ea2f3f7d8a519126a5162db64d5e722564b7e1f1902553d2d53c38e",
+ "bytes": 111024,
+ "pixel_points": {
+  "peg": {
+   "x": 618.8,
+   "y": 700.0
+  },
+  "grip": {
+   "x": 925.6,
+   "y": 260.7
+  },
+  "seat": {
+   "x": 561.9,
+   "y": 390.5
+  },
+  "rearAxle": {
+   "x": 303.5,
+   "y": 721.7
+  },
+  "frontAxle": {
+   "x": 1236.2,
+   "y": 717.6
+  },
+  "rearGround": {
+   "x": 303.5,
+   "y": 942.2
+  },
+  "frontGround": {
+   "x": 1236.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7612903225806451,
+  "front_fit": 0.9962962962962963,
+  "rear_R": 220.5733089300297,
+  "front_R": 227.39516384539144
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-rc-390-2014-d475-01.png",
+ "n": 1,
+ "label": "KTM RC 390 (2014)",
+ "source_url": "https://maintenanceschedule.com/wp-content/uploads/2021/07/2014-KTM-RC390-side-profile.jpg",
+ "source_page": "https://maintenanceschedule.com/ktm-rc-390-2014-maintenance-schedule/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.851,
+ "ratio": 0.97
+}

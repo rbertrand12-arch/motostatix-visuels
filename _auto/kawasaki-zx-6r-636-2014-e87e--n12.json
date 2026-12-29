@@ -1,0 +1,57 @@
+{
+ "moto_id": "e87e9b52-c041-4c3e-a3e1-acf40d86297a",
+ "slug": "kawasaki-zx-6r-636-2014-e87e",
+ "file": "kawasaki-zx-6r-636-2014-e87e--n12.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6915c7fa7081fc3921fbb4288a9f239612fe5f1dad4662ed2aa0ebf13ae44ab8",
+ "bytes": 128728,
+ "pixel_points": {
+  "peg": {
+   "x": 652.3,
+   "y": 735.4
+  },
+  "grip": {
+   "x": 950.0,
+   "y": 309.3
+  },
+  "seat": {
+   "x": 597.1,
+   "y": 408.0
+  },
+  "rearAxle": {
+   "x": 346.5,
+   "y": 751.5
+  },
+  "frontAxle": {
+   "x": 1251.2,
+   "y": 757.3
+  },
+  "rearGround": {
+   "x": 346.5,
+   "y": 941.2
+  },
+  "frontGround": {
+   "x": 1251.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.65847118602431,
+  "front_R": 187.74272905283215
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-zx-6r-636-2014-e87e-12.png",
+ "n": 12,
+ "label": "Kawasaki ZX-6R 636 (2014)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2014/6-Kawasaki/7309-ZX6-R_636_NINJA/2.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-kawasaki-ninja-zx-6r-636-2014-vs-kawasaki-ninja-zx-6r-2025-428753",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.226,
+ "ratio": 0.99
+}

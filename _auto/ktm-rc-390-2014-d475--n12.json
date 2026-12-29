@@ -1,0 +1,57 @@
+{
+ "moto_id": "d47553fa-bede-4ed0-adb6-6160fcbc52a9",
+ "slug": "ktm-rc-390-2014-d475",
+ "file": "ktm-rc-390-2014-d475--n12.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6aa83873f712baa87706f71990530e3923843765e4f114c5e6cd71377819c1ea",
+ "bytes": 179310,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 691.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 238.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 372.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 694.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 728.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8991935483870968,
+  "front_fit": 1.0,
+  "rear_R": 247.5024328018223,
+  "front_R": 216.83841457858767
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-rc-390-2014-d475-12.png",
+ "n": 12,
+ "label": "KTM RC 390 (2014)",
+ "source_url": "https://i1.wp.com/www.asphaltandrubber.com/wp-content/uploads/2013/07/2014-KTM-RC390-race-bike-unveil-14.jpg",
+ "source_page": "https://de.wikipedia.org/wiki/KTM_RC_390",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.891,
+ "ratio": 0.88
+}

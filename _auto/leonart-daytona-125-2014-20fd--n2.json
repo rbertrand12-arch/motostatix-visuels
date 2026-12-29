@@ -1,0 +1,57 @@
+{
+ "moto_id": "20fde9fc-8461-45b1-8ccf-7fe28ab9e75e",
+ "slug": "leonart-daytona-125-2014-20fd",
+ "file": "leonart-daytona-125-2014-20fd--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c07977435e39c8b6666599c11ce7d9652b7ec13886f03769d0ab0aaf5cc127f4",
+ "bytes": 104388,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 715.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 282.6
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 534.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 713.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 935.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9907407407407407,
+  "rear_R": 208.7582584070796,
+  "front_R": 222.3729274336283
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "leonart-daytona-125-2014-20fd-02.png",
+ "n": 2,
+ "label": "Leonart Daytona 125 (2014)",
+ "source_url": "https://bike.net/res/media/img/orig/ref/98d/43003.jpg",
+ "source_page": "https://bike.net/en/Leonart/15344-Daytona_125_2014",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.096,
+ "ratio": 0.94
+}

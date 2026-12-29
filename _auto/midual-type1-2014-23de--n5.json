@@ -1,0 +1,57 @@
+{
+ "moto_id": "23deb432-c8e1-4cc6-8c8f-3384fb5a7f26",
+ "slug": "midual-type1-2014-23de",
+ "file": "midual-type1-2014-23de--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4b75518ce3fe6754dab1245768b994e433253fd15c106bc24a386087bd382e36",
+ "bytes": 136702,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 679.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 227.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 344.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 703.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 696.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9242424242424242,
+  "front_fit": 0.7777777777777778,
+  "rear_R": 241.22157491289192,
+  "front_R": 248.68203599267207
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "midual-type1-2014-23de-05.png",
+ "n": 5,
+ "label": "Midual Type1 (2014)",
+ "source_url": "https://www.morebikes.co.uk/wp-content/uploads/sites/46/2014/09/Midual-Type-1-036.jpg",
+ "source_page": "https://www.morebikes.co.uk/your-ride/cruiser-bikes/10146/midual-type-1-review-world-first-ride/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.868,
+ "ratio": 0.97
+}

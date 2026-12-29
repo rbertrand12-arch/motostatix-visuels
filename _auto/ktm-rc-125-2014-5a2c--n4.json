@@ -1,0 +1,57 @@
+{
+ "moto_id": "5a2c41bf-cb07-49cc-830f-139a7627430c",
+ "slug": "ktm-rc-125-2014-5a2c",
+ "file": "ktm-rc-125-2014-5a2c--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "edb3a405ddf81c512a0757ff6603b784e7afc2f562ca14d270cc35659b4f0e93",
+ "bytes": 164272,
+ "pixel_points": {
+  "peg": {
+   "x": 618.7,
+   "y": 727.7
+  },
+  "grip": {
+   "x": 925.6,
+   "y": 288.4
+  },
+  "seat": {
+   "x": 561.8,
+   "y": 377.0
+  },
+  "rearAxle": {
+   "x": 303.5,
+   "y": 747.3
+  },
+  "frontAxle": {
+   "x": 1236.1,
+   "y": 747.3
+  },
+  "rearGround": {
+   "x": 303.5,
+   "y": 941.4
+  },
+  "frontGround": {
+   "x": 1236.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.08576369942193,
+  "front_R": 197.67994450867047
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-rc-125-2014-5a2c-04.png",
+ "n": 4,
+ "label": "KTM RC 125 (2014)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/102893/rc-125-left-side-view-4.png?isig=0&q=80&q=80&wm=2",
+ "source_page": "https://www.bikewale.com/ktm-bikes/rc-125/images/rc-left-side-view-494195/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.19,
+ "ratio": 1.0
+}

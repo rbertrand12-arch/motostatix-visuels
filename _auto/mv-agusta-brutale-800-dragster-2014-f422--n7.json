@@ -1,0 +1,57 @@
+{
+ "moto_id": "f4227362-d430-491e-ba71-a79e2820c926",
+ "slug": "mv-agusta-brutale-800-dragster-2014-f422",
+ "file": "mv-agusta-brutale-800-dragster-2014-f422--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8a38be5082f47bf819ffccbf2130674188fa1af765dc7ee53ffa92cbc3ea1a0c",
+ "bytes": 123432,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 723.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 270.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 368.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 747.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7272727272727273,
+  "front_fit": 0.8380566801619433,
+  "rear_R": 197.3760435333018,
+  "front_R": 203.48045725082662
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "mv-agusta-brutale-800-dragster-2014-f422-07.png",
+ "n": 7,
+ "label": "MV Agusta Brutale 800 Dragster (2014)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/MV-AGUSTA-Brutale-800-Dragster-8318_1.jpg",
+ "source_page": "https://www.autoevolution.com/moto/mv-agusta-brutale-800-dragster-2014.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.799,
+ "ratio": 0.97
+}

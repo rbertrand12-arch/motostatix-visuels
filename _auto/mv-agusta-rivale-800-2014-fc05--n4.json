@@ -1,0 +1,57 @@
+{
+ "moto_id": "fc05325b-93ee-4f25-8417-21e91a90b993",
+ "slug": "mv-agusta-rivale-800-2014-fc05",
+ "file": "mv-agusta-rivale-800-2014-fc05--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "dd25b00fe85d141426593698719245ab550116e8eda54110b47db6b6022df482",
+ "bytes": 130846,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 704.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 251.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 348.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 715.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 734.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 229.9902115915363,
+  "front_R": 205.22203495860163
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-rivale-800-2014-fc05-04.png",
+ "n": 4,
+ "label": "MV Agusta Rivale 800 (2014)",
+ "source_url": "https://bringatrailer.com/wp-content/uploads/2024/05/DucatiMVAugustaRival800CC-26-46873.jpg?fit=940%2C627",
+ "source_page": "https://bringatrailer.com/listing/2014-mv-agusta-rivale-800/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.058,
+ "ratio": 0.89
+}

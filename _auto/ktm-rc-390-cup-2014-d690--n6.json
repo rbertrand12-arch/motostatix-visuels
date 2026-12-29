@@ -1,0 +1,57 @@
+{
+ "moto_id": "d690e2e0-cb5f-48b5-834d-d65be7d5a40d",
+ "slug": "ktm-rc-390-cup-2014-d690",
+ "file": "ktm-rc-390-cup-2014-d690--n6.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2dfa93da048dbf7c04e4ee9b1ec47c0edb8fa4569e5163d090b965b06af653cb",
+ "bytes": 108156,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 654.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 201.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 351.7
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 660.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 688.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 280.2533795975017,
+  "front_R": 256.23166134628724
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-rc-390-cup-2014-d690-06.png",
+ "n": 6,
+ "label": "KTM RC 390 Cup (2014)",
+ "source_url": "https://www.drivespark.com/img/1200x60x675/2013/07/15-ktm-03.jpg",
+ "source_page": "https://www.drivespark.com/two-wheelers/2013/ktm-rc390-cup-revealed-images-tech-specs-details-produc-005122.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.105,
+ "ratio": 0.91
+}

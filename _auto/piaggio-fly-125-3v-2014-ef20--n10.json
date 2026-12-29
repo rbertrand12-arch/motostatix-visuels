@@ -1,0 +1,57 @@
+{
+ "moto_id": "ef207d8d-7c19-493d-9081-4d3852bcb22d",
+ "slug": "piaggio-fly-125-3v-2014-ef20",
+ "file": "piaggio-fly-125-3v-2014-ef20--n10.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4ab7fb25a58fd4d87b45f7116e7d22aa4ce76ee61df43d436d353a2ac6954dea",
+ "bytes": 97524,
+ "pixel_points": {
+  "peg": {
+   "x": 861.3,
+   "y": 739.6
+  },
+  "grip": {
+   "x": 917.2,
+   "y": 310.6
+  },
+  "seat": {
+   "x": 637.4,
+   "y": 436.0
+  },
+  "rearAxle": {
+   "x": 320.3,
+   "y": 774.7
+  },
+  "frontAxle": {
+   "x": 1253.0,
+   "y": 779.2
+  },
+  "rearGround": {
+   "x": 320.3,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1253.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 169.41437999999997,
+  "front_R": 165.77105999999998
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "piaggio-fly-125-3v-2014-ef20-10.png",
+ "n": 10,
+ "label": "Piaggio Fly 125 3V (2014)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2014/34-PIAGGIO/7439-Fly_125_New_Classic_3V/2.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-piaggio-medley-125-s-2021-vs-piaggio-new-fly-125-i-e-3v-2014-158827",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.231,
+ "ratio": 0.98
+}

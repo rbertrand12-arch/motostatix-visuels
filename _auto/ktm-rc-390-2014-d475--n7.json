@@ -1,0 +1,57 @@
+{
+ "moto_id": "d47553fa-bede-4ed0-adb6-6160fcbc52a9",
+ "slug": "ktm-rc-390-2014-d475",
+ "file": "ktm-rc-390-2014-d475--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "22a50534fd23cb5baaf8ee48b3996f8dc0f5220b934989672d463baf17888ece",
+ "bytes": 155598,
+ "pixel_points": {
+  "peg": {
+   "x": 621.1,
+   "y": 701.2
+  },
+  "grip": {
+   "x": 928.0,
+   "y": 262.0
+  },
+  "seat": {
+   "x": 564.2,
+   "y": 384.0
+  },
+  "rearAxle": {
+   "x": 305.9,
+   "y": 704.4
+  },
+  "frontAxle": {
+   "x": 1238.6,
+   "y": 737.3
+  },
+  "rearGround": {
+   "x": 305.9,
+   "y": 941.8
+  },
+  "frontGround": {
+   "x": 1238.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 237.4119796363636,
+  "front_R": 207.73548218181816
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-rc-390-2014-d475-07.png",
+ "n": 7,
+ "label": "KTM RC 390 (2014)",
+ "source_url": "https://moto.zombdrive.com/images1600_/ktm-rc-390-2014-11.jpg",
+ "source_page": "https://moto.zombdrive.com/ktm/2014-ktm-rc-390.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.029,
+ "ratio": 0.88
+}

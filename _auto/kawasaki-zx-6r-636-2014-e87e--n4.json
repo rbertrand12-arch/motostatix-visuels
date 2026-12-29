@@ -1,0 +1,57 @@
+{
+ "moto_id": "e87e9b52-c041-4c3e-a3e1-acf40d86297a",
+ "slug": "kawasaki-zx-6r-636-2014-e87e",
+ "file": "kawasaki-zx-6r-636-2014-e87e--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3dc50c6fa9c5cbd1e33de06f8df8766a807be072b4035eda57c3b91ae5ce0f56",
+ "bytes": 163906,
+ "pixel_points": {
+  "peg": {
+   "x": 652.1,
+   "y": 747.5
+  },
+  "grip": {
+   "x": 949.7,
+   "y": 321.4
+  },
+  "seat": {
+   "x": 596.9,
+   "y": 411.0
+  },
+  "rearAxle": {
+   "x": 346.3,
+   "y": 765.1
+  },
+  "frontAxle": {
+   "x": 1251.0,
+   "y": 767.9
+  },
+  "rearGround": {
+   "x": 346.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1251.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 179.85183336867468,
+  "front_R": 177.12680559036144
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-zx-6r-636-2014-e87e-04.png",
+ "n": 4,
+ "label": "Kawasaki ZX-6R 636 (2014)",
+ "source_url": "http://www.2ri.de/Images/Big/0/Kawasaki_Ninja_ZX-6R_636_ABS_30th_Anniversary_Edition_2014.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Kawasaki/2014/Ninja-ZX-6R-636-ABS-30th-Anniversary-Edition",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.269,
+ "ratio": 0.98
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "20fde9fc-8461-45b1-8ccf-7fe28ab9e75e",
+ "slug": "leonart-daytona-125-2014-20fd",
+ "file": "leonart-daytona-125-2014-20fd--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "06374f6852daa27856d3df0435ab7be3708993887d60faf3402a77e29a99b00f",
+ "bytes": 85152,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 746.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 313.3
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 542.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 767.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 743.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.34381556195962,
+  "front_R": 195.8171296829971
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "leonart-daytona-125-2014-20fd-04.png",
+ "n": 4,
+ "label": "Leonart Daytona 125 (2014)",
+ "source_url": "https://www.web-automobile.com/wp-content/uploads/2014/10/leonart-le-custom-us-125-4.jpg",
+ "source_page": "https://www.web-automobile.com/serie-speciale-leonart-daytona-125-ce-sont-bien-des-125.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.044,
+ "ratio": 0.91
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "3c8313cd-9564-415e-864d-d4eecb80f007",
+ "slug": "triumph-thunderbird-lt-2014-3c83",
+ "file": "triumph-thunderbird-lt-2014-3c83--n9.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fc13280e2370f257d3f8f5e7bd4d5e6490ced5b16e803a32afb9923c2b3c1237",
+ "bytes": 131524,
+ "pixel_points": {
+  "peg": {
+   "x": 962.9,
+   "y": 741.7
+  },
+  "grip": {
+   "x": 981.6,
+   "y": 322.0
+  },
+  "seat": {
+   "x": 636.5,
+   "y": 539.0
+  },
+  "rearAxle": {
+   "x": 384.7,
+   "y": 754.7
+  },
+  "frontAxle": {
+   "x": 1317.4,
+   "y": 747.3
+  },
+  "rearGround": {
+   "x": 384.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1317.4,
+   "y": 937.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.26874367999997,
+  "front_R": 190.26874367999997
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-thunderbird-lt-2014-3c83-09.png",
+ "n": 9,
+ "label": "Triumph Thunderbird LT (2014)",
+ "source_url": "https://ultimatemotorcycling.com/wp-content/uploads/2013/11/2014-triumph-thunderbird-lt-and-commander-preview-1.jpg",
+ "source_page": "https://ultimatemotorcycling.com/2013/11/12/2014-triumph-thunderbird-lt-thunderbird-commander-preview/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.212,
+ "ratio": 1.0
+}
