@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b9588c1-6d06-41a3-847a-a35627f3d3ea",
+ "slug": "yamaha-nmax-125-2015-7b95",
+ "file": "yamaha-nmax-125-2015-7b95--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5cd871400f3722126082799e37909405affbceeb4d4b6d54ece2a0efda64557b",
+ "bytes": 101918,
+ "pixel_points": {
+  "peg": {
+   "x": 864.7,
+   "y": 768.8
+  },
+  "grip": {
+   "x": 919.0,
+   "y": 352.7
+  },
+  "seat": {
+   "x": 647.6,
+   "y": 451.0
+  },
+  "rearAxle": {
+   "x": 340.0,
+   "y": 815.2
+  },
+  "frontAxle": {
+   "x": 1244.7,
+   "y": 794.9
+  },
+  "rearGround": {
+   "x": 340.0,
+   "y": 936.9
+  },
+  "frontGround": {
+   "x": 1244.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 121.7097608609865,
+  "front_R": 150.10870506188337
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-nmax-125-2015-7b95-09.png",
+ "n": 9,
+ "label": "Yamaha Nmax 125 (2015)",
+ "source_url": "https://assets.carandclassic.com/uploads/new/27909922/2017-yamaha-nmax-125-698ede8d41aa5.jpg?fit=fillmax&h=800&ixlib=php-4.1.0&q=85&w=800&s=bc58d87ef733361f6cdc022aa8d49b50",
+ "source_page": "https://www.carandclassic.com/car/C2014371",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.895,
+ "ratio": 0.81
+}

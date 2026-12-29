@@ -1,0 +1,57 @@
+{
+ "moto_id": "3ea3171f-b6e9-4399-a412-eb5149cf3fdf",
+ "slug": "suzuki-dl650xa-2015-3ea3",
+ "file": "suzuki-dl650xa-2015-3ea3--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9346acca1412fb5d7b26582f79ad9b9c374b9c7d7c67f153455bb92fefd56c9d",
+ "bytes": 167034,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 723.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 270.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 437.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 751.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 736.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.8214299212598,
+  "front_R": 208.96372913385824
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "suzuki-dl650xa-2015-3ea3-04.png",
+ "n": 4,
+ "label": "Suzuki DL650XA (2015)",
+ "source_url": "http://www.ibike.com.hk/01_bike_report/15/suzuki/vstrom650xt/j/slides/suzuki-press-kit-intermot-novita-2015-dl650xa_2015_acc_pgz_left.jpg",
+ "source_page": "http://www.ibike.com.hk/01_bike_report/15/suzuki/vstrom650xt/j/album.rss",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.17,
+ "ratio": 0.93
+}

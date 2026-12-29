@@ -1,0 +1,57 @@
+{
+ "moto_id": "688b0c47-15d4-4c4e-aab8-720d7a6ee5b9",
+ "slug": "suzuki-uk-110-2015-688b",
+ "file": "suzuki-uk-110-2015-688b--n5.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "05ea958f07cab88e998e7758651b78ca4ffac65ddd870da182df4d4a61982579",
+ "bytes": 93026,
+ "pixel_points": {
+  "peg": {
+   "x": 863.1,
+   "y": 709.3
+  },
+  "grip": {
+   "x": 915.8,
+   "y": 305.7
+  },
+  "seat": {
+   "x": 652.5,
+   "y": 421.0
+  },
+  "rearAxle": {
+   "x": 354.1,
+   "y": 735.9
+  },
+  "frontAxle": {
+   "x": 1231.7,
+   "y": 753.0
+  },
+  "rearGround": {
+   "x": 354.1,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1231.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9893048128342246,
+  "front_fit": 1.0,
+  "rear_R": 206.62957170880878,
+  "front_R": 192.04395488230466
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-uk-110-2015-688b-05.png",
+ "n": 5,
+ "label": "Suzuki UK 110 (2015)",
+ "source_url": "http://www.rickgillmotorcycles.com.au/Suzuki/UK110NEL5 GP RHS.jpg",
+ "source_page": "http://www.rickgillmotorcycles.com.au/Suzuki_Scooter.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.125,
+ "ratio": 0.93
+}

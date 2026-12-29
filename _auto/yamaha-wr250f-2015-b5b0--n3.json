@@ -1,0 +1,57 @@
+{
+ "moto_id": "b5b0a3ad-125d-4ce7-8e32-16d2a5ecde01",
+ "slug": "yamaha-wr250f-2015-b5b0",
+ "file": "yamaha-wr250f-2015-b5b0--n3.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ea0e0d62808b24b046d5fe52ffde0a673f68765af06f4a1839e19144d3221c73",
+ "bytes": 107026,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 718.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 265.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 415.1
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 729.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 746.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.968421052631579,
+  "front_fit": 1.0,
+  "rear_R": 215.6247614080834,
+  "front_R": 195.56664406779657
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-wr250f-2015-b5b0-03.png",
+ "n": 3,
+ "label": "Yamaha WR250F (2015)",
+ "source_url": "https://www.redtread.com/wp-content/uploads/2015/12/2012-yamaha-wr250f-eu-racing-blue-studio-002_gal_full.jpg",
+ "source_page": "https://www.redtread.com/trail-riding-school/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.041,
+ "ratio": 0.91
+}

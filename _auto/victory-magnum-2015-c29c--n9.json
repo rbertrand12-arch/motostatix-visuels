@@ -1,0 +1,57 @@
+{
+ "moto_id": "c29caad6-e2ed-4dad-93cd-d8fe66a51548",
+ "slug": "victory-magnum-2015-c29c",
+ "file": "victory-magnum-2015-c29c--n9.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "545c5fcb1e8e6a71213e54c30ff3ab1df0451c48bbe8c1d3171af0212d92d2bf",
+ "bytes": 135242,
+ "pixel_points": {
+  "peg": {
+   "x": 713.4,
+   "y": 779.0
+  },
+  "grip": {
+   "x": 1020.3,
+   "y": 339.7
+  },
+  "seat": {
+   "x": 656.5,
+   "y": 530.0
+  },
+  "rearAxle": {
+   "x": 398.2,
+   "y": 811.9
+  },
+  "frontAxle": {
+   "x": 1330.8,
+   "y": 785.3
+  },
+  "rearGround": {
+   "x": 398.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1330.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 133.10559510703362,
+  "front_R": 159.72671412844034
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "victory-magnum-2015-c29c-09.png",
+ "n": 9,
+ "label": "Victory Magnum (2015)",
+ "source_url": "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/trimsdb/2024981-0-8648031.jpg",
+ "source_page": "https://www.indianmotorcycledaytonabeach.com/default.asp?page=xPrintInvDetail&tid=2024981&unit=-Victory-Magnum8482-Daytona-Beach-Florida-id-2024981",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.041,
+ "ratio": 0.83
+}

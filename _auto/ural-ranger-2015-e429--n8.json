@@ -1,0 +1,57 @@
+{
+ "moto_id": "e429db77-866a-4a18-be70-73c476123b63",
+ "slug": "ural-ranger-2015-e429",
+ "file": "ural-ranger-2015-e429--n8.webp",
+ "category": "Side-car",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cd5f5395956008da313a8a3bc0e02c0621a37711eb849bd8ded24012c8eed06f",
+ "bytes": 143300,
+ "pixel_points": {
+  "peg": {
+   "x": 682.6,
+   "y": 733.3
+  },
+  "grip": {
+   "x": 954.3,
+   "y": 344.4
+  },
+  "seat": {
+   "x": 632.3,
+   "y": 441.0
+  },
+  "rearAxle": {
+   "x": 403.5,
+   "y": 746.8
+  },
+  "frontAxle": {
+   "x": 1229.2,
+   "y": 754.6
+  },
+  "rearGround": {
+   "x": 403.5,
+   "y": 940.3
+  },
+  "frontGround": {
+   "x": 1229.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.54868872740812,
+  "front_R": 190.42693568341767
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ural-ranger-2015-e429-08.png",
+ "n": 8,
+ "label": "Ural Ranger (2015)",
+ "source_url": "https://static.wixstatic.com/media/850959_e6360236cb5f44e680d73309921cec40~mv2.jpg/v1/fill/w_1024,h_683,fp_0.50_0.50,q_90/850959_e6360236cb5f44e680d73309921cec40~mv2.jpg",
+ "source_page": "https://www.ural.cc/ranger",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.189,
+ "ratio": 0.98
+}

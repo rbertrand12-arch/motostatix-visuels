@@ -1,0 +1,57 @@
+{
+ "moto_id": "c29caad6-e2ed-4dad-93cd-d8fe66a51548",
+ "slug": "victory-magnum-2015-c29c",
+ "file": "victory-magnum-2015-c29c--n8.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4ddf4a8a97ef361ab2d1c5f9e9bcc2b6eb650142240887ea898d29bf1ad93ca1",
+ "bytes": 150578,
+ "pixel_points": {
+  "peg": {
+   "x": 697.0,
+   "y": 761.6
+  },
+  "grip": {
+   "x": 1003.9,
+   "y": 322.3
+  },
+  "seat": {
+   "x": 640.1,
+   "y": 538.0
+  },
+  "rearAxle": {
+   "x": 381.8,
+   "y": 798.7
+  },
+  "frontAxle": {
+   "x": 1314.4,
+   "y": 763.6
+  },
+  "rearGround": {
+   "x": 381.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1314.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 146.30430117647055,
+  "front_R": 181.4173334588235
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "victory-magnum-2015-c29c-08.png",
+ "n": 8,
+ "label": "Victory Magnum (2015)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/22763/1440x960/2015-magnums4.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/news/new-bikes/2014/july/2015-victory-magnum-unveiled/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.962,
+ "ratio": 0.81
+}

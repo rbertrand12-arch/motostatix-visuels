@@ -1,0 +1,57 @@
+{
+ "moto_id": "c6254a9f-abb3-4a99-af55-e11ef22b5a46",
+ "slug": "suzuki-address-2015-c625",
+ "file": "suzuki-address-2015-c625--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "41db5a7561d1bc5d28bc31b3f2edef9109bd7d8b2c2d50a343f9c783b098854a",
+ "bytes": 95588,
+ "pixel_points": {
+  "peg": {
+   "x": 864.6,
+   "y": 725.2
+  },
+  "grip": {
+   "x": 917.3,
+   "y": 321.6
+  },
+  "seat": {
+   "x": 654.0,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 355.7,
+   "y": 758.6
+  },
+  "frontAxle": {
+   "x": 1233.2,
+   "y": 762.1
+  },
+  "rearGround": {
+   "x": 355.7,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1233.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 184.65678939731146,
+  "front_R": 182.8640050342308
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-address-2015-c625-01.png",
+ "n": 1,
+ "label": "Suzuki Address (2015)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2015/3-SUZUKI/8314-Address_125/2.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-suzuki-address-110-2015-vs-suzuki-address-125-2022-381084",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 0.99
+}

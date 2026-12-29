@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b9588c1-6d06-41a3-847a-a35627f3d3ea",
+ "slug": "yamaha-nmax-125-2015-7b95",
+ "file": "yamaha-nmax-125-2015-7b95--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "611131dc09aa22d94dccdd4210ca0597f7cb5943d770d9d9efd35a28f0e2eb23",
+ "bytes": 106996,
+ "pixel_points": {
+  "peg": {
+   "x": 884.1,
+   "y": 743.9
+  },
+  "grip": {
+   "x": 940.1,
+   "y": 314.9
+  },
+  "seat": {
+   "x": 660.3,
+   "y": 422.0
+  },
+  "rearAxle": {
+   "x": 343.2,
+   "y": 778.9
+  },
+  "frontAxle": {
+   "x": 1275.9,
+   "y": 783.6
+  },
+  "rearGround": {
+   "x": 343.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1275.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.12797557251906,
+  "front_R": 161.3814619847328
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-nmax-125-2015-7b95-01.png",
+ "n": 1,
+ "label": "Yamaha Nmax 125 (2015)",
+ "source_url": "https://www.motorrad-bilder.at/slideshows/291/012580/003_yamaha_nmax_2015.jpg",
+ "source_page": "http://www.1000ps.at/motorrad-bildergalerie-yamaha-nmax-125-2015-12580",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.173,
+ "ratio": 0.97
+}

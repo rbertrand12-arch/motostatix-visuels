@@ -1,0 +1,57 @@
+{
+ "moto_id": "688b0c47-15d4-4c4e-aab8-720d7a6ee5b9",
+ "slug": "suzuki-uk-110-2015-688b",
+ "file": "suzuki-uk-110-2015-688b--n10.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a925c7e4314f11865d22bc041f460c351fb13fa3370c6e4b02aae373f28ec93d",
+ "bytes": 102384,
+ "pixel_points": {
+  "peg": {
+   "x": 865.3,
+   "y": 723.4
+  },
+  "grip": {
+   "x": 918.0,
+   "y": 319.7
+  },
+  "seat": {
+   "x": 654.7,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 356.3,
+   "y": 756.7
+  },
+  "frontAxle": {
+   "x": 1233.9,
+   "y": 760.2
+  },
+  "rearGround": {
+   "x": 356.3,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1233.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.54484692020844,
+  "front_R": 184.75114646905257
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-uk-110-2015-688b-10.png",
+ "n": 10,
+ "label": "Suzuki UK 110 (2015)",
+ "source_url": "https://scooterazzi.co.nz/cdn/shop/products/11-45_1024x1024@2x.jpg?v=1579668909",
+ "source_page": "https://scooterazzi.co.nz/products/suzuki-uk110",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.243,
+ "ratio": 0.99
+}
