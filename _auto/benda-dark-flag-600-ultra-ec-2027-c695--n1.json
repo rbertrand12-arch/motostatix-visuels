@@ -1,0 +1,57 @@
+{
+ "moto_id": "c69552b7-26e7-527c-bd4a-f45a2a105bdb",
+ "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
+ "file": "benda-dark-flag-600-ultra-ec-2027-c695--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "976a574bd6fb381fddb49bb9eee6cce29c7a55159d8b2efa3a0cb6d95daf5dbf",
+ "bytes": 126220,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 739.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 306.9
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 547.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 747.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8588235294117647,
+  "front_fit": 0.6829268292682927,
+  "rear_R": 188.6325401273885,
+  "front_R": 194.46653621380258
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "benda-dark-flag-600-ultra-ec-2027-c695-01.png",
+ "n": 1,
+ "label": "Benda Dark Flag 600 Ultra EC (2027)",
+ "source_url": "https://motosikletsitesi.com/uploads/2027-benda-dark-flag-600-ultra-ec-2-8257b927b4d8f4a02fa8965c.webp",
+ "source_page": "https://motosikletsitesi.com/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.148,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "09338445-7851-5de0-8d32-cf4849ce411b",
+ "slug": "bsa-thunderbolt-350-2027-0933",
+ "file": "bsa-thunderbolt-350-2027-0933--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2ca8d4768e151b56d259eb6c070271fc85fe0ac2775ebc8dd7247be019ebf435",
+ "bytes": 104472,
+ "pixel_points": {
+  "peg": {
+   "x": 617.7,
+   "y": 726.0
+  },
+  "grip": {
+   "x": 924.6,
+   "y": 286.7
+  },
+  "seat": {
+   "x": 560.8,
+   "y": 427.5
+  },
+  "rearAxle": {
+   "x": 302.5,
+   "y": 746.7
+  },
+  "frontAxle": {
+   "x": 1235.2,
+   "y": 744.5
+  },
+  "rearGround": {
+   "x": 302.5,
+   "y": 940.6
+  },
+  "frontGround": {
+   "x": 1235.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9639175257731959,
+  "front_fit": 0.9850746268656716,
+  "rear_R": 193.9201723803898,
+  "front_R": 200.53108734790308
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bsa-thunderbolt-350-2027-0933-01.png",
+ "n": 1,
+ "label": "BSA Thunderbolt 350 (2027)",
+ "source_url": "https://trailadventuremag.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-05-a-11.11.33.png",
+ "source_page": "https://trailadventuremag.fr/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.157,
+ "ratio": 0.97
+}
