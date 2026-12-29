@@ -1,0 +1,59 @@
+{
+ "moto_id": "e77b796d-a3ac-5a05-b7dc-cbbb48815025",
+ "slug": "kymco-cv-x45-2027-e77b",
+ "file": "kymco-cv-x45-2027-e77b--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb1da3fd47d50b2e7062911a25fe9b3a72ade5a4ba835c3c1305242ad3612949",
+ "bytes": 107048,
+ "pixel_points": {
+  "peg": {
+   "x": 576.9,
+   "y": 755.4
+  },
+  "grip": {
+   "x": 609.3,
+   "y": 507.4
+  },
+  "seat": {
+   "x": 447.6,
+   "y": 582.9
+  },
+  "rearAxle": {
+   "x": 264.3,
+   "y": 776.5
+  },
+  "frontAxle": {
+   "x": 803.3,
+   "y": 777.4
+  },
+  "rearGround": {
+   "x": 264.3,
+   "y": 939.1
+  },
+  "frontGround": {
+   "x": 803.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.16666666666666666,
+  "rear_R": 162.5984824521816,
+  "front_R": 167.62730149709446
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": true,
+ "source_file": "kymco-cv-x45-2027-e77b-01.png",
+ "n": 1,
+ "label": "Kymco CV-X45 (2027)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-kymco-cv-x45-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 1.92,
+ "ratio": 0.97
+}

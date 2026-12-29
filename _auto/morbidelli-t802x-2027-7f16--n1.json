@@ -1,0 +1,57 @@
+{
+ "moto_id": "7f16885b-98c6-5ed8-91dd-b88356cd9bed",
+ "slug": "morbidelli-t802x-2027-7f16",
+ "file": "morbidelli-t802x-2027-7f16--n1.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d67e6efb4c75ec86f42fff5656078cecd3d6ef12792fdc2005f89a1190acae2d",
+ "bytes": 127892,
+ "pixel_points": {
+  "peg": {
+   "x": 646.6,
+   "y": 730.4
+  },
+  "grip": {
+   "x": 953.4,
+   "y": 291.1
+  },
+  "seat": {
+   "x": 589.7,
+   "y": 435.0
+  },
+  "rearAxle": {
+   "x": 331.3,
+   "y": 748.8
+  },
+  "frontAxle": {
+   "x": 1264.0,
+   "y": 751.2
+  },
+  "rearGround": {
+   "x": 331.3,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1264.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.80569766233762,
+  "front_R": 193.80569766233762
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "morbidelli-t802x-2027-7f16-01.png",
+ "n": 1,
+ "label": "Morbidelli T802X (2027)",
+ "source_url": "https://trailadventuremag.fr/wp-content/uploads/2026/11/morbidelli-t802x-profil-2027.jpg",
+ "source_page": "https://trailadventuremag.fr/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.201,
+ "ratio": 1.0
+}
