@@ -1,0 +1,57 @@
+{
+ "moto_id": "e9f972f8-a1fb-43c4-8583-cfa2622d7593",
+ "slug": "bmw-ce-04-2021-e9f9",
+ "file": "bmw-ce-04-2021-e9f9--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e76e787c5497ba897205ac1be836343f3a2ad3fd9a7842fada03edd670a3e352",
+ "bytes": 72966,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 765.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 323.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 526.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 797.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 811.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 147.53273148974128,
+  "front_R": 133.80875646743976
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-ce-04-2021-e9f9-02.png",
+ "n": 2,
+ "label": "BMW CE 04 (2021)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/175211/ce-04-left-side-view-3.jpeg?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/bmw-bikes/ce-04/images/ce-right-side-view-691740/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.076,
+ "ratio": 0.91
+}

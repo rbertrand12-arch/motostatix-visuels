@@ -1,0 +1,57 @@
+{
+ "moto_id": "6ea1324e-8b1a-42ea-9807-920cd5f701bc",
+ "slug": "bimota-kb998-rimini-2025-6ea1",
+ "file": "bimota-kb998-rimini-2025-6ea1--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "74d1b8b3df9157ccdab5bde6e20902d7746b474ca9513f8b6c6ce4dd42a5866a",
+ "bytes": 134404,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 723.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 270.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 380.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 739.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 746.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.5191450381679,
+  "front_R": 196.71118167938928
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bimota-kb998-rimini-2025-6ea1-05.png",
+ "n": 5,
+ "label": "Bimota KB998 Rimini (2025)",
+ "source_url": "https://www.motoplanete.com/bimota/galerie/Bimota-KB998-Rimini/14.webp",
+ "source_page": "https://www.motoplanete.com/bimota/10963/KB998-Rimini-2025/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.253,
+ "ratio": 0.99
+}

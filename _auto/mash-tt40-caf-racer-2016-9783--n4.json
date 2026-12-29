@@ -1,0 +1,57 @@
+{
+ "moto_id": "9783b2b1-f9dd-4e59-aa7f-69488fe72295",
+ "slug": "mash-tt40-caf-racer-2016-9783",
+ "file": "mash-tt40-caf-racer-2016-9783--n4.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "361c8bc1b3de1c7d0fcb3e9b254863b5abf0f997e985183a4408a824a7a4b460",
+ "bytes": 167356,
+ "pixel_points": {
+  "peg": {
+   "x": 610.8,
+   "y": 731.9
+  },
+  "grip": {
+   "x": 899.6,
+   "y": 318.6
+  },
+  "seat": {
+   "x": 557.3,
+   "y": 455.5
+  },
+  "rearAxle": {
+   "x": 314.2,
+   "y": 752.3
+  },
+  "frontAxle": {
+   "x": 1191.8,
+   "y": 748.4
+  },
+  "rearGround": {
+   "x": 314.2,
+   "y": 938.6
+  },
+  "frontGround": {
+   "x": 1191.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.3635201109643,
+  "front_R": 196.57521984307192
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mash-tt40-caf-racer-2016-9783-04.png",
+ "n": 4,
+ "label": "Mash TT40 Café Racer (2016)",
+ "source_url": "https://www.actumoto.ch/wp-content/uploads/2016/09/Mash_MY17_tt40_RD.jpg",
+ "source_page": "https://www.actumoto.ch/2016/09/18/mash-tt40-cafe-racer-avez-dit-norton/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.131,
+ "ratio": 0.95
+}

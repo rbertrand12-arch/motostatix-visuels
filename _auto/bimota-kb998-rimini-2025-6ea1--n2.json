@@ -1,0 +1,57 @@
+{
+ "moto_id": "6ea1324e-8b1a-42ea-9807-920cd5f701bc",
+ "slug": "bimota-kb998-rimini-2025-6ea1",
+ "file": "bimota-kb998-rimini-2025-6ea1--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3fb51a9ff71ba0ebcce5d9c74038f6dc47d3449734bf610d65fdb44866e0c769",
+ "bytes": 133894,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 723.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 270.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 383.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 743.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 744.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.87905158371038,
+  "front_R": 198.39837828054297
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bimota-kb998-rimini-2025-6ea1-02.png",
+ "n": 2,
+ "label": "Bimota KB998 Rimini (2025)",
+ "source_url": "https://www.goedhartmotoren.nl/media/wysiwyg/Bimota-KB998-Rimini-side.jpg",
+ "source_page": "https://www.goedhartmotoren.nl/blog/de-bimota-kb998-rimini-2025",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.163,
+ "ratio": 0.98
+}

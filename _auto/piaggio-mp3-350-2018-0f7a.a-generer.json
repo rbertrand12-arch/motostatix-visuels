@@ -1,0 +1,28 @@
+{
+ "id": "0f7a8d7c-3ead-4599-9db4-c62b42197560",
+ "slug": "piaggio-mp3-350-2018-0f7a",
+ "label": "Piaggio MP3 350 (2018)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://i.ytimg.com/vi/t4JqCKeuSAg/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=t4JqCKeuSAg",
+   "ratio": 0.98,
+   "score": 3.932
+  },
+  {
+   "n": 2,
+   "url": "https://media.motorbox.com/image/piaggio-mp3-350-sport-2018-vista-laterale-destra/6/2/7/627035/627035-16x9-lg.jpg",
+   "page": "https://www.motorbox.com/moto/moto-viste-e-provate/moto-day-by-day/piaggio-mp3-350-2018-prova-su-strada-pregi-e-difetti-prezzo",
+   "ratio": 0.76,
+   "score": 3.656
+  },
+  {
+   "n": 9,
+   "url": "https://media.motoservices.com/media/cache/slider_sm/media/gallery/11917/2-PIAGGIO_MP3_350_2018_01_.jpg",
+   "page": "https://www.motoservices.com/essai-3-4roues/MP3-350-Piaggio-lache-les-chevaux-juillet-2018.htm",
+   "ratio": 1.0,
+   "score": 2.95
+  }
+ ]
+}
