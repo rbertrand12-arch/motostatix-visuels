@@ -1,0 +1,57 @@
+{
+ "moto_id": "42179311-7bfc-45d1-8a24-882993f0e12d",
+ "slug": "mv-agusta-brutale-r-2012-4217",
+ "file": "mv-agusta-brutale-r-2012-4217--n12.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9fed246f851a68cd2abd811a8d1234197e8416c322d612e2d114ddbda318b93a",
+ "bytes": 152706,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 720.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 267.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 387.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 745.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 209.02956521739128,
+  "front_R": 199.38204682274244
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "mv-agusta-brutale-r-2012-4217-12.png",
+ "n": 12,
+ "label": "MV Agusta Brutale R (2012)",
+ "source_url": "https://ultimatemotorcycling.com/wp-content/uploads/2011/09/2012-mv-agusta-brutale-r-1090-preview-2.jpg",
+ "source_page": "https://ultimatemotorcycling.com/2011/09/22/2012-mv-agusta-brutale-r-1090-preview/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.215,
+ "ratio": 0.95
+}

@@ -1,0 +1,28 @@
+{
+ "id": "68a1b3fa-a02c-42f4-8925-759be91f5edc",
+ "slug": "van-veen-ocr-1000-2011-68a1",
+ "label": "Van Veen OCR 1000 (2011)",
+ "refs": [
+  {
+   "n": 10,
+   "url": "https://riders.drivemag.com/wp-content/uploads/default/0001/54/ocr-065-2884.jpeg",
+   "page": "https://riders.drivemag.com/features/van-veen-ocr-1000-rotary-road-test-rotary-revival/",
+   "ratio": 0.93,
+   "score": 3.926
+  },
+  {
+   "n": 14,
+   "url": "https://www.motorrad-bilder.at/slideshows/291/018663/016_van_veen_ocr_1000_nr.5.jpg",
+   "page": "https://www.1000ps.ch/de/motorrad-bilder-detail-van-veen-ocr-1000-wankelmotorrad-18663",
+   "ratio": 1.0,
+   "score": 2.697
+  },
+  {
+   "n": 4,
+   "url": "https://s1.cdn.autoevolution.com/images/news/gallery/van-veen-ocr-1000-remembering-the-dutch-rotary-powered-superbike_2.jpg",
+   "page": "https://www.autoevolution.com/news/van-veen-ocr-1000-remembering-the-dutch-rotary-powered-superbike-226169.html",
+   "ratio": 0.97,
+   "score": 1.932
+  }
+ ]
+}

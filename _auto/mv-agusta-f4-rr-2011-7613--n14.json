@@ -1,0 +1,57 @@
+{
+ "moto_id": "76136487-2853-4788-9e1e-e1c596c31559",
+ "slug": "mv-agusta-f4-rr-2011-7613",
+ "file": "mv-agusta-f4-rr-2011-7613--n14.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "eb20a812b29db2b3e049c8774fd00332ab12ba9cc80c497fd6f49f7196cd0fe0",
+ "bytes": 168136,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 713.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 260.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 377.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 718.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 748.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9316239316239316,
+  "front_fit": 1.0,
+  "rear_R": 223.63755567745469,
+  "front_R": 196.21030828304987
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-f4-rr-2011-7613-14.png",
+ "n": 14,
+ "label": "MV Agusta F4 RR (2011)",
+ "source_url": "https://images.collectingcars.com/081699/MVF44.jpeg?fit=clip&w=2000&auto=format,compress&cs=srgb&q=85",
+ "source_page": "https://collectingcars.com/for-sale/2011-mv-agusta-f4-1000-rr",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.939,
+ "ratio": 0.88
+}

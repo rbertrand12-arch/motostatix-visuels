@@ -1,0 +1,28 @@
+{
+ "id": "25e17cc4-116d-4cce-b28e-62734a0854db",
+ "slug": "govecs-go-2011-25e1",
+ "label": "Govecs GO! (2011)",
+ "refs": [
+  {
+   "n": 9,
+   "url": "https://www.lerepairedesmotards.com/img/actu/2014/nouveaute/scooter-electrique-govecs-go-s13-profil_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/actualites/2014/actu_140611-scooter-electrique-govecs-go-s13.php",
+   "ratio": 1.0,
+   "score": 4.211
+  },
+  {
+   "n": 10,
+   "url": "https://media.motoservices.com/media/cache/slider_lg/media/gallery/4160/go_s13_frontangle_right.jpg",
+   "page": "https://www.motoservices.com/actualite-vehicule-electrique/govecs-go-S1-3-nouveau-scooter-electrique-equivalent-50-cm3.htm",
+   "ratio": 0.97,
+   "score": 2.935
+  },
+  {
+   "n": 1,
+   "url": "https://moto.zombdrive.com/images/govecs-go-s-24-2011-2.jpg",
+   "page": "https://moto.zombdrive.com/govecs/2011-govecs-go-s-2.4.html",
+   "ratio": 0.91,
+   "score": 2.517
+  }
+ ]
+}

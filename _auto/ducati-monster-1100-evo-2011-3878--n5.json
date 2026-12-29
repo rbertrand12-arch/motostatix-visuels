@@ -1,0 +1,57 @@
+{
+ "moto_id": "3878e5f4-25b0-4d91-b808-89bc48e7e6e4",
+ "slug": "ducati-monster-1100-evo-2011-3878",
+ "file": "ducati-monster-1100-evo-2011-3878--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ad0877b10e2fc938ecda5e99b8d16674efa599f9e9b6925703b8402b6cd5ccb7",
+ "bytes": 111660,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 717.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 264.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 400.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 724.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 749.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 940.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 220.1106506024096,
+  "front_R": 191.14872289156625
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-monster-1100-evo-2011-3878-05.png",
+ "n": 5,
+ "label": "Ducati Monster 1100 EVO (2011)",
+ "source_url": "http://www.2ri.de/Images/Big/3/Ducati_Monster-1100-EVO_2011_26574.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Ducati/2011/Monster-1100-EVO?part=Media",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.054,
+ "ratio": 0.87
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "3878e5f4-25b0-4d91-b808-89bc48e7e6e4",
+ "slug": "ducati-monster-1100-evo-2011-3878",
+ "file": "ducati-monster-1100-evo-2011-3878--n8.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "629b57c3c4b08897111123e40fdc48e37b24c49c54b74397a9807302c17b023e",
+ "bytes": 142018,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 716.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 263.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 398.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 731.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 213.5510838635049,
+  "front_R": 197.97965066512432
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-monster-1100-evo-2011-3878-08.png",
+ "n": 8,
+ "label": "Ducati Monster 1100 EVO (2011)",
+ "source_url": "https://immagini.insella.it/sites/default/files/styles/1240w_fallback/public/prove_dimensioni/2012/01/Ducati_monster_1100_evo_18.JPG",
+ "source_page": "https://www.insella.it/prova/ducati-monster-1100-evo-abs-2011",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.556,
+ "ratio": 0.93
+}

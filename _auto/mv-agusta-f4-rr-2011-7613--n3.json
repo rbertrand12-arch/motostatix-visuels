@@ -1,0 +1,57 @@
+{
+ "moto_id": "76136487-2853-4788-9e1e-e1c596c31559",
+ "slug": "mv-agusta-f4-rr-2011-7613",
+ "file": "mv-agusta-f4-rr-2011-7613--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9f6b020051fcd2687c40ca2ce5b583c0e99b3974d3cd9772c19ea7ec5957d353",
+ "bytes": 130898,
+ "pixel_points": {
+  "peg": {
+   "x": 632.0,
+   "y": 772.7
+  },
+  "grip": {
+   "x": 895.5,
+   "y": 395.5
+  },
+  "seat": {
+   "x": 583.1,
+   "y": 520.4
+  },
+  "rearAxle": {
+   "x": 361.2,
+   "y": 792.9
+  },
+  "frontAxle": {
+   "x": 1162.2,
+   "y": 786.2
+  },
+  "rearGround": {
+   "x": 361.2,
+   "y": 942.1
+  },
+  "frontGround": {
+   "x": 1162.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 149.14584732604263,
+  "front_R": 158.8306426069545
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-f4-rr-2011-7613-03.png",
+ "n": 3,
+ "label": "MV Agusta F4 RR (2011)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/MV-AGUSTA-F4-RR-8270_3.jpg",
+ "source_page": "https://www.autoevolution.com/moto/mv-agusta-f4-rr-2011.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.114,
+ "ratio": 0.94
+}

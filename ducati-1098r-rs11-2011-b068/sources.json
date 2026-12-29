@@ -1,0 +1,52 @@
+{
+ "slug": "ducati-1098r-rs11-2011-b068",
+ "id": "b068930a-3aee-4631-ad1c-ed5c3411bf8f",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/technique/fiches/tech-ducati-1098r-rs11-2011_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/technique/fiches/tech-ducati-1098r-rs11.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/essais/ducati/1098/ducati-althea-1098r-rs11-arriere_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/essais/motos/ducati-1098r-rs11.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/technique/fiches/tech-ducati-1098r-rs11-nue_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/technique/fiches/tech-ducati-1098r-rs11.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/essais/ducati/1098/moteur-ducati-althea-1098r-rs11_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/essais/motos/ducati-1098r-rs11.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://www.lerepairedesmotards.com/img/essais/ducati/1098/ducati-althea-1098r-rs11-circuit-misano_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/essais/motos/ducati-1098r-rs11.php",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 800
+  }
+ ]
+}

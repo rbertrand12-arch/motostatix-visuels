@@ -1,0 +1,28 @@
+{
+ "id": "b068930a-3aee-4631-ad1c-ed5c3411bf8f",
+ "slug": "ducati-1098r-rs11-2011-b068",
+ "label": "Ducati 1098R RS11 (2011)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.lerepairedesmotards.com/img/essais/ducati/1098/ducati-althea-1098r-rs11-arriere_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/essais/motos/ducati-1098r-rs11.php",
+   "ratio": 0.97,
+   "score": 3.547
+  },
+  {
+   "n": 1,
+   "url": "https://www.lerepairedesmotards.com/img/technique/fiches/tech-ducati-1098r-rs11-2011_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/technique/fiches/tech-ducati-1098r-rs11.php",
+   "ratio": 0.97,
+   "score": 3.3
+  },
+  {
+   "n": 3,
+   "url": "https://www.lerepairedesmotards.com/img/technique/fiches/tech-ducati-1098r-rs11-nue_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/technique/fiches/tech-ducati-1098r-rs11.php",
+   "ratio": 0.97,
+   "score": 2.897
+  }
+ ]
+}
