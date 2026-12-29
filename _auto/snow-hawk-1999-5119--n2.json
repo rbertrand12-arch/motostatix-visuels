@@ -1,0 +1,57 @@
+{
+ "moto_id": "5119295b-0f35-4e5f-b5f3-c5d48c124f9d",
+ "slug": "snow-hawk-1999-5119",
+ "file": "snow-hawk-1999-5119--n2.webp",
+ "category": "Motoneige",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e38132cbb5215d4b75758319e440552df22ac2ee8e9235df2164fda4e05e5c6b",
+ "bytes": 112832,
+ "pixel_points": {
+  "peg": {
+   "x": 674.1,
+   "y": 866.7
+  },
+  "grip": {
+   "x": 954.2,
+   "y": 465.8
+  },
+  "seat": {
+   "x": 622.2,
+   "y": 554.0
+  },
+  "rearAxle": {
+   "x": 386.4,
+   "y": 881.6
+  },
+  "frontAxle": {
+   "x": 1237.7,
+   "y": 887.5
+  },
+  "rearGround": {
+   "x": 386.4,
+   "y": 937.3
+  },
+  "frontGround": {
+   "x": 1237.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6666666666666666,
+  "front_fit": 0.9393939393939394,
+  "rear_R": 55.72803240509393,
+  "front_R": 57.451579799065904
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "snow-hawk-1999-5119-02.png",
+ "n": 2,
+ "label": "Snow Hawk (1999)",
+ "source_url": "https://www.kutvek-amerika.com/webroot/img/ranges/340/1/70/sight-snowhawk-bleu-visual.jpg",
+ "source_page": "https://www.kutvek-kitgraphik.com/es/kit-de-decoracion-motonieve-snow-hawk-mst-sight-azul-15247",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.687,
+ "ratio": 0.97
+}

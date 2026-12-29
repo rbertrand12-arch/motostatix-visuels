@@ -1,0 +1,28 @@
+{
+ "id": "6493fb8a-b1e2-48ac-a36d-4befd0ded406",
+ "slug": "suzuki-wva1-1999-6493",
+ "label": "Suzuki WVA1 (1999)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba737f5c-41e6-4363-8f12-957af10c3ad0?rule=$_59.JPG",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/suzuki-hayabusa-gsx1300r-black-edition-wva1-offen-tuev-neu/2830909170-305-1752",
+   "ratio": 0.65,
+   "score": 2.622
+  },
+  {
+   "n": 4,
+   "url": "https://ecsmedia.pl/c/szyba-suzuki-gsx-r-1300-hayabusa-wva-1-wvck-08-20-przyciemniana-b-iext198271721.jpg",
+   "page": "https://www.empik.com/szyba-suzuki-gsx-r-1300-hayabusa-wva-1-wvck-08-20-przyciemniana,p1630112066,motoryzacja-p",
+   "ratio": 1.0,
+   "score": 2.032
+  },
+  {
+   "n": 1,
+   "url": "https://alphatechnik.de/media/8c/51/e5/1771573652/120S077-stil_398888.jpg",
+   "page": "https://alphatechnik.de/lsl-superbike-kit-mit-teilegutachten-fuer-suzuki-gsx1300r-hayabusa-typ-wva1-1999-2007-schwarz-typ-a/lsl-120s077",
+   "ratio": 1.0,
+   "score": 0.723
+  }
+ ]
+}

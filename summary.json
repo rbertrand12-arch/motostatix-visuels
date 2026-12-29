@@ -1,52 +1,17 @@
 [
  {
-  "slug": "honda-vt-1100-c2t-1999-91ad",
+  "slug": "snow-hawk-1999-5119",
+  "pages": 0,
+  "images": 10
+ },
+ {
+  "slug": "suzuki-an-400-1999-d41a",
   "pages": 0,
   "images": 8
  },
  {
-  "slug": "husqvarna-te-410-e-1999-4c18",
+  "slug": "suzuki-wva1-1999-6493",
   "pages": 0,
-  "images": 8
- },
- {
-  "slug": "kawasaki-ej650-1999-f2af",
-  "pages": 0,
-  "images": 12
- },
- {
-  "slug": "kawasaki-vn800c-1999-c596",
-  "pages": 0,
-  "images": 11
- },
- {
-  "slug": "kawasaki-vnt-50-j-1999-8b78",
-  "pages": 0,
-  "images": 3
- },
- {
-  "slug": "kawasaki-w650-1999-7cdd",
-  "pages": 0,
-  "images": 13
- },
- {
-  "slug": "kawasaki-zx-9r-1999-5f93",
-  "pages": 0,
-  "images": 11
- },
- {
-  "slug": "ktm-duke-ii-1999-3dc8",
-  "pages": 0,
-  "images": 9
- },
- {
-  "slug": "ktm-gs-200-1999-e240",
-  "pages": 0,
-  "images": 7
- },
- {
-  "slug": "mv-agusta-f4-750-serie-oro-1999-09e0",
-  "pages": 0,
-  "images": 13
+  "images": 4
  }
 ]

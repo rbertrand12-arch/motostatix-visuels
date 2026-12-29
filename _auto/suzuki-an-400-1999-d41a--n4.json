@@ -1,0 +1,57 @@
+{
+ "moto_id": "d41afecc-b202-42c4-ae96-b3fd984ef3ba",
+ "slug": "suzuki-an-400-1999-d41a",
+ "file": "suzuki-an-400-1999-d41a--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "97da1f8eafa0573b747e25827d91575824d33d73e7b3de0ca2bf5a83922097e0",
+ "bytes": 98922,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 724.0
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 281.7
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 416.3
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 770.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 754.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9668508287292817,
+  "rear_R": 172.07657557436514,
+  "front_R": 190.67944860943163
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-an-400-1999-d41a-04.png",
+ "n": 4,
+ "label": "Suzuki AN 400 (1999)",
+ "source_url": "https://moto.zombdrive.com/images1280_/suzuki-burgman-400-1999-9.jpg",
+ "source_page": "https://moto.zombdrive.com/suzuki/1999-suzuki-burgman-400.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.066,
+ "ratio": 0.9
+}

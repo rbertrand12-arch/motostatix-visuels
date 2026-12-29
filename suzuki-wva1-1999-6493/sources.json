@@ -1,0 +1,43 @@
+{
+ "slug": "suzuki-wva1-1999-6493",
+ "id": "6493fb8a-b1e2-48ac-a36d-4befd0ded406",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://alphatechnik.de/media/8c/51/e5/1771573652/120S077-stil_398888.jpg",
+   "page": "https://alphatechnik.de/lsl-superbike-kit-mit-teilegutachten-fuer-suzuki-gsx1300r-hayabusa-typ-wva1-1999-2007-schwarz-typ-a/lsl-120s077",
+   "rights": "site_tiers_a_verifier",
+   "w": 960,
+   "h": 640
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec6fc984-d69c-4da3-8756-78c18808e866?rule=$_59.JPG",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/suzuki-hayabusa-gsx-1300-r-wva1-aus-1-hand/3428049424-305-3582",
+   "rights": "site_tiers_a_verifier",
+   "w": 960,
+   "h": 720
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba737f5c-41e6-4363-8f12-957af10c3ad0?rule=$_59.JPG",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/suzuki-hayabusa-gsx1300r-black-edition-wva1-offen-tuev-neu/2830909170-305-1752",
+   "rights": "site_tiers_a_verifier",
+   "w": 960,
+   "h": 432
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://ecsmedia.pl/c/szyba-suzuki-gsx-r-1300-hayabusa-wva-1-wvck-08-20-przyciemniana-b-iext198271721.jpg",
+   "page": "https://www.empik.com/szyba-suzuki-gsx-r-1300-hayabusa-wva-1-wvck-08-20-przyciemniana,p1630112066,motoryzacja-p",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 534
+  }
+ ]
+}
