@@ -1,0 +1,28 @@
+{
+ "id": "7e810354-b973-48f8-a723-e5aac84731a1",
+ "slug": "aprilia-rs-250-challenge-1999-7e81",
+ "label": "Aprilia RS 250 Challenge (1999)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://cdn.motor1.com/images/mgl/A9Awx/s1/aprilia-rs250-challenge-cup-1999.jpg",
+   "page": "https://es.motor1.com/news/536447/aprilia-rs250-rossi-comprar-barata/",
+   "ratio": 0.97,
+   "score": 2.778
+  },
+  {
+   "n": 1,
+   "url": "https://iconicmotorbikeauctions.com/wp-content/uploads/2021/09/Aprilia-RS250-Challenge-Cup-Right-Side-Featured-768x472.jpg",
+   "page": "https://iconicmotorbikeauctions.com/auction/1999-aprilia-rs250-challenge-cup/",
+   "ratio": 0.97,
+   "score": 2.464
+  },
+  {
+   "n": 2,
+   "url": "https://iconicmotorbikeauctions.com/wp-content/uploads/2022/01/Aprilia-RS250-Right-Side-Featured-1320x989.jpg",
+   "page": "https://iconicmotorbikeauctions.com/auction/1999-aprilia-rs250-challenge-cup-with-450-miles/",
+   "ratio": 0.97,
+   "score": 2.174
+  }
+ ]
+}

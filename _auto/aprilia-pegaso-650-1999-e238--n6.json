@@ -1,0 +1,57 @@
+{
+ "moto_id": "e23860a3-4f42-403b-85ea-1b98b99b3982",
+ "slug": "aprilia-pegaso-650-1999-e238",
+ "file": "aprilia-pegaso-650-1999-e238--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b3e2d1fa918839f0cab60391f4b4777ed21c32edd581fcd2c6b0ea647a94c140",
+ "bytes": 125346,
+ "pixel_points": {
+  "peg": {
+   "x": 638.1,
+   "y": 750.9
+  },
+  "grip": {
+   "x": 918.1,
+   "y": 350.0
+  },
+  "seat": {
+   "x": 586.2,
+   "y": 439.5
+  },
+  "rearAxle": {
+   "x": 350.4,
+   "y": 771.2
+  },
+  "frontAxle": {
+   "x": 1201.6,
+   "y": 766.3
+  },
+  "rearGround": {
+   "x": 350.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1201.6,
+   "y": 941.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9699570815450643,
+  "front_fit": 1.0,
+  "rear_R": 173.77281883438215,
+  "front_R": 175.41218504980085
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-pegaso-650-1999-e238-06.png",
+ "n": 6,
+ "label": "Aprilia Pegaso 650 (1999)",
+ "source_url": "https://suprememotos.com/uploads/postfotos/1999-aprilia-pegaso-650-black-no-reserve-4.JPG",
+ "source_page": "https://suprememotos.com/aprilia/63666-1999-aprilia-pegaso-650-black-no-reserve.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.598,
+ "ratio": 0.99
+}

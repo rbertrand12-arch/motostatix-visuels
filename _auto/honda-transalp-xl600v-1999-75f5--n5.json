@@ -1,0 +1,57 @@
+{
+ "moto_id": "75f57a5d-2447-4586-91c4-26a73d4f6a9f",
+ "slug": "honda-transalp-xl600v-1999-75f5",
+ "file": "honda-transalp-xl600v-1999-75f5--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bc0de4659b78bcadb4914867338f6bbccb6a90ba5756aa7cb39b0a107f3b9caa",
+ "bytes": 143596,
+ "pixel_points": {
+  "peg": {
+   "x": 635.0,
+   "y": 733.3
+  },
+  "grip": {
+   "x": 932.6,
+   "y": 307.2
+  },
+  "seat": {
+   "x": 579.8,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 329.2,
+   "y": 763.3
+  },
+  "frontAxle": {
+   "x": 1233.9,
+   "y": 741.3
+  },
+  "rearGround": {
+   "x": 329.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1233.9,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 181.6744025548178,
+  "front_R": 202.18602864971658
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-transalp-xl600v-1999-75f5-05.png",
+ "n": 5,
+ "label": "Honda Transalp XL600V (1999)",
+ "source_url": "https://www.moto-data.net/media/honda/pics/honda-xl-600v-transalp-1999-2000[2].jpg",
+ "source_page": "https://www.moto-data.net/honda/xl-600v-transalp-1999",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.109,
+ "ratio": 0.9
+}

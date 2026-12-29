@@ -1,0 +1,57 @@
+{
+ "moto_id": "755f5c97-dd85-439a-9488-eb19028a3d49",
+ "slug": "yamaha-yzf-r7-ow02-2000-755f",
+ "file": "yamaha-yzf-r7-ow02-2000-755f--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "497e7f2ec6c7d92b6b26e9e5465c6f6c4c32e9e7dd322a69c78b3f0e7c13cf4b",
+ "bytes": 128168,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 679.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 226.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 694.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 705.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8647686832740213,
+  "front_fit": 0.8901515151515151,
+  "rear_R": 250.92070948012227,
+  "front_R": 235.23816513761463
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r7-ow02-2000-755f-07.png",
+ "n": 7,
+ "label": "Yamaha YZF-R7 OW02 (2000)",
+ "source_url": "https://collectingcars.imgix.net/014474/AT-18.jpg?max-w=1024&fit=fillmax&crop=edges&auto=format,compress&cs=srgb&q=85",
+ "source_page": "https://collectingcars.com/for-sale/2001-yamaha-yzf-r7-ow-02-1",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.943,
+ "ratio": 0.94
+}

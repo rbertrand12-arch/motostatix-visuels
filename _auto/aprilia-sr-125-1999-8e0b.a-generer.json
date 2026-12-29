@@ -1,0 +1,28 @@
+{
+ "id": "8e0bd398-c02e-49b9-852e-b64a92200702",
+ "slug": "aprilia-sr-125-1999-8e0b",
+ "label": "Aprilia SR 125 (1999)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://www.njuskalo.hr/image-w920x690/skuteri-preko-50/aprilia-sr-125-124-cm3-slika-115754608.jpg",
+   "page": "https://www.njuskalo.hr/skuteri-preko-50/aprilia-sr-125-124-cm3-oglas-28671102",
+   "ratio": 0.97,
+   "score": 1.877
+  },
+  {
+   "n": 1,
+   "url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/206800/sr-125-right-side-view-2.jpeg?isig=0&q=80&wm=3",
+   "page": "https://www.bikewale.com/aprilia-bikes/sr-125/images/",
+   "ratio": 0.97,
+   "score": 1.387
+  },
+  {
+   "n": 2,
+   "url": "https://billeder.bazoom.dk/motorcykler/galleri/56/m/279826/aprilia-sr-125.jpg",
+   "page": "https://www.motorcykelgalleri.dk/galleri/31321-aprilia_sr_125",
+   "ratio": 0.88,
+   "score": -4.422
+  }
+ ]
+}

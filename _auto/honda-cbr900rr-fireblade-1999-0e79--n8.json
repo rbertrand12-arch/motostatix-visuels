@@ -1,0 +1,57 @@
+{
+ "moto_id": "0e794a3e-fd08-4fe8-abb5-348580587c33",
+ "slug": "honda-cbr900rr-fireblade-1999-0e79",
+ "file": "honda-cbr900rr-fireblade-1999-0e79--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4236f6029c9330bf3e0fd12ebe55c39521010dba12a932639fc4d77ced5e7b15",
+ "bytes": 126036,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 726.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 273.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 382.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 729.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 764.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 208.00574693877547,
+  "front_R": 180.53328979591834
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr900rr-fireblade-1999-0e79-08.png",
+ "n": 8,
+ "label": "Honda CBR900RR Fireblade (1999)",
+ "source_url": "https://mcn-images.bauersecure.com/upload/821/images/1026x684/02MCBR91997STA-01.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/honda/cbr900rr-fireblade/1992/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.019,
+ "ratio": 0.87
+}

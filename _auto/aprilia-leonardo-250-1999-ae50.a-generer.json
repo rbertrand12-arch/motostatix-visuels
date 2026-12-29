@@ -1,0 +1,28 @@
+{
+ "id": "ae50e0c6-57c1-4c21-ade1-5365eb0b8c89",
+ "slug": "aprilia-leonardo-250-1999-ae50",
+ "label": "Aprilia Leonardo 250 (1999)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.njuskalo.hr/image-w920x690/skuteri-preko-50/aprilia-leonardo-250-cm3-slika-120427288.jpg",
+   "page": "https://www.njuskalo.hr/skuteri-preko-50/aprilia-leonardo-250-cm3-oglas-29517691",
+   "ratio": 0.89,
+   "score": 3.84
+  },
+  {
+   "n": 8,
+   "url": "https://expressmotors.ru/wp-content/uploads/6/1/2/612f5e57dd65a8343a94c2239120fd0c.jpeg",
+   "page": "https://expressmotors.ru/skuter-aprilia-leonardo-250-tehniceskaa-harakteristika-cena/",
+   "ratio": 0.2,
+   "score": 1.7
+  },
+  {
+   "n": 9,
+   "url": "https://armand-auto.ru/wp-content/uploads/5/2/a/52a58e4e8005d0f6379ac64eab0e45da.jpeg",
+   "page": "https://armand-auto.ru/skuter-aprilia-leonardo-250-tehniceskaa-harakteristika-cena/",
+   "ratio": 1.0,
+   "score": 1.476
+  }
+ ]
+}

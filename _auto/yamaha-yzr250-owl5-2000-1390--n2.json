@@ -1,0 +1,57 @@
+{
+ "moto_id": "13908506-57e3-4194-bedb-92d2850fd043",
+ "slug": "yamaha-yzr250-owl5-2000-1390",
+ "file": "yamaha-yzr250-owl5-2000-1390--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "45fac7d24140e7d59038948798bbe83e3200d237727023658b94d7cb9b25ff6e",
+ "bytes": 154348,
+ "pixel_points": {
+  "peg": {
+   "x": 631.6,
+   "y": 844.5
+  },
+  "grip": {
+   "x": 920.3,
+   "y": 431.2
+  },
+  "seat": {
+   "x": 578.1,
+   "y": 568.1
+  },
+  "rearAxle": {
+   "x": 335.0,
+   "y": 868.0
+  },
+  "frontAxle": {
+   "x": 1212.5,
+   "y": 857.9
+  },
+  "rearGround": {
+   "x": 335.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1212.5,
+   "y": 937.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6515151515151515,
+  "front_fit": 0.9855072463768116,
+  "rear_R": 77.04662227165241,
+  "front_R": 79.42950749654888
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzr250-owl5-2000-1390-02.png",
+ "n": 2,
+ "label": "Yamaha YZR250 OWL5 (2000)",
+ "source_url": "https://www.lerepairedesmotards.com/img/essais/yamaha/yzr-250/yamaha-yzr-250-owl5-olivier-jacque-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/essais/motos/yamaha-yzr-250-owl5.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.668,
+ "ratio": 0.97
+}

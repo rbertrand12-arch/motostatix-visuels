@@ -1,0 +1,57 @@
+{
+ "moto_id": "9cb6a1d3-4d8c-4c63-a9c7-5b8a330e40b3",
+ "slug": "bmw-r-850-c-1999-9cb6",
+ "file": "bmw-r-850-c-1999-9cb6--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a7e61328169c01ec1812d5d85baed80cbbe78c457d3bb46919f83a1fc1d7feb2",
+ "bytes": 119662,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 726.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 294.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 492.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 734.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9375,
+  "front_fit": 0.964,
+  "rear_R": 210.44938867924523,
+  "front_R": 206.82095094339618
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-850-c-1999-9cb6-01.png",
+ "n": 1,
+ "label": "BMW R 850 C (1999)",
+ "source_url": "https://moto.zombdrive.com/images1600_/bmw-r850c-1999-7.jpg",
+ "source_page": "https://moto.zombdrive.com/bmw/1999-bmw-r850c.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.154,
+ "ratio": 0.98
+}
