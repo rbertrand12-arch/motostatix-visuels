@@ -1,0 +1,57 @@
+{
+ "moto_id": "61515821-6773-47ee-aca9-89023d089cfd",
+ "slug": "yamaha-xj-6-n-2009-6151",
+ "file": "yamaha-xj-6-n-2009-6151--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fdcfc4672634c3640dea901b51570534ee82b79b3d4a950279433781a40aa9a5",
+ "bytes": 118284,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 711.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 258.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 716.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 746.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 225.35999999999996,
+  "front_R": 198.31679999999997
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xj-6-n-2009-6151-04.png",
+ "n": 4,
+ "label": "Yamaha XJ 6 N (2009)",
+ "source_url": "https://img1.stcrm.it/images/314480/HOR_STD/1000x/2011-yamaha-xj6-diversion-eu-midnight-black-studio-002.jpg",
+ "source_page": "https://www.moto.it/listino/yamaha/xj6-diversion/xj6-diversion-2009-15/nd0SBF",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.084,
+ "ratio": 0.88
+}

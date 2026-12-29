@@ -1,0 +1,57 @@
+{
+ "moto_id": "0067e701-86dc-4284-afba-4adff08d2b11",
+ "slug": "suzuki-an400za-2009-0067",
+ "file": "suzuki-an400za-2009-0067--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ef552aab35035f6e582d980cbb4011393b01c74a7cf0ae32865fee3c3e681982",
+ "bytes": 100622,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 737.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 295.0
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 508.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 784.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 938.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.30813793103445,
+  "front_R": 160.25599999999997
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-an400za-2009-0067-09.png",
+ "n": 9,
+ "label": "Suzuki AN400ZA (2009)",
+ "source_url": "https://media.bikes.cz/photo/img_56400O32400O142071O33O11758378OBO04507O0854O3.jpg",
+ "source_page": "https://www.bikes.cz/2009/suzuki-an400-burgman-2003",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.109,
+ "ratio": 0.94
+}

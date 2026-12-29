@@ -1,0 +1,57 @@
+{
+ "moto_id": "adf22ae3-276f-4d7c-a30b-89f1d37ecdd7",
+ "slug": "bmw-g-450-x-2008-adf2",
+ "file": "bmw-g-450-x-2008-adf2--n6.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7420faa6ef074c5f17661e26f8c7f18c6d7f241dd4b16d543dcf03bb0f218b58",
+ "bytes": 123206,
+ "pixel_points": {
+  "peg": {
+   "x": 648.7,
+   "y": 697.2
+  },
+  "grip": {
+   "x": 955.5,
+   "y": 258.0
+  },
+  "seat": {
+   "x": 591.8,
+   "y": 338.0
+  },
+  "rearAxle": {
+   "x": 333.4,
+   "y": 725.5
+  },
+  "frontAxle": {
+   "x": 1266.1,
+   "y": 708.1
+  },
+  "rearGround": {
+   "x": 333.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1266.1,
+   "y": 941.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8985507246376812,
+  "front_fit": 1.0,
+  "rear_R": 219.45645176470586,
+  "front_R": 233.3901947338935
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-g-450-x-2008-adf2-06.png",
+ "n": 6,
+ "label": "BMW G 450 X (2008)",
+ "source_url": "https://boxer-motors.com/wp-content/uploads/2008/11/BMW-G-450-X-–-2008-1-1024x583.jpg",
+ "source_page": "https://boxer-motors.com/bmw-g450/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.373,
+ "ratio": 0.52
+}

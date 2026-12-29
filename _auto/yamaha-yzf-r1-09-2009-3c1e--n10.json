@@ -1,0 +1,57 @@
+{
+ "moto_id": "3c1e900b-8ede-4e29-8dbc-d2c87e2ed19a",
+ "slug": "yamaha-yzf-r1-09-2009-3c1e",
+ "file": "yamaha-yzf-r1-09-2009-3c1e--n10.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "65a4908d6227f650ad89e4814af42bbced160479a5157a5e4d3e6eb0ac4c4a29",
+ "bytes": 103990,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 708.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 255.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 394.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 731.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 219.6432327746741,
+  "front_R": 212.48095344506515
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r1-09-2009-3c1e-10.png",
+ "n": 10,
+ "label": "Yamaha YZF R1 09 (2009)",
+ "source_url": "https://mcn-images.bauersecure.com/upload/214440/images/1440x960/2009_YZF-R1_0003.jpg",
+ "source_page": "https://www.motorcyclenews.com/news/new-bikes/2008/september/sep0808-2009-yamaha-yzf-r1-first-pictures-/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.189,
+ "ratio": 0.97
+}

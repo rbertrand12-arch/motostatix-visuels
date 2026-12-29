@@ -1,0 +1,57 @@
+{
+ "moto_id": "f23b38d5-e6f6-489f-9f6d-a38d61304f1d",
+ "slug": "honda-nss250a-2008-f23b",
+ "file": "honda-nss250a-2008-f23b--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6e24b3fa3ab5675f7255925c56cfcbd0b7e9d8e5a64b31acac13811bb793fca3",
+ "bytes": 89034,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 752.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 310.5
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 494.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 803.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 779.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 141.94907557117747,
+  "front_R": 164.4806748681898
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nss250a-2008-f23b-09.png",
+ "n": 9,
+ "label": "Honda NSS250A (2008)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/HONDA-NSS250A-Reflex-ABS-5364_1.jpg",
+ "source_page": "https://www.autoevolution.com/moto/honda-nss250a-reflex-abs-2006.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.071,
+ "ratio": 0.86
+}

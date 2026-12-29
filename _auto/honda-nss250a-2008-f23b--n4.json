@@ -1,0 +1,57 @@
+{
+ "moto_id": "f23b38d5-e6f6-489f-9f6d-a38d61304f1d",
+ "slug": "honda-nss250a-2008-f23b",
+ "file": "honda-nss250a-2008-f23b--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "01acff04aa8ebc1a7ee9b7216272144143460520096041a0fad3ee584ce37612",
+ "bytes": 91244,
+ "pixel_points": {
+  "peg": {
+   "x": 914.5,
+   "y": 761.5
+  },
+  "grip": {
+   "x": 970.5,
+   "y": 332.5
+  },
+  "seat": {
+   "x": 690.7,
+   "y": 501.0
+  },
+  "rearAxle": {
+   "x": 373.6,
+   "y": 796.5
+  },
+  "frontAxle": {
+   "x": 1306.3,
+   "y": 801.2
+  },
+  "rearGround": {
+   "x": 373.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1306.3,
+   "y": 940.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 148.48794746268655,
+  "front_R": 139.20745074626865
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-nss250a-2008-f23b-04.png",
+ "n": 4,
+ "label": "Honda NSS250A (2008)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/03/07/9781327/abs-new-tires-1-owner-cruisin-time-www-roadtrackandtrail-com-we-can.jpg?size=720x845&nocrop=1",
+ "source_page": "https://www.motorcycle.com/classifieds/honda/used-2007-honda-reflex-abs-nss250a--MC15243017802/detail.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.181,
+ "ratio": 0.97
+}

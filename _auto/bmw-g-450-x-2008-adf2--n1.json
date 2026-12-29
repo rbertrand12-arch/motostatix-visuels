@@ -1,0 +1,57 @@
+{
+ "moto_id": "adf22ae3-276f-4d7c-a30b-89f1d37ecdd7",
+ "slug": "bmw-g-450-x-2008-adf2",
+ "file": "bmw-g-450-x-2008-adf2--n1.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "580e78a4469fbed3fb553ecd628d740fc1bdd4197d93c1f889d23a96dee7355f",
+ "bytes": 124134,
+ "pixel_points": {
+  "peg": {
+   "x": 645.7,
+   "y": 695.3
+  },
+  "grip": {
+   "x": 952.6,
+   "y": 256.0
+  },
+  "seat": {
+   "x": 588.8,
+   "y": 340.0
+  },
+  "rearAxle": {
+   "x": 330.5,
+   "y": 726.5
+  },
+  "frontAxle": {
+   "x": 1263.2,
+   "y": 703.2
+  },
+  "rearGround": {
+   "x": 330.5,
+   "y": 937.2
+  },
+  "frontGround": {
+   "x": 1263.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.84688995215311,
+  "front_fit": 0.9458333333333333,
+  "rear_R": 210.71472627824014,
+  "front_R": 241.76742278240184
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-g-450-x-2008-adf2-01.png",
+ "n": 1,
+ "label": "BMW G 450 X (2008)",
+ "source_url": "https://www.totalmotorcycle.com/photos/2008models/2008-BMW-G450Xd.jpg",
+ "source_page": "https://www.totalmotorcycle.com/photos/2008models/2008models-BMW-G450X",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.771,
+ "ratio": 0.87
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "3c1e900b-8ede-4e29-8dbc-d2c87e2ed19a",
+ "slug": "yamaha-yzf-r1-09-2009-3c1e",
+ "file": "yamaha-yzf-r1-09-2009-3c1e--n12.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ae3ce52e28e8faf3a6ef4506c27c38c0d98a82145a0e73007d1e9a5be715d9dd",
+ "bytes": 142066,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 710.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 258.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 393.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 720.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 223.0876475770925,
+  "front_R": 203.3203876651982
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r1-09-2009-3c1e-12.png",
+ "n": 12,
+ "label": "Yamaha YZF R1 09 (2009)",
+ "source_url": "http://www.2ri.de/Images/Big/0/Yamaha_YZF-R1_2009.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Yamaha/2009/YZF-R1?part=Doc",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.149,
+ "ratio": 0.91
+}

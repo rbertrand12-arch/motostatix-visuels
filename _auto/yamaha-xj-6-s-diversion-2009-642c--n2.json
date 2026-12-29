@@ -1,0 +1,57 @@
+{
+ "moto_id": "642c9cef-1777-4641-84c7-84fd03cf5ae6",
+ "slug": "yamaha-xj-6-s-diversion-2009-642c",
+ "file": "yamaha-xj-6-s-diversion-2009-642c--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cb1744f37d4dcc780a61f9d5bca3431967c20aa7611cbc32b2298cd0d0685cdf",
+ "bytes": 106814,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 712.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 259.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 418.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 739.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 217.21163777994155,
+  "front_R": 205.97655306718596
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xj-6-s-diversion-2009-642c-02.png",
+ "n": 2,
+ "label": "Yamaha XJ 6 S Diversion (2009)",
+ "source_url": "https://img.stcrm.it/images/314477/HOR_STD/800x/2011-yamaha-xj6-diversion-eu-competition-white-studio-006.jpeg",
+ "source_page": "https://www.moto.it/listino/yamaha/xj6-diversion/xj6-diversion-2009-15/nd0SBF",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.167,
+ "ratio": 0.93
+}
