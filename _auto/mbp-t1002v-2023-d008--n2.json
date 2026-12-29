@@ -1,0 +1,57 @@
+{
+ "moto_id": "d0089d09-8533-40d8-85da-23bea9d65c71",
+ "slug": "mbp-t1002v-2023-d008",
+ "file": "mbp-t1002v-2023-d008--n2.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "66d7c58a2f81c704df69eb9997a54667ff813bc6a3b833f9d81b8f6042abd628",
+ "bytes": 114918,
+ "pixel_points": {
+  "peg": {
+   "x": 648.2,
+   "y": 703.7
+  },
+  "grip": {
+   "x": 955.1,
+   "y": 264.4
+  },
+  "seat": {
+   "x": 591.3,
+   "y": 465.0
+  },
+  "rearAxle": {
+   "x": 333.0,
+   "y": 728.3
+  },
+  "frontAxle": {
+   "x": 1265.7,
+   "y": 718.2
+  },
+  "rearGround": {
+   "x": 333.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1265.7,
+   "y": 941.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 216.66843876588018,
+  "front_R": 223.43932747731392
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mbp-t1002v-2023-d008-02.png",
+ "n": 2,
+ "label": "MBP T1002V (2023)",
+ "source_url": "https://fbi.cults3d.com/uploaders/50243800/illustration-file/ce92836b-39a7-429a-a9b0-921319c4452c/render_04_lateral_derecho.png",
+ "source_page": "https://cults3d.com/es/modelo-3d/variado/mbp-t1002v-2024-adventure-touring-motorcycle",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.171,
+ "ratio": 0.97
+}

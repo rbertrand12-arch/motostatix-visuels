@@ -1,0 +1,57 @@
+{
+ "moto_id": "15444a2f-4454-48a0-a3d1-119e3f0e9c99",
+ "slug": "mbp-c1002v-2023-1544",
+ "file": "mbp-c1002v-2023-1544--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0622ed2fff0d4086c6de5e53a59e3048aebccc1abb5b0be599d860623a01ba76",
+ "bytes": 95520,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 734.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 302.3
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 544.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 751.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 737.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.66283987915403,
+  "front_R": 205.28261027190328
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mbp-c1002v-2023-1544-08.png",
+ "n": 8,
+ "label": "MBP C1002V (2023)",
+ "source_url": "https://www.motoroids.com/wp-content/uploads/2023/01/mbp-c1002v.jpg",
+ "source_page": "https://www.motoroids.com/news/mbp-showcases-2-attractive-looking-bikes-on-the-second-day-of-the-auto-expo-2023/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.155,
+ "ratio": 0.94
+}

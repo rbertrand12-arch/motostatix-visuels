@@ -1,0 +1,57 @@
+{
+ "moto_id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+ "slug": "mv-agusta-lucky-explorer-9-5-2023-ae4f",
+ "file": "mv-agusta-lucky-explorer-9-5-2023-ae4f--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e507bd5056f9b1fbff81b3a97c3a4be7158f85d0cef553084b4cb7208251522e",
+ "bytes": 133904,
+ "pixel_points": {
+  "peg": {
+   "x": 683.0,
+   "y": 729.7
+  },
+  "grip": {
+   "x": 963.0,
+   "y": 328.8
+  },
+  "seat": {
+   "x": 631.0,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 395.3,
+   "y": 752.5
+  },
+  "frontAxle": {
+   "x": 1246.5,
+   "y": 742.6
+  },
+  "rearGround": {
+   "x": 395.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1246.5,
+   "y": 941.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5606060606060606,
+  "front_fit": 1.0,
+  "rear_R": 192.4953364733009,
+  "front_R": 198.44880048793908
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-lucky-explorer-9-5-2023-ae4f-04.png",
+ "n": 4,
+ "label": "MV Agusta Lucky Explorer 9.5 (2023)",
+ "source_url": "https://lamoto.com.ar/wp-content/uploads/2022/11/MV-Agusta-Lucky-Explorer-9.5-2023-lateral.jpg",
+ "source_page": "https://lamoto.com.ar/noticias/mv-agusta-lucky-explorer-95-maxitrail/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.528,
+ "ratio": 0.97
+}

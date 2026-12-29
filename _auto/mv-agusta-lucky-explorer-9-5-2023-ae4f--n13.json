@@ -1,0 +1,57 @@
+{
+ "moto_id": "ae4f48fe-af67-4168-8d39-8c15897f9871",
+ "slug": "mv-agusta-lucky-explorer-9-5-2023-ae4f",
+ "file": "mv-agusta-lucky-explorer-9-5-2023-ae4f--n13.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "301abfd2ad8a176acedae4ff2b2138671e423eaa91eb980d597030e075bb3fa1",
+ "bytes": 133998,
+ "pixel_points": {
+  "peg": {
+   "x": 695.7,
+   "y": 716.5
+  },
+  "grip": {
+   "x": 975.7,
+   "y": 315.6
+  },
+  "seat": {
+   "x": 643.7,
+   "y": 418.0
+  },
+  "rearAxle": {
+   "x": 407.9,
+   "y": 740.0
+  },
+  "frontAxle": {
+   "x": 1259.2,
+   "y": 728.8
+  },
+  "rearGround": {
+   "x": 407.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1259.2,
+   "y": 940.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.696969696969697,
+  "front_fit": 1.0,
+  "rear_R": 205.00229299915236,
+  "front_R": 211.34257010221896
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-lucky-explorer-9-5-2023-ae4f-13.png",
+ "n": 13,
+ "label": "MV Agusta Lucky Explorer 9.5 (2023)",
+ "source_url": "https://www.motorrad-bilder.at/slideshows/291/021725/002_lucky_explorer_9.5_2023.jpg",
+ "source_page": "https://www.1000ps.de/motorrad-bilder-detail-mv-agusta-lucky-explorer-9-5-2023-21725",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.731,
+ "ratio": 0.97
+}

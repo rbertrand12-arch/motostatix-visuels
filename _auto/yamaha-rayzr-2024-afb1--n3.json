@@ -1,0 +1,57 @@
+{
+ "moto_id": "afb1f526-15a1-404a-bc71-ec625e553728",
+ "slug": "yamaha-rayzr-2024-afb1",
+ "file": "yamaha-rayzr-2024-afb1--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6e8403325badd7fe2ce8206a2af7bba305516a4086c0337b79a9ee912dfc6a23",
+ "bytes": 87540,
+ "pixel_points": {
+  "peg": {
+   "x": 880.8,
+   "y": 761.1
+  },
+  "grip": {
+   "x": 933.5,
+   "y": 357.5
+  },
+  "seat": {
+   "x": 670.2,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 371.8,
+   "y": 791.0
+  },
+  "frontAxle": {
+   "x": 1249.4,
+   "y": 801.5
+  },
+  "rearGround": {
+   "x": 371.8,
+   "y": 937.5
+  },
+  "frontGround": {
+   "x": 1249.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 146.51049179104595,
+  "front_R": 143.520481754494
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-rayzr-2024-afb1-03.png",
+ "n": 3,
+ "label": "Yamaha RayZR (2024)",
+ "source_url": "https://kojintekibikematomeblog.com/wp-content/uploads/2023/11/2024-Yamaha-LCG125-EU-Midnight_Black-Studio-002-03.jpg",
+ "source_page": "https://kojintekibikematomeblog.com/archives/2024%e5%b9%b4%e3%83%a2%e3%83%87%e3%83%ab%e3%81%aerayzr%e3%83%ac%e3%82%a4zr%e3%81%ae%e3%82%b9%e3%83%9a%e3%83%83%e3%82%af-%e8%a3%85%e5%82%99-%e7%94%bb%e5%83%8f%e7%ad%89.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.08,
+ "ratio": 0.98
+}

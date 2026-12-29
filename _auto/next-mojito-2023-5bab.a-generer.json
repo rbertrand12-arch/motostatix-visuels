@@ -1,0 +1,28 @@
+{
+ "id": "5bab4278-2e29-457a-9aea-f4522beae0a0",
+ "slug": "next-mojito-2023-5bab",
+ "label": "Next Mojito (2023)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://motoselectricasbuzz.com/wp-content/uploads/2023/07/next-mojito-rojo.jpg",
+   "page": "https://motoselectricasbuzz.com/marca/next/",
+   "ratio": 0.97,
+   "score": 3.634
+  },
+  {
+   "n": 5,
+   "url": "https://i0.wp.com/lamaisonduscooter.fr/wp-content/uploads/2023/04/next-mojito-scooter-electrique.jpg",
+   "page": "https://lamaisonduscooter.fr/le-next-mojito-tout-savoir-sur-le-nouveau-scooter-electrique/",
+   "ratio": 0.97,
+   "score": 3.623
+  },
+  {
+   "n": 1,
+   "url": "https://lamaisonduscooter.fr/wp-content/uploads/2023/02/Mojito_SangriaRed_lateral-980x574.png",
+   "page": "https://lamaisonduscooter.fr/le-next-mojito-tout-savoir-sur-le-nouveau-scooter-electrique/",
+   "ratio": 0.97,
+   "score": 3.493
+  }
+ ]
+}

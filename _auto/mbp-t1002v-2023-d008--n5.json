@@ -1,0 +1,57 @@
+{
+ "moto_id": "d0089d09-8533-40d8-85da-23bea9d65c71",
+ "slug": "mbp-t1002v-2023-d008",
+ "file": "mbp-t1002v-2023-d008--n5.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3bdd20e9b5d27181e413c7bb4bd3f1399d2154edca382495dee0556d99ad7e65",
+ "bytes": 104358,
+ "pixel_points": {
+  "peg": {
+   "x": 635.9,
+   "y": 719.4
+  },
+  "grip": {
+   "x": 933.5,
+   "y": 293.3
+  },
+  "seat": {
+   "x": 580.7,
+   "y": 475.0
+  },
+  "rearAxle": {
+   "x": 330.1,
+   "y": 725.7
+  },
+  "frontAxle": {
+   "x": 1234.8,
+   "y": 751.0
+  },
+  "rearGround": {
+   "x": 330.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1234.8,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8507462686567164,
+  "front_fit": 1.0,
+  "rear_R": 219.25043738588542,
+  "front_R": 192.74763726231686
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mbp-t1002v-2023-d008-05.png",
+ "n": 5,
+ "label": "MBP T1002V (2023)",
+ "source_url": "https://www.bikeit.gr/images/stories/afieromata/2023/Adventure_2023/mbp-t1002v.jpg",
+ "source_page": "https://www.bikeit.gr/motosikletes/item/32536-adventure-i-klasi-tou-2023",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.844,
+ "ratio": 0.88
+}

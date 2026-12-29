@@ -1,0 +1,57 @@
+{
+ "moto_id": "d0089d09-8533-40d8-85da-23bea9d65c71",
+ "slug": "mbp-t1002v-2023-d008",
+ "file": "mbp-t1002v-2023-d008--n6.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "31d82ad27819450661bd9f2d0c3f3718290673352593f236350dc2cd9a3ceb8e",
+ "bytes": 123804,
+ "pixel_points": {
+  "peg": {
+   "x": 641.1,
+   "y": 697.7
+  },
+  "grip": {
+   "x": 948.0,
+   "y": 258.4
+  },
+  "seat": {
+   "x": 584.2,
+   "y": 459.0
+  },
+  "rearAxle": {
+   "x": 325.9,
+   "y": 714.4
+  },
+  "frontAxle": {
+   "x": 1258.6,
+   "y": 720.2
+  },
+  "rearGround": {
+   "x": 325.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1258.6,
+   "y": 941.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8454545454545455,
+  "front_fit": 0.995260663507109,
+  "rear_R": 230.5784721878862,
+  "front_R": 221.35533330037077
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mbp-t1002v-2023-d008-06.png",
+ "n": 6,
+ "label": "MBP T1002V (2023)",
+ "source_url": "https://cdn-img.moto.it/images/30498619/3000x/k30-jpg.jpeg",
+ "source_page": "https://www.moto.it/news/fra-le-novita-keeway-2023-risalta-la-maxi-enduro-mbp-t1002v.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.908,
+ "ratio": 0.96
+}

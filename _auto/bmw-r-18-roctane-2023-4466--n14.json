@@ -1,0 +1,57 @@
+{
+ "moto_id": "4466ccbc-59bf-4b97-b1a5-b91183d8565d",
+ "slug": "bmw-r-18-roctane-2023-4466",
+ "file": "bmw-r-18-roctane-2023-4466--n14.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1ce7b8d70de0a488db5914187e8f4a4b00c092b36eb342608049319e1b268674",
+ "bytes": 129272,
+ "pixel_points": {
+  "peg": {
+   "x": 827.4,
+   "y": 748.3
+  },
+  "grip": {
+   "x": 846.1,
+   "y": 328.6
+  },
+  "seat": {
+   "x": 501.0,
+   "y": 524.5
+  },
+  "rearAxle": {
+   "x": 249.1,
+   "y": 738.4
+  },
+  "frontAxle": {
+   "x": 1181.8,
+   "y": 777.0
+  },
+  "rearGround": {
+   "x": 249.1,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1181.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.3629769933049,
+  "front_R": 168.03178108338403
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-18-roctane-2023-4466-14.png",
+ "n": 14,
+ "label": "BMW R 18 Roctane (2023)",
+ "source_url": "https://www.mcnews.com.au/wp-content/uploads/2023/09/2023-BMW-R-18-Roctane-Review-020A6435.jpg",
+ "source_page": "https://www.mcnews.com.au/2023-bmw-r-18-roctane-review-motorcycle-test/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.958,
+ "ratio": 0.82
+}

@@ -1,0 +1,28 @@
+{
+ "id": "cf371856-a54e-4c11-b587-66bc0120eb1d",
+ "slug": "bolide-e-trail-2023-cf37",
+ "label": "Bolide e-Trail (2023)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://cdn.cleanrider.com/uploads/2023/11/bolide-e-trail.jpg",
+   "page": "https://www.cleanrider.com/actus/eicma-2023-bolide-e-trail-ce-concurrent-du-bmw-ce-04-arrivera-en-france-en-2024/",
+   "ratio": 0.97,
+   "score": 4.016
+  },
+  {
+   "n": 4,
+   "url": "https://technplay.com/wp-content/uploads/2023/12/test-Bolide-E-Trail.jpg",
+   "page": "https://technplay.com/test-bolide-e-trail/",
+   "ratio": 0.4,
+   "score": 2.846
+  },
+  {
+   "n": 1,
+   "url": "https://cdn.cleanrider.com/uploads/2023/12/Bolide-E-Trail-1.jpg",
+   "page": "https://www.cleanrider.com/essais/scooter-electrique/essai-bolide-e-trail-scooter-electrique-125/",
+   "ratio": 0.91,
+   "score": 2.581
+  }
+ ]
+}

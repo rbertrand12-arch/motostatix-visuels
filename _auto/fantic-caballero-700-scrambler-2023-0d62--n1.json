@@ -1,0 +1,57 @@
+{
+ "moto_id": "0d621d4a-2e0f-4fdb-9d10-b37c89e75b56",
+ "slug": "fantic-caballero-700-scrambler-2023-0d62",
+ "file": "fantic-caballero-700-scrambler-2023-0d62--n1.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b8bd1d946e79a35db23be86b661ffb08aa7ecfd282553946a2d1b3a4756a3f45",
+ "bytes": 147254,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 673.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 220.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 700.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 687.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5964285714285714,
+  "front_fit": 0.8798449612403101,
+  "rear_R": 244.67426152466362,
+  "front_R": 252.24150672645735
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "fantic-caballero-700-scrambler-2023-0d62-01.png",
+ "n": 1,
+ "label": "Fantic Caballero 700 Scrambler (2023)",
+ "source_url": "https://cdn-listino.inmoto.it/2023/5/12/Studio_4_06ada57dd6.jpg",
+ "source_page": "https://www.inmoto.it/listino-nuovo/marche/fantic-motor/caballero-700-scrambler",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.575,
+ "ratio": 0.97
+}

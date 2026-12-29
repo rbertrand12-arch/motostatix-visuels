@@ -1,0 +1,57 @@
+{
+ "moto_id": "4466ccbc-59bf-4b97-b1a5-b91183d8565d",
+ "slug": "bmw-r-18-roctane-2023-4466",
+ "file": "bmw-r-18-roctane-2023-4466--n12.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "db85f421569535d5ad9b1c44ba07ae59885d95ce37c916c3812645a7c09a1412",
+ "bytes": 125486,
+ "pixel_points": {
+  "peg": {
+   "x": 928.7,
+   "y": 752.6
+  },
+  "grip": {
+   "x": 947.4,
+   "y": 332.8
+  },
+  "seat": {
+   "x": 602.3,
+   "y": 554.0
+  },
+  "rearAxle": {
+   "x": 350.5,
+   "y": 768.5
+  },
+  "frontAxle": {
+   "x": 1283.2,
+   "y": 755.3
+  },
+  "rearGround": {
+   "x": 350.5,
+   "y": 938.4
+  },
+  "frontGround": {
+   "x": 1283.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 169.8808369958604,
+  "front_R": 189.7370387226493
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r-18-roctane-2023-4466-12.png",
+ "n": 12,
+ "label": "BMW R 18 Roctane (2023)",
+ "source_url": "https://www.webbikeworld.com/wp-content/uploads/2023/11/web_bike_world_BMW_R18_Roctane_motorcycle_ride_review_014.jpg",
+ "source_page": "https://www.nc700-forum.com/threads/2023-bmw-r18-roctane-bagger-ride-review.24475/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.059,
+ "ratio": 0.9
+}

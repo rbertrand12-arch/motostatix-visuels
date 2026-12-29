@@ -1,0 +1,57 @@
+{
+ "moto_id": "0d621d4a-2e0f-4fdb-9d10-b37c89e75b56",
+ "slug": "fantic-caballero-700-scrambler-2023-0d62",
+ "file": "fantic-caballero-700-scrambler-2023-0d62--n6.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "00553a0f224289d379658adcb35b6f87cb3cc8618b3fbbbd3c47838c13a5de34",
+ "bytes": 145854,
+ "pixel_points": {
+  "peg": {
+   "x": 592.8,
+   "y": 616.6
+  },
+  "grip": {
+   "x": 899.6,
+   "y": 177.3
+  },
+  "seat": {
+   "x": 535.9,
+   "y": 322.8
+  },
+  "rearAxle": {
+   "x": 277.5,
+   "y": 643.2
+  },
+  "frontAxle": {
+   "x": 1210.2,
+   "y": 629.1
+  },
+  "rearGround": {
+   "x": 277.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1210.2,
+   "y": 941.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8368421052631579,
+  "front_fit": 0.8461538461538461,
+  "rear_R": 301.83003996237056,
+  "front_R": 312.35899484477886
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "fantic-caballero-700-scrambler-2023-0d62-06.png",
+ "n": 6,
+ "label": "Fantic Caballero 700 Scrambler (2023)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/199950/870x580/fantic-caballero-700-review-06.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/fantic/caballero-700-scrambler/2023/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.954,
+ "ratio": 0.97
+}

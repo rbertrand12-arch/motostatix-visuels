@@ -1,0 +1,57 @@
+{
+ "moto_id": "d0089d09-8533-40d8-85da-23bea9d65c71",
+ "slug": "mbp-t1002v-2023-d008",
+ "file": "mbp-t1002v-2023-d008--n9.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2a7fb0174b9fbeb56f64265f647006d71ff8c86ec1c749c36fff65302f90681b",
+ "bytes": 120258,
+ "pixel_points": {
+  "peg": {
+   "x": 633.6,
+   "y": 747.6
+  },
+  "grip": {
+   "x": 931.2,
+   "y": 321.4
+  },
+  "seat": {
+   "x": 578.4,
+   "y": 478.0
+  },
+  "rearAxle": {
+   "x": 327.8,
+   "y": 764.5
+  },
+  "frontAxle": {
+   "x": 1232.5,
+   "y": 768.6
+  },
+  "rearGround": {
+   "x": 327.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1232.5,
+   "y": 943.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.52524775441285,
+  "front_R": 174.97062474658478
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mbp-t1002v-2023-d008-09.png",
+ "n": 9,
+ "label": "MBP T1002V (2023)",
+ "source_url": "https://motociclismoonline.com.br/wp-content/uploads/2023/01/MBP-T1002V-5.jpg",
+ "source_page": "https://motociclismoonline.com.br/noticias/t1002v-a-mais-recente-moto-de-aventura-da-mbp/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.221,
+ "ratio": 0.97
+}
