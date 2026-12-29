@@ -1,0 +1,57 @@
+{
+ "moto_id": "c9365514-b2cb-47b1-9b65-405527e9b13f",
+ "slug": "tvs-rtx-300-2026-c936",
+ "file": "tvs-rtx-300-2026-c936--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "eefd25fed2dc4acdf95c9b412e5decd7ab64aeaa2f8940fd2c07c9578d9c34ad",
+ "bytes": 119420,
+ "pixel_points": {
+  "peg": {
+   "x": 515.2,
+   "y": 768.8
+  },
+  "grip": {
+   "x": 741.4,
+   "y": 444.8
+  },
+  "seat": {
+   "x": 473.2,
+   "y": 552.1
+  },
+  "rearAxle": {
+   "x": 282.7,
+   "y": 790.2
+  },
+  "frontAxle": {
+   "x": 970.5,
+   "y": 776.3
+  },
+  "rearGround": {
+   "x": 282.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 970.5,
+   "y": 943.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9347826086956522,
+  "rear_R": 154.82674716807105,
+  "front_R": 166.73649695023036
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "tvs-rtx-300-2026-c936-01.png",
+ "n": 1,
+ "label": "TVS RTX 300 (2026)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2027/701-TVS/13805-RTX_300/002-639246536100489883-tvs-rtx-300.jpg",
+ "source_page": "https://images5.1000ps.net/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.447,
+ "ratio": 0.94
+}

@@ -1,0 +1,59 @@
+{
+ "moto_id": "4fcec4fa-6029-4214-afaf-3ea631566709",
+ "slug": "sym-cruisym-400-2026-4fce",
+ "file": "sym-cruisym-400-2026-4fce--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4cd1a5e482b131029425124d7f1e9929cf09dae62ee6b87d7b4103575ffb0aca",
+ "bytes": 119124,
+ "pixel_points": {
+  "peg": {
+   "x": 890.5,
+   "y": 765.7
+  },
+  "grip": {
+   "x": 943.2,
+   "y": 362.0
+  },
+  "seat": {
+   "x": 679.9,
+   "y": 462.0
+  },
+  "rearAxle": {
+   "x": 381.6,
+   "y": 825.8
+  },
+  "frontAxle": {
+   "x": 1259.1,
+   "y": 775.7
+  },
+  "rearGround": {
+   "x": 381.6,
+   "y": 917.2
+  },
+  "frontGround": {
+   "x": 1259.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8333333333333334,
+  "front_fit": 1.0,
+  "rear_R": 91.3205222711878,
+  "front_R": 169.2770656734213
+ },
+ "warnings": [
+  "rayons de roues très différents"
+ ],
+ "flipped": false,
+ "source_file": "sym-cruisym-400-2026-4fce-01.png",
+ "n": 1,
+ "label": "SYM Cruisym 400 (2026)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2024/nouveaute/maxiscooter-sym-cruisym-400-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.166,
+ "ratio": 0.54
+}

@@ -1,0 +1,59 @@
+{
+ "moto_id": "265a9d69-1d6e-4387-bddb-df2db4f89b68",
+ "slug": "rieju-x-over-357-2026-265a",
+ "file": "rieju-x-over-357-2026-265a--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1a1f51ef64e0f1091fbb673a25794593184f023f5110419269b729256fd0ca66",
+ "bytes": 102376,
+ "pixel_points": {
+  "peg": {
+   "x": 967.8,
+   "y": 752.7
+  },
+  "grip": {
+   "x": 1010.4,
+   "y": 426.5
+  },
+  "seat": {
+   "x": 797.7,
+   "y": 525.8
+  },
+  "rearAxle": {
+   "x": 556.6,
+   "y": 793.9
+  },
+  "frontAxle": {
+   "x": 1265.6,
+   "y": 768.2
+  },
+  "rearGround": {
+   "x": 556.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1265.6,
+   "y": 924.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.19696969696969696,
+  "front_fit": 1.0,
+  "rear_R": 151.10949309482513,
+  "front_R": 155.78298257198466
+ },
+ "warnings": [
+  "roue mal détectée : vérifier axes et points bas"
+ ],
+ "flipped": false,
+ "source_file": "rieju-x-over-357-2026-265a-01.png",
+ "n": 1,
+ "label": "Rieju X-Over 357 (2026)",
+ "source_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/0b/7c/95/0b7c958dedd4855faec3593717f6399ec305efff.jpg?rule=ad-large",
+ "source_page": "https://img.leboncoin.fr/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.839,
+ "ratio": 0.97
+}

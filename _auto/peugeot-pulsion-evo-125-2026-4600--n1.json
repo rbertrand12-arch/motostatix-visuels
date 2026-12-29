@@ -1,0 +1,57 @@
+{
+ "moto_id": "4600bc68-b475-48c3-8176-b551a529be42",
+ "slug": "peugeot-pulsion-evo-125-2026-4600",
+ "file": "peugeot-pulsion-evo-125-2026-4600--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0cfcc11fd7ba3d3283f674a740d80c9d6b53cd1940f2250490bf1c49dae76b46",
+ "bytes": 83280,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 726.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 283.8
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 770.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 758.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 172.82232951541846,
+  "front_R": 186.3770220264317
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "peugeot-pulsion-evo-125-2026-4600-01.png",
+ "n": 1,
+ "label": "Peugeot Pulsion EVO 125 (2026)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2026/32-Peugeot/13258-Pulsion_EVO_125/002-638961350081600123-peugeot-pulsion-evo-125.jpg?format=webp&quality=80&width=1200&height=790&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://images5.1000ps.net/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.077,
+ "ratio": 0.93
+}

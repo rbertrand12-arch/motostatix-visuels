@@ -1,0 +1,57 @@
+{
+ "moto_id": "0e8b3408-3328-4306-97aa-2d3c30db60b8",
+ "slug": "rieju-aventura-rally-307-2026-0e8b",
+ "file": "rieju-aventura-rally-307-2026-0e8b--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "eba2040393176b43f48c1abf73c2455c3b59d70052ea870f3d0912a4ad486380",
+ "bytes": 139742,
+ "pixel_points": {
+  "peg": {
+   "x": 616.0,
+   "y": 692.9
+  },
+  "grip": {
+   "x": 913.7,
+   "y": 266.8
+  },
+  "seat": {
+   "x": 560.8,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 310.2,
+   "y": 723.8
+  },
+  "frontAxle": {
+   "x": 1214.9,
+   "y": 700.1
+  },
+  "rearGround": {
+   "x": 310.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1214.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9146341463414634,
+  "front_fit": 1.0,
+  "rear_R": 221.238936482096,
+  "front_R": 244.94310824803486
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "rieju-aventura-rally-307-2026-0e8b-01.png",
+ "n": 1,
+ "label": "Rieju Aventura Rally 307 (2026)",
+ "source_url": "https://trailadventuremag.fr/wp-content/uploads/2026/03/rieju-Aventura-307-2.jpg",
+ "source_page": "https://trailadventuremag.fr/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.98,
+ "ratio": 0.9
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "4cd282d9-7a59-438e-a20e-66dfca752b6a",
+ "slug": "sym-ttlbt-2026-4cd2",
+ "file": "sym-ttlbt-2026-4cd2--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2c96ffcb0cc25039bf174530769612ff649f9e5c3b6ce375e2b324d1c62329ed",
+ "bytes": 102546,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 741.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 299.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 772.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 788.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 164.06464351005482,
+  "front_R": 157.03330164533818
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "sym-ttlbt-2026-4cd2-01.png",
+ "n": 1,
+ "label": "SYM TTLBT (2026)",
+ "source_url": "https://www.runaway-bikes.com/IMG/png/l90.png",
+ "source_page": "https://www.runaway-bikes.com/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.245,
+ "ratio": 1.0
+}
