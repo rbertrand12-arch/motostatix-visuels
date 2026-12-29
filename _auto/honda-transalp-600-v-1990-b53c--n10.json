@@ -1,0 +1,57 @@
+{
+ "moto_id": "b53c6d1a-634b-490f-877b-cdff37ae03a1",
+ "slug": "honda-transalp-600-v-1990-b53c",
+ "file": "honda-transalp-600-v-1990-b53c--n10.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cc341e98b8992f6bac320cfaca7276fad87fab160459182dbd50297e7b26922f",
+ "bytes": 117574,
+ "pixel_points": {
+  "peg": {
+   "x": 646.1,
+   "y": 677.1
+  },
+  "grip": {
+   "x": 943.8,
+   "y": 251.0
+  },
+  "seat": {
+   "x": 590.9,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 340.3,
+   "y": 702.7
+  },
+  "frontAxle": {
+   "x": 1245.0,
+   "y": 689.4
+  },
+  "rearGround": {
+   "x": 340.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1245.0,
+   "y": 939.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6831683168316832,
+  "front_fit": 0.9842105263157894,
+  "rear_R": 242.2820010677624,
+  "front_R": 249.77525883274473
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-transalp-600-v-1990-b53c-10.png",
+ "n": 10,
+ "label": "Honda Transalp 600 V (1990)",
+ "source_url": "https://moto.zombdrive.com/images/honda-xl600v-transalp-reduced-effect-1990-4.jpg",
+ "source_page": "https://moto.zombdrive.com/honda/1990-honda-xl600v-transalp-reduced-effect.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.726,
+ "ratio": 0.97
+}

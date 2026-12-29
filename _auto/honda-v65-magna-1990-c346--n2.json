@@ -1,0 +1,57 @@
+{
+ "moto_id": "c346c44f-0b68-4e0f-9423-f7f591023137",
+ "slug": "honda-v65-magna-1990-c346",
+ "file": "honda-v65-magna-1990-c346--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6115256f3612299066d316df70dffa7a3af52bdc688bdd711306d55ecd752705",
+ "bytes": 105200,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 709.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 276.7
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 455.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 706.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 731.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9659090909090909,
+  "front_fit": 1.0,
+  "rear_R": 230.99963963963958,
+  "front_R": 213.6746666666666
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-v65-magna-1990-c346-02.png",
+ "n": 2,
+ "label": "Honda V65 Magna (1990)",
+ "source_url": "https://cdn.shopify.com/s/files/1/0215/9889/6228/files/oldbikebarn-honda-v65-magna-2_1024x1024.jpg?v=1672691362",
+ "source_page": "https://oldbikebarn.com/blogs/blog/history-of-the-honda-v65-magna",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.068,
+ "ratio": 0.93
+}

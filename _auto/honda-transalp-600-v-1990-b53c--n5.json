@@ -1,0 +1,57 @@
+{
+ "moto_id": "b53c6d1a-634b-490f-877b-cdff37ae03a1",
+ "slug": "honda-transalp-600-v-1990-b53c",
+ "file": "honda-transalp-600-v-1990-b53c--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "189cf5f8cb31d047e8d0feee0c56d04321e7b54c558f5096bf2edddc47a90ffd",
+ "bytes": 115716,
+ "pixel_points": {
+  "peg": {
+   "x": 633.8,
+   "y": 708.5
+  },
+  "grip": {
+   "x": 940.7,
+   "y": 269.2
+  },
+  "seat": {
+   "x": 576.9,
+   "y": 418.0
+  },
+  "rearAxle": {
+   "x": 318.6,
+   "y": 747.2
+  },
+  "frontAxle": {
+   "x": 1251.3,
+   "y": 708.9
+  },
+  "rearGround": {
+   "x": 318.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1251.3,
+   "y": 937.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.76233260744982,
+  "front_R": 228.0502574212034
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-transalp-600-v-1990-b53c-05.png",
+ "n": 5,
+ "label": "Honda Transalp 600 V (1990)",
+ "source_url": "https://grafnet.eu/upload/l1920/honda_xl_600v_transalp_1991_zielona_1.jpg",
+ "source_page": "https://grafnet.eu/7228,naklejki-honda-xl-600v-transalp-1990-zielona.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.044,
+ "ratio": 0.87
+}

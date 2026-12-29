@@ -1,0 +1,57 @@
+{
+ "moto_id": "20d13e53-cf0f-4094-bf35-db3760d54897",
+ "slug": "honda-vf1100-sabre-1990-20d1",
+ "file": "honda-vf1100-sabre-1990-20d1--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9f50753e8afc519466e8fcc5b33530dcaf8549a57acbaa55d33c284c99fa15f4",
+ "bytes": 131622,
+ "pixel_points": {
+  "peg": {
+   "x": 638.3,
+   "y": 759.1
+  },
+  "grip": {
+   "x": 945.2,
+   "y": 319.8
+  },
+  "seat": {
+   "x": 581.4,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 323.1,
+   "y": 778.5
+  },
+  "frontAxle": {
+   "x": 1255.8,
+   "y": 778.9
+  },
+  "rearGround": {
+   "x": 323.1,
+   "y": 939.6
+  },
+  "frontGround": {
+   "x": 1255.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7703180212014135,
+  "front_fit": 0.9504950495049505,
+  "rear_R": 161.07063079013056,
+  "front_R": 166.05219669085628
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vf1100-sabre-1990-20d1-06.png",
+ "n": 6,
+ "label": "Honda VF1100 Sabre (1990)",
+ "source_url": "https://moto.zombdrive.com/images/honda-vf1100s-sabre-v65-4.jpg",
+ "source_page": "https://moto.zombdrive.com/honda/honda-vf1100s-sabre-v65/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.859,
+ "ratio": 0.97
+}

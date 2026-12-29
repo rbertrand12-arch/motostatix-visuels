@@ -1,0 +1,43 @@
+{
+ "slug": "honda-vf-700-ch-1990-75da",
+ "id": "75da9af2-7a4d-443d-b9ea-31d5222159b8",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://i.ytimg.com/vi/wJ5BlfiqWgU/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=wJ5BlfiqWgU",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://cdn.classic-trader.com/I/images/open_graph/vehicle_ad_standard_image_17b3610c412343498ff7e8a61714fa54.jpg",
+   "page": "https://www.classic-trader.com/de/motorrad/suche/honda/vf-700-c",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 630
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.moto-data.net/media/honda/pics/honda-vf700c-super-magnanbsp-1984-1987[1].jpg",
+   "page": "https://www.moto-data.net/honda/vf-700c-magna-1984-1987",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 668
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://ireland.apollo.olxcdn.com/v1/files/x0owb81lmcu12-PL/image;s=1000x750",
+   "page": "https://www.olx.pl/d/oferta/honda-vf-700-super-magna-1987r-CID5-ID16pHU2.html",
+   "rights": "site_tiers_a_verifier",
+   "w": 1000,
+   "h": 750
+  }
+ ]
+}

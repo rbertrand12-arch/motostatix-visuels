@@ -1,0 +1,57 @@
+{
+ "moto_id": "2aa51a97-2699-434f-94dd-0f49967c4b83",
+ "slug": "honda-vf-700-c-1990-2aa5",
+ "file": "honda-vf-700-c-1990-2aa5--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8ca8ce8c9412a8a49c9d61a421e7159afe4fd5104ebd16284b431e74a8c91578",
+ "bytes": 95420,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 754.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 321.7
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 535.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 781.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 746.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 937.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 163.50004858299593,
+  "front_R": 190.75005668016192
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vf-700-c-1990-2aa5-08.png",
+ "n": 8,
+ "label": "Honda VF 700 C (1990)",
+ "source_url": "https://a.allegroimg.com/s720/118c43/7242365b4630941261d9fbb9d37d/NAKLEJKI-JUULA-DO-HONDA-VF-700-C-V45-MAGNA-1987-NIEBIESKI-PB123",
+ "source_page": "https://allegro.pl/produkt/naklejki-juula-do-honda-vf-700-c-v45-magna-1987-niebieski-pb123-20c0176c-5c45-4bdc-a7e7-21b86170a34d",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.03,
+ "ratio": 0.86
+}
