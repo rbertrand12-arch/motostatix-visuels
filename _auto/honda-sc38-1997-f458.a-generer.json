@@ -1,0 +1,28 @@
+{
+ "id": "f4585673-2635-4521-ae6a-2d5030446024",
+ "slug": "honda-sc38-1997-f458",
+ "label": "Honda SC38 (1997)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://i.ytimg.com/vi/5zWKeJv371A/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=5zWKeJv371A",
+   "ratio": 0.91,
+   "score": 3.92
+  },
+  {
+   "n": 6,
+   "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/91667253c6ef4c83c14c882acdbf0367474040a9/i-img1000x769-1659073617kyemnc159732.jpg",
+   "page": "https://auctions.yahoo.co.jp/jp/auction/k1059019577",
+   "ratio": 1.0,
+   "score": 2.251
+  },
+  {
+   "n": 1,
+   "url": "https://i.ytimg.com/vi/8RQWRKtBNc0/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=8RQWRKtBNc0",
+   "ratio": 0.97,
+   "score": 2.043
+  }
+ ]
+}

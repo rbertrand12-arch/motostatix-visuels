@@ -1,0 +1,57 @@
+{
+ "moto_id": "d064cee6-73e0-427d-8c6b-646637751fb0",
+ "slug": "yamaha-xvs1100a-drag-star-classic-2000-d064",
+ "file": "yamaha-xvs1100a-drag-star-classic-2000-d064--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "355b3f999172ab692926162a4bea2986ed372a22225a22a13dfbbf2e3848afb6",
+ "bytes": 147394,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 762.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 329.6
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 531.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 773.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 171.7028571428571,
+  "front_R": 174.5645714285714
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xvs1100a-drag-star-classic-2000-d064-04.png",
+ "n": 4,
+ "label": "Yamaha XVS1100A Drag Star Classic (2000)",
+ "source_url": "http://www.2ri.de/Images/Big/0/Yamaha_XVS1100A_Drag_Star_Classic_2003.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Yamaha/2003/XVS1100A-Drag-Star-Classic",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.265,
+ "ratio": 0.98
+}

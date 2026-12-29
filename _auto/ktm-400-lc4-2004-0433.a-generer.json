@@ -1,0 +1,28 @@
+{
+ "id": "0433cdcb-07f3-4208-ae7e-62741d11ffcc",
+ "slug": "ktm-400-lc4-2004-0433",
+ "label": "KTM 400 LC4 (2004)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://moto.zombdrive.com/images1600_/ktm-400-lc4e-3.jpg",
+   "page": "https://moto.zombdrive.com/ktm/ktm-400-lc4-e/",
+   "ratio": 0.76,
+   "score": 2.152
+  },
+  {
+   "n": 2,
+   "url": "https://moto.zombdrive.com/images1600_/ktm-400-lc4e-4.jpg",
+   "page": "https://moto.zombdrive.com/ktm/ktm-400-lc4-e/",
+   "ratio": 0.97,
+   "score": 1.52
+  },
+  {
+   "n": 4,
+   "url": "https://moto.zombdrive.com/images/ktm-400-lc4-lse-2.jpg",
+   "page": "https://moto.zombdrive.com/ktm/ktm-400-lc4-lse/",
+   "ratio": 0.97,
+   "score": 0.983
+  }
+ ]
+}

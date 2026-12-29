@@ -1,0 +1,43 @@
+{
+ "slug": "ktm-400-lc4-2004-0433",
+ "id": "0433cdcb-07f3-4208-ae7e-62741d11ffcc",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://moto.zombdrive.com/images1600_/ktm-400-lc4e-3.jpg",
+   "page": "https://moto.zombdrive.com/ktm/ktm-400-lc4-e/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://moto.zombdrive.com/images1600_/ktm-400-lc4e-4.jpg",
+   "page": "https://moto.zombdrive.com/ktm/ktm-400-lc4-e/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://i.servimg.com/u/f62/18/46/55/35/4f3d9910.jpg",
+   "page": "https://www.terre-bitume.org/t7622-ma-nouvelle-moto-une-ktm-400-lc4",
+   "rights": "site_tiers_a_verifier",
+   "w": 800,
+   "h": 600
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://moto.zombdrive.com/images/ktm-400-lc4-lse-2.jpg",
+   "page": "https://moto.zombdrive.com/ktm/ktm-400-lc4-lse/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 960
+  }
+ ]
+}
