@@ -1,0 +1,57 @@
+{
+ "moto_id": "295115e1-4afc-498a-9d94-aba97b0ed458",
+ "slug": "mv-agusta-lxp-orioli-2024-2951",
+ "file": "mv-agusta-lxp-orioli-2024-2951--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ca7c393577bc7925578b97354e7d347a8a0657a8ac58789bf4b1de6438726329",
+ "bytes": 164054,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 693.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 240.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 714.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 714.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8142292490118577,
+  "front_fit": 0.9310344827586207,
+  "rear_R": 223.27438667339726,
+  "front_R": 231.04045229681975
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "mv-agusta-lxp-orioli-2024-2951-08.png",
+ "n": 8,
+ "label": "MV Agusta LXP Orioli (2024)",
+ "source_url": "https://www.mcnews.com.au/wp-content/uploads/2023/11/2024-MV-Agusta-LXP-Orioli-42.jpg",
+ "source_page": "https://www.mcnews.com.au/2024-mv-agusta-lxp-orioli-limited-edition/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.897,
+ "ratio": 0.97
+}

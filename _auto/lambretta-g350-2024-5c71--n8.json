@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c7140c1-d947-4e02-a4c8-8016f87a1aed",
+ "slug": "lambretta-g350-2024-5c71",
+ "file": "lambretta-g350-2024-5c71--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3ab54f7ff7f15692133663be9d0c97077f940a16ea34590a787c5253fc83be3f",
+ "bytes": 102000,
+ "pixel_points": {
+  "peg": {
+   "x": 883.0,
+   "y": 731.8
+  },
+  "grip": {
+   "x": 939.0,
+   "y": 302.8
+  },
+  "seat": {
+   "x": 659.2,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 342.1,
+   "y": 771.0
+  },
+  "frontAxle": {
+   "x": 1274.8,
+   "y": 767.3
+  },
+  "rearGround": {
+   "x": 342.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1274.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9271844660194175,
+  "rear_R": 173.96345188038518,
+  "front_R": 177.74526605169788
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "lambretta-g350-2024-5c71-08.png",
+ "n": 8,
+ "label": "Lambretta G350 (2024)",
+ "source_url": "https://www.peeragomotorbike.com/wp-content/uploads/2024/04/lambretta-G350-series2-white-1536x1052.png",
+ "source_page": "https://www.peeragomotorbike.com/เปิดสีใหม่-lambretta-g350-series-2-2024/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.132,
+ "ratio": 0.98
+}

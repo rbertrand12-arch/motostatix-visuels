@@ -1,0 +1,57 @@
+{
+ "moto_id": "cea76fa1-efb0-49a1-be3c-c392197d9d0f",
+ "slug": "lambretta-x125-2024-cea7",
+ "file": "lambretta-x125-2024-cea7--n13.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1e97b5a7beca3d2a99c39ede3821a373c3dcd622a995990f4f50a2f0a1161311",
+ "bytes": 82198,
+ "pixel_points": {
+  "peg": {
+   "x": 869.7,
+   "y": 746.9
+  },
+  "grip": {
+   "x": 925.6,
+   "y": 317.8
+  },
+  "seat": {
+   "x": 645.8,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 328.7,
+   "y": 778.3
+  },
+  "frontAxle": {
+   "x": 1261.4,
+   "y": 790.0
+  },
+  "rearGround": {
+   "x": 328.7,
+   "y": 942.1
+  },
+  "frontGround": {
+   "x": 1261.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 163.73239974921628,
+  "front_R": 154.96102119122256
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "lambretta-x125-2024-cea7-13.png",
+ "n": 13,
+ "label": "Lambretta X125 (2024)",
+ "source_url": "https://lambretta.com.vn/wp-content/uploads/2025/08/Lambretta-X125-White-sh.webp",
+ "source_page": "https://lambretta.com.vn/lambretta-x-series/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.169,
+ "ratio": 0.95
+}

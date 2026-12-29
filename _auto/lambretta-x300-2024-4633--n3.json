@@ -1,0 +1,57 @@
+{
+ "moto_id": "46338c6c-f6d6-46d5-9370-8795407b30fc",
+ "slug": "lambretta-x300-2024-4633",
+ "file": "lambretta-x300-2024-4633--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6dff1c40afa84313fe551434486752e32fb8f67a012c33a76bc25ef29ff5f719",
+ "bytes": 104468,
+ "pixel_points": {
+  "peg": {
+   "x": 860.8,
+   "y": 749.1
+  },
+  "grip": {
+   "x": 916.8,
+   "y": 320.0
+  },
+  "seat": {
+   "x": 637.0,
+   "y": 411.0
+  },
+  "rearAxle": {
+   "x": 319.8,
+   "y": 791.4
+  },
+  "frontAxle": {
+   "x": 1252.5,
+   "y": 781.4
+  },
+  "rearGround": {
+   "x": 319.8,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1252.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 152.72115649122804,
+  "front_R": 163.62981052631574
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "lambretta-x300-2024-4633-03.png",
+ "n": 3,
+ "label": "Lambretta X300 (2024)",
+ "source_url": "https://vertigomoto.com/wp-content/uploads/2024/07/lambretta-X300-Thumbnail-silver.jpg",
+ "source_page": "https://vertigomoto.com/listings/lambretta-x300/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.162,
+ "ratio": 0.93
+}

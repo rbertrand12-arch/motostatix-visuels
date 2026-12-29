@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c7140c1-d947-4e02-a4c8-8016f87a1aed",
+ "slug": "lambretta-g350-2024-5c71",
+ "file": "lambretta-g350-2024-5c71--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1d495c9dadd5303e04163b28050d676f3aa900dda640fab83cef0b675b2e3ea3",
+ "bytes": 95968,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 739.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 296.8
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 397.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 784.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 160.58238696537674,
+  "front_R": 172.3323177189409
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "lambretta-g350-2024-5c71-04.png",
+ "n": 4,
+ "label": "Lambretta G350 (2024)",
+ "source_url": "https://imgcdn.zigwheels.my/large/gallery/exterior/169/2322/lambretta-g350-right-side-viewfull-image-117741.jpg",
+ "source_page": "https://www.zigwheels.my/new-motorcycles/lambretta/g350",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.109,
+ "ratio": 0.93
+}

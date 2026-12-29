@@ -1,0 +1,57 @@
+{
+ "moto_id": "46338c6c-f6d6-46d5-9370-8795407b30fc",
+ "slug": "lambretta-x300-2024-4633",
+ "file": "lambretta-x300-2024-4633--n6.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2c95629d108d5f7f4550ec64e52db1a38064c5aa8b68db04d69dbe77a08bd5b7",
+ "bytes": 98122,
+ "pixel_points": {
+  "peg": {
+   "x": 872.4,
+   "y": 730.5
+  },
+  "grip": {
+   "x": 928.4,
+   "y": 301.5
+  },
+  "seat": {
+   "x": 648.6,
+   "y": 405.0
+  },
+  "rearAxle": {
+   "x": 331.5,
+   "y": 763.6
+  },
+  "frontAxle": {
+   "x": 1264.2,
+   "y": 772.1
+  },
+  "rearGround": {
+   "x": 331.5,
+   "y": 941.3
+  },
+  "frontGround": {
+   "x": 1264.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.77118579634464,
+  "front_R": 172.90074234986943
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "lambretta-x300-2024-4633-06.png",
+ "n": 6,
+ "label": "Lambretta X300 (2024)",
+ "source_url": "https://lambretta.co.th/wp-content/uploads/2023/11/X300-SR-Chorme-2-2048x1151.jpg",
+ "source_page": "https://lambretta.co.th/x300sr-2024-monochrome/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.138,
+ "ratio": 0.97
+}

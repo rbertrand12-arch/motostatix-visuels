@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c7140c1-d947-4e02-a4c8-8016f87a1aed",
+ "slug": "lambretta-g350-2024-5c71",
+ "file": "lambretta-g350-2024-5c71--n12.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1bdb803354ef8700680fa25515420e06851a65a704d53a743c7d6fb2a5af0cfd",
+ "bytes": 112500,
+ "pixel_points": {
+  "peg": {
+   "x": 883.5,
+   "y": 730.6
+  },
+  "grip": {
+   "x": 939.4,
+   "y": 301.6
+  },
+  "seat": {
+   "x": 659.6,
+   "y": 412.0
+  },
+  "rearAxle": {
+   "x": 342.5,
+   "y": 768.8
+  },
+  "frontAxle": {
+   "x": 1275.2,
+   "y": 767.0
+  },
+  "rearGround": {
+   "x": 342.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1275.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.8888888888888888,
+  "rear_R": 176.18485343719567,
+  "front_R": 178.0011921324245
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "lambretta-g350-2024-5c71-12.png",
+ "n": 12,
+ "label": "Lambretta G350 (2024)",
+ "source_url": "https://www.bigbike.in.th/images/upload/topics/8525/Lambretta/lambretta-g350-series-ii-2024-11.png",
+ "source_page": "https://www.bigbike.in.th/topic/lambretta-g350-series-ii",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.091,
+ "ratio": 0.99
+}

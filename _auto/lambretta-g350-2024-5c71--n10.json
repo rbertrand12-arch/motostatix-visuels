@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c7140c1-d947-4e02-a4c8-8016f87a1aed",
+ "slug": "lambretta-g350-2024-5c71",
+ "file": "lambretta-g350-2024-5c71--n10.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2eb15667df3cffbe4abef11b08354c2aa7a75272911ad0c15b3c4849e3c4030f",
+ "bytes": 92796,
+ "pixel_points": {
+  "peg": {
+   "x": 883.6,
+   "y": 720.4
+  },
+  "grip": {
+   "x": 939.6,
+   "y": 291.4
+  },
+  "seat": {
+   "x": 659.8,
+   "y": 412.0
+  },
+  "rearAxle": {
+   "x": 342.7,
+   "y": 755.5
+  },
+  "frontAxle": {
+   "x": 1275.4,
+   "y": 760.0
+  },
+  "rearGround": {
+   "x": 342.7,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1275.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9385964912280702,
+  "front_fit": 0.8266666666666667,
+  "rear_R": 188.62372713660668,
+  "front_R": 184.996347768595
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "lambretta-g350-2024-5c71-10.png",
+ "n": 10,
+ "label": "Lambretta G350 (2024)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2025/89-Lambretta/12896-G350_Series_II/005-638726157469238309-lambretta-g350-series-ii.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-lambretta-g350-series-ii-2025-vs-lambretta-v200-special-2024-459413",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.978,
+ "ratio": 0.98
+}

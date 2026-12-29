@@ -1,0 +1,57 @@
+{
+ "moto_id": "59221a85-9cb8-4e1f-9855-b5737c4fc664",
+ "slug": "sym-maxsym-gt-2024-5922",
+ "file": "sym-maxsym-gt-2024-5922--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e3c89ecd855be9018b02894bae21524d52f5b7c3c81397c0bd749ba44a4a4f88",
+ "bytes": 90346,
+ "pixel_points": {
+  "peg": {
+   "x": 878.8,
+   "y": 757.7
+  },
+  "grip": {
+   "x": 933.1,
+   "y": 341.6
+  },
+  "seat": {
+   "x": 661.7,
+   "y": 478.0
+  },
+  "rearAxle": {
+   "x": 354.1,
+   "y": 795.6
+  },
+  "frontAxle": {
+   "x": 1258.8,
+   "y": 792.2
+  },
+  "rearGround": {
+   "x": 354.1,
+   "y": 943.9
+  },
+  "frontGround": {
+   "x": 1258.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 148.2577496670391,
+  "front_R": 152.75040874785844
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "sym-maxsym-gt-2024-5922-03.png",
+ "n": 3,
+ "label": "SYM Maxsym GT (2024)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/13/56/89/58/sym-maxsym-gt-400-2024-estudio-1.jpeg",
+ "source_page": "https://www.motociclismo.es/fotos-sym-maxsym-400-gt-2024_71245_113.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.103,
+ "ratio": 0.93
+}

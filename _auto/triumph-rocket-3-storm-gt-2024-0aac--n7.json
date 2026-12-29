@@ -1,0 +1,57 @@
+{
+ "moto_id": "0aac6233-551c-42b2-be39-94db3f012ebd",
+ "slug": "triumph-rocket-3-storm-gt-2024-0aac",
+ "file": "triumph-rocket-3-storm-gt-2024-0aac--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2e502aded6fea7e34af09f32493b2c3ec94fc442a1b0bdc809c7a1c51289e411",
+ "bytes": 118474,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 755.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 323.0
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 511.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 764.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 176.76722424242422,
+  "front_R": 180.65221818181814
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-rocket-3-storm-gt-2024-0aac-07.png",
+ "n": 7,
+ "label": "Triumph Rocket 3 Storm GT (2024)",
+ "source_url": "https://cdn-0.totalmotorcycle.com/wp-content/uploads/2024/04/2024-Triumph-Rocket-3-Storm-GT2.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2024/2024-triumph-rocket3-storm-gt",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.22,
+ "ratio": 0.98
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "ac1195d6-6637-4cb3-905b-2cf815b2c61f",
+ "slug": "voge-ds900x-2024-ac11",
+ "file": "voge-ds900x-2024-ac11--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "31b5ae0220383f2196a1d2c2e2d80e00a8b2f3155ea82f023e2520da7f652f78",
+ "bytes": 116726,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 716.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 263.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 755.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 718.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.04918205804745,
+  "front_R": 226.64173087071234
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "voge-ds900x-2024-ac11-01.png",
+ "n": 1,
+ "label": "Voge DS900X (2024)",
+ "source_url": "https://www.throttlecraze.com/wp-content/uploads/2025/07/voge-ds900x-2024-2025-throttlecraze.com-2_throttlecraze.com_.webp",
+ "source_page": "https://www.throttlecraze.com/manufacturers/voge/voge-ds900x-2024-2025-specifications/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.922,
+ "ratio": 0.79
+}

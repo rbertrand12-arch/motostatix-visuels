@@ -1,0 +1,57 @@
+{
+ "moto_id": "46338c6c-f6d6-46d5-9370-8795407b30fc",
+ "slug": "lambretta-x300-2024-4633",
+ "file": "lambretta-x300-2024-4633--n11.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8e522c7fbd921d8605b5ba8846cc539a09e2c81ff6128570f887193d1d53901e",
+ "bytes": 107948,
+ "pixel_points": {
+  "peg": {
+   "x": 871.0,
+   "y": 726.0
+  },
+  "grip": {
+   "x": 926.9,
+   "y": 297.0
+  },
+  "seat": {
+   "x": 647.1,
+   "y": 404.5
+  },
+  "rearAxle": {
+   "x": 330.0,
+   "y": 751.4
+  },
+  "frontAxle": {
+   "x": 1262.7,
+   "y": 775.3
+  },
+  "rearGround": {
+   "x": 330.0,
+   "y": 941.3
+  },
+  "frontGround": {
+   "x": 1262.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.94970194760253,
+  "front_R": 169.663811448344
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "lambretta-x300-2024-4633-11.png",
+ "n": 11,
+ "label": "Lambretta X300 (2024)",
+ "source_url": "https://motoaddictgroup.com/wp-content/uploads/2023/11/lambretta-X300SR-2024-Gemma-white.png",
+ "source_page": "https://motoaddictgroup.com/lambretta-x300-sr-2024-monochrome-collection/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.085,
+ "ratio": 0.89
+}

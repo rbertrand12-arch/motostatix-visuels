@@ -1,0 +1,57 @@
+{
+ "moto_id": "cea76fa1-efb0-49a1-be3c-c392197d9d0f",
+ "slug": "lambretta-x125-2024-cea7",
+ "file": "lambretta-x125-2024-cea7--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "447c01f56cc0119477829184b437962fda45f4e84061841bb67ae208f7d53718",
+ "bytes": 104094,
+ "pixel_points": {
+  "peg": {
+   "x": 868.9,
+   "y": 719.7
+  },
+  "grip": {
+   "x": 924.9,
+   "y": 290.7
+  },
+  "seat": {
+   "x": 645.0,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 327.9,
+   "y": 749.0
+  },
+  "frontAxle": {
+   "x": 1260.6,
+   "y": 765.1
+  },
+  "rearGround": {
+   "x": 327.9,
+   "y": 941.4
+  },
+  "frontGround": {
+   "x": 1260.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9663865546218487,
+  "front_fit": 0.8693693693693694,
+  "rear_R": 192.41740469914038,
+  "front_R": 179.9459062464183
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "lambretta-x125-2024-cea7-01.png",
+ "n": 1,
+ "label": "Lambretta X125 (2024)",
+ "source_url": "https://www.motofichas.com/images/phocagallery/Lambretta/X125-2024/10-lambretta-x125-2024-estudio-azul-01.jpg",
+ "source_page": "https://www.motofichas.com/marcas/lambretta/x125",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.976,
+ "ratio": 0.94
+}

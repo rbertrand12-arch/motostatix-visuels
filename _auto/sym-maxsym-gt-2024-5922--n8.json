@@ -1,0 +1,57 @@
+{
+ "moto_id": "59221a85-9cb8-4e1f-9855-b5737c4fc664",
+ "slug": "sym-maxsym-gt-2024-5922",
+ "file": "sym-maxsym-gt-2024-5922--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b282fa951b76a714f0c7945845d927e6171ee447157753acb46ae4537fe5a32b",
+ "bytes": 87470,
+ "pixel_points": {
+  "peg": {
+   "x": 878.7,
+   "y": 756.1
+  },
+  "grip": {
+   "x": 933.0,
+   "y": 339.9
+  },
+  "seat": {
+   "x": 661.5,
+   "y": 478.0
+  },
+  "rearAxle": {
+   "x": 353.9,
+   "y": 797.8
+  },
+  "frontAxle": {
+   "x": 1258.7,
+   "y": 786.8
+  },
+  "rearGround": {
+   "x": 353.9,
+   "y": 944.0
+  },
+  "frontGround": {
+   "x": 1258.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 146.19540284493632,
+  "front_R": 158.21146335273932
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "sym-maxsym-gt-2024-5922-08.png",
+ "n": 8,
+ "label": "SYM Maxsym GT (2024)",
+ "source_url": "https://soymotero.net/wp-content/uploads/2024/07/SYM-scooter-MAXSYM-GT-perfil-3-4-izquierdo-gris.png",
+ "source_page": "https://soymotero.net/motos/sym/maxsym-gt-400-2024/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.124,
+ "ratio": 0.92
+}

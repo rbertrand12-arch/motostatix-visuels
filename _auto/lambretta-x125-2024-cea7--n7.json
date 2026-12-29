@@ -1,0 +1,57 @@
+{
+ "moto_id": "cea76fa1-efb0-49a1-be3c-c392197d9d0f",
+ "slug": "lambretta-x125-2024-cea7",
+ "file": "lambretta-x125-2024-cea7--n7.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "469fb7529e303d6d83b4c0dea3ca755bba5d2f1be707123520498b7186bcc8e0",
+ "bytes": 68690,
+ "pixel_points": {
+  "peg": {
+   "x": 870.4,
+   "y": 749.0
+  },
+  "grip": {
+   "x": 926.3,
+   "y": 320.0
+  },
+  "seat": {
+   "x": 646.5,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 329.4,
+   "y": 782.5
+  },
+  "frontAxle": {
+   "x": 1262.1,
+   "y": 790.2
+  },
+  "rearGround": {
+   "x": 329.4,
+   "y": 942.4
+  },
+  "frontGround": {
+   "x": 1262.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 159.96341643153525,
+  "front_R": 154.80330622406638
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "lambretta-x125-2024-cea7-07.png",
+ "n": 7,
+ "label": "Lambretta X125 (2024)",
+ "source_url": "https://www.motosan.es/wp-content/uploads/2024/12/Lambretta-Mediano-1024x519.jpg",
+ "source_page": "https://www.motosan.es/motos/lambretta-x125-el-equilibrio-perfecto-entre-lo-clasico-y-lo-moderno/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.113,
+ "ratio": 0.97
+}

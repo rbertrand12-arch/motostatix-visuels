@@ -1,0 +1,57 @@
+{
+ "moto_id": "59221a85-9cb8-4e1f-9855-b5737c4fc664",
+ "slug": "sym-maxsym-gt-2024-5922",
+ "file": "sym-maxsym-gt-2024-5922--n11.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c19243d242a233e3dae0a154732d7b8dfc7704d70e1d7f9a800e9fc9b79bdad7",
+ "bytes": 99352,
+ "pixel_points": {
+  "peg": {
+   "x": 874.4,
+   "y": 744.7
+  },
+  "grip": {
+   "x": 930.4,
+   "y": 315.7
+  },
+  "seat": {
+   "x": 650.6,
+   "y": 483.0
+  },
+  "rearAxle": {
+   "x": 333.5,
+   "y": 783.6
+  },
+  "frontAxle": {
+   "x": 1266.2,
+   "y": 780.5
+  },
+  "rearGround": {
+   "x": 333.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1266.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 161.39725737104823,
+  "front_R": 164.50105078202992
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "sym-maxsym-gt-2024-5922-11.png",
+ "n": 11,
+ "label": "SYM Maxsym GT (2024)",
+ "source_url": "https://autos.yahoo.com.tw/p/r/w1200/bike-trim/April2024/6f353fba652efbf13aa8643cd9efe8a9.png",
+ "source_page": "https://autos.yahoo.com.tw/new-bikes/trim/sym-maxsym-gt-2024-tcs/video",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.157,
+ "ratio": 0.96
+}

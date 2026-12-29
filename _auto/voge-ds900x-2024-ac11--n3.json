@@ -1,0 +1,57 @@
+{
+ "moto_id": "ac1195d6-6637-4cb3-905b-2cf815b2c61f",
+ "slug": "voge-ds900x-2024-ac11",
+ "file": "voge-ds900x-2024-ac11--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4255a2bc1d985d179fb982e3696795e66f315639cba7a0777fa8268f7067623c",
+ "bytes": 152382,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 743.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 290.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 784.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 160.25599999999997,
+  "front_R": 202.6767058823529
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-ds900x-2024-ac11-03.png",
+ "n": 3,
+ "label": "Voge DS900X (2024)",
+ "source_url": "https://imgcdn.zigwheels.my/large/gallery/exterior/185/2583/voge-ds900x-right-side-viewfull-image-556138.jpg",
+ "source_page": "https://www.zigwheels.my/new-motorcycles/voge/ds900x",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.881,
+ "ratio": 0.79
+}

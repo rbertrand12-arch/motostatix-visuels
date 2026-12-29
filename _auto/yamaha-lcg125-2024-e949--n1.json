@@ -1,0 +1,57 @@
+{
+ "moto_id": "e9495400-e41e-49f7-bada-631a7e9e632f",
+ "slug": "yamaha-lcg125-2024-e949",
+ "file": "yamaha-lcg125-2024-e949--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fedac8fe7cfa014b1f4fe509877aa5b84799b19af04b48ac17ee2a779525febe",
+ "bytes": 89666,
+ "pixel_points": {
+  "peg": {
+   "x": 879.7,
+   "y": 776.2
+  },
+  "grip": {
+   "x": 932.3,
+   "y": 372.5
+  },
+  "seat": {
+   "x": 669.0,
+   "y": 495.4
+  },
+  "rearAxle": {
+   "x": 370.7,
+   "y": 809.1
+  },
+  "frontAxle": {
+   "x": 1248.2,
+   "y": 813.6
+  },
+  "rearGround": {
+   "x": 370.7,
+   "y": 940.5
+  },
+  "frontGround": {
+   "x": 1248.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 131.44847527500252,
+  "front_R": 131.44847527500252
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-lcg125-2024-e949-01.png",
+ "n": 1,
+ "label": "Yamaha LCG125 (2024)",
+ "source_url": "https://www.capitalmoto.com/wp-content/uploads/2025/04/2024-Yamaha-LCG125-EU-Midnight_Black-Studio-006-03.jpg",
+ "source_page": "https://www.capitalmoto.com/product/new-bikes/urban-mobility/rayzr/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.065,
+ "ratio": 0.96
+}
