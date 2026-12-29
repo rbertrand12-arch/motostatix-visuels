@@ -1,0 +1,57 @@
+{
+ "moto_id": "f90088dc-8aca-4a39-871d-3891967ccaaf",
+ "slug": "honda-xl650v-transalp-2000-f900",
+ "file": "honda-xl650v-transalp-2000-f900--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ec745efe92d8b47fa60d2170d61c0cb4a56efafbbc65bf630e35ed29fdb32ba3",
+ "bytes": 128108,
+ "pixel_points": {
+  "peg": {
+   "x": 632.5,
+   "y": 728.3
+  },
+  "grip": {
+   "x": 939.3,
+   "y": 289.0
+  },
+  "seat": {
+   "x": 575.6,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 317.2,
+   "y": 762.8
+  },
+  "frontAxle": {
+   "x": 1249.9,
+   "y": 732.9
+  },
+  "rearGround": {
+   "x": 317.2,
+   "y": 938.1
+  },
+  "frontGround": {
+   "x": 1249.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.23963886279353,
+  "front_R": 212.1321944128553
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xl650v-transalp-2000-f900-06.png",
+ "n": 6,
+ "label": "Honda XL650V TRANSALP (2000)",
+ "source_url": "https://amcn.com.au/wp-content/uploads/2022/11/Transalp_05_Pearl-Breezy-Blue_Sparkling-Silver-Metallic_Side_de.jpg",
+ "source_page": "https://amcn.com.au/editorial/2003-2008-honda-xl650v-transalp/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.875,
+ "ratio": 0.83
+}

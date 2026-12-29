@@ -1,0 +1,57 @@
+{
+ "moto_id": "f90088dc-8aca-4a39-871d-3891967ccaaf",
+ "slug": "honda-xl650v-transalp-2000-f900",
+ "file": "honda-xl650v-transalp-2000-f900--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d09920745d33e50698377574b666c483cae50b4a48289021082e67e2a10a8c18",
+ "bytes": 108558,
+ "pixel_points": {
+  "peg": {
+   "x": 638.3,
+   "y": 733.9
+  },
+  "grip": {
+   "x": 936.0,
+   "y": 307.7
+  },
+  "seat": {
+   "x": 583.1,
+   "y": 436.5
+  },
+  "rearAxle": {
+   "x": 332.5,
+   "y": 753.8
+  },
+  "frontAxle": {
+   "x": 1237.3,
+   "y": 751.9
+  },
+  "rearGround": {
+   "x": 332.5,
+   "y": 939.2
+  },
+  "frontGround": {
+   "x": 1237.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.38331985144075,
+  "front_R": 193.10762484525077
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xl650v-transalp-2000-f900-08.png",
+ "n": 8,
+ "label": "Honda XL650V TRANSALP (2000)",
+ "source_url": "https://transalpistifolli.com/wp-content/uploads/2021/10/rossa-1.jpg?w=768",
+ "source_page": "https://transalpistifolli.com/6-serie-honda-transalp-xl650v-2000-2004/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.176,
+ "ratio": 0.96
+}

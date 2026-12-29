@@ -1,0 +1,57 @@
+{
+ "moto_id": "bfa32517-6e93-47cc-9998-96e2d7ae1b1d",
+ "slug": "kawasaki-vn1500-classic-tourer-fi-2000-bfa3",
+ "file": "kawasaki-vn1500-classic-tourer-fi-2000-bfa3--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "90332acc6f57b80136920b914f0f6a62fe1e4f8998847366167b2df6650de9cf",
+ "bytes": 154424,
+ "pixel_points": {
+  "peg": {
+   "x": 935.0,
+   "y": 767.5
+  },
+  "grip": {
+   "x": 953.7,
+   "y": 347.8
+  },
+  "seat": {
+   "x": 608.6,
+   "y": 542.0
+  },
+  "rearAxle": {
+   "x": 356.8,
+   "y": 783.9
+  },
+  "frontAxle": {
+   "x": 1289.5,
+   "y": 769.8
+  },
+  "rearGround": {
+   "x": 356.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1289.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 161.10098618181814,
+  "front_R": 175.2326516363636
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn1500-classic-tourer-fi-2000-bfa3-08.png",
+ "n": 8,
+ "label": "Kawasaki VN1500 Classic Tourer FI (2000)",
+ "source_url": "http://www.2ri.de/Images/Big/0/Kawasaki_VN1500_Classic_Tourer_Fi_2001_73206.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Kawasaki/2001/VN1500-Classic-Tourer-Fi",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.171,
+ "ratio": 0.92
+}

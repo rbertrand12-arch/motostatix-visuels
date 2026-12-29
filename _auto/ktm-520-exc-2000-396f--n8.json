@@ -1,0 +1,57 @@
+{
+ "moto_id": "396f71ec-d93e-402c-aab2-7f4338341b8b",
+ "slug": "ktm-520-exc-2000-396f",
+ "file": "ktm-520-exc-2000-396f--n8.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0c91a2f70ea9c58c6c8508b91930736871eaf1d073e8ffc2be545af77a9fb01f",
+ "bytes": 116720,
+ "pixel_points": {
+  "peg": {
+   "x": 661.7,
+   "y": 734.2
+  },
+  "grip": {
+   "x": 933.4,
+   "y": 345.3
+  },
+  "seat": {
+   "x": 611.4,
+   "y": 408.0
+  },
+  "rearAxle": {
+   "x": 382.6,
+   "y": 751.6
+  },
+  "frontAxle": {
+   "x": 1208.3,
+   "y": 751.5
+  },
+  "rearGround": {
+   "x": 382.6,
+   "y": 939.3
+  },
+  "frontGround": {
+   "x": 1208.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9311926605504587,
+  "front_fit": 0.7941176470588235,
+  "rear_R": 187.7030179871688,
+  "front_R": 193.50826596615343
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-520-exc-2000-396f-08.png",
+ "n": 8,
+ "label": "KTM 520 EXC (2000)",
+ "source_url": "https://moto.zombdrive.com/images1280_/ktm-520-exc-racing-2000-7.jpg",
+ "source_page": "https://moto.zombdrive.com/ktm/2000-ktm-520-exc-racing.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.288,
+ "ratio": 0.97
+}

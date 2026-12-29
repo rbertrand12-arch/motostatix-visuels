@@ -1,0 +1,57 @@
+{
+ "moto_id": "c34f11a0-59c4-4d57-a6c2-a1712c83ba5b",
+ "slug": "ktm-250-exc-2000-c34f",
+ "file": "ktm-250-exc-2000-c34f--n13.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2ffc773651e83571bfc3aa0cf63fdb9375c5011a94a5e0cba8a5d99a91e1dc99",
+ "bytes": 130062,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 657.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 204.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 328.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 674.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 681.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 268.55868329177054,
+  "front_R": 263.7629925187032
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-250-exc-2000-c34f-13.png",
+ "n": 13,
+ "label": "KTM 250 EXC (2000)",
+ "source_url": "https://imgcdn.zigwheels.ph/large/gallery/exterior/75/2054/ktm-250-exc-tpi-six-days-right-side-viewfull-image-328371.jpg",
+ "source_page": "https://www.carmudi.com.ph/new-motorcycles/ktm/250-exc-tpi-six-days/images/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.147,
+ "ratio": 0.98
+}

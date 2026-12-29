@@ -1,0 +1,57 @@
+{
+ "moto_id": "c34f11a0-59c4-4d57-a6c2-a1712c83ba5b",
+ "slug": "ktm-250-exc-2000-c34f",
+ "file": "ktm-250-exc-2000-c34f--n2.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d72ba1ab7d0c464a59103070f0d6a3f33e5711ea7dc65c5ede29bda409998cde",
+ "bytes": 116820,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 695.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 242.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 315.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 697.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 733.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9411764705882353,
+  "front_fit": 1.0,
+  "rear_R": 247.36610788381736,
+  "front_R": 211.45812448132776
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-250-exc-2000-c34f-02.png",
+ "n": 2,
+ "label": "KTM 250 EXC (2000)",
+ "source_url": "https://cdn-img.moto.it/images/38045873/HOR_STD/2000x/590640_my25-ktm-250-exc-six-days-eu-90-left_exc-six-days_03_studio_risultato.jpg?quality=75&format=webp&width=800",
+ "source_page": "https://www.moto.it/listino/ktm/250-exc/250-exc-six-days-2025/oOADg2",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.961,
+ "ratio": 0.85
+}

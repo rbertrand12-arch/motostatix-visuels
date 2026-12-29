@@ -1,0 +1,57 @@
+{
+ "moto_id": "f90088dc-8aca-4a39-871d-3891967ccaaf",
+ "slug": "honda-xl650v-transalp-2000-f900",
+ "file": "honda-xl650v-transalp-2000-f900--n7.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "81100a632e50f8537d532834593dc2f35fc1c188204289d2eb198378aae15f80",
+ "bytes": 116838,
+ "pixel_points": {
+  "peg": {
+   "x": 635.9,
+   "y": 736.5
+  },
+  "grip": {
+   "x": 933.6,
+   "y": 310.3
+  },
+  "seat": {
+   "x": 580.7,
+   "y": 436.0
+  },
+  "rearAxle": {
+   "x": 330.1,
+   "y": 767.9
+  },
+  "frontAxle": {
+   "x": 1234.8,
+   "y": 743.0
+  },
+  "rearGround": {
+   "x": 330.1,
+   "y": 943.3
+  },
+  "frontGround": {
+   "x": 1234.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.47882447282703,
+  "front_R": 201.96619420457452
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-xl650v-transalp-2000-f900-07.png",
+ "n": 7,
+ "label": "Honda XL650V TRANSALP (2000)",
+ "source_url": "https://www.pipewerx.co.uk/_webedit/shop-images/2896-1.jpg",
+ "source_page": "https://www.pipewerx.co.uk/webshop/honda/transalp-xl650v-2000-2008/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.069,
+ "ratio": 0.87
+}

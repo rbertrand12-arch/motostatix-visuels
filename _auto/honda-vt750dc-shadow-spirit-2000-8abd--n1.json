@@ -1,0 +1,57 @@
+{
+ "moto_id": "8abdd005-303d-4c44-8e2e-6379aa6a7c2d",
+ "slug": "honda-vt750dc-shadow-spirit-2000-8abd",
+ "file": "honda-vt750dc-shadow-spirit-2000-8abd--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "13aa8844a7371a23746c254492bc548435f8d355ec4491488b1eef2b4fa7b955",
+ "bytes": 103460,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 739.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 306.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 564.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 754.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 743.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.141215932914,
+  "front_R": 201.57987421383643
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vt750dc-shadow-spirit-2000-8abd-01.png",
+ "n": 1,
+ "label": "Honda VT750DC Shadow Spirit (2000)",
+ "source_url": "https://moto.zombdrive.com/images1280_/honda-vt750dc-shadow-spirit-5.jpg",
+ "source_page": "https://moto.zombdrive.com/honda/honda-vt750dc-shadow-spirit/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.131,
+ "ratio": 0.93
+}

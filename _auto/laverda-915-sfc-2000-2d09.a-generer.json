@@ -1,0 +1,28 @@
+{
+ "id": "2d096392-31e5-480c-a502-5e573f21aa07",
+ "slug": "laverda-915-sfc-2000-2d09",
+ "label": "Laverda 915 SFC (2000)",
+ "refs": [
+  {
+   "n": 6,
+   "url": "https://www.lerepairedesmotards.com/img/essais/laverda/laverda-915-sfc-circuit-courbe_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/essais/motos/laverda-915-sfc.php",
+   "ratio": 0.97,
+   "score": 3.379
+  },
+  {
+   "n": 3,
+   "url": "https://www.lerepairedesmotards.com/img/essais/laverda/silencieux-laverda-915-sfc_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/essais/motos/laverda-915-sfc.php",
+   "ratio": 0.97,
+   "score": 3.359
+  },
+  {
+   "n": 8,
+   "url": "http://www.lerepairedesmotards.com/img/essais/laverda/laverda-915-sfc-essai_hd.jpg",
+   "page": "https://www.lerepairedesmotards.com/essais/motos/laverda-915-sfc.php",
+   "ratio": 1.0,
+   "score": 3.303
+  }
+ ]
+}

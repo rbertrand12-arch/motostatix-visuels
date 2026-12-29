@@ -1,0 +1,57 @@
+{
+ "moto_id": "8bc0d47f-02fa-4251-95e1-42361e4c909f",
+ "slug": "kawasaki-vn-1500-classic-fi-2000-8bc0",
+ "file": "kawasaki-vn-1500-classic-fi-2000-8bc0--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9dd1880766935597a61a5a562abcaebd16e99388e488efbb6eda14df24103211",
+ "bytes": 151396,
+ "pixel_points": {
+  "peg": {
+   "x": 936.9,
+   "y": 749.6
+  },
+  "grip": {
+   "x": 955.5,
+   "y": 329.9
+  },
+  "seat": {
+   "x": 610.5,
+   "y": 550.5
+  },
+  "rearAxle": {
+   "x": 358.6,
+   "y": 764.1
+  },
+  "frontAxle": {
+   "x": 1291.3,
+   "y": 753.8
+  },
+  "rearGround": {
+   "x": 358.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1291.3,
+   "y": 941.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 180.92695808471453,
+  "front_R": 187.79760206261508
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn-1500-classic-fi-2000-8bc0-01.png",
+ "n": 1,
+ "label": "Kawasaki VN 1500 Classic FI (2000)",
+ "source_url": "https://moto.zombdrive.com/images1280_/kawasaki-vn1500-classic-fi-2000-6.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/2000-kawasaki-vn1500-classic-fi.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.21,
+ "ratio": 0.96
+}

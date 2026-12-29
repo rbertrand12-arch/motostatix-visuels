@@ -1,0 +1,57 @@
+{
+ "moto_id": "6642892f-0620-4505-a5e1-a86a31203490",
+ "slug": "ktm-300-exc-2000-6642",
+ "file": "ktm-300-exc-2000-6642--n9.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "309fd9679de9bd2ed969eb1a9230a3dc770ecdbdd44310f448f67fec2cbac087",
+ "bytes": 130512,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 711.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 258.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 324.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 737.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 726.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.683405940594,
+  "front_R": 218.96364356435637
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-300-exc-2000-6642-09.png",
+ "n": 9,
+ "label": "KTM 300 EXC (2000)",
+ "source_url": "https://imgcdn.zigwheels.ph/large/gallery/exterior/75/2052/ktm-300-exc-tpi-six-days-right-side-viewfull-image-939459.jpg",
+ "source_page": "https://www.zigwheels.ph/new-motorcycles/ktm/300-exc-tpi-six-days/images",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.077,
+ "ratio": 0.93
+}
