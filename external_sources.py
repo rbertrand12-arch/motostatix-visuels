@@ -2,7 +2,7 @@
 motonomics.com (simulateur, photos de profil sans pilote) et motorcycle-specs.net.
 Usage : python3 external_sources.py requests/lotNN.json   (réécrit le fichier sur place)
 Les modèles pour lesquels rien n'est trouvé sont retirés de la demande."""
-import json, re, sys, time, unicodedata
+import html, json, re, sys, time, unicodedata
 import requests
 
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
@@ -277,16 +277,78 @@ def bikez_images(brand, model, year, n=4):
     return out[:n]
 
 
+# ---------- Recherche d'images (Bing Images) ----------
+_BAD = re.compile(r"alamy|shutterstock|istock|gettyimages|dreamstime|depositphotos|123rf|ebay|aliexpress|amazon|etsy|pinterest|pinimg|"
+                  r"poster|toy|diecast|maisto|lego|sticker|decal|manual|helmet|casque|exhaust-only|spare|parts|wallpaper|vector|drawing|blueprint", re.I)
+_SIDE = re.compile(r"profil|side|seiten|lateral|laterale|rechts|right|studio|rhs", re.I)
+_BLOCK = [0]
+
+
+def _bing(q, lang):
+    if _BLOCK[0] >= 4:
+        return []
+    try:
+        r = S.get("https://www.bing.com/images/search", params={"q": q, "form": "HDRSC2", "first": 1,
+                  "qft": "+filterui:imagesize-large+filterui:aspect-wide"},
+                  headers={"Accept-Language": lang}, timeout=30)
+    except Exception as e:
+        print("bing", e, flush=True); return []
+    out = []
+    for m in re.findall(r'class="iusc"[^>]*? m="([^"]+)"', r.text):
+        try:
+            j = json.loads(html.unescape(m))
+        except Exception:
+            continue
+        if j.get("murl"):
+            out.append((j["murl"], j.get("purl", ""), re.sub(r"[\ue000\ue001]", "", j.get("t", ""))))
+    if not out:
+        _BLOCK[0] += 1
+        print("bing vide", r.status_code, len(r.text), flush=True)
+    else:
+        _BLOCK[0] = 0
+    time.sleep(1.5)
+    return out
+
+
+def bing_images(brand, model, year, n=9):
+    nm = norm(model)
+    want = digits(model)
+    words = [t for t in nm.split() if not t.isdigit() and len(t) >= 2]
+    qs = [(f"{brand} {model} {year} side view studio", "en-US,en"), (f"{brand} {model} {year} profil droit moto", "fr-FR,fr"),
+          (f"{brand} {model} {year} Seitenansicht", "de-DE,de")]
+    res = {}
+    for q, lang in qs:
+        for rank, (u, pg, t) in enumerate(_bing(q, lang)[:35]):
+            txt = f"{t} {requests.utils.unquote(u)} {requests.utils.unquote(pg)}"
+            if _BAD.search(txt) or u in res:
+                continue
+            c = compact(txt)
+            if compact(brand)[:5] not in c:
+                continue
+            # le nom complet doit figurer d'un seul tenant, sinon tous ses mots et nombres
+            full = compact(model) in c
+            if not full and not (all(d in c for d in want) and all(w in c for w in words)):
+                continue
+            ys = [int(y) for y in re.findall(r"(?<!\d)(19[5-9]\d|20[0-2]\d)(?!\d)", f"{t} {u}")]
+            near = min((abs(y - year) for y in ys), default=None) if year else None
+            if near is not None and near > 3:
+                continue
+            res[u] = (2 * full + 2 * bool(_SIDE.search(f"{t} {u}")) + (2 if near == 0 else 1 if near == 1 else 0) - rank / 20, u, pg)
+    top = sorted(res.values(), reverse=True)[:n]
+    print("bing", brand, model, year, len(res), flush=True)
+    return [{"url": u, "page": pg} for _, u, pg in top]
+
+
 def main(path):
     items = json.load(open(path))
-    if not any(it.get("ext") or it.get("commons") or it.get("wiki") or it.get("bikez") for it in items):
+    if not any(it.get("ext") or it.get("commons") or it.get("wiki") or it.get("bikez") or it.get("bing") for it in items):
         return
     kept = []
     for it in items:
-        if not (it.get("ext") or it.get("commons") or it.get("wiki") or it.get("bikez")):
+        if not (it.get("ext") or it.get("commons") or it.get("wiki") or it.get("bikez") or it.get("bing")):
             kept.append(it); continue
         b, m, y = it["brand"], it.get("search_model", it["model"]), int(it.get("year") or 0)
-        ims = bikez_images(b, m, y) if it.get("bikez") else wiki_images(b, m, y) if it.get("wiki") else commons_images(b, m, y) if it.get("commons") else mn_images(b, m, y) + ms_images(b, m, y)
+        ims = bing_images(b, m, y) if it.get("bing") else bikez_images(b, m, y) if it.get("bikez") else wiki_images(b, m, y) if it.get("wiki") else commons_images(b, m, y) if it.get("commons") else mn_images(b, m, y) + ms_images(b, m, y)
         print(it["slug"], len(ims), [i["url"].rsplit("/", 1)[-1] for i in ims], flush=True)
         if ims:
             it["images"] = ims
