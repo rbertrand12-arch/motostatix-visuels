@@ -1,0 +1,38 @@
+[
+ {
+  "id": "5903b654-9133-5506-a32a-69ca57dca95d",
+  "slug": "morbidelli-t802xr-2027-5903",
+  "brand": "Morbidelli",
+  "model": "T802XR",
+  "year": 2027,
+  "category": "Trail",
+  "images": [
+   {
+    "url": "https://trailadventuremag.fr/wp-content/uploads/2026/11/morbidelli-t802xr-profil-2027.jpg",
+    "page": "https://trailadventuremag.fr/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "ce341f26-1df5-53e3-8e51-b4a84b065659",
+  "slug": "moto-morini-camel-2027-ce34",
+  "brand": "Moto Morini",
+  "model": "Camel",
+  "year": 2027,
+  "category": "Trail",
+  "images": [
+   {
+    "url": "https://acidmoto.ch/site/wp-content/uploads/2026/11/2027-Moto-Morini-Camel-5.jpg",
+    "page": "https://acidmoto.ch/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ }
+]
