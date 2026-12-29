@@ -1,0 +1,57 @@
+{
+ "moto_id": "ea6ee8e5-f221-4ad3-95be-c9909330b762",
+ "slug": "kawasaki-klr-250-1990-ea6e",
+ "file": "kawasaki-klr-250-1990-ea6e--n4.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "395d424f0c56752194c048f7624357a0fe9b2b07d077dfc0abe00c5e46edf056",
+ "bytes": 118250,
+ "pixel_points": {
+  "peg": {
+   "x": 629.7,
+   "y": 710.2
+  },
+  "grip": {
+   "x": 927.4,
+   "y": 284.1
+  },
+  "seat": {
+   "x": 574.5,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 323.9,
+   "y": 739.2
+  },
+  "frontAxle": {
+   "x": 1228.7,
+   "y": 719.2
+  },
+  "rearGround": {
+   "x": 323.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1228.7,
+   "y": 938.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.84209830752292,
+  "front_R": 219.1222336822018
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-klr-250-1990-ea6e-04.png",
+ "n": 4,
+ "label": "Kawasaki KLR 250 (1990)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery/Kawasaki KLR250 97.jpg",
+ "source_page": "https://reviewmotors.co/1990-kawasaki-klr-250-specs/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.135,
+ "ratio": 0.94
+}

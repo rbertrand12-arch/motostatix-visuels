@@ -1,0 +1,57 @@
+{
+ "moto_id": "9d89b6b8-0e06-4dcd-a2c3-86f4f968c7ae",
+ "slug": "kawasaki-gpz-500-1990-9d89",
+ "file": "kawasaki-gpz-500-1990-9d89--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "def6f9c06019000999252da10c54c7e0cbccdf6cfb6f75768af0c487bf30a951",
+ "bytes": 192390,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 719.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 266.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 424.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 735.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.11378147762744,
+  "front_R": 202.11266597294482
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-gpz-500-1990-9d89-03.png",
+ "n": 3,
+ "label": "Kawasaki GPZ 500 (1990)",
+ "source_url": "https://moto.zombdrive.com/images1600_/kawasaki-gpz500s-reduced-effect-1990-8.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/1990-kawasaki-gpz500s-reduced-effect.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.216,
+ "ratio": 0.99
+}

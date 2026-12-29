@@ -1,0 +1,57 @@
+{
+ "moto_id": "ea6ee8e5-f221-4ad3-95be-c9909330b762",
+ "slug": "kawasaki-klr-250-1990-ea6e",
+ "file": "kawasaki-klr-250-1990-ea6e--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cf7acc51cfb052de70819ec3c02e27163f651f6be25182350ef91411078b29b0",
+ "bytes": 110600,
+ "pixel_points": {
+  "peg": {
+   "x": 635.1,
+   "y": 726.4
+  },
+  "grip": {
+   "x": 923.8,
+   "y": 313.1
+  },
+  "seat": {
+   "x": 581.6,
+   "y": 418.0
+  },
+  "rearAxle": {
+   "x": 338.5,
+   "y": 753.0
+  },
+  "frontAxle": {
+   "x": 1216.0,
+   "y": 736.7
+  },
+  "rearGround": {
+   "x": 338.5,
+   "y": 942.4
+  },
+  "frontGround": {
+   "x": 1216.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8223140495867769,
+  "front_fit": 0.9812734082397003,
+  "rear_R": 189.37219034836681,
+  "front_R": 208.3094093832035
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-klr-250-1990-ea6e-01.png",
+ "n": 1,
+ "label": "Kawasaki KLR 250 (1990)",
+ "source_url": "https://moto.zombdrive.com/images1600_/kawasaki-klr250-1990-11.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/1990-kawasaki-klr250.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.874,
+ "ratio": 0.91
+}

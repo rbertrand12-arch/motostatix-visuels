@@ -1,0 +1,57 @@
+{
+ "moto_id": "a90e8487-824b-4f4e-bb82-b8836dd0bb52",
+ "slug": "kawasaki-kl-600-b-1990-a90e",
+ "file": "kawasaki-kl-600-b-1990-a90e--n7.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6f51bdee81ed686f5abb93708d23532c0ebc71b7ffc90f0f5a01d1d0c99e6305",
+ "bytes": 103404,
+ "pixel_points": {
+  "peg": {
+   "x": 677.3,
+   "y": 740.6
+  },
+  "grip": {
+   "x": 940.8,
+   "y": 363.3
+  },
+  "seat": {
+   "x": 628.4,
+   "y": 436.0
+  },
+  "rearAxle": {
+   "x": 406.6,
+   "y": 764.6
+  },
+  "frontAxle": {
+   "x": 1207.5,
+   "y": 750.2
+  },
+  "rearGround": {
+   "x": 406.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1207.5,
+   "y": 936.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6604477611940298,
+  "front_fit": 0.8540540540540541,
+  "rear_R": 180.40078999783094,
+  "front_R": 185.98019587405253
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-kl-600-b-1990-a90e-07.png",
+ "n": 7,
+ "label": "Kawasaki KL 600 B (1990)",
+ "source_url": "https://moto.zombdrive.com/images1600_/kawasaki-klr600e-1990-8.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/1990-kawasaki-klr600e.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.599,
+ "ratio": 0.97
+}
