@@ -1,0 +1,57 @@
+{
+ "moto_id": "7cdd4535-3dd3-4dcd-a742-61dc0453dd8b",
+ "slug": "kawasaki-w650-1999-7cdd",
+ "file": "kawasaki-w650-1999-7cdd--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "69901553d3f49565856baa6282d79b441629a62c99e806903a6ad680b7c3886b",
+ "bytes": 123322,
+ "pixel_points": {
+  "peg": {
+   "x": 652.3,
+   "y": 724.7
+  },
+  "grip": {
+   "x": 950.0,
+   "y": 298.5
+  },
+  "seat": {
+   "x": 597.1,
+   "y": 441.0
+  },
+  "rearAxle": {
+   "x": 346.5,
+   "y": 753.5
+  },
+  "frontAxle": {
+   "x": 1251.2,
+   "y": 733.8
+  },
+  "rearGround": {
+   "x": 346.5,
+   "y": 939.6
+  },
+  "frontGround": {
+   "x": 1251.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.13206553827888,
+  "front_R": 211.18830512997027
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-w650-1999-7cdd-02.png",
+ "n": 2,
+ "label": "Kawasaki W650 (1999)",
+ "source_url": "https://www.bike-urious.com/wp-content/uploads/Kawasaki-W650-Right-Side.jpg",
+ "source_page": "https://www.bike-urious.com/2000-kawasaki-w650/kawasaki-w650-right-side/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.079,
+ "ratio": 0.88
+}

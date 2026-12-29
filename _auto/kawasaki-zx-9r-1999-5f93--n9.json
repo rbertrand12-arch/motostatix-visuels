@@ -1,0 +1,57 @@
+{
+ "moto_id": "5f93a696-d7c0-47c4-aa66-7b555fbdeb8f",
+ "slug": "kawasaki-zx-9r-1999-5f93",
+ "file": "kawasaki-zx-9r-1999-5f93--n9.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "805315c3b5d2e592913c995a63c9b4c26127e7ddda892355a65985a8cdc44e9e",
+ "bytes": 126356,
+ "pixel_points": {
+  "peg": {
+   "x": 680.9,
+   "y": 748.9
+  },
+  "grip": {
+   "x": 952.6,
+   "y": 360.0
+  },
+  "seat": {
+   "x": 630.5,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 401.8,
+   "y": 746.4
+  },
+  "frontAxle": {
+   "x": 1227.5,
+   "y": 786.1
+  },
+  "rearGround": {
+   "x": 401.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1227.5,
+   "y": 937.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 198.58193365451538,
+  "front_R": 150.92226957743168
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-zx-9r-1999-5f93-09.png",
+ "n": 9,
+ "label": "Kawasaki ZX-9R (1999)",
+ "source_url": "https://www.baltmoto.ru/wp-content/uploads/2018/06/Без-названия.jpg",
+ "source_page": "https://www.baltmoto.ru/kawasaki-zx-9r-ninja-1999-goda-v-nalichii.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.281,
+ "ratio": 0.76
+}

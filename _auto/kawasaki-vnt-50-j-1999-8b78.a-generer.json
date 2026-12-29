@@ -1,0 +1,28 @@
+{
+ "id": "8b780a3d-4caa-447c-b5f8-b17d07ebecde",
+ "slug": "kawasaki-vnt-50-j-1999-8b78",
+ "label": "Kawasaki VNT 50 J (1999)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://i.ytimg.com/vi/hMtvFb_Oq5I/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=hMtvFb_Oq5I",
+   "ratio": 0.3,
+   "score": 1.328
+  },
+  {
+   "n": 1,
+   "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0103/user/35d15b9cfea50c9106ff3c09bbe1b71c0f0daf6a333011ce4340150bbe9a4bae/i-img1200x900-17429885909655dgpdlu3901.jpg",
+   "page": "https://auctions.yahoo.co.jp/jp/auction/m1178533285",
+   "ratio": 0.97,
+   "score": 0.83
+  },
+  {
+   "n": 2,
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02e7309d-51eb-4834-80cc-e689383fb9c5?rule=$_59.JPG",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/kawasaki-vn-15-1500-vnt-50-a-b-ersatzteile-se-schlachtfest-teile/1873328933-306-3125",
+   "ratio": 0.97,
+   "score": -2.918
+  }
+ ]
+}

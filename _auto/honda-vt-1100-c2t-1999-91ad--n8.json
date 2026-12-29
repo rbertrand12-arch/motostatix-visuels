@@ -1,0 +1,57 @@
+{
+ "moto_id": "91ad82dd-f319-4133-964d-9900ff152447",
+ "slug": "honda-vt-1100-c2t-1999-91ad",
+ "file": "honda-vt-1100-c2t-1999-91ad--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d83f206c6f4a2b87bf4a413ee4ca66c04ef1e4c501a22027285620e1b7126d7c",
+ "bytes": 153138,
+ "pixel_points": {
+  "peg": {
+   "x": 918.4,
+   "y": 723.8
+  },
+  "grip": {
+   "x": 937.1,
+   "y": 304.1
+  },
+  "seat": {
+   "x": 592.0,
+   "y": 528.5
+  },
+  "rearAxle": {
+   "x": 340.2,
+   "y": 740.7
+  },
+  "frontAxle": {
+   "x": 1272.9,
+   "y": 725.5
+  },
+  "rearGround": {
+   "x": 340.2,
+   "y": 936.8
+  },
+  "frontGround": {
+   "x": 1272.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9082125603864735,
+  "rear_R": 196.11002072590736,
+  "front_R": 219.45645176470583
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vt-1100-c2t-1999-91ad-08.png",
+ "n": 8,
+ "label": "Honda VT 1100 C2T (1999)",
+ "source_url": "https://www.motoplanete.com/galerie/Galerie_de_fonds_d_ecran/HONDA/VT_1100_C2_Shadow/1998_vt1100c2_01.jpg",
+ "source_page": "https://www.motoplanete.com/galerie/Galerie_de_fonds_d_ecran/HONDA/VT_1100_C2_Shadow/photos.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.93,
+ "ratio": 0.89
+}

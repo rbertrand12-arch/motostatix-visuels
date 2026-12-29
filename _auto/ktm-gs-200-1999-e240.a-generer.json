@@ -1,0 +1,28 @@
+{
+ "id": "e240d7fe-2b07-4119-b056-a1436675721c",
+ "slug": "ktm-gs-200-1999-e240",
+ "label": "KTM GS 200 (1999)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://cdn-img.moto.it/images/33585979/1200x1200/image.jpg",
+   "page": "https://www.moto.it/moto-epoca/ktm/9244691",
+   "ratio": 0.86,
+   "score": 3.097
+  },
+  {
+   "n": 2,
+   "url": "https://assets.carandclassic.com/uploads/cars/ktm/C1808516/1999-ktm-125-gs-674115f392749.jpg?ar=16:9&auto=&fit=crop&h=1200&ixlib=php-4.1.0&q=80&w=1200&s=f3cdde5eb91a9478492381fd338277f2",
+   "page": "https://www.carandclassic.com/de/anzeigen/la/C1808516",
+   "ratio": 0.38,
+   "score": 2.948
+  },
+  {
+   "n": 4,
+   "url": "https://m1.secondhandapp.at/2.0/601545563336885680aa75c5",
+   "page": "https://www.shpock.com/de-de/i/YBVFVPHTzk-XH0sP/ktm-gs-250-ma",
+   "ratio": 0.97,
+   "score": 2.414
+  }
+ ]
+}

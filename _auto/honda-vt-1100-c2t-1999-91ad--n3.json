@@ -1,0 +1,57 @@
+{
+ "moto_id": "91ad82dd-f319-4133-964d-9900ff152447",
+ "slug": "honda-vt-1100-c2t-1999-91ad",
+ "file": "honda-vt-1100-c2t-1999-91ad--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ffe2954745b9b09e2ba08210372b3f45d1de2d0a934ee04ca8759087803cf2d9",
+ "bytes": 127216,
+ "pixel_points": {
+  "peg": {
+   "x": 918.0,
+   "y": 733.9
+  },
+  "grip": {
+   "x": 936.7,
+   "y": 314.2
+  },
+  "seat": {
+   "x": 591.6,
+   "y": 535.0
+  },
+  "rearAxle": {
+   "x": 339.8,
+   "y": 747.7
+  },
+  "frontAxle": {
+   "x": 1272.5,
+   "y": 738.7
+  },
+  "rearGround": {
+   "x": 339.8,
+   "y": 940.5
+  },
+  "frontGround": {
+   "x": 1272.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.8157046153846,
+  "front_R": 206.26796307692305
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vt-1100-c2t-1999-91ad-03.png",
+ "n": 3,
+ "label": "Honda VT 1100 C2T (1999)",
+ "source_url": "https://fiche-technique-moto.com/wp-content/uploads/2026/02/Honda VT 1100 C2 Shadow 1999.webp",
+ "source_page": "https://fiche-technique-moto.com/honda-vt-1100-c2-shadow-1999/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.573,
+ "ratio": 0.93
+}

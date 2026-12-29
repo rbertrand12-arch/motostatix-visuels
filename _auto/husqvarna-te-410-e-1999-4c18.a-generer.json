@@ -1,0 +1,28 @@
+{
+ "id": "4c1863ae-90ad-4c08-82fe-46238d54b37c",
+ "slug": "husqvarna-te-410-e-1999-4c18",
+ "label": "Husqvarna TE 410 E (1999)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://live.staticflickr.com/3953/15528992016_79085a637c_b.jpg",
+   "page": "https://www.flickr.com/photos/tblazier/15528992016",
+   "ratio": 0.69,
+   "score": 3.471
+  },
+  {
+   "n": 1,
+   "url": "https://www.njuskalo.hr/image-xlsize/enduro-cross-motori/husqvarna-te-410-e-410-cm3-slika-8156875.jpg",
+   "page": "https://www.njuskalo.hr/enduro-cross-motori/husqvarna-te-410-e-410-cm3-oglas-3252845",
+   "ratio": 0.88,
+   "score": 3.238
+  },
+  {
+   "n": 3,
+   "url": "https://moto.zombdrive.com/images1280_/husqvarna-te-410-enduro-1998-6.jpg",
+   "page": "https://moto.zombdrive.com/husqvarna/1998-husqvarna-te-410-enduro.html",
+   "ratio": 0.47,
+   "score": 2.202
+  }
+ ]
+}

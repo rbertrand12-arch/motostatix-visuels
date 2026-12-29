@@ -1,0 +1,57 @@
+{
+ "moto_id": "7cdd4535-3dd3-4dcd-a742-61dc0453dd8b",
+ "slug": "kawasaki-w650-1999-7cdd",
+ "file": "kawasaki-w650-1999-7cdd--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b5ebb88dcd21fc68c118af5d2a1df78eb9cdcce9934f31d0a6ea35e3704241f9",
+ "bytes": 158596,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 707.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 254.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 409.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 731.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 722.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 213.51650629163578,
+  "front_R": 216.36339304219092
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-w650-1999-7cdd-05.png",
+ "n": 5,
+ "label": "Kawasaki W650 (1999)",
+ "source_url": "https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2019/08/01/d3e5f06dd0c7d9126515a8133f591843a83563fe_xlarge.jpg",
+ "source_page": "https://www.autoby.jp/_ct/17291926/album/16785284/image/16838544",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.185,
+ "ratio": 0.99
+}
