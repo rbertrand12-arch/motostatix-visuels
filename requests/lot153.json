@@ -1,0 +1,92 @@
+[
+ {
+  "id": "1641bb54-17e0-5c4a-9d8c-ae66935e7ff2",
+  "slug": "ktm-1390-super-duke-gt-2027-1641",
+  "brand": "KTM",
+  "model": "1390 Super Duke GT",
+  "year": 2027,
+  "category": "Sport-GT",
+  "images": [
+   {
+    "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-1390-super-duke-gt-gtevo-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+    "page": "https://azwecdnepstoragewebsiteuploads.azureedge.net/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "c97d8729-3a23-5feb-a887-874ff604d5e2",
+  "slug": "hero-xpulse-450-2027-c97d",
+  "brand": "Hero",
+  "model": "Xpulse 450",
+  "year": 2027,
+  "category": "Trail",
+  "images": [
+   {
+    "url": "https://trailadventuremag.fr/wp-content/uploads/2026/11/HERO-XPULSE-450-1-1024x690.jpg",
+    "page": "https://trailadventuremag.fr/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "e77b796d-a3ac-5a05-b7dc-cbbb48815025",
+  "slug": "kymco-cv-x45-2027-e77b",
+  "brand": "Kymco",
+  "model": "CV-X45",
+  "year": 2027,
+  "category": "Scooter",
+  "images": [
+   {
+    "url": "https://www.lerepairedesmotards.com/img/actu/2026/nouveaute/scooter-kymco-cv-x45-profil_hd.jpg",
+    "page": "https://www.lerepairedesmotards.com/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "b84f590a-4471-589b-a839-f2c615a65043",
+  "slug": "kymco-x-town-s-350-2027-b84f",
+  "brand": "Kymco",
+  "model": "X-Town S 350",
+  "year": 2027,
+  "category": "Scooter",
+  "images": [
+   {
+    "url": "https://en.kymco-club.com/graphics/gallery/full/530-imported-image.jpg",
+    "page": "https://en.kymco-club.com/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "7f16885b-98c6-5ed8-91dd-b88356cd9bed",
+  "slug": "morbidelli-t802x-2027-7f16",
+  "brand": "Morbidelli",
+  "model": "T802X",
+  "year": 2027,
+  "category": "Trail routier",
+  "images": [
+   {
+    "url": "https://trailadventuremag.fr/wp-content/uploads/2026/11/morbidelli-t802x-profil-2027.jpg",
+    "page": "https://trailadventuremag.fr/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ }
+]
