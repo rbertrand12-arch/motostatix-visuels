@@ -1,0 +1,57 @@
+{
+ "moto_id": "96b3d3ea-27cb-4841-aeb5-ab6d09006f7e",
+ "slug": "ducati-multistrada-1200-s-touring-d-air-2014-96b3",
+ "file": "ducati-multistrada-1200-s-touring-d-air-2014-96b3--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "71978a7350153ff5ba74287669bb3d8c20816d1658f51b83cc5a7d77333c7606",
+ "bytes": 109262,
+ "pixel_points": {
+  "peg": {
+   "x": 637.9,
+   "y": 734.3
+  },
+  "grip": {
+   "x": 935.5,
+   "y": 308.2
+  },
+  "seat": {
+   "x": 582.7,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 332.1,
+   "y": 751.0
+  },
+  "frontAxle": {
+   "x": 1236.8,
+   "y": 755.6
+  },
+  "rearGround": {
+   "x": 332.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1236.8,
+   "y": 938.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.9899800423739,
+  "front_R": 182.44295742080405
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-multistrada-1200-s-touring-d-air-2014-96b3-05.png",
+ "n": 5,
+ "label": "Ducati Multistrada 1200 S Touring D-Air (2014)",
+ "source_url": "https://www.gpone.com/sites/default/files/images/2014/article/gallery/04/omnimoto/ducati-multistrada-1200-s-touring-d-air-2-1617646424.jpg",
+ "source_page": "https://www.gpone.com/it/2014/04/16/moto-news/ducati-multistrada-1200-s-touring-dair.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.075,
+ "ratio": 0.94
+}

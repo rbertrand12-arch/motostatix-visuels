@@ -1,0 +1,57 @@
+{
+ "moto_id": "40cce8c6-539f-4e3a-837b-82aa54addba8",
+ "slug": "bmw-c-evolution-2014-40cc",
+ "file": "bmw-c-evolution-2014-40cc--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "95c12b2b107555460c9b4b6a2ca636bbb24cc55481bd18d95fbcbb5007a6ba7d",
+ "bytes": 90422,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 745.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 303.1
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 460.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 781.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 785.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 163.14502651113463,
+  "front_R": 159.06640084835627
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-c-evolution-2014-40cc-09.png",
+ "n": 9,
+ "label": "BMW C Evolution (2014)",
+ "source_url": "https://www.bmw-motorrad-bilder.de/mb/albums/C_Evolution_2014/BMW_MAXI_Scooter_C_evolution_2017_59.jpg",
+ "source_page": "https://www.bmw-motorrad-bilder.de/mb/displayimage.php?album=97&pid=44471",
+ "rights": "site_constructeur",
+ "mirrored": true,
+ "score": 4.205,
+ "ratio": 0.98
+}

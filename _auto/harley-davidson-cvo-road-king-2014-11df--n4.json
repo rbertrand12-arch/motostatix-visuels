@@ -1,0 +1,57 @@
+{
+ "moto_id": "11df4dde-a001-455a-8a9f-b6b80b03dcc5",
+ "slug": "harley-davidson-cvo-road-king-2014-11df",
+ "file": "harley-davidson-cvo-road-king-2014-11df--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "37d74d381c20355eba2809b0b5cf81df9bae8baf05538a192314dae50b5b5f43",
+ "bytes": 134564,
+ "pixel_points": {
+  "peg": {
+   "x": 932.0,
+   "y": 762.1
+  },
+  "grip": {
+   "x": 950.7,
+   "y": 342.3
+  },
+  "seat": {
+   "x": 605.6,
+   "y": 543.0
+  },
+  "rearAxle": {
+   "x": 353.7,
+   "y": 769.0
+  },
+  "frontAxle": {
+   "x": 1286.4,
+   "y": 773.8
+  },
+  "rearGround": {
+   "x": 353.7,
+   "y": 943.4
+  },
+  "frontGround": {
+   "x": 1286.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.42512789610387,
+  "front_R": 171.19503293506492
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-cvo-road-king-2014-11df-04.png",
+ "n": 4,
+ "label": "Harley-Davidson CVO Road King (2014)",
+ "source_url": "https://redbook.pxcrush.net/redbookbikes/bike/spec/HARL0674.jpg?height=600&padcolor=ffffff&aspect=FitWithin&width=900",
+ "source_page": "https://www.redbook.com.au/bikes/details/2014-harley-davidson-cvo-road-king-flhrse/SPOT-ITM-382152/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.253,
+ "ratio": 0.98
+}

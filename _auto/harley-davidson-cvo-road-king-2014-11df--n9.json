@@ -1,0 +1,57 @@
+{
+ "moto_id": "11df4dde-a001-455a-8a9f-b6b80b03dcc5",
+ "slug": "harley-davidson-cvo-road-king-2014-11df",
+ "file": "harley-davidson-cvo-road-king-2014-11df--n9.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f31e83ea0ba56dc766d13256160bd92630ccaf3857953dc197663b91a5556045",
+ "bytes": 122388,
+ "pixel_points": {
+  "peg": {
+   "x": 934.9,
+   "y": 767.3
+  },
+  "grip": {
+   "x": 953.6,
+   "y": 347.6
+  },
+  "seat": {
+   "x": 608.5,
+   "y": 546.0
+  },
+  "rearAxle": {
+   "x": 356.7,
+   "y": 776.6
+  },
+  "frontAxle": {
+   "x": 1289.3,
+   "y": 776.6
+  },
+  "rearGround": {
+   "x": 356.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1289.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 168.3624881230769,
+  "front_R": 168.3624881230769
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-cvo-road-king-2014-11df-09.png",
+ "n": 9,
+ "label": "Harley-Davidson CVO Road King (2014)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/news/gallery/2014-harley-davidson-cvo-road-king-looks-smashing-photo-gallery_3.jpg",
+ "source_page": "https://www.autoevolution.com/news/2014-harley-davidson-cvo-road-king-looks-smashing-photo-gallery-68420.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.237,
+ "ratio": 1.0
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "bmw-c-evolution-2014-40cc",
+ "id": "40cce8c6-539f-4e3a-837b-82aa54addba8",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://www.motofichas.com/images/phocagallery/BMW_Motorrad/C-Evolution/bmw-c-evolution-estudio-1-lateral-izdo.jpg",
+   "page": "https://www.motofichas.com/marcas/bmw/c-evolution",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 906
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.motofichas.com/images/phocagallery/BMW_Motorrad/C-Evolution/bmw-c-evolution-estudio-alta-lateral-izdo.jpg",
+   "page": "https://www.motofichas.com/comparativa/yamaha/tmax/bmw/c-evolution",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 900
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://www.motofichas.com/images/phocagallery/BMW_Motorrad/C-Evolution/bmw-c-evolution-f-street-lateral-dcho.jpg",
+   "page": "https://www.motofichas.com/comparativa/yamaha/tmax/bmw/c-evolution",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 964
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://www.motofichas.com/images/phocagallery/BMW_Motorrad/C-Evolution/bmw-c-evolution-estudio-lateral-dcho.jpg",
+   "page": "https://www.motofichas.com/comparativa/yamaha/tmax/bmw/c-evolution",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 900
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://mediapool.bmwgroup.com/cache/P9/201404/P90148698/P90148698-the-new-bmw-c-evolution-on-location-barcelona-04-2014-2250px.jpg",
+   "page": "https://www.press.bmwgroup.com/austria/photo/detail/P90148698/der-neue-bmw-c-evolution-on-location-barcelona-04/2014",
+   "rights": "presse_constructeur_editorial",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 6,
+   "file": "06.jpg",
+   "url": "https://immagini.insella.it/sites/default/files/styles/1240w_fallback/public/prove_lettori_anteprima/2015/06/sdc10201.jpg",
+   "page": "https://www.insella.it/prova_lettori/bmw-c-evolution-131181",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "n": 7,
+   "file": "07.jpg",
+   "url": "https://mediapool.bmwgroup.com/cache/P9/201404/P90148666/P90148666-the-new-bmw-c-evolution-on-location-barcelona-04-2014-2250px.jpg",
+   "page": "https://www.press.bmwgroup.com/global/photo/detail/P90148666/der-neue-bmw-c-evolution-on-location-barcelona-04/2014",
+   "rights": "presse_constructeur_editorial",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 8,
+   "file": "08.jpg",
+   "url": "https://mediapool.bmwgroup.com/cache/P9/201404/P90148704/P90148704-the-new-bmw-c-evolution-on-location-barcelona-04-2014-2250px.jpg",
+   "page": "https://www.press.bmwgroup.com/global/photo/detail/P90148704/der-neue-bmw-c-evolution-on-location-barcelona-04/2014",
+   "rights": "presse_constructeur_editorial",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "n": 9,
+   "file": "09.jpg",
+   "url": "https://www.bmw-motorrad-bilder.de/mb/albums/C_Evolution_2014/BMW_MAXI_Scooter_C_evolution_2017_59.jpg",
+   "page": "https://www.bmw-motorrad-bilder.de/mb/displayimage.php?album=97&pid=44471",
+   "rights": "site_constructeur",
+   "w": 800,
+   "h": 600
+  }
+ ]
+}

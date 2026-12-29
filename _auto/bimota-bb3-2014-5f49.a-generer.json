@@ -1,0 +1,28 @@
+{
+ "id": "5f4964b0-f08a-4ea9-9df4-069879e2aad6",
+ "slug": "bimota-bb3-2014-5f49",
+ "label": "Bimota BB3 (2014)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://images.classic.com/vehicles/190941d66fff4714f83293b856af91efa20c9515.jpg?ar=16:10&fit=crop&h=800&w=1280",
+   "page": "https://www.classic.com/veh/2014-bimota-bb3-evo-tb9601caje6900015-n3PAEAW/",
+   "ratio": 0.97,
+   "score": 3.725
+  },
+  {
+   "n": 1,
+   "url": "https://collectingcars.imgix.net/012035/BiMoTa-006.jpg?fit=clip&w=2000&auto=format,compress&cs=srgb&q=85",
+   "page": "https://collectingcars.com/for-sale/2014-bimota-bb3-evo",
+   "ratio": 0.97,
+   "score": 3.614
+  },
+  {
+   "n": 5,
+   "url": "https://www.dueruote.it/content/dam/dueruote/it/foto/moto-scooter/2013/11/06/bimota-bb3-2014/gallery/rbig/421041-1584-big-img-77994jpg.jpg",
+   "page": "https://www.dueruote.it/foto/moto-scooter/2013/11/06/bimota-bb3-2014.html",
+   "ratio": 0.55,
+   "score": 3.25
+  }
+ ]
+}

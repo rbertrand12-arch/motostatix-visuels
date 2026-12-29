@@ -1,0 +1,57 @@
+{
+ "moto_id": "11df4dde-a001-455a-8a9f-b6b80b03dcc5",
+ "slug": "harley-davidson-cvo-road-king-2014-11df",
+ "file": "harley-davidson-cvo-road-king-2014-11df--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1da866c660a706b9dd04ed3227d4138c5adc076249614efce29794b146841604",
+ "bytes": 148336,
+ "pixel_points": {
+  "peg": {
+   "x": 936.9,
+   "y": 749.1
+  },
+  "grip": {
+   "x": 955.5,
+   "y": 329.4
+  },
+  "seat": {
+   "x": 610.4,
+   "y": 547.0
+  },
+  "rearAxle": {
+   "x": 358.6,
+   "y": 756.0
+  },
+  "frontAxle": {
+   "x": 1291.3,
+   "y": 760.9
+  },
+  "rearGround": {
+   "x": 358.6,
+   "y": 944.0
+  },
+  "frontGround": {
+   "x": 1291.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.99152673246752,
+  "front_R": 184.11541277922075
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-cvo-road-king-2014-11df-02.png",
+ "n": 2,
+ "label": "Harley-Davidson CVO Road King (2014)",
+ "source_url": "https://www.totalmotorcycle.com/motorcycles/2014models/2014-Harley-Davidson-FLHRSE5-CVO-RoadKing3.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2014models/2014-Harley-Davidson-FLHRSE5-CVO-RoadKing",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.238,
+ "ratio": 0.98
+}

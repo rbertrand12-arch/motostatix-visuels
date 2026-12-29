@@ -1,0 +1,57 @@
+{
+ "moto_id": "de8fc15b-93e8-441f-b6a7-96805d7170d9",
+ "slug": "ducati-multistrada-1200-d-air-2014-de8f",
+ "file": "ducati-multistrada-1200-d-air-2014-de8f--n6.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2588674b3f49222d05b2c1e2af399ef297873136d3c2f7692a8cab083a6c44d1",
+ "bytes": 116874,
+ "pixel_points": {
+  "peg": {
+   "x": 635.8,
+   "y": 768.5
+  },
+  "grip": {
+   "x": 933.5,
+   "y": 342.4
+  },
+  "seat": {
+   "x": 580.7,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 330.1,
+   "y": 802.9
+  },
+  "frontAxle": {
+   "x": 1234.8,
+   "y": 772.1
+  },
+  "rearGround": {
+   "x": 330.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1234.8,
+   "y": 937.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 142.14115171464965,
+  "front_R": 165.19106820891716
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-multistrada-1200-d-air-2014-de8f-06.png",
+ "n": 6,
+ "label": "Ducati Multistrada 1200 D-Air (2014)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/05/31/11603920/2014-ducati-multistrada-1200-s-touring-d-air-revealed.jpg?size=720x845&nocrop=1",
+ "source_page": "https://www.motorcycle.com/2014/04/15/products/2014-ducati-multistrada-1200-s-touring-dair-revealed/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.117,
+ "ratio": 0.93
+}
