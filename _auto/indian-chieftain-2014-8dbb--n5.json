@@ -1,0 +1,57 @@
+{
+ "moto_id": "8dbb6525-7e09-4762-b7c9-56c4c51ed964",
+ "slug": "indian-chieftain-2014-8dbb",
+ "file": "indian-chieftain-2014-8dbb--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "57d8bbfc301baeda2825f5c72872d972b62f2734d64d59ebd3ce8dbdc10f9329",
+ "bytes": 124790,
+ "pixel_points": {
+  "peg": {
+   "x": 926.4,
+   "y": 774.9
+  },
+  "grip": {
+   "x": 945.0,
+   "y": 355.2
+  },
+  "seat": {
+   "x": 599.9,
+   "y": 550.0
+  },
+  "rearAxle": {
+   "x": 348.1,
+   "y": 794.6
+  },
+  "frontAxle": {
+   "x": 1280.8,
+   "y": 773.9
+  },
+  "rearGround": {
+   "x": 348.1,
+   "y": 938.9
+  },
+  "frontGround": {
+   "x": 1280.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 144.2430020445609,
+  "front_R": 171.13576513761464
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "indian-chieftain-2014-8dbb-05.png",
+ "n": 5,
+ "label": "Indian Chieftain (2014)",
+ "source_url": "https://preview.free3d.com/img/2014/01/2400294154845292275/gce4s3fu.jpg",
+ "source_page": "https://free3d.com/3d-model/indian-chieftain-2014-3975.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.992,
+ "ratio": 0.83
+}

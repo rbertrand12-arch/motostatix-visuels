@@ -1,0 +1,57 @@
+{
+ "moto_id": "4af99fe5-548c-41c9-802b-40dc61e65d80",
+ "slug": "honda-nc750xd-2014-4af9",
+ "file": "honda-nc750xd-2014-4af9--n11.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a31de94216d4ff3baac8e8a1504df61a6b0324c10ea566af1d5515ccc034b2b2",
+ "bytes": 128956,
+ "pixel_points": {
+  "peg": {
+   "x": 631.1,
+   "y": 721.5
+  },
+  "grip": {
+   "x": 937.9,
+   "y": 282.2
+  },
+  "seat": {
+   "x": 574.2,
+   "y": 427.7
+  },
+  "rearAxle": {
+   "x": 315.8,
+   "y": 758.5
+  },
+  "frontAxle": {
+   "x": 1248.5,
+   "y": 723.7
+  },
+  "rearGround": {
+   "x": 315.8,
+   "y": 938.6
+  },
+  "frontGround": {
+   "x": 1248.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9105263157894737,
+  "rear_R": 180.1056397241379,
+  "front_R": 221.27264308965513
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nc750xd-2014-4af9-11.png",
+ "n": 11,
+ "label": "Honda NC750XD (2014)",
+ "source_url": "https://img.motopodbor.com/content/b6/fc/294d0c3f3b49caf2b1619945a8c7.jpg",
+ "source_page": "https://motopodbor.com/2660731",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.786,
+ "ratio": 0.81
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "e85204d9-f3f0-456c-a0c6-0ff88fa926ee",
+ "slug": "honda-nc750sa-2014-e852",
+ "file": "honda-nc750sa-2014-e852--n12.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6bf68ae9d7c012a277933ef43456d62e8fc8100f1d21f76ee1db5a9e7ab72b76",
+ "bytes": 119468,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 727.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 274.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 424.6
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 752.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.6863658899355,
+  "front_R": 202.12754784333163
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-nc750sa-2014-e852-12.png",
+ "n": 12,
+ "label": "Honda NC750SA (2014)",
+ "source_url": "https://www.autobike.ru/imagelib/motocat/9428/2962-honda-nc750sa-002.jpg",
+ "source_page": "https://www.autobike.ru/motocat/bike/9428-honda-nc750sa/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.169,
+ "ratio": 0.94
+}

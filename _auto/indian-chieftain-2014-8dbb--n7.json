@@ -1,0 +1,57 @@
+{
+ "moto_id": "8dbb6525-7e09-4762-b7c9-56c4c51ed964",
+ "slug": "indian-chieftain-2014-8dbb",
+ "file": "indian-chieftain-2014-8dbb--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1d90fb3232dd423147875fad5f7c0c0f47f960761cb92216a4eac49619e2cfb4",
+ "bytes": 106508,
+ "pixel_points": {
+  "peg": {
+   "x": 915.5,
+   "y": 749.9
+  },
+  "grip": {
+   "x": 934.2,
+   "y": 330.2
+  },
+  "seat": {
+   "x": 589.1,
+   "y": 551.0
+  },
+  "rearAxle": {
+   "x": 337.3,
+   "y": 759.3
+  },
+  "frontAxle": {
+   "x": 1270.0,
+   "y": 759.3
+  },
+  "rearGround": {
+   "x": 337.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1270.0,
+   "y": 938.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 185.7373917939914,
+  "front_R": 179.33265414592273
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-chieftain-2014-8dbb-07.png",
+ "n": 7,
+ "label": "Indian Chieftain (2014)",
+ "source_url": "https://ultimatemotorcycling.com/wp-content/uploads/2013/08/2013-indian-chieftain-preview-55-images-6-1170x658.jpg",
+ "source_page": "https://ultimatemotorcycling.com/2013/08/26/2014-indian-chieftain-preview-photos-55/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.135,
+ "ratio": 0.97
+}

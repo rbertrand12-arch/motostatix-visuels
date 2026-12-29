@@ -1,0 +1,57 @@
+{
+ "moto_id": "e85204d9-f3f0-456c-a0c6-0ff88fa926ee",
+ "slug": "honda-nc750sa-2014-e852",
+ "file": "honda-nc750sa-2014-e852--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cbec4ffb1db3737eb7d5202d20e55046faaa024e3b78d5534167d65f28d079db",
+ "bytes": 123964,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 704.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 251.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 476.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 723.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 725.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 935.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.947565543071161,
+  "front_fit": 1.0,
+  "rear_R": 221.5056753926701,
+  "front_R": 210.52192289386002
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nc750sa-2014-e852-05.png",
+ "n": 5,
+ "label": "Honda NC750SA (2014)",
+ "source_url": "https://images5.1000ps.net/g-000337-g_W3373619_4-honda-nc-750-sa-abs-638949473875834550.jpg",
+ "source_page": "https://www.1000ps.ch/de/gebrauchtes-motorrad-3373619-honda-nc750s",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.074,
+ "ratio": 0.95
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "f92767b6-2383-4805-bb99-005a09db9370",
+ "slug": "honda-cbr1000sa-2014-f927",
+ "file": "honda-cbr1000sa-2014-f927--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bd11f91f3b16331a0941ac6896cba1ba99fecc6411d2b6283d42d7a298b39500",
+ "bytes": 141858,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 398.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 732.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 736.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.8866666666666667,
+  "rear_R": 212.66199052132697,
+  "front_R": 206.58593364928905
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr1000sa-2014-f927-02.png",
+ "n": 2,
+ "label": "Honda CBR1000SA (2014)",
+ "source_url": "https://img.ricardostatic.ch/images/3b2f5034-ef0b-4a92-92cd-11ae90610a9c/t_1000x750/honda-cbr-1000-sa-abs",
+ "source_page": "https://www.ricardo.ch/de/a/honda-cbr-1000-sa-abs-1313582238/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.441,
+ "ratio": 0.97
+}

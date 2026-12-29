@@ -1,0 +1,57 @@
+{
+ "moto_id": "b529ceff-581c-4634-9997-f4e4ee25298b",
+ "slug": "kawasaki-kx250f-et-kx450f-2014-b529",
+ "file": "kawasaki-kx250f-et-kx450f-2014-b529--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "77a57916ae693530310f8a5a367f424b9060b7536ce51516dc31a21682d758b2",
+ "bytes": 103732,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 734.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 281.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.6
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 753.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 755.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9615384615384616,
+  "front_fit": 0.984251968503937,
+  "rear_R": 191.17312215669753,
+  "front_R": 187.93289974726198
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-kx250f-et-kx450f-2014-b529-01.png",
+ "n": 1,
+ "label": "Kawasaki KX250F et KX450F (2014)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2014/nouveaute/motocross-kawasaki-kx250f-2015_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2014/actu_140701-motocross-kawasaki-kx250f-kx450f-2015.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.195,
+ "ratio": 0.98
+}

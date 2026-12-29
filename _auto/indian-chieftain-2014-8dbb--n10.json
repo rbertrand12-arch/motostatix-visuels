@@ -1,0 +1,57 @@
+{
+ "moto_id": "8dbb6525-7e09-4762-b7c9-56c4c51ed964",
+ "slug": "indian-chieftain-2014-8dbb",
+ "file": "indian-chieftain-2014-8dbb--n10.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2af06ff292db420dc6da5f4698d4648e5da62e8fb27604338971f11b08efe4ea",
+ "bytes": 117782,
+ "pixel_points": {
+  "peg": {
+   "x": 953.2,
+   "y": 748.7
+  },
+  "grip": {
+   "x": 971.3,
+   "y": 341.5
+  },
+  "seat": {
+   "x": 636.5,
+   "y": 563.0
+  },
+  "rearAxle": {
+   "x": 392.3,
+   "y": 761.1
+  },
+  "frontAxle": {
+   "x": 1297.0,
+   "y": 754.3
+  },
+  "rearGround": {
+   "x": 392.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1297.0,
+   "y": 938.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.89321710012544,
+  "front_R": 183.89321710012544
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-chieftain-2014-8dbb-10.png",
+ "n": 10,
+ "label": "Indian Chieftain (2014)",
+ "source_url": "https://cdn-0.totalmotorcycle.com/motorcycles/2014models/2014-Indian-Chieftain5.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2014models/2014-Indian-Chieftain",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.196,
+ "ratio": 1.0
+}

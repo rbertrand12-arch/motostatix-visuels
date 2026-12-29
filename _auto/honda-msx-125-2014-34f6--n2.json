@@ -1,0 +1,57 @@
+{
+ "moto_id": "34f6a871-b7ff-43cb-90f7-379411bdf9df",
+ "slug": "honda-msx-125-2014-34f6",
+ "file": "honda-msx-125-2014-34f6--n2.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7025236cbf97eb8b2c508cec5e443f16b656d854d17f9e3d9a3fbfac7bb93eb5",
+ "bytes": 96278,
+ "pixel_points": {
+  "peg": {
+   "x": 659.7,
+   "y": 776.0
+  },
+  "grip": {
+   "x": 931.4,
+   "y": 387.1
+  },
+  "seat": {
+   "x": 609.3,
+   "y": 515.9
+  },
+  "rearAxle": {
+   "x": 380.6,
+   "y": 790.5
+  },
+  "frontAxle": {
+   "x": 1206.3,
+   "y": 796.2
+  },
+  "rearGround": {
+   "x": 380.6,
+   "y": 937.0
+  },
+  "frontGround": {
+   "x": 1206.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 146.48658497205932,
+  "front_R": 148.77543786224774
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-msx-125-2014-34f6-02.png",
+ "n": 2,
+ "label": "Honda MSX 125 (2014)",
+ "source_url": "https://suprememotos.com/uploads/postfotos/honda-msx-125-2014-model-64-plate-88-miles-on-clock-1.JPG",
+ "source_page": "https://suprememotos.com/honda/71704-honda-msx-125-2014-model-64-plate-88-miles-on-clock.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.114,
+ "ratio": 0.98
+}

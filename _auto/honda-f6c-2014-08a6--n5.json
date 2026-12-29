@@ -1,0 +1,57 @@
+{
+ "moto_id": "08a6f461-3836-459b-8f22-0694237b7c1f",
+ "slug": "honda-f6c-2014-08a6",
+ "file": "honda-f6c-2014-08a6--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8c75753dabadca92509d66d4cdef187a167178bd646309265471d39670ca55e4",
+ "bytes": 138760,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 760.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 327.4
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 534.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 778.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 761.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.98164978292328,
+  "front_R": 183.67981476121562
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-f6c-2014-08a6-05.png",
+ "n": 5,
+ "label": "Honda F6C (2014)",
+ "source_url": "http://www.2ri.de/Images/Big/0/Honda_Gold_Wing_F6C_2014_3492.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Honda/2014/Gold-Wing-F6C",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.156,
+ "ratio": 0.91
+}

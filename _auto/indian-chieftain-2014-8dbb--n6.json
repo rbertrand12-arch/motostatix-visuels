@@ -1,0 +1,57 @@
+{
+ "moto_id": "8dbb6525-7e09-4762-b7c9-56c4c51ed964",
+ "slug": "indian-chieftain-2014-8dbb",
+ "file": "indian-chieftain-2014-8dbb--n6.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "154b1ebe517717eab41d1b2dc364dfa2745eb5697cf1baf579b2da309426e772",
+ "bytes": 135928,
+ "pixel_points": {
+  "peg": {
+   "x": 916.4,
+   "y": 745.8
+  },
+  "grip": {
+   "x": 935.0,
+   "y": 326.1
+  },
+  "seat": {
+   "x": 589.9,
+   "y": 549.0
+  },
+  "rearAxle": {
+   "x": 338.1,
+   "y": 756.6
+  },
+  "frontAxle": {
+   "x": 1270.8,
+   "y": 753.6
+  },
+  "rearGround": {
+   "x": 338.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1270.8,
+   "y": 937.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.36083074918562,
+  "front_R": 184.3100601954397
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "indian-chieftain-2014-8dbb-06.png",
+ "n": 6,
+ "label": "Indian Chieftain (2014)",
+ "source_url": "https://www.moto-data.net/media/indian/pics/indian-chieftain-2014-2016[3].jpg",
+ "source_page": "https://www.moto-data.net/indian/chieftain-2014-2016",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.186,
+ "ratio": 0.98
+}
