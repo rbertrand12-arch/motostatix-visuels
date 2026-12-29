@@ -1,0 +1,57 @@
+{
+ "moto_id": "d8e210d1-b068-4bb4-9097-c2c68457155f",
+ "slug": "husqvarna-610-te-1991-d8e2",
+ "file": "husqvarna-610-te-1991-d8e2--n5.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fefcc1d26bfb96452ba9f8facc429ad1d7ecde7cd273dfa46b634ffbbe24905a",
+ "bytes": 95912,
+ "pixel_points": {
+  "peg": {
+   "x": 697.6,
+   "y": 868.9
+  },
+  "grip": {
+   "x": 1004.4,
+   "y": 429.6
+  },
+  "seat": {
+   "x": 640.7,
+   "y": 575.1
+  },
+  "rearAxle": {
+   "x": 382.3,
+   "y": 888.5
+  },
+  "frontAxle": {
+   "x": 1315.0,
+   "y": 888.5
+  },
+  "rearGround": {
+   "x": 382.3,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1315.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5652173913043478,
+  "rear_R": 56.52666181818181,
+  "front_R": 56.52666181818181
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "husqvarna-610-te-1991-d8e2-05.png",
+ "n": 5,
+ "label": "Husqvarna 610 TE (1991)",
+ "source_url": "https://moto.zombdrive.com/images1600_/husqvarna-610-te-1991-10.jpg",
+ "source_page": "https://moto.zombdrive.com/husqvarna/1991-husqvarna-610-te.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.031,
+ "ratio": 1.0
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "80e31363-b16b-418e-bfe9-aa2bb54f8959",
+ "slug": "kawasaki-zl-250-1991-80e3",
+ "file": "kawasaki-zl-250-1991-80e3--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a695739fb5984ed48fcf8160bc195d946485d3e6e047a798ef99c1874b236137",
+ "bytes": 123480,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 733.6
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 300.9
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 486.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 738.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 748.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.80269879518067,
+  "front_R": 196.94110843373488
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-zl-250-1991-80e3-03.png",
+ "n": 3,
+ "label": "Kawasaki ZL 250 (1991)",
+ "source_url": "https://motorencyclopedie.nl/motorencyclopedie/kawasaki-zl250eliminator/1.jpg",
+ "source_page": "https://www.motorencyclopedie.nl/motorencyclopedie/kawasaki-zl250eliminator/zl250eliminator.htm",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.199,
+ "ratio": 0.96
+}

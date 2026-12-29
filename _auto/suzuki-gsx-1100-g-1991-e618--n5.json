@@ -1,0 +1,57 @@
+{
+ "moto_id": "e6185193-a7ec-46ec-9072-f8f01c2c26de",
+ "slug": "suzuki-gsx-1100-g-1991-e618",
+ "file": "suzuki-gsx-1100-g-1991-e618--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "07be01a8faa24aa9ae3194e5927025629b327d92ad94a605f7522404cd209beb",
+ "bytes": 99122,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 712.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 259.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 452.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 742.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 722.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9943181818181818,
+  "rear_R": 200.08841618497107,
+  "front_R": 222.3204624277456
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-1100-g-1991-e618-05.png",
+ "n": 5,
+ "label": "Suzuki GSX 1100 G (1991)",
+ "source_url": "https://motocolors.com/cdn/shop/files/87ea3384bc62771b90f61c6678d13c5c.jpg?v=1765402581&width=1024",
+ "source_page": "https://motocolors.com/products/naklejki-suzuki-gsx-1100-g-1991",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.512,
+ "ratio": 0.9
+}

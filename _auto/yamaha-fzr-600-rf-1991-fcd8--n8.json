@@ -1,0 +1,57 @@
+{
+ "moto_id": "fcd8c708-ff14-4d7e-8397-555b8b8d6559",
+ "slug": "yamaha-fzr-600-rf-1991-fcd8",
+ "file": "yamaha-fzr-600-rf-1991-fcd8--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "729452e6b5520892c873231a68f185a48a76f10c0d876dbbf894a68bd21645ac",
+ "bytes": 105234,
+ "pixel_points": {
+  "peg": {
+   "x": 682.3,
+   "y": 723.1
+  },
+  "grip": {
+   "x": 979.9,
+   "y": 297.0
+  },
+  "seat": {
+   "x": 627.1,
+   "y": 409.5
+  },
+  "rearAxle": {
+   "x": 376.5,
+   "y": 741.4
+  },
+  "frontAxle": {
+   "x": 1281.2,
+   "y": 742.8
+  },
+  "rearGround": {
+   "x": 376.5,
+   "y": 943.6
+  },
+  "frontGround": {
+   "x": 1281.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.15375229079459,
+  "front_R": 202.15375229079459
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-fzr-600-rf-1991-fcd8-08.png",
+ "n": 8,
+ "label": "Yamaha FZR 600 RF (1991)",
+ "source_url": "https://images.classic.com/vehicles/052a7945b50555e79d019351f145ea6e.jpeg?w=1200&h=676&fit=crop",
+ "source_page": "https://www.classic.com/veh/1991-yamaha-fzr-600-jya3hhe09ma033734-WNBwqrW/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.244,
+ "ratio": 1.0
+}

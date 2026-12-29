@@ -1,0 +1,57 @@
+{
+ "moto_id": "c5d6baf6-0c69-4f5a-90bb-39e4332192fc",
+ "slug": "kawasaki-zxr-750-r-1991-c5d6",
+ "file": "kawasaki-zxr-750-r-1991-c5d6--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e9ec204079e84d9d276d61bd7f64807b56438d06da4ee30d1e4d75a8c9c1b4c5",
+ "bytes": 172470,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 720.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 267.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 745.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 736.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 938.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9882352941176471,
+  "front_fit": 0.9725274725274725,
+  "rear_R": 193.56410980392155,
+  "front_R": 208.64702745098037
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-zxr-750-r-1991-c5d6-07.png",
+ "n": 7,
+ "label": "Kawasaki ZXR 750 R (1991)",
+ "source_url": "https://www.moto1pro.com/sites/default/files/1_kawasaki_zxr750rr_1991_0.jpeg",
+ "source_page": "https://www.moto1pro.com/actualidad/moto-de-ensueno-kawasaki-zxr750r-de-1991-con-1000-km",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.096,
+ "ratio": 0.93
+}

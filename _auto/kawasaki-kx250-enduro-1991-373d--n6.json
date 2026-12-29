@@ -1,0 +1,57 @@
+{
+ "moto_id": "373d6e98-ca6e-481b-a0b5-dda6f5f1a4aa",
+ "slug": "kawasaki-kx250-enduro-1991-373d",
+ "file": "kawasaki-kx250-enduro-1991-373d--n6.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "719242b6665f01ad8d5e3ebc897efaca368ea2e4d00231b69e7ec640d8e13961",
+ "bytes": 114780,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 701.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 248.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 398.2
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 723.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 718.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8741258741258742,
+  "front_fit": 0.9060402684563759,
+  "rear_R": 216.26242214532869,
+  "front_R": 226.2437647058823
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-kx250-enduro-1991-373d-06.png",
+ "n": 6,
+ "label": "Kawasaki KX250 Enduro (1991)",
+ "source_url": "https://storage.edidomus.it/dueruote/nuovo/1200/00060703.JPG",
+ "source_page": "https://www.dueruote.it/moto-scooter/kawasaki/kawasaki-kx-250-x-enduro-11018-2/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.928,
+ "ratio": 0.96
+}
