@@ -1,0 +1,57 @@
+{
+ "moto_id": "058c545c-749d-4cff-a812-eede4218c667",
+ "slug": "ducati-750-indiana-1990-058c",
+ "file": "ducati-750-indiana-1990-058c--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9537ae7230e5b170e5a0f177620cf4b2db1d729b88024f0f8426e06c8c883470",
+ "bytes": 102438,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 743.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 311.0
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 512.9
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 768.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 176.9698159509202,
+  "front_R": 200.5657914110429
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-750-indiana-1990-058c-03.png",
+ "n": 3,
+ "label": "Ducati 750 Indiana (1990)",
+ "source_url": "https://mediafiles.motorbike.gr/wp-content/uploads/2023/08/Ducati-750-Indiana-1988-eeeq.jpg",
+ "source_page": "https://motorbike.gr/νέα/ιστορία-ducati-indiana-350-650-750-1986-1990/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.937,
+ "ratio": 0.88
+}

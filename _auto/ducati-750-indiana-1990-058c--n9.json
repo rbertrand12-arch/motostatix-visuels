@@ -1,0 +1,57 @@
+{
+ "moto_id": "058c545c-749d-4cff-a812-eede4218c667",
+ "slug": "ducati-750-indiana-1990-058c",
+ "file": "ducati-750-indiana-1990-058c--n9.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cc2d5458d895e1c9f6c1ca3d340529d2cc0dcd33b264933f1422735e5bd0d436",
+ "bytes": 113952,
+ "pixel_points": {
+  "peg": {
+   "x": 924.9,
+   "y": 731.3
+  },
+  "grip": {
+   "x": 943.6,
+   "y": 311.5
+  },
+  "seat": {
+   "x": 598.5,
+   "y": 458.0
+  },
+  "rearAxle": {
+   "x": 346.7,
+   "y": 733.4
+  },
+  "frontAxle": {
+   "x": 1279.4,
+   "y": 747.8
+  },
+  "rearGround": {
+   "x": 346.7,
+   "y": 935.8
+  },
+  "frontGround": {
+   "x": 1279.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.4443237209302,
+  "front_R": 197.18602959830864
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-750-indiana-1990-058c-09.png",
+ "n": 9,
+ "label": "Ducati 750 Indiana (1990)",
+ "source_url": "https://assets.carandclassic.com/uploads/cars/ducati/C1652126/1989-ducati-indiana-750-6538d6f88d2c1.jpg?ar=16%3A9&auto=&fit=crop&h=1200&ixlib=php-4.1.0&q=75&w=1200&s=774603f4fbc511567737405ec44bbb6b",
+ "source_page": "https://www.carandclassic.com/fr/voiture/C1652126",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.177,
+ "ratio": 0.97
+}

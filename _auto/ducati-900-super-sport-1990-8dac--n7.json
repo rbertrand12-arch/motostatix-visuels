@@ -1,0 +1,57 @@
+{
+ "moto_id": "8dacb961-9c40-4e73-adb9-b195a7c6583b",
+ "slug": "ducati-900-super-sport-1990-8dac",
+ "file": "ducati-900-super-sport-1990-8dac--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "48daccf1b13f20feb44b7248c3e3d7a38c6ff0ffb1356b8eccf00a8c3c17f052",
+ "bytes": 139288,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 752.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 299.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 405.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 770.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 775.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.82472727272724,
+  "front_R": 167.22365217391302
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-900-super-sport-1990-8dac-07.png",
+ "n": 7,
+ "label": "Ducati 900 Super Sport (1990)",
+ "source_url": "https://images.fineartamerica.com/images/artworkimages/mediumlarge/1/ducati-900-super-sport-1990-mark-rogan.jpg",
+ "source_page": "https://pixels.com/featured/ducati-900-super-sport-1990-mark-rogan.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.162,
+ "ratio": 0.96
+}

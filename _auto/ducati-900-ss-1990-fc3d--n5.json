@@ -1,0 +1,57 @@
+{
+ "moto_id": "fc3d270d-dc9b-471f-9724-3616609dede2",
+ "slug": "ducati-900-ss-1990-fc3d",
+ "file": "ducati-900-ss-1990-fc3d--n5.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7da98994da767d2c83699f3478e32a8a5b07091bc6c92e57b96e956761b705f8",
+ "bytes": 132726,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 717.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 264.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 414.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 717.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 757.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.8263157894736842,
+  "rear_R": 222.01849915110353,
+  "front_R": 187.19206791171473
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-900-ss-1990-fc3d-05.png",
+ "n": 5,
+ "label": "Ducati 900 SS (1990)",
+ "source_url": "https://images.squarespace-cdn.com/content/v1/52803c95e4b0a13e700c5f6c/1554079915738-FMH50UKBR8ANXAHMS17B/Ducati+Desmo_0028_Background.jpg",
+ "source_page": "https://www.gasoline.com.au/1990-ducati-900ss",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.72,
+ "ratio": 0.84
+}

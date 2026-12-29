@@ -1,0 +1,57 @@
+{
+ "moto_id": "5d9c48c7-0653-4991-8e74-8a89827077d9",
+ "slug": "harley-davidson-xlh-883-sportster-1990-5d9c",
+ "file": "harley-davidson-xlh-883-sportster-1990-5d9c--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3cd8851b9118402f048486d8db7d73eecf4b7e7b145f779d96f27f0d3b9c7b3e",
+ "bytes": 149100,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 732.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 299.7
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 480.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 755.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 728.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 938.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.645508650519,
+  "front_R": 209.60819377162625
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-xlh-883-sportster-1990-5d9c-05.png",
+ "n": 5,
+ "label": "Harley-Davidson XLH 883 Sportster (1990)",
+ "source_url": "https://p1.liveauctioneers.com/255/109363/56102955_1_x.jpg?version=1505432394&format=pjpg&auto=webp&quality=50",
+ "source_page": "https://www.liveauctioneers.com/item/56102955_a-1990-harley-davidson-sportster-xlh883",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.047,
+ "ratio": 0.9
+}

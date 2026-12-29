@@ -1,0 +1,57 @@
+{
+ "moto_id": "5d9c48c7-0653-4991-8e74-8a89827077d9",
+ "slug": "harley-davidson-xlh-883-sportster-1990-5d9c",
+ "file": "harley-davidson-xlh-883-sportster-1990-5d9c--n9.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "25c4d9f7f7081bcb1bde930c9e74558f999852a4f85d9b4b660cec0535baffe8",
+ "bytes": 98880,
+ "pixel_points": {
+  "peg": {
+   "x": 898.8,
+   "y": 755.0
+  },
+  "grip": {
+   "x": 917.5,
+   "y": 335.3
+  },
+  "seat": {
+   "x": 572.4,
+   "y": 472.0
+  },
+  "rearAxle": {
+   "x": 320.6,
+   "y": 785.4
+  },
+  "frontAxle": {
+   "x": 1253.3,
+   "y": 743.3
+  },
+  "rearGround": {
+   "x": 320.6,
+   "y": 936.6
+  },
+  "frontGround": {
+   "x": 1253.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 151.24701405405403,
+  "front_R": 201.66268540540537
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-xlh-883-sportster-1990-5d9c-09.png",
+ "n": 9,
+ "label": "Harley-Davidson XLH 883 Sportster (1990)",
+ "source_url": "https://storage.motodealers.co.uk/specifications/harley-davidson_1992_xlh-sportster-883-standard_1078_241527.jpg",
+ "source_page": "https://motodealers.co.uk/bikes/harley-davidson/xlh-sportster-883-standard/1990/specs",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.837,
+ "ratio": 0.75
+}
