@@ -1,0 +1,57 @@
+{
+ "moto_id": "beceb9b9-ee8c-43f0-8e84-a0b0bd820d6c",
+ "slug": "triumph-trophy-1200-1992-bece",
+ "file": "triumph-trophy-1200-1992-bece--n7.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d553d46db081c18f439042c4e28064693ec027452d38d587d46632f794bca440",
+ "bytes": 141958,
+ "pixel_points": {
+  "peg": {
+   "x": 663.7,
+   "y": 855.5
+  },
+  "grip": {
+   "x": 970.6,
+   "y": 416.2
+  },
+  "seat": {
+   "x": 606.8,
+   "y": 561.7
+  },
+  "rearAxle": {
+   "x": 348.5,
+   "y": 875.1
+  },
+  "frontAxle": {
+   "x": 1281.1,
+   "y": 875.1
+  },
+  "rearGround": {
+   "x": 348.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1281.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5652173913043478,
+  "rear_R": 69.92354902055621,
+  "front_R": 69.92354902055621
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-trophy-1200-1992-bece-07.png",
+ "n": 7,
+ "label": "Triumph Trophy 1200 (1992)",
+ "source_url": "https://moto.zombdrive.com/images1280_/triumph-trophy-1200-1992-5.jpg",
+ "source_page": "https://moto.zombdrive.com/triumph/1992-triumph-trophy-1200.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.04,
+ "ratio": 1.0
+}

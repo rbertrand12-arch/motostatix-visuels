@@ -1,0 +1,57 @@
+{
+ "moto_id": "55b6aa42-37bb-4207-b96d-bfac3a551817",
+ "slug": "ducati-888-sp-1991-55b6",
+ "file": "ducati-888-sp-1991-55b6--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "854331ffa83d8756c6de18b806d8ac34d7b51493055d58374a3f7f4821e291b0",
+ "bytes": 127270,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 722.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 269.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 405.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 756.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 728.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 186.0589516245487,
+  "front_R": 216.60594368231045
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-888-sp-1991-55b6-08.png",
+ "n": 8,
+ "label": "Ducati 888 SP (1991)",
+ "source_url": "https://iconicmotorbikeauctions.com/wp-content/uploads/2021/11/Ducati-888-SPO-Right-Side-Featured-1024x702.jpg",
+ "source_page": "https://iconicmotorbikeauctions.com/auction/1993-ducati-888-spo-2/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.058,
+ "ratio": 0.86
+}

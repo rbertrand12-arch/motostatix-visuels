@@ -1,0 +1,57 @@
+{
+ "moto_id": "a7bf46d4-8d2b-4b9e-b818-da63493fddf5",
+ "slug": "yamaha-gts-1000-1992-a7bf",
+ "file": "yamaha-gts-1000-1992-a7bf--n6.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "90c37b99523f0cb5a7e70c875c40b48ddce8ad522716dd1342c318cc05ffa2c2",
+ "bytes": 125142,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 855.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 402.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 573.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 874.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 876.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 68.64028554431886,
+  "front_R": 68.64028554431886
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-gts-1000-1992-a7bf-06.png",
+ "n": 6,
+ "label": "Yamaha GTS 1000 (1992)",
+ "source_url": "http://laurent-roy.com/moto/img02/Yamaha-GTS_1000_A_new_standard_in_first_class_travel-(USA)_1992.jpg",
+ "source_page": "http://laurent-roy.com/moto/publicite_T_1992.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.276,
+ "ratio": 1.0
+}

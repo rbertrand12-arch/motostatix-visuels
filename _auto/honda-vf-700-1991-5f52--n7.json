@@ -1,0 +1,57 @@
+{
+ "moto_id": "5f52da38-34c3-4cb3-8b1c-748079fa5e95",
+ "slug": "honda-vf-700-1991-5f52",
+ "file": "honda-vf-700-1991-5f52--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "39e18ebbde1b40808deb4097549e7e0e8c69e5f0a44afba59a02f59109c0756d",
+ "bytes": 139774,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 705.7
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 273.0
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 468.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 695.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 735.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 938.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9649122807017544,
+  "front_fit": 1.0,
+  "rear_R": 243.70368155970752,
+  "front_R": 209.33521364744107
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-vf-700-1991-5f52-07.png",
+ "n": 7,
+ "label": "Honda VF 700 (1991)",
+ "source_url": "https://bike.net/res/media/img/oy800/ref/023/10621.jpg",
+ "source_page": "https://bike.net/en/Honda/10085-VF_700_S_Sabre_1984",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.354,
+ "ratio": 0.86
+}

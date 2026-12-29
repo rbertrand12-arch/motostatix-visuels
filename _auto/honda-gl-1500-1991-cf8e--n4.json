@@ -1,0 +1,57 @@
+{
+ "moto_id": "cf8e9e9d-911d-4ca9-9b1a-8af0473ec650",
+ "slug": "honda-gl-1500-1991-cf8e",
+ "file": "honda-gl-1500-1991-cf8e--n4.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a5911f498d38d25523e04fc37e97990626e13530ab011aa423335311babca21b",
+ "bytes": 86816,
+ "pixel_points": {
+  "peg": {
+   "x": 703.8,
+   "y": 753.8
+  },
+  "grip": {
+   "x": 1010.7,
+   "y": 314.5
+  },
+  "seat": {
+   "x": 647.0,
+   "y": 515.0
+  },
+  "rearAxle": {
+   "x": 388.6,
+   "y": 779.4
+  },
+  "frontAxle": {
+   "x": 1321.3,
+   "y": 767.3
+  },
+  "rearGround": {
+   "x": 388.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1321.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 165.61080096852297,
+  "front_R": 177.6552228571428
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl-1500-1991-cf8e-04.png",
+ "n": 4,
+ "label": "Honda GL 1500 (1991)",
+ "source_url": "https://bazamoto.ru/img/honda/gl-1500-a-goldwing-aspencade/gl-1500-a-goldwing-aspencade_1991_1.jpg",
+ "source_page": "https://bazamoto.ru/honda/gl-1500-a-goldwing-aspencade_1991",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.18,
+ "ratio": 0.93
+}
