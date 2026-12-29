@@ -1,0 +1,57 @@
+{
+ "moto_id": "49e9860e-9f0d-590e-b5a4-0d7c7ca15844",
+ "slug": "zontes-703t-2027-49e9",
+ "file": "zontes-703t-2027-49e9--n1.webp",
+ "category": "Sport-GT",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "006b6a4f0e16db0e9197589bccc9fa5cd7276ca2e41bf82d22cb89e39dd8fa1b",
+ "bytes": 132218,
+ "pixel_points": {
+  "peg": {
+   "x": 638.2,
+   "y": 737.0
+  },
+  "grip": {
+   "x": 935.8,
+   "y": 310.9
+  },
+  "seat": {
+   "x": 583.0,
+   "y": 439.0
+  },
+  "rearAxle": {
+   "x": 332.4,
+   "y": 754.7
+  },
+  "frontAxle": {
+   "x": 1237.1,
+   "y": 757.4
+  },
+  "rearGround": {
+   "x": 332.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1237.1,
+   "y": 944.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.27964171217133,
+  "front_R": 186.75594464342743
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zontes-703t-2027-49e9-01.png",
+ "n": 1,
+ "label": "Zontes 703T (2027)",
+ "source_url": "https://assets-gdfrance.com/wp-content/uploads/2026/07/Zontes-703-T-Blanc-lateral-ombre.webp",
+ "source_page": "https://assets-gdfrance.com/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.665,
+ "ratio": 0.98
+}

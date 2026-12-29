@@ -1,0 +1,57 @@
+{
+ "moto_id": "49275f1d-509e-5f30-8c0d-ea997470d01d",
+ "slug": "zontes-703r-2027-4927",
+ "file": "zontes-703r-2027-4927--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8fdbffd241277877c555e6e401ebda4e0cb9147404f7b04ec5363673e06e3399",
+ "bytes": 144846,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 728.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 275.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 390.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 746.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 198.8755673624288,
+  "front_R": 191.57738140417453
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zontes-703r-2027-4927-01.png",
+ "n": 1,
+ "label": "Zontes 703R (2027)",
+ "source_url": "https://assets-gdfrance.com/wp-content/uploads/2026/11/Zontes-703-R-2026-lateral-droit-gris-fonce-et-bleu-ombre.webp",
+ "source_page": "https://assets-gdfrance.com/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.628,
+ "ratio": 0.96
+}

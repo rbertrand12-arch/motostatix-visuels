@@ -1,0 +1,57 @@
+{
+ "moto_id": "5be387d5-f8bd-5ab1-a2bf-46bab8dfd0f4",
+ "slug": "zero-motorcycles-ls3-2027-5be3",
+ "file": "zero-motorcycles-ls3-2027-5be3--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "617c234834e155e9acda50f0ef07d90dcb19d542b4869b603813fc0a007b7dfa",
+ "bytes": 85006,
+ "pixel_points": {
+  "peg": {
+   "x": 883.7,
+   "y": 769.6
+  },
+  "grip": {
+   "x": 934.8,
+   "y": 378.0
+  },
+  "seat": {
+   "x": 679.4,
+   "y": 447.0
+  },
+  "rearAxle": {
+   "x": 390.0,
+   "y": 812.3
+  },
+  "frontAxle": {
+   "x": 1241.2,
+   "y": 795.0
+  },
+  "rearGround": {
+   "x": 390.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1241.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 132.73587029960458,
+  "front_R": 150.04924468650952
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "zero-motorcycles-ls3-2027-5be3-01.png",
+ "n": 1,
+ "label": "Zero Motorcycles LS3 (2027)",
+ "source_url": "https://zeromotorcycles.com/_next/image?url=https%3A%2F%2Fimages.zeromotorcycles.com%2Fq_lDdE5EGOHU1P60_LS3-White_MY27_no_shadow_dark.png%3Fauto%3Dformat%2Ccompress&w=3840&q=75",
+ "source_page": "https://zeromotorcycles.com/",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.004,
+ "ratio": 0.88
+}
