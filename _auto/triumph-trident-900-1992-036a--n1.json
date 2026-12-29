@@ -1,0 +1,57 @@
+{
+ "moto_id": "036a9bb8-959c-490f-9e08-bfe69fb7ba65",
+ "slug": "triumph-trident-900-1992-036a",
+ "file": "triumph-trident-900-1992-036a--n1.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ffdd7460b48a2cd0906020fd30f066c451f0483cd5bdd1577b1202508eecc3c3",
+ "bytes": 127084,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 730.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 278.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 436.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 744.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 757.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 944.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 200.5603470235348,
+  "front_R": 186.36138440239958
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-trident-900-1992-036a-01.png",
+ "n": 1,
+ "label": "Triumph Trident 900 (1992)",
+ "source_url": "https://moto.zombdrive.com/images/triumph-trident-900-1992-10.jpg",
+ "source_page": "https://moto.zombdrive.com/triumph/1992-triumph-trident-900.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.579,
+ "ratio": 0.93
+}

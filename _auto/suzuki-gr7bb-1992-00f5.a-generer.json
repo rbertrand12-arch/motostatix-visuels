@@ -1,0 +1,28 @@
+{
+ "id": "00f54dfe-dc65-4675-9fc1-a190181d56fd",
+ "slug": "suzuki-gr7bb-1992-00f5",
+ "label": "Suzuki GR7BB (1992)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://i.ytimg.com/vi/otZuBVnFSnQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGE4gXihlMA8=&rs=AOn4CLBsYWmZvRL-R97PWcwNhM0LfkxeSw",
+   "page": "https://www.youtube.com/watch?v=otZuBVnFSnQ",
+   "ratio": 1.0,
+   "score": 1.647
+  },
+  {
+   "n": 4,
+   "url": "https://cache.willhaben.at/mmo/0/813/314/420_-35854527.jpg",
+   "page": "https://www.willhaben.at/iad/gebrauchtwagen/d/motorrad/suzuki-gsx-r-gr7bb-813314420",
+   "ratio": 0.97,
+   "score": 0.142
+  },
+  {
+   "n": 3,
+   "url": "https://cache.willhaben.at/mmo/0/813/314/420_-1614487401.jpg",
+   "page": "https://www.willhaben.at/iad/gebrauchtwagen/d/motorrad/suzuki-gsx-r-gr7bb-813314420",
+   "ratio": 0.97,
+   "score": -1.117
+  }
+ ]
+}

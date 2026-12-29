@@ -1,0 +1,52 @@
+{
+ "slug": "suzuki-gr7bb-1992-00f5",
+ "id": "00f54dfe-dc65-4675-9fc1-a190181d56fd",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://i.ytimg.com/vi/otZuBVnFSnQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGE4gXihlMA8=&rs=AOn4CLBsYWmZvRL-R97PWcwNhM0LfkxeSw",
+   "page": "https://www.youtube.com/watch?v=otZuBVnFSnQ",
+   "rights": "site_tiers_a_verifier",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://www.verbrauchsrechner.de/pics/Suzuki--11261.jpg",
+   "page": "https://www.verbrauchsrechner.de/fahrzeug/vehicle-3751/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://cache.willhaben.at/mmo/0/813/314/420_-1614487401.jpg",
+   "page": "https://www.willhaben.at/iad/gebrauchtwagen/d/motorrad/suzuki-gsx-r-gr7bb-813314420",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 719
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://cache.willhaben.at/mmo/0/813/314/420_-35854527.jpg",
+   "page": "https://www.willhaben.at/iad/gebrauchtwagen/d/motorrad/suzuki-gsx-r-gr7bb-813314420",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 702
+  },
+  {
+   "n": 5,
+   "file": "05.jpg",
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/815a3ec7-dbe3-4980-9e7e-a1c4072bf331?rule=$_59.AUTO",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/suzuki-gsx-r-750-w-gr7bb-bj-1994-47-037-km-tuev-09-2027/3455917205-305-5244",
+   "rights": "site_tiers_a_verifier",
+   "w": 881,
+   "h": 720
+  }
+ ]
+}

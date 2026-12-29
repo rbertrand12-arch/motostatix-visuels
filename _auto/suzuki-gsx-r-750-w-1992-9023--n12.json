@@ -1,0 +1,57 @@
+{
+ "moto_id": "90239488-a427-4d6a-9c12-f57156afd891",
+ "slug": "suzuki-gsx-r-750-w-1992-9023",
+ "file": "suzuki-gsx-r-750-w-1992-9023--n12.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d987beeaac8e0baf16200b5c761b7a5e9cc22e23dcb7e2eb070d16ec2019296b",
+ "bytes": 148846,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 715.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 262.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 432.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 730.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 740.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 938.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 214.68734281200628,
+  "front_R": 198.48452448657184
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-r-750-w-1992-9023-12.png",
+ "n": 12,
+ "label": "Suzuki GSX-R 750 W (1992)",
+ "source_url": "https://www.camamotoren.nl/images/voertuigen/32306495/suzuki-gsx-r-750-w-1.jpg",
+ "source_page": "https://www.camamotoren.nl/motoren/tweedehands/1591/suzuki-gsx-r-750-w.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.105,
+ "ratio": 0.92
+}

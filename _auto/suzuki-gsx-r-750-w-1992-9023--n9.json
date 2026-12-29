@@ -1,0 +1,57 @@
+{
+ "moto_id": "90239488-a427-4d6a-9c12-f57156afd891",
+ "slug": "suzuki-gsx-r-750-w-1992-9023",
+ "file": "suzuki-gsx-r-750-w-1992-9023--n9.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b4c2676dc959647c620f378980a624b26501ac2b2f559f87258a956d10a4218e",
+ "bytes": 110378,
+ "pixel_points": {
+  "peg": {
+   "x": 659.8,
+   "y": 726.4
+  },
+  "grip": {
+   "x": 939.9,
+   "y": 325.5
+  },
+  "seat": {
+   "x": 607.9,
+   "y": 482.0
+  },
+  "rearAxle": {
+   "x": 372.1,
+   "y": 757.3
+  },
+  "frontAxle": {
+   "x": 1223.4,
+   "y": 731.3
+  },
+  "rearGround": {
+   "x": 372.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1223.4,
+   "y": 941.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9317269076305221,
+  "rear_R": 187.71906472264658,
+  "front_R": 210.02231993721844
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-r-750-w-1992-9023-09.png",
+ "n": 9,
+ "label": "Suzuki GSX-R 750 W (1992)",
+ "source_url": "https://moto.zombdrive.com/images1600_/suzuki-gsxr-750-w-reduced-effect-1992-9.jpg",
+ "source_page": "https://moto.zombdrive.com/suzuki/1992-suzuki-gsx-r-750-w-reduced-effect.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.968,
+ "ratio": 0.89
+}

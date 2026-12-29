@@ -1,0 +1,57 @@
+{
+ "moto_id": "baf669fb-df07-4030-96cc-b07090f73f60",
+ "slug": "husqvarna-wr-360-1992-baf6",
+ "file": "husqvarna-wr-360-1992-baf6--n4.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ee167a6941449bf96fae59aafce8cad144967a5832644336a5bcf53d11e037dd",
+ "bytes": 149496,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 694.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 241.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 311.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 732.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 696.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9292452830188679,
+  "front_fit": 0.9710743801652892,
+  "rear_R": 212.07916369902352,
+  "front_R": 243.00737507179778
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-wr-360-1992-baf6-04.png",
+ "n": 4,
+ "label": "Husqvarna WR 360 (1992)",
+ "source_url": "https://moto.zombdrive.com/images/husqvarna-wr-360-1.jpg",
+ "source_page": "https://moto.zombdrive.com/husqvarna/husqvarna-wr-360/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.91,
+ "ratio": 0.87
+}

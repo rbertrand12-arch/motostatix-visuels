@@ -1,0 +1,57 @@
+{
+ "moto_id": "69672154-3ebb-4dcb-a4f5-f60b7414bbe2",
+ "slug": "kawasaki-gt-750-1992-6967",
+ "file": "kawasaki-gt-750-1992-6967--n6.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "750a13450110dd454efd1cbc8f62d75d9c8de592e41e0976ed96baf9b90da6f9",
+ "bytes": 131524,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 796.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 344.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 454.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 822.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 811.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 937.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7167630057803468,
+  "front_fit": 1.0,
+  "rear_R": 122.23983224115332,
+  "front_R": 126.02044560943642
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-gt-750-1992-6967-06.png",
+ "n": 6,
+ "label": "Kawasaki GT 750 (1992)",
+ "source_url": "https://billeder.bazoom.dk/motorcykler/galleri/105/l/522391/kawasaki-gt750-kz750e.jpg",
+ "source_page": "https://www.motorcykelgalleri.dk/galleri/billeder/kawasaki-gt750-kz750e/74277",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.155,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "69672154-3ebb-4dcb-a4f5-f60b7414bbe2",
+ "slug": "kawasaki-gt-750-1992-6967",
+ "file": "kawasaki-gt-750-1992-6967--n7.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e74583fa889a400dfc695e989f0210f5a05c973c9e142ecb96284309471f8d87",
+ "bytes": 106382,
+ "pixel_points": {
+  "peg": {
+   "x": 680.2,
+   "y": 836.2
+  },
+  "grip": {
+   "x": 987.0,
+   "y": 396.9
+  },
+  "seat": {
+   "x": 623.3,
+   "y": 494.0
+  },
+  "rearAxle": {
+   "x": 364.9,
+   "y": 857.2
+  },
+  "frontAxle": {
+   "x": 1297.6,
+   "y": 854.3
+  },
+  "rearGround": {
+   "x": 364.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1297.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5757575757575758,
+  "front_fit": 0.5652173913043478,
+  "rear_R": 87.78258070588234,
+  "front_R": 90.70866672941175
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-gt-750-1992-6967-07.png",
+ "n": 7,
+ "label": "Kawasaki GT 750 (1992)",
+ "source_url": "https://assets.carandclassic.com/uploads/cars/kawasaki/12568644.jpg?ar=16:9&auto=&fit=crop&h=1200&ixlib=php-4.1.0&q=80&w=1200&s=4cff1238edb28523e063b1940b204cd2",
+ "source_page": "https://www.carandclassic.com/car/C1190974",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.946,
+ "ratio": 0.97
+}
