@@ -1,0 +1,57 @@
+{
+ "moto_id": "824989c7-4396-49ff-b8f4-10c544ff050a",
+ "slug": "indian-super-chief-limited-2024-8249",
+ "file": "indian-super-chief-limited-2024-8249--n8.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9b2d88a56e6a1276f088223f64dd1dd68b704237330e80d9473b9558e0d566e1",
+ "bytes": 115512,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 763.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 330.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 541.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 774.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 771.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.58211882845185,
+  "front_R": 173.80064937238492
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-super-chief-limited-2024-8249-08.png",
+ "n": 8,
+ "label": "Indian Super Chief Limited (2024)",
+ "source_url": "https://cdn1.polaris.com/globalassets/indian/2024/model/vehicle-cards/indian-my24-6e3d-super-chief-limited-maroon-metallic-pearl-icon-n24dbabhad.png?v=bca7e3c5&format=webp",
+ "source_page": "https://www.indianmotorcycle.com/en-us/2024/cruiser/chief/super-chief-limited-abs-icon-maroon-metallic-pearl-2024-indian/",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.234,
+ "ratio": 0.98
+}

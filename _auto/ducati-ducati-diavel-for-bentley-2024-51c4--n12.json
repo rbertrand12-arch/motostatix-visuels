@@ -1,0 +1,57 @@
+{
+ "moto_id": "51c48d7d-5745-44f8-a54d-2ba8d7687dda",
+ "slug": "ducati-ducati-diavel-for-bentley-2024-51c4",
+ "file": "ducati-ducati-diavel-for-bentley-2024-51c4--n12.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f93f0540dc9ffab66e9e8935d9a55853ff1e8914ecdb237323e482f4b9fb8acb",
+ "bytes": 135876,
+ "pixel_points": {
+  "peg": {
+   "x": 959.7,
+   "y": 826.2
+  },
+  "grip": {
+   "x": 978.3,
+   "y": 406.5
+  },
+  "seat": {
+   "x": 633.2,
+   "y": 602.3
+  },
+  "rearAxle": {
+   "x": 381.4,
+   "y": 815.6
+  },
+  "frontAxle": {
+   "x": 1314.1,
+   "y": 855.3
+  },
+  "rearGround": {
+   "x": 381.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1314.1,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 129.35652160756499,
+  "front_R": 88.19762836879431
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-ducati-diavel-for-bentley-2024-51c4-12.png",
+ "n": 12,
+ "label": "Ducati Ducati Diavel For Bentley (2024)",
+ "source_url": "https://bringatrailer.com/wp-content/uploads/2025/01/2024_ducati_diavel-for-bentley_dsc02348-84821.jpg?w=940",
+ "source_page": "https://bringatrailer.com/listing/2024-ducati-diavel-for-bentley/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.2,
+ "ratio": 0.68
+}

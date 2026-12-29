@@ -1,0 +1,57 @@
+{
+ "moto_id": "b206d79b-121b-47bd-97c6-a764fbb863f2",
+ "slug": "fantic-caballero-250-2024-b206",
+ "file": "fantic-caballero-250-2024-b206--n9.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bcdd0378649f8336cb8f0982e928a4413126531003ece094f3e9f03860c5ca47",
+ "bytes": 120444,
+ "pixel_points": {
+  "peg": {
+   "x": 620.9,
+   "y": 719.3
+  },
+  "grip": {
+   "x": 927.8,
+   "y": 280.0
+  },
+  "seat": {
+   "x": 564.0,
+   "y": 377.0
+  },
+  "rearAxle": {
+   "x": 305.7,
+   "y": 756.9
+  },
+  "frontAxle": {
+   "x": 1238.3,
+   "y": 720.8
+  },
+  "rearGround": {
+   "x": 305.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1238.3,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.1391684120171,
+  "front_R": 220.16285665236046
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "fantic-caballero-250-2024-b206-09.png",
+ "n": 9,
+ "label": "Fantic Caballero 250 (2024)",
+ "source_url": "https://storage.edidomus.it/dueruote/nuovo/850/LAT11502.jpg",
+ "source_page": "https://www.dueruote.it/moto-scooter/fantic/fantic-caballero-250-flat-track-6954-1/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.999,
+ "ratio": 0.85
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "824989c7-4396-49ff-b8f4-10c544ff050a",
+ "slug": "indian-super-chief-limited-2024-8249",
+ "file": "indian-super-chief-limited-2024-8249--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8406b18af9b8f00763a1ed39e9f59b53a1ab9dddf02324500f42b00a816aa9d4",
+ "bytes": 117730,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 781.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 348.7
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 539.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 802.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 779.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 142.7518981972428,
+  "front_R": 163.14502651113463
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "indian-super-chief-limited-2024-8249-05.png",
+ "n": 5,
+ "label": "Indian Super Chief Limited (2024)",
+ "source_url": "https://imgcdn.zigwheels.ph/large/gallery/exterior/172/3438/indian-super-chief-limited-right-side-viewfull-image-255696.jpg",
+ "source_page": "https://www.carmudi.com.ph/new-motorcycles/indian/super-chief-limited/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.013,
+ "ratio": 0.88
+}

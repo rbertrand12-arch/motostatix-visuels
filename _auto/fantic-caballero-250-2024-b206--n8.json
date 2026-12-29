@@ -1,0 +1,57 @@
+{
+ "moto_id": "b206d79b-121b-47bd-97c6-a764fbb863f2",
+ "slug": "fantic-caballero-250-2024-b206",
+ "file": "fantic-caballero-250-2024-b206--n8.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6299ec09dd22681c57967aea5a5f9acc7f2c0f48faaf90e77fd2536fe8428bca",
+ "bytes": 139914,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 701.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 249.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 361.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 702.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 938.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9855072463768116,
+  "front_fit": 0.9887640449438202,
+  "rear_R": 236.14470019595032,
+  "front_R": 203.48639059438273
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "fantic-caballero-250-2024-b206-08.png",
+ "n": 8,
+ "label": "Fantic Caballero 250 (2024)",
+ "source_url": "https://www.lerepairedesmotards.com/img/technique/fiches/tech-fantic-caballero-250-flat-track_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/technique/fiches/tech-fantic-caballero-250.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.022,
+ "ratio": 0.86
+}

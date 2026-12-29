@@ -1,0 +1,57 @@
+{
+ "moto_id": "db28e45e-72cb-43bf-a832-9e1c161ca93a",
+ "slug": "kymco-downtown-gt-350-2024-db28",
+ "file": "kymco-downtown-gt-350-2024-db28--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "632296e0a5410cff459e41289882675b487505da12f18a94a35e116650bd8fa1",
+ "bytes": 105324,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 732.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 290.2
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 449.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 771.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7575757575757576,
+  "front_fit": 1.0,
+  "rear_R": 169.68421408727716,
+  "front_R": 174.93217947141977
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kymco-downtown-gt-350-2024-db28-01.png",
+ "n": 1,
+ "label": "Kymco Downtown GT 350 (2024)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2023/nouveaute/scooters-kymco-downtown-gt-350-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2023/scooters-kymco-downtown-gt-125-350.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.267,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "817852e1-d481-4d4a-98f0-f5f08408650d",
+ "slug": "fantic-caballero-125-scrambler-2024-8178",
+ "file": "fantic-caballero-125-scrambler-2024-8178--n9.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "192a2b26b3b7ff639cdf99e77385ab967b11f06d7801214df1063f758be31c1d",
+ "bytes": 163514,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 695.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 243.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 374.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 728.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 703.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 936.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9624413145539906,
+  "front_fit": 0.9781659388646288,
+  "rear_R": 216.65271080139368,
+  "front_R": 232.28744250871074
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "fantic-caballero-125-scrambler-2024-8178-09.png",
+ "n": 9,
+ "label": "Fantic Caballero 125 Scrambler (2024)",
+ "source_url": "https://cdn-listino.inmoto.it/2023/2/6/Scrambler_125_black_studio_2_75b4a38b08.jpg",
+ "source_page": "https://www.inmoto.it/listino-nuovo/marche/fantic-motor/caballero-125-scrambler",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.031,
+ "ratio": 0.93
+}

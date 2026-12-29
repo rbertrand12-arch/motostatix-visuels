@@ -1,0 +1,57 @@
+{
+ "moto_id": "99475f57-49f8-47e8-8fca-f27e2877b6f7",
+ "slug": "fantic-caballero-500-2024-9947",
+ "file": "fantic-caballero-500-2024-9947--n13.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "31bd5a7d416ebddd75ec784e3a17451d46b4bba37a5858585a54d9c1158b08dc",
+ "bytes": 125452,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 679.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 226.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 365.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 698.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 701.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9375,
+  "front_fit": 0.9887640449438202,
+  "rear_R": 240.76018779342718,
+  "front_R": 243.76969014084503
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "fantic-caballero-500-2024-9947-13.png",
+ "n": 13,
+ "label": "Fantic Caballero 500 (2024)",
+ "source_url": "https://www.philharmonicmoto.com/wp-content/uploads/2024/08/Studio-9-1024x674.jpg",
+ "source_page": "https://philharmonicmoto.com/product/fantic-caballero-500-rally-explorer-2024/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.133,
+ "ratio": 0.99
+}

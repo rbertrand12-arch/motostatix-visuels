@@ -1,0 +1,57 @@
+{
+ "moto_id": "824989c7-4396-49ff-b8f4-10c544ff050a",
+ "slug": "indian-super-chief-limited-2024-8249",
+ "file": "indian-super-chief-limited-2024-8249--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "534f61e38a73fdaf79da679a90cd2e7869a1597a2ec5440a17fd9bf30b950a21",
+ "bytes": 112212,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 760.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 327.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 540.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 769.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 769.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.1922634898388,
+  "front_R": 175.1922634898388
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "indian-super-chief-limited-2024-8249-03.png",
+ "n": 3,
+ "label": "Indian Super Chief Limited (2024)",
+ "source_url": "https://www.indianmotorcycle.media/wp_uploads/indian/2023/11/654a179a44aff.jpg",
+ "source_page": "https://www.indianmotorcycle.media/product/2024-indian-super-chief-limited/",
+ "rights": "site_constructeur",
+ "mirrored": true,
+ "score": 4.234,
+ "ratio": 1.0
+}
