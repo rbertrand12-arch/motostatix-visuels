@@ -282,11 +282,20 @@ _BAD = re.compile(r"alamy|shutterstock|istock|gettyimages|dreamstime|depositphot
                   r"brochure|catalog(?!ue-moto)|cmsnl|fairing|\bseat\b|poster|toy|diecast|maisto|lego|sticker|decal|manual|helmet|casque|exhaust-only|spare|parts|wallpaper|vector|drawing|blueprint", re.I)
 _SIDE = re.compile(r"profil|side|seiten|lateral|laterale|rechts|right|studio|rhs", re.I)
 _BLOCK = [0]
+PACE = 3.0
 
 
 def _bing(q, lang):
-    if _BLOCK[0] >= 4:
+    if _BLOCK[0] >= 6:
         return []
+    r = _bing1(q, lang)
+    if not r and _BLOCK[0] in (2, 4):
+        time.sleep(120)
+        r = _bing1(q, lang)
+    return r
+
+
+def _bing1(q, lang):
     try:
         r = S.get("https://www.bing.com/images/search", params={"q": q, "form": "HDRSC2", "first": 1,
                   "qft": "+filterui:imagesize-large+filterui:aspect-wide"},
@@ -308,7 +317,7 @@ def _bing(q, lang):
               "murl:", r.text.count("murl"), "iusc:", r.text.count("iusc"), re.sub(r"<[^>]+>|\\s+", " ", re.sub(r"(?s)<(script|style).*?</\\1>", "", r.text))[:400], flush=True)
     else:
         _BLOCK[0] = 0
-    time.sleep(1.5)
+    time.sleep(PACE)
     return out
 
 
@@ -335,7 +344,9 @@ def _bing_images(brand, model, year, n, strict=False):
     qs = [(f"{brand} {model} {year} side view studio", "en-US,en"), (f"{brand} {model} {year} profil droit moto", "fr-FR,fr"),
           (f"{brand} {model} {year} Seitenansicht", "de-DE,de"), (f"{brand} {model} right side", "en-US,en")]
     res = {}
-    for q, lang in qs:
+    for k, (q, lang) in enumerate(qs):
+        if k >= 2 and len(res) >= 12:
+            break
         for rank, (u, pg, t) in enumerate(_bing(q, lang)[:35]):
             txt = f"{t} {requests.utils.unquote(u)} {requests.utils.unquote(pg)}"
             if _BAD.search(txt) or u in res:
@@ -375,7 +386,10 @@ def main(path):
             it["pages"] = []
             it["no_mp"] = True
             it["spec_sites"] = False
+            it.pop("bing", None)
             kept.append(it)
+    if _BLOCK[0] >= 6:
+        print("RECHERCHE INTERROMPUE : le moteur ne répond plus", flush=True)
     json.dump(kept, open(path, "w"), ensure_ascii=False, indent=1)
     print(len(kept), "modèles avec photo trouvée sur", len(items), flush=True)
 
