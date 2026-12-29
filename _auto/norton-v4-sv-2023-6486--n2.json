@@ -1,0 +1,57 @@
+{
+ "moto_id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+ "slug": "norton-v4-sv-2023-6486",
+ "file": "norton-v4-sv-2023-6486--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1b6ad506f618949ee35c697c64145b6d4cb4675cb8bef7ca78c8a7542ed02c71",
+ "bytes": 190806,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 656.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 204.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 383.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 680.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 674.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8133802816901409,
+  "front_fit": 0.6717171717171717,
+  "rear_R": 262.7926779661017,
+  "front_R": 270.9202865629914
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "norton-v4-sv-2023-6486-02.png",
+ "n": 2,
+ "label": "Norton V4 SV (2023)",
+ "source_url": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2023/12/2023-norton-v4sv-side-left.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+ "source_page": "https://www.topspeed.com/norton-is-readying-something-for-first-time-buyers/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.698,
+ "ratio": 0.97
+}

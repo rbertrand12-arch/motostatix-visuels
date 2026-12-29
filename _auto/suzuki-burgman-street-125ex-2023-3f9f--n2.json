@@ -1,0 +1,57 @@
+{
+ "moto_id": "3f9f3845-f2d2-43eb-a7c6-97adaea3dd1b",
+ "slug": "suzuki-burgman-street-125ex-2023-3f9f",
+ "file": "suzuki-burgman-street-125ex-2023-3f9f--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fc5889d9c8b6817a96e11a34708cc6a1ee02cee190696a53bf1764cbc2beab3e",
+ "bytes": 88832,
+ "pixel_points": {
+  "peg": {
+   "x": 894.8,
+   "y": 740.3
+  },
+  "grip": {
+   "x": 949.0,
+   "y": 324.1
+  },
+  "seat": {
+   "x": 677.6,
+   "y": 399.0
+  },
+  "rearAxle": {
+   "x": 370.0,
+   "y": 778.1
+  },
+  "frontAxle": {
+   "x": 1274.7,
+   "y": 774.8
+  },
+  "rearGround": {
+   "x": 370.0,
+   "y": 943.9
+  },
+  "frontGround": {
+   "x": 1274.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 165.86335744,
+  "front_R": 170.17149659428568
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-burgman-street-125ex-2023-3f9f-02.png",
+ "n": 2,
+ "label": "Suzuki Burgman Street 125EX (2023)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/11/25/69/66/suzuki-burgman-street-125ex-2023-estudio-4.jpeg",
+ "source_page": "https://www.motociclismo.es/fotos-suzuki-burgman-street-125-ex-2023_69250_113.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.189,
+ "ratio": 0.97
+}

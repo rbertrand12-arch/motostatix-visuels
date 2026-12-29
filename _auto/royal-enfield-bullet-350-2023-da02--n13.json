@@ -1,0 +1,57 @@
+{
+ "moto_id": "da02c2b7-a55b-424f-b975-fbdd64c5e6b4",
+ "slug": "royal-enfield-bullet-350-2023-da02",
+ "file": "royal-enfield-bullet-350-2023-da02--n13.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "83601f87b8e38045cd2c9a7826907f8f57677a885bc4d7c132cf705b51dd455d",
+ "bytes": 132936,
+ "pixel_points": {
+  "peg": {
+   "x": 914.0,
+   "y": 726.7
+  },
+  "grip": {
+   "x": 931.6,
+   "y": 331.8
+  },
+  "seat": {
+   "x": 606.9,
+   "y": 516.1
+  },
+  "rearAxle": {
+   "x": 370.0,
+   "y": 726.2
+  },
+  "frontAxle": {
+   "x": 1247.5,
+   "y": 744.8
+  },
+  "rearGround": {
+   "x": 370.0,
+   "y": 940.3
+  },
+  "frontGround": {
+   "x": 1247.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 214.15451195484346,
+  "front_R": 200.1879133490928
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-bullet-350-2023-da02-13.png",
+ "n": 13,
+ "label": "Royal Enfield Bullet 350 (2023)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/136951/bullet-right-side-view-5.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/royalenfield-bikes/bullet-350-2012-2023/images/bullet-right-side-view-454467/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.039,
+ "ratio": 0.93
+}

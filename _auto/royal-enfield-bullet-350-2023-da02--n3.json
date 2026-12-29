@@ -1,0 +1,57 @@
+{
+ "moto_id": "da02c2b7-a55b-424f-b975-fbdd64c5e6b4",
+ "slug": "royal-enfield-bullet-350-2023-da02",
+ "file": "royal-enfield-bullet-350-2023-da02--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b579e2b832f62496b688c78ae431091c5a069dd4daacd4ad4fb04d435341d4ac",
+ "bytes": 140412,
+ "pixel_points": {
+  "peg": {
+   "x": 904.4,
+   "y": 722.6
+  },
+  "grip": {
+   "x": 923.1,
+   "y": 302.8
+  },
+  "seat": {
+   "x": 578.0,
+   "y": 498.7
+  },
+  "rearAxle": {
+   "x": 326.2,
+   "y": 740.0
+  },
+  "frontAxle": {
+   "x": 1258.9,
+   "y": 723.7
+  },
+  "rearGround": {
+   "x": 326.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1258.9,
+   "y": 940.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.95415439490444,
+  "front_R": 216.83555464968148
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "royal-enfield-bullet-350-2023-da02-03.png",
+ "n": 3,
+ "label": "Royal Enfield Bullet 350 (2023)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/12/36/16/20/royal-enfield-bullet-350-2023-black-gold-estudio-2.jpeg",
+ "source_page": "https://www.motociclismo.es/fotos-royal-enfield-bullet-350-2023_70178_113.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.11,
+ "ratio": 0.97
+}

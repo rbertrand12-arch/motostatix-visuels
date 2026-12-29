@@ -1,0 +1,57 @@
+{
+ "moto_id": "7c9dcb7f-0a20-43cc-98ec-2d9757a6bc98",
+ "slug": "voge-525-acx-2023-7c9d",
+ "file": "voge-525-acx-2023-7c9d--n6.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d66de91127b3b7aa12ca26851121fae268e90645ec6dd4e62ca9235e95eeef88",
+ "bytes": 118434,
+ "pixel_points": {
+  "peg": {
+   "x": 634.3,
+   "y": 715.3
+  },
+  "grip": {
+   "x": 932.0,
+   "y": 289.2
+  },
+  "seat": {
+   "x": 579.2,
+   "y": 437.0
+  },
+  "rearAxle": {
+   "x": 328.5,
+   "y": 735.7
+  },
+  "frontAxle": {
+   "x": 1233.3,
+   "y": 732.9
+  },
+  "rearGround": {
+   "x": 328.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1233.3,
+   "y": 936.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 209.2619635466461,
+  "front_R": 203.6816445187355
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-525-acx-2023-7c9d-06.png",
+ "n": 6,
+ "label": "Voge 525 ACX (2023)",
+ "source_url": "https://moto-station.com/wp-content/uploads/2024/09/26/VOGE_525-ACX_2024-1024x756.jpg",
+ "source_page": "https://moto-station.com/guide-achat/voge-525-acx-2023-a-2025-8982",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.186,
+ "ratio": 0.97
+}

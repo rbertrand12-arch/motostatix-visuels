@@ -1,0 +1,57 @@
+{
+ "moto_id": "6e39f0d9-2e09-40bb-bb3d-ab60d8fc9085",
+ "slug": "suzuki-avenis-125-2023-6e39",
+ "file": "suzuki-avenis-125-2023-6e39--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4b421f049be972e5274a82f0fe18abdf4ce468790a87a0ffd0d1271b3b59937b",
+ "bytes": 84624,
+ "pixel_points": {
+  "peg": {
+   "x": 894.9,
+   "y": 746.7
+  },
+  "grip": {
+   "x": 947.6,
+   "y": 343.0
+  },
+  "seat": {
+   "x": 684.3,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 386.0,
+   "y": 784.9
+  },
+  "frontAxle": {
+   "x": 1263.5,
+   "y": 778.6
+  },
+  "rearGround": {
+   "x": 386.0,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1263.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 159.14678871522716,
+  "front_R": 166.3807336568284
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-avenis-125-2023-6e39-01.png",
+ "n": 1,
+ "label": "Suzuki Avenis 125 (2023)",
+ "source_url": "https://uaesuzuki.com/wp-content/uploads/2023/08/Avenis_125_M4_CC8_Right-1-scaled.jpg",
+ "source_page": "https://uaesuzuki.com/product/avenis125/",
+ "rights": "site_constructeur",
+ "mirrored": false,
+ "score": 4.202,
+ "ratio": 0.96
+}

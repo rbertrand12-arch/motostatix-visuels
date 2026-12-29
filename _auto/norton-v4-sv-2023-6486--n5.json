@@ -1,0 +1,57 @@
+{
+ "moto_id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+ "slug": "norton-v4-sv-2023-6486",
+ "file": "norton-v4-sv-2023-6486--n5.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "25e20d0705e4d706257a48ba58de7c56f50351943f511fd70938f9375cecb8aa",
+ "bytes": 146210,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 398.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 744.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 940.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 219.21027979274606,
+  "front_R": 195.9607046632124
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "norton-v4-sv-2023-6486-05.png",
+ "n": 5,
+ "label": "Norton V4 SV (2023)",
+ "source_url": "https://cdn.hiconsumption.com/wp-content/uploads/2022/06/2023-Norton-V4SV-Superbike-FB.jpg",
+ "source_page": "https://hiconsumption.com/motors/2023-norton-v4sv-superbike/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.058,
+ "ratio": 0.89
+}

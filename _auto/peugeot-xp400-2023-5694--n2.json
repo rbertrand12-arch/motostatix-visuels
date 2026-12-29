@@ -1,0 +1,57 @@
+{
+ "moto_id": "56942d30-c2cd-420a-8fd9-60bc2239da3b",
+ "slug": "peugeot-xp400-2023-5694",
+ "file": "peugeot-xp400-2023-5694--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "604ad19ffe11f4204e9d4a31b4c43dfb5cfe94850f2491bf7d07f3c85647b47a",
+ "bytes": 123940,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 736.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 293.8
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 433.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 787.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 762.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 157.80131291028442,
+  "front_R": 180.94550547045947
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "peugeot-xp400-2023-5694-02.png",
+ "n": 2,
+ "label": "Peugeot XP400 (2023)",
+ "source_url": "https://www.motorrad-bilder.at/slideshows/291/021662/XP400_GT_Shark-Grey_Profile_Exhaust_BD.jpg",
+ "source_page": "https://www.1000ps.at/motorrad-bilder-detail-peugeot-xp400-2023-offroad-roller-de-la-france-21662",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.037,
+ "ratio": 0.87
+}

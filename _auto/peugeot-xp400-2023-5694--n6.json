@@ -1,0 +1,57 @@
+{
+ "moto_id": "56942d30-c2cd-420a-8fd9-60bc2239da3b",
+ "slug": "peugeot-xp400-2023-5694",
+ "file": "peugeot-xp400-2023-5694--n6.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1d87b09f762ec6b00a14ac25a5384077586fdfe63f5e6eef37bd78b64b322b22",
+ "bytes": 117194,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 752.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 310.2
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 426.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 805.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 776.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 139.4508350877193,
+  "front_R": 166.4413192982456
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "peugeot-xp400-2023-5694-06.png",
+ "n": 6,
+ "label": "Peugeot XP400 (2023)",
+ "source_url": "https://imgcdn.zigwheels.my/large/gallery/exterior/192/2720/peugeot-xp400-gt-right-side-viewfull-image-796508.jpg",
+ "source_page": "https://www.zigwheels.my/new-motorcycles/peugeot/xp400-gt",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.937,
+ "ratio": 0.84
+}

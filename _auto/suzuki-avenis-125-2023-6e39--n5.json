@@ -1,0 +1,57 @@
+{
+ "moto_id": "6e39f0d9-2e09-40bb-bb3d-ab60d8fc9085",
+ "slug": "suzuki-avenis-125-2023-6e39",
+ "file": "suzuki-avenis-125-2023-6e39--n5.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "81063bb432aa84eb132b5fb970ef3cb345d7e2ff1959b21ea251c6a89b4e24f1",
+ "bytes": 101840,
+ "pixel_points": {
+  "peg": {
+   "x": 886.3,
+   "y": 757.8
+  },
+  "grip": {
+   "x": 937.3,
+   "y": 366.3
+  },
+  "seat": {
+   "x": 682.0,
+   "y": 423.0
+  },
+  "rearAxle": {
+   "x": 392.6,
+   "y": 801.4
+  },
+  "frontAxle": {
+   "x": 1243.8,
+   "y": 782.4
+  },
+  "rearGround": {
+   "x": 392.6,
+   "y": 943.3
+  },
+  "frontGround": {
+   "x": 1243.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 141.87348455935998,
+  "front_R": 162.63545790951022
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-avenis-125-2023-6e39-05.png",
+ "n": 5,
+ "label": "Suzuki Avenis 125 (2023)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/208058/avenis-right-side-view.jpeg?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/suzuki-bikes/avenis/images/avenis-right-side-view-719951/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.005,
+ "ratio": 0.87
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "da02c2b7-a55b-424f-b975-fbdd64c5e6b4",
+ "slug": "royal-enfield-bullet-350-2023-da02",
+ "file": "royal-enfield-bullet-350-2023-da02--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "09c91180e66f7160a7f5df882de21d101619778da5b446fec1eeb4bdb7cb1110",
+ "bytes": 134552,
+ "pixel_points": {
+  "peg": {
+   "x": 903.7,
+   "y": 720.1
+  },
+  "grip": {
+   "x": 922.4,
+   "y": 300.4
+  },
+  "seat": {
+   "x": 577.3,
+   "y": 496.3
+  },
+  "rearAxle": {
+   "x": 325.4,
+   "y": 732.8
+  },
+  "frontAxle": {
+   "x": 1258.1,
+   "y": 726.1
+  },
+  "rearGround": {
+   "x": 325.4,
+   "y": 942.1
+  },
+  "frontGround": {
+   "x": 1258.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 209.3793697959183,
+  "front_R": 218.89661387755098
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "royal-enfield-bullet-350-2023-da02-07.png",
+ "n": 7,
+ "label": "Royal Enfield Bullet 350 (2023)",
+ "source_url": "https://ic4.maxabout.us/autos/tw_india/R/2023/9/royal-enfield-bullet-350-side-view.jpg",
+ "source_page": "https://autos.maxabout.com/bikes/royal-enfield/bullet/bullet-350/images",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.196,
+ "ratio": 0.96
+}

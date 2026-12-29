@@ -1,0 +1,57 @@
+{
+ "moto_id": "f769747e-f92d-4f55-a518-d7632c06d184",
+ "slug": "norton-commando-961-2023-f769",
+ "file": "norton-commando-961-2023-f769--n6.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "122c30bcdc98a91278bc679761bf20137c3b0e79e3ddae6098043d30921e9efa",
+ "bytes": 104760,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 725.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 272.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 394.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 743.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 747.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.9147855917667,
+  "front_R": 197.9147855917667
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "norton-commando-961-2023-f769-06.png",
+ "n": 6,
+ "label": "Norton Commando 961 (2023)",
+ "source_url": "https://www.devittinsurance.com/wp-content/uploads/2022/10/961-CR-SILVER-PROFILE-RHS-LIGHT-BG-v2-710x473.jpg",
+ "source_page": "https://www.devittinsurance.com/blog/2023-norton-commando-961-sp-and-cr/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.158,
+ "ratio": 1.0
+}

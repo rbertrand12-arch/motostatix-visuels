@@ -1,0 +1,57 @@
+{
+ "moto_id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+ "slug": "norton-v4-sv-2023-6486",
+ "file": "norton-v4-sv-2023-6486--n6.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7f47e2fe7ce3820e2c5826d68073628cd83010d4c879259e9d2eb2949f3a7c7d",
+ "bytes": 116182,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 725.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 272.6
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 396.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 737.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.65685553470914,
+  "front_R": 191.2247954971857
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "norton-v4-sv-2023-6486-06.png",
+ "n": 6,
+ "label": "Norton V4 SV (2023)",
+ "source_url": "https://directomotor.com/wp-content/uploads/2023/03/aaa-norton-800x400.jpg",
+ "source_page": "https://directomotor.com/norton-v4sv-2023-2/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.568,
+ "ratio": 0.93
+}

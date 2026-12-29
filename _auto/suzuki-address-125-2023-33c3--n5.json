@@ -1,0 +1,57 @@
+{
+ "moto_id": "33c30ace-c489-4090-8b02-9739780a1262",
+ "slug": "suzuki-address-125-2023-33c3",
+ "file": "suzuki-address-125-2023-33c3--n5.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "312b70bedbebc9450df765f4df0ece092965927fd0e6728c4c99a4a9d40612b9",
+ "bytes": 84294,
+ "pixel_points": {
+  "peg": {
+   "x": 866.5,
+   "y": 751.4
+  },
+  "grip": {
+   "x": 919.1,
+   "y": 347.7
+  },
+  "seat": {
+   "x": 655.9,
+   "y": 412.0
+  },
+  "rearAxle": {
+   "x": 357.5,
+   "y": 789.3
+  },
+  "frontAxle": {
+   "x": 1235.1,
+   "y": 783.7
+  },
+  "rearGround": {
+   "x": 357.5,
+   "y": 943.9
+  },
+  "frontGround": {
+   "x": 1235.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 154.56844481233438,
+  "front_R": 161.28881197808803
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-address-125-2023-33c3-05.png",
+ "n": 5,
+ "label": "Suzuki Address 125 (2023)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2023/3-Suzuki/3274-Address_125/001-638212145780270095-suzuki-address-125.jpg",
+ "source_page": "https://www.1000ps.com/en-us/model/3274/suzuki-address-125/2023",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.194,
+ "ratio": 0.96
+}

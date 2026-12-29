@@ -1,0 +1,57 @@
+{
+ "moto_id": "a2a4fdce-154b-4f83-8904-eb5ce6ec42d9",
+ "slug": "peugeot-pm-01-125-2023-a2a4",
+ "file": "peugeot-pm-01-125-2023-a2a4--n9.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b33361a02f5d704e7f9f1ed10d7a337c7d08d00da86b9e1c48c22ac0fc6983ea",
+ "bytes": 124380,
+ "pixel_points": {
+  "peg": {
+   "x": 646.1,
+   "y": 720.6
+  },
+  "grip": {
+   "x": 943.7,
+   "y": 294.5
+  },
+  "seat": {
+   "x": 590.9,
+   "y": 426.0
+  },
+  "rearAxle": {
+   "x": 340.3,
+   "y": 727.0
+  },
+  "frontAxle": {
+   "x": 1245.0,
+   "y": 752.2
+  },
+  "rearGround": {
+   "x": 340.3,
+   "y": 943.9
+  },
+  "frontGround": {
+   "x": 1245.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 216.86734386828084,
+  "front_R": 192.77097232736074
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "peugeot-pm-01-125-2023-a2a4-09.png",
+ "n": 9,
+ "label": "Peugeot PM-01 125 (2023)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2023/32-Peugeot/11986-PM_01_125/008-638237268666488791-peugeot-pm-01-125.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-peugeot-pm-01-125-2023-vs-honda-cb125r-2021-360339",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.056,
+ "ratio": 0.89
+}

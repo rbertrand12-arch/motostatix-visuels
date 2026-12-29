@@ -1,0 +1,57 @@
+{
+ "moto_id": "f769747e-f92d-4f55-a518-d7632c06d184",
+ "slug": "norton-commando-961-2023-f769",
+ "file": "norton-commando-961-2023-f769--n12.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a52b88e7ea7d95fbc3c5bf201778fe31d434488e0d5f08aebff04dbee653d440",
+ "bytes": 153798,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 696.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 243.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 389.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 697.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 735.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9118942731277533,
+  "front_fit": 1.0,
+  "rear_R": 245.44785130111518,
+  "front_R": 209.70301858736053
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "norton-commando-961-2023-f769-12.png",
+ "n": 12,
+ "label": "Norton Commando 961 (2023)",
+ "source_url": "https://www.moto-data.net/media/norton/pics/norton-commando-961-cr-sp-2023[3].jpg",
+ "source_page": "https://www.moto-data.net/norton/commando-961-cr-sp-2023",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.904,
+ "ratio": 0.85
+}

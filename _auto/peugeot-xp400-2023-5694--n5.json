@@ -1,0 +1,57 @@
+{
+ "moto_id": "56942d30-c2cd-420a-8fd9-60bc2239da3b",
+ "slug": "peugeot-xp400-2023-5694",
+ "file": "peugeot-xp400-2023-5694--n5.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3f2d2711a5c0d51000f14245128984cce010b6d4d542ecad762b9b3ff994540c",
+ "bytes": 97836,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 716.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 274.2
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 441.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 761.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 748.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 935.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.23495710843372,
+  "front_R": 196.4777175903614
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "peugeot-xp400-2023-5694-05.png",
+ "n": 5,
+ "label": "Peugeot XP400 (2023)",
+ "source_url": "https://soymotero.net/wp-content/uploads/2024/08/XP400_Allure_green_side_L.jpg",
+ "source_page": "https://soymotero.net/noticia/promocion-xp400-allure-peugeot-motorcycles/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.047,
+ "ratio": 0.89
+}

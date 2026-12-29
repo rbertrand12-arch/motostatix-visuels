@@ -1,0 +1,57 @@
+{
+ "moto_id": "6486b951-11b4-41ca-8cd6-de888b89461b",
+ "slug": "norton-v4-sv-2023-6486",
+ "file": "norton-v4-sv-2023-6486--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ebc11403a0be1f2683a39867acb9333c0dad051f90347b5052b037f112577d7f",
+ "bytes": 124462,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 707.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 255.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 394.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 717.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 224.8433562585969,
+  "front_R": 206.32684456671245
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "norton-v4-sv-2023-6486-07.png",
+ "n": 7,
+ "label": "Norton V4 SV (2023)",
+ "source_url": "https://goauctionmpc.blob.core.windows.net/stock/4201-13-medium.jpg?v=63885247835643",
+ "source_page": "https://www.manorparkclassics.com/auction/lot/lot-82---2023-norton-v4sv/?lot=4249&sd=1",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.074,
+ "ratio": 0.92
+}

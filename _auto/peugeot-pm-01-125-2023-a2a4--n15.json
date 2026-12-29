@@ -1,0 +1,57 @@
+{
+ "moto_id": "a2a4fdce-154b-4f83-8904-eb5ce6ec42d9",
+ "slug": "peugeot-pm-01-125-2023-a2a4",
+ "file": "peugeot-pm-01-125-2023-a2a4--n15.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "619e53571a9bbe864264876526b58ea85fc651a6cb9a980adb9b1a86467a2bc1",
+ "bytes": 116584,
+ "pixel_points": {
+  "peg": {
+   "x": 653.2,
+   "y": 707.4
+  },
+  "grip": {
+   "x": 950.9,
+   "y": 281.3
+  },
+  "seat": {
+   "x": 598.0,
+   "y": 422.0
+  },
+  "rearAxle": {
+   "x": 347.4,
+   "y": 709.8
+  },
+  "frontAxle": {
+   "x": 1252.1,
+   "y": 743.0
+  },
+  "rearGround": {
+   "x": 347.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1252.1,
+   "y": 937.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 235.2362784441234,
+  "front_R": 194.84217002442543
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "peugeot-pm-01-125-2023-a2a4-15.png",
+ "n": 15,
+ "label": "Peugeot PM-01 125 (2023)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2023/32-Peugeot/11986-PM_01_125/004-638237268008362525-peugeot-pm-01-125.jpg",
+ "source_page": "https://www.1000ps.ch/it/confronto-peugeot-pm-01-125-2023-vs-yamaha-mt-125-2017-470397",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.903,
+ "ratio": 0.83
+}

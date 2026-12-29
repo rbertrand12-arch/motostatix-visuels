@@ -1,0 +1,57 @@
+{
+ "moto_id": "7c9dcb7f-0a20-43cc-98ec-2d9757a6bc98",
+ "slug": "voge-525-acx-2023-7c9d",
+ "file": "voge-525-acx-2023-7c9d--n1.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0a862bd1968d64101c7ac1814f39d951addaffc7f066565aecab022105d4ad04",
+ "bytes": 111858,
+ "pixel_points": {
+  "peg": {
+   "x": 640.3,
+   "y": 734.2
+  },
+  "grip": {
+   "x": 929.0,
+   "y": 320.8
+  },
+  "seat": {
+   "x": 586.8,
+   "y": 446.0
+  },
+  "rearAxle": {
+   "x": 343.7,
+   "y": 768.6
+  },
+  "frontAxle": {
+   "x": 1221.2,
+   "y": 736.6
+  },
+  "rearGround": {
+   "x": 343.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1221.2,
+   "y": 940.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 176.42613813595835,
+  "front_R": 203.80260784671052
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-525-acx-2023-7c9d-01.png",
+ "n": 1,
+ "label": "Voge 525 ACX (2023)",
+ "source_url": "https://soymotero.net/wp-content/uploads/2023/01/525acx_estudio_i_5.jpg",
+ "source_page": "https://soymotero.net/motos/voge/525-acx-2023/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.981,
+ "ratio": 0.87
+}

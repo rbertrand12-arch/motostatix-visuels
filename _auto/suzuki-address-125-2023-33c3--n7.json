@@ -1,0 +1,57 @@
+{
+ "moto_id": "33c30ace-c489-4090-8b02-9739780a1262",
+ "slug": "suzuki-address-125-2023-33c3",
+ "file": "suzuki-address-125-2023-33c3--n7.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5b94c4530b7f204b1dfa5de2655480398a7e45b063632b3ae75a4103c4fe9757",
+ "bytes": 91148,
+ "pixel_points": {
+  "peg": {
+   "x": 868.1,
+   "y": 749.5
+  },
+  "grip": {
+   "x": 920.8,
+   "y": 345.8
+  },
+  "seat": {
+   "x": 657.5,
+   "y": 411.0
+  },
+  "rearAxle": {
+   "x": 359.2,
+   "y": 790.4
+  },
+  "frontAxle": {
+   "x": 1236.7,
+   "y": 778.8
+  },
+  "rearGround": {
+   "x": 359.2,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1236.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 153.70843855928305,
+  "front_R": 166.21959053503866
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-address-125-2023-33c3-07.png",
+ "n": 7,
+ "label": "Suzuki Address 125 (2023)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2023/3-Suzuki/3274-Address_125/007-638212148560599121-suzuki-address-125.jpg",
+ "source_page": "https://www.1000ps.ch/it/confronto-suzuki-address-125-2023-vs-honda-sh125i-2023-180409",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.146,
+ "ratio": 0.92
+}

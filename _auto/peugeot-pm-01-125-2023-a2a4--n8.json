@@ -1,0 +1,57 @@
+{
+ "moto_id": "a2a4fdce-154b-4f83-8904-eb5ce6ec42d9",
+ "slug": "peugeot-pm-01-125-2023-a2a4",
+ "file": "peugeot-pm-01-125-2023-a2a4--n8.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b59212e22450afb3fa7fae3aa60d93c7c5fefd2c04d8d66b1e0c9bbdb9bae6c9",
+ "bytes": 129772,
+ "pixel_points": {
+  "peg": {
+   "x": 647.1,
+   "y": 726.3
+  },
+  "grip": {
+   "x": 944.8,
+   "y": 300.2
+  },
+  "seat": {
+   "x": 592.0,
+   "y": 424.0
+  },
+  "rearAxle": {
+   "x": 341.4,
+   "y": 735.4
+  },
+  "frontAxle": {
+   "x": 1246.1,
+   "y": 755.2
+  },
+  "rearGround": {
+   "x": 341.4,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1246.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 207.6381821901639,
+  "front_R": 189.84062371672127
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "peugeot-pm-01-125-2023-a2a4-08.png",
+ "n": 8,
+ "label": "Peugeot PM-01 125 (2023)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2023/32-Peugeot/11986-PM_01_125/011-638237268672509972-peugeot-pm-01-125.jpg",
+ "source_page": "https://www.1000ps.de/motorradvergleich-peugeot-pm-01-125-2023-vs-bmw-g-310-gs-2024-260204",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.113,
+ "ratio": 0.91
+}
