@@ -1,0 +1,92 @@
+[
+ {
+  "id": "09338445-7851-5de0-8d32-cf4849ce411b",
+  "slug": "bsa-thunderbolt-350-2027-0933",
+  "brand": "BSA",
+  "model": "Thunderbolt 350",
+  "year": 2027,
+  "category": "Trail",
+  "images": [
+   {
+    "url": "https://trailadventuremag.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-05-a-11.11.33.png",
+    "page": "https://trailadventuremag.fr/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "514f3878-de1d-5b6c-87de-0f54e255fc99",
+  "slug": "ducati-desertx-rally-2027-514f",
+  "brand": "Ducati",
+  "model": "DesertX Rally",
+  "year": 2027,
+  "category": "Trail",
+  "images": [
+   {
+    "url": "https://mototech.ch/media-assets/images/general/Ducati/ducati-desertx-rally-2027-seitenansicht-freigestellt.webp",
+    "page": "https://mototech.ch/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "c69552b7-26e7-527c-bd4a-f45a2a105bdb",
+  "slug": "benda-dark-flag-600-ultra-ec-2027-c695",
+  "brand": "Benda",
+  "model": "Dark Flag 600 Ultra EC",
+  "year": 2027,
+  "category": "Custom",
+  "images": [
+   {
+    "url": "https://motosikletsitesi.com/uploads/2027-benda-dark-flag-600-ultra-ec-2-8257b927b4d8f4a02fa8965c.webp",
+    "page": "https://motosikletsitesi.com/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "dad7f7a3-718a-54e7-9738-9098eb140e7a",
+  "slug": "bsa-bantam-scrambler-350-2027-dad7",
+  "brand": "BSA",
+  "model": "Bantam Scrambler 350",
+  "year": 2027,
+  "category": "Néo-rétro",
+  "images": [
+   {
+    "url": "https://www.motorcycles.news/wp-content/uploads/2026/11/bsa-bantam-scrambler-350-2027-studio-rechts-1030x687.jpg",
+    "page": "https://www.motorcycles.news/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "e7010e5a-9081-5f04-b29a-32c38966afd5",
+  "slug": "bsa-bantam-bobber-350-2027-e701",
+  "brand": "BSA",
+  "model": "Bantam Bobber 350",
+  "year": 2027,
+  "category": "Custom",
+  "images": [
+   {
+    "url": "https://www.motorcycles.news/wp-content/uploads/2026/11/bsa-bantam-bobber-350-sp-2027-studio-rechts-1030x687.jpg",
+    "page": "https://www.motorcycles.news/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ }
+]
