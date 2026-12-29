@@ -1,0 +1,57 @@
+{
+ "moto_id": "03bdb6d9-a2f4-40ab-9149-3e606d20ea15",
+ "slug": "triumph-bonneville-america-2001-03bd",
+ "file": "triumph-bonneville-america-2001-03bd--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d73147720c46054867cf6b21b96b4fa165467adca977869298b6da5aab7e24ca",
+ "bytes": 124220,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 724.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 292.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 513.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 745.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 723.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9473684210526315,
+  "rear_R": 197.74519280205652,
+  "front_R": 221.4746159383033
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-bonneville-america-2001-03bd-03.png",
+ "n": 3,
+ "label": "Triumph Bonneville America (2001)",
+ "source_url": "https://motos.espirituracer.com/archivos/2020/09/triumph-bonneville-america-2001.jpg",
+ "source_page": "https://motos.espirituracer.com/motodeldia/moto-del-dia-triumph-bonneville-america/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.035,
+ "ratio": 0.91
+}

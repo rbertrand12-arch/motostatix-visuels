@@ -1,0 +1,57 @@
+{
+ "moto_id": "351ac812-a3ca-4cab-a7c1-41a8773d0612",
+ "slug": "bmw-f-650-gd-2000-351a",
+ "file": "bmw-f-650-gd-2000-351a--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0999ff6f5fa4e2586a9e04ea52e962db761448ed4985a856e289bd837c9c541f",
+ "bytes": 132916,
+ "pixel_points": {
+  "peg": {
+   "x": 623.5,
+   "y": 722.8
+  },
+  "grip": {
+   "x": 921.1,
+   "y": 296.7
+  },
+  "seat": {
+   "x": 568.3,
+   "y": 402.5
+  },
+  "rearAxle": {
+   "x": 317.7,
+   "y": 752.8
+  },
+  "frontAxle": {
+   "x": 1222.4,
+   "y": 730.8
+  },
+  "rearGround": {
+   "x": 317.7,
+   "y": 936.8
+  },
+  "frontGround": {
+   "x": 1222.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.962118060091,
+  "front_R": 214.1648538610015
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-f-650-gd-2000-351a-01.png",
+ "n": 1,
+ "label": "BMW F 650 GD (2000)",
+ "source_url": "https://shop.strato.com/WebRoot/StoreLES/Shops/62507051/4FA8/B4F7/5C19/38A7/E507/C0A8/29BA/ABD5/BMW_F650_GD.jpg",
+ "source_page": "http://www.limitatumoto.es/BMW-F-650-GD-35-KW-CARNET-A2",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.018,
+ "ratio": 0.86
+}

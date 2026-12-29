@@ -1,0 +1,43 @@
+{
+ "slug": "ducati-h3-748-biposto-2000-1ab5",
+ "id": "1ab519c9-4b39-424b-becf-8ed28fe96b3c",
+ "pages": [],
+ "images": [
+  {
+   "n": 1,
+   "file": "01.jpg",
+   "url": "https://images1.bonhams.com/image?src=Images/live/2024-01/07/25446472-2-50.jpg&left=0.050000000000&right=0.943333333333",
+   "page": "https://cars.bonhams.com/auction/29216/lot/83/2001-ducati-748-biposto-frame-no-zdmh300aa1b012236-engine-no-zdm748w022674/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1195
+  },
+  {
+   "n": 2,
+   "file": "02.jpg",
+   "url": "https://images.classic.com/vehicles/5985f7e598a6a6864d4a4ae5e3abdbb4efb1f168.jpg?w=1200&h=676&fit=crop",
+   "page": "https://www.classic.com/veh/2000-ducati-748-biposto-748cc-zdmh300aaxb002030-nlNDldp/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "n": 3,
+   "file": "03.jpg",
+   "url": "https://images1.bonhams.com/image?src=Images/live/2024-07/23/25551346-21-1.jpg",
+   "page": "https://cars.bonhams.com/auction/29728/lot/167/the-andy-chapman-collection-2000-ducati-748s-biposto-frame-no-zdmh300aayb002550-engine-no-zdm748w4009014/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "n": 4,
+   "file": "04.jpg",
+   "url": "https://images1.bonhams.com/image?src=Images/live/2018-09/17/24802075-1-5.jpg",
+   "page": "https://cars.bonhams.com/auction/24885/lot/496/1999-ducati-748s-biposto-frame-no-zdmh300aayb006734-engine-no-010901/",
+   "rights": "site_tiers_a_verifier",
+   "w": 1600,
+   "h": 1071
+  }
+ ]
+}

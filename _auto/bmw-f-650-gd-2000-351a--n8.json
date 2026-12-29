@@ -1,0 +1,57 @@
+{
+ "moto_id": "351ac812-a3ca-4cab-a7c1-41a8773d0612",
+ "slug": "bmw-f-650-gd-2000-351a",
+ "file": "bmw-f-650-gd-2000-351a--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "264b83ce0fd005cf78ad449a6384d99745d6ed8cf76e2bfd1e76ef45d97efc32",
+ "bytes": 126568,
+ "pixel_points": {
+  "peg": {
+   "x": 616.5,
+   "y": 723.5
+  },
+  "grip": {
+   "x": 923.4,
+   "y": 284.2
+  },
+  "seat": {
+   "x": 559.7,
+   "y": 429.0
+  },
+  "rearAxle": {
+   "x": 301.3,
+   "y": 746.6
+  },
+  "frontAxle": {
+   "x": 1234.0,
+   "y": 739.5
+  },
+  "rearGround": {
+   "x": 301.3,
+   "y": 943.6
+  },
+  "frontGround": {
+   "x": 1234.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.95670843152251,
+  "front_R": 205.52004358071915
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-f-650-gd-2000-351a-08.png",
+ "n": 8,
+ "label": "BMW F 650 GD (2000)",
+ "source_url": "https://moto.zombdrive.com/images/bmw-f650-2000-3.jpg",
+ "source_page": "https://moto.zombdrive.com/bmw/2000-bmw-f650.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.226,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "54c18ed1-26e6-4869-b909-571a472b0205",
+ "slug": "yamaha-fzs1000-2001-54c1",
+ "file": "yamaha-fzs1000-2001-54c1--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "dab6e686f778ea6d6365485e98b7731cb9c926336144e4ba3657bd9238298a16",
+ "bytes": 139386,
+ "pixel_points": {
+  "peg": {
+   "x": 680.7,
+   "y": 714.4
+  },
+  "grip": {
+   "x": 978.3,
+   "y": 288.2
+  },
+  "seat": {
+   "x": 625.5,
+   "y": 474.5
+  },
+  "rearAxle": {
+   "x": 374.9,
+   "y": 741.4
+  },
+  "frontAxle": {
+   "x": 1279.6,
+   "y": 725.3
+  },
+  "rearGround": {
+   "x": 374.9,
+   "y": 937.5
+  },
+  "frontGround": {
+   "x": 1279.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.02033151999998,
+  "front_R": 219.7150968685714
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-fzs1000-2001-54c1-06.png",
+ "n": 6,
+ "label": "Yamaha FZS1000 (2001)",
+ "source_url": "https://moto.zombdrive.com/images1600_/yamaha-fzs-1000-fazer-2001-1.jpg",
+ "source_page": "https://moto.zombdrive.com/yamaha/2001-yamaha-fzs-1000-fazer.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.039,
+ "ratio": 0.89
+}

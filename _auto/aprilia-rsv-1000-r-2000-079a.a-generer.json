@@ -1,0 +1,28 @@
+{
+ "id": "079a78c6-472e-426a-be97-3fdba8636830",
+ "slug": "aprilia-rsv-1000-r-2000-079a",
+ "label": "Aprilia RSV 1000 R (2000)",
+ "refs": [
+  {
+   "n": 10,
+   "url": "https://mcn-images.bauersecure.com/upload/637/images/870x580/RSV1000R_01-01.jpg?mode=max&quality=90&scale=down",
+   "page": "https://www.motorcyclenews.com/bike-reviews/aprilia/rsv1000/1998/",
+   "ratio": 0.96,
+   "score": 4.138
+  },
+  {
+   "n": 13,
+   "url": "https://bringatrailer.com/wp-content/uploads/2025/07/2000_aprilia_mille-rsv-r_img_2028-copy-00621.jpg?w=1240",
+   "page": "https://bringatrailer.com/listing/2000-aprilia-rsv-mille-r/",
+   "ratio": 0.97,
+   "score": 4.04
+  },
+  {
+   "n": 7,
+   "url": "https://www.motorcyclespecs.co.za/Gallery/Aprilia RSV1000R 99  3.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/aprilia/aprilia-rsv-1000-mille-r-00.html",
+   "ratio": 0.98,
+   "score": 3.475
+  }
+ ]
+}
