@@ -1,0 +1,56 @@
+[
+ {
+  "id": "6358364d-2626-5cc5-98e9-422905996c1e",
+  "slug": "yamaha-nmax-e-2027-6358",
+  "brand": "Yamaha",
+  "model": "NMAX E",
+  "year": 2027,
+  "category": "Scooter",
+  "images": [
+   {
+    "url": "https://mototech.ch/media-assets/images/general/Yamaha/yamaha-nmax-e-2027-seitenansicht-platinum-silver-freigestellt.webp?v=1793972716",
+    "page": "https://mototech.ch/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "b3589176-7016-5800-94c8-009f4f23dac6",
+  "slug": "tvs-rtr-125-lc-2027-b358",
+  "brand": "TVS",
+  "model": "RTR 125 LC",
+  "year": 2027,
+  "category": "Roadster",
+  "images": [
+   {
+    "url": "https://cdn1.urbaanews.com/wp-content/uploads/2026/11/tvs-rtr-125-urbaanews-4.webp",
+    "page": "https://cdn1.urbaanews.com/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ },
+ {
+  "id": "b44ce7be-76aa-569c-9afc-3de3554fc88d",
+  "slug": "yamaha-xenter-e-2027-b44c",
+  "brand": "Yamaha",
+  "model": "Xenter E",
+  "year": 2027,
+  "category": "Scooter",
+  "images": [
+   {
+    "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/ETW050/2027-Yamaha-ETW050-EU-Platinum_Silver-360-Degrees-006-03.jpg",
+    "page": "https://cdn2.yamaha-motor.eu/"
+   }
+  ],
+  "pages": [],
+  "no_mp": true,
+  "spec_sites": false,
+  "fourni": true
+ }
+]
