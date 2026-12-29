@@ -1,0 +1,57 @@
+{
+ "moto_id": "21c25b7c-6ce5-474b-a8ab-ebd5b8656701",
+ "slug": "yamaha-xt660z-2008-21c2",
+ "file": "yamaha-xt660z-2008-21c2--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b982dc3654289e89801e1839701681cb2b339d4d90a8d2894344ab7449a6b15e",
+ "bytes": 145102,
+ "pixel_points": {
+  "peg": {
+   "x": 639.7,
+   "y": 738.6
+  },
+  "grip": {
+   "x": 928.5,
+   "y": 325.3
+  },
+  "seat": {
+   "x": 586.2,
+   "y": 415.0
+  },
+  "rearAxle": {
+   "x": 343.1,
+   "y": 770.3
+  },
+  "frontAxle": {
+   "x": 1220.7,
+   "y": 743.8
+  },
+  "rearGround": {
+   "x": 343.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1220.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.71941000919452,
+  "front_R": 201.19204788937552
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt660z-2008-21c2-08.png",
+ "n": 8,
+ "label": "Yamaha XT660Z (2008)",
+ "source_url": "http://www.2ri.de/Images/Big/0/Yamaha_XT660Z_Tenere_2008_56338.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Yamaha/2008/XT660Z-Tenere",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.094,
+ "ratio": 0.87
+}

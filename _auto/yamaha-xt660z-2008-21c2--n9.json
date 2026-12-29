@@ -1,0 +1,57 @@
+{
+ "moto_id": "21c25b7c-6ce5-474b-a8ab-ebd5b8656701",
+ "slug": "yamaha-xt660z-2008-21c2",
+ "file": "yamaha-xt660z-2008-21c2--n9.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3fe2d7258dfe1736ae6c6ac9a284ed437edd34d56cb8dba9016e5bd3d0737850",
+ "bytes": 102404,
+ "pixel_points": {
+  "peg": {
+   "x": 643.7,
+   "y": 700.9
+  },
+  "grip": {
+   "x": 932.4,
+   "y": 287.6
+  },
+  "seat": {
+   "x": 590.2,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 347.1,
+   "y": 722.0
+  },
+  "frontAxle": {
+   "x": 1224.7,
+   "y": 716.7
+  },
+  "rearGround": {
+   "x": 347.1,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1224.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7727272727272727,
+  "front_fit": 1.0,
+  "rear_R": 221.4850582886799,
+  "front_R": 228.33511163781432
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt660z-2008-21c2-09.png",
+ "n": 9,
+ "label": "Yamaha XT660Z (2008)",
+ "source_url": "https://www.lerepairedesmotards.com/img/essais/yamaha/xtz-660/yamaha-xtz660-tenere-profil-studio_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/essais/motos/yamaha-xt660z-tenere.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.894,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "d6b0a5c2-5a0f-4220-89f1-c39d98880f97",
+ "slug": "honda-transalp-xl650v-2007-d6b0",
+ "file": "honda-transalp-xl650v-2007-d6b0--n8.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5adc46edbea5c282e064c34af7d50ed0d148cb126c29ad2b9858815658b77db6",
+ "bytes": 116534,
+ "pixel_points": {
+  "peg": {
+   "x": 635.2,
+   "y": 736.0
+  },
+  "grip": {
+   "x": 942.1,
+   "y": 296.7
+  },
+  "seat": {
+   "x": 578.3,
+   "y": 426.0
+  },
+  "rearAxle": {
+   "x": 320.0,
+   "y": 769.9
+  },
+  "frontAxle": {
+   "x": 1252.7,
+   "y": 741.4
+  },
+  "rearGround": {
+   "x": 320.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1252.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.13391510917026,
+  "front_R": 203.6440873362445
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-transalp-xl650v-2007-d6b0-08.png",
+ "n": 8,
+ "label": "Honda Transalp XL650V (2007)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/3350/951x634/11136373_honda-xl650v-transal.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/honda/xl650v-transalp/1987/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.048,
+ "ratio": 0.86
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "21c25b7c-6ce5-474b-a8ab-ebd5b8656701",
+ "slug": "yamaha-xt660z-2008-21c2",
+ "file": "yamaha-xt660z-2008-21c2--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c22858ea716e66dd406cd0ad31491c757b19e9e1f57000fd2a2276a85cbcb6c9",
+ "bytes": 98998,
+ "pixel_points": {
+  "peg": {
+   "x": 642.8,
+   "y": 751.4
+  },
+  "grip": {
+   "x": 931.5,
+   "y": 338.1
+  },
+  "seat": {
+   "x": 589.3,
+   "y": 416.0
+  },
+  "rearAxle": {
+   "x": 346.2,
+   "y": 776.3
+  },
+  "frontAxle": {
+   "x": 1223.7,
+   "y": 763.4
+  },
+  "rearGround": {
+   "x": 346.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1223.7,
+   "y": 939.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 168.72779729775544,
+  "front_R": 176.06378848461438
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xt660z-2008-21c2-05.png",
+ "n": 5,
+ "label": "Yamaha XT660Z (2008)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/3661/1026x684/02avas_43546_2008_xtz660-tene.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/yamaha/xt660z-tenere/2008/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.2,
+ "ratio": 0.98
+}

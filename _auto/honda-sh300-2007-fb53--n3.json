@@ -1,0 +1,57 @@
+{
+ "moto_id": "fb53d3e7-755b-4ad5-a0f2-5cb601b42789",
+ "slug": "honda-sh300-2007-fb53",
+ "file": "honda-sh300-2007-fb53--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ecf763692f41ec4823277462a8bfe3c784b86e331caf921ec543364dd3367ee3",
+ "bytes": 85838,
+ "pixel_points": {
+  "peg": {
+   "x": 881.6,
+   "y": 752.7
+  },
+  "grip": {
+   "x": 935.9,
+   "y": 336.5
+  },
+  "seat": {
+   "x": 664.5,
+   "y": 435.0
+  },
+  "rearAxle": {
+   "x": 356.9,
+   "y": 776.3
+  },
+  "frontAxle": {
+   "x": 1261.6,
+   "y": 801.5
+  },
+  "rearGround": {
+   "x": 356.9,
+   "y": 943.1
+  },
+  "frontGround": {
+   "x": 1261.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.78455118199352,
+  "front_R": 143.51228822636654
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-sh300-2007-fb53-03.png",
+ "n": 3,
+ "label": "Honda SH300 (2007)",
+ "source_url": "https://www.pieces-moto-kristen.fr/uploads/Medias/291/82/G_pim_3_1294086039.jpg",
+ "source_page": "https://www.pieces-moto-kristen.fr/ligne_1-1_mivv__p54713.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.034,
+ "ratio": 0.86
+}

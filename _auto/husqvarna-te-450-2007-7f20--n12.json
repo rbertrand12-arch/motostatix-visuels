@@ -1,0 +1,57 @@
+{
+ "moto_id": "7f20a4fe-80a0-455c-848a-6ddc4028f2eb",
+ "slug": "husqvarna-te-450-2007-7f20",
+ "file": "husqvarna-te-450-2007-7f20--n12.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8b6bb373e180aa47272c6ad6b73495d372269be92faacd3681ce425a32be6167",
+ "bytes": 82302,
+ "pixel_points": {
+  "peg": {
+   "x": 645.6,
+   "y": 745.4
+  },
+  "grip": {
+   "x": 917.3,
+   "y": 356.5
+  },
+  "seat": {
+   "x": 595.3,
+   "y": 485.3
+  },
+  "rearAxle": {
+   "x": 366.5,
+   "y": 778.0
+  },
+  "frontAxle": {
+   "x": 1192.2,
+   "y": 747.6
+  },
+  "rearGround": {
+   "x": 366.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1192.2,
+   "y": 941.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.03890540671676,
+  "front_R": 193.6132767214217
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-te-450-2007-7f20-12.png",
+ "n": 12,
+ "label": "Husqvarna TE 450 (2007)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/07/19/11796787/media.jpg?size=1200x628",
+ "source_page": "https://www.motorcycle.com/specs/husqvarna/on-off-road/2007/te/450/detail.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.931,
+ "ratio": 0.86
+}

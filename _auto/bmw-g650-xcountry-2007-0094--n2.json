@@ -1,0 +1,57 @@
+{
+ "moto_id": "0094c32e-3938-4f14-b65d-098c05ac9c36",
+ "slug": "bmw-g650-xcountry-2007-0094",
+ "file": "bmw-g650-xcountry-2007-0094--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9cb32e4d53070763076bd75ed58121113eb3608ab051144cce6cb4e88be18943",
+ "bytes": 112948,
+ "pixel_points": {
+  "peg": {
+   "x": 645.7,
+   "y": 717.7
+  },
+  "grip": {
+   "x": 943.4,
+   "y": 291.6
+  },
+  "seat": {
+   "x": 590.5,
+   "y": 410.5
+  },
+  "rearAxle": {
+   "x": 339.9,
+   "y": 742.0
+  },
+  "frontAxle": {
+   "x": 1244.6,
+   "y": 731.4
+  },
+  "rearGround": {
+   "x": 339.9,
+   "y": 944.0
+  },
+  "frontGround": {
+   "x": 1244.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.0084388133971,
+  "front_R": 213.55177817416265
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-g650-xcountry-2007-0094-02.png",
+ "n": 2,
+ "label": "BMW G650 Xcountry (2007)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/BMW-G-650-X-Country-7544_4.jpg",
+ "source_page": "https://www.autoevolution.com/moto/bmw-g-650-x-country-2007.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.177,
+ "ratio": 0.95
+}

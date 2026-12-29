@@ -1,0 +1,57 @@
+{
+ "moto_id": "0094c32e-3938-4f14-b65d-098c05ac9c36",
+ "slug": "bmw-g650-xcountry-2007-0094",
+ "file": "bmw-g650-xcountry-2007-0094--n11.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "efb85c93b28a12a6df5adba3bf31321318099a88d104339c25c6352ca1ccfea7",
+ "bytes": 100526,
+ "pixel_points": {
+  "peg": {
+   "x": 682.0,
+   "y": 742.9
+  },
+  "grip": {
+   "x": 970.7,
+   "y": 329.6
+  },
+  "seat": {
+   "x": 628.4,
+   "y": 460.5
+  },
+  "rearAxle": {
+   "x": 385.3,
+   "y": 744.3
+  },
+  "frontAxle": {
+   "x": 1262.9,
+   "y": 778.3
+  },
+  "rearGround": {
+   "x": 385.3,
+   "y": 941.6
+  },
+  "frontGround": {
+   "x": 1262.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9906542056074766,
+  "rear_R": 197.2827164814883,
+  "front_R": 166.66988116539528
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-g650-xcountry-2007-0094-11.png",
+ "n": 11,
+ "label": "BMW G650 Xcountry (2007)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/3592/870x580/jc-070206-1353-01.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/bmw/g650-xcountry/2007/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.96,
+ "ratio": 0.83
+}
