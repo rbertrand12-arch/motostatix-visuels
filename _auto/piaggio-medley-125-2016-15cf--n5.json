@@ -1,0 +1,57 @@
+{
+ "moto_id": "15cf0faa-e2b8-4317-b70f-8e7cd11c69cc",
+ "slug": "piaggio-medley-125-2016-15cf",
+ "file": "piaggio-medley-125-2016-15cf--n5.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bcd366b34d4d5748c8e2f48ba7c32cea25e69c01d99d8adc9a551172aeb9d11e",
+ "bytes": 101976,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 726.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 284.5
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 396.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 781.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 749.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 163.50004858299593,
+  "front_R": 194.64291497975705
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "piaggio-medley-125-2016-15cf-05.png",
+ "n": 5,
+ "label": "Piaggio Medley 125 (2016)",
+ "source_url": "https://static1.wrs.it/824350-thickbox_default/terminale-urban-arrow-alluminio-dark-piaggio-medley-125-2016-2018.jpg",
+ "source_page": "https://www.wrs.it/it/silenziatori/265293-terminale-urban-arrow-alluminio-dark-piaggio-medley-125-2016-2018-8019799084537.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.024,
+ "ratio": 0.84
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "44ec219c-4fe3-411d-bdd8-ed164d92851a",
+ "slug": "swm-440-gran-turismo-2016-44ec",
+ "file": "swm-440-gran-turismo-2016-44ec--n6.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f2d6f3da6c7ac9244e6e296ec1d1f6f1e9cb1b40955f6b9b568f9da35576c827",
+ "bytes": 119042,
+ "pixel_points": {
+  "peg": {
+   "x": 628.4,
+   "y": 726.0
+  },
+  "grip": {
+   "x": 935.2,
+   "y": 286.7
+  },
+  "seat": {
+   "x": 571.5,
+   "y": 415.0
+  },
+  "rearAxle": {
+   "x": 313.1,
+   "y": 748.4
+  },
+  "frontAxle": {
+   "x": 1245.8,
+   "y": 742.8
+  },
+  "rearGround": {
+   "x": 313.1,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1245.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.80814092610834,
+  "front_R": 202.15939152709356
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "swm-440-gran-turismo-2016-44ec-06.png",
+ "n": 6,
+ "label": "SWM 440 Gran Turismo (2016)",
+ "source_url": "https://media.motoservices.com/media/cache/slider_sm/media/gallery/8674/2016092604_gran-turismo-grise-2.jpg",
+ "source_page": "https://www.motoservices.com/actualite-moto/SWM-440-Gran-Turismo-elle-arrive-sept-2016.htm",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.217,
+ "ratio": 0.96
+}

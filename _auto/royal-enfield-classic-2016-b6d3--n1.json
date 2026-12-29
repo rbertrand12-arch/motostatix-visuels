@@ -1,0 +1,57 @@
+{
+ "moto_id": "b6d32090-c157-46da-9015-3dbb7886f4e1",
+ "slug": "royal-enfield-classic-2016-b6d3",
+ "file": "royal-enfield-classic-2016-b6d3--n1.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e707ef3fd4a3b48e16a8bef899e3f4ba9af148b32533186733fcdc54b7355c9a",
+ "bytes": 138624,
+ "pixel_points": {
+  "peg": {
+   "x": 660.8,
+   "y": 701.5
+  },
+  "grip": {
+   "x": 967.6,
+   "y": 262.2
+  },
+  "seat": {
+   "x": 603.9,
+   "y": 400.0
+  },
+  "rearAxle": {
+   "x": 345.5,
+   "y": 724.9
+  },
+  "frontAxle": {
+   "x": 1278.2,
+   "y": 717.2
+  },
+  "rearGround": {
+   "x": 345.5,
+   "y": 943.5
+  },
+  "frontGround": {
+   "x": 1278.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 218.55110336633658,
+  "front_R": 227.78565702970292
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "royal-enfield-classic-2016-b6d3-01.png",
+ "n": 1,
+ "label": "Royal Enfield Classic (2016)",
+ "source_url": "https://www.motorcular.com/files/1000x1000_classic350_left-side_blue_600x463_motorcycle_885055488.png",
+ "source_page": "https://www.motorcular.com/tr/modelTanitim/royal-enfield/classic-350/977",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.214,
+ "ratio": 0.96
+}

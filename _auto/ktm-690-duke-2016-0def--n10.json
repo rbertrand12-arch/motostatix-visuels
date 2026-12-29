@@ -1,0 +1,57 @@
+{
+ "moto_id": "0defd254-bb20-4e17-82e1-707e5c838d2f",
+ "slug": "ktm-690-duke-2016-0def",
+ "file": "ktm-690-duke-2016-0def--n10.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "884ba7951ba9f191f2abea29ead261e5d75ddf811a09e3f7e13da29661b6a348",
+ "bytes": 130174,
+ "pixel_points": {
+  "peg": {
+   "x": 636.7,
+   "y": 720.8
+  },
+  "grip": {
+   "x": 943.6,
+   "y": 281.5
+  },
+  "seat": {
+   "x": 579.8,
+   "y": 402.0
+  },
+  "rearAxle": {
+   "x": 321.5,
+   "y": 729.3
+  },
+  "frontAxle": {
+   "x": 1254.2,
+   "y": 751.5
+  },
+  "rearGround": {
+   "x": 321.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1254.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 215.72419918367342,
+  "front_R": 193.51729632653058
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ktm-690-duke-2016-0def-10.png",
+ "n": 10,
+ "label": "KTM 690 Duke (2016)",
+ "source_url": "https://mcn-images.bauersecure.com/PageFiles/558109/KTMduke690_7.jpg",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/ktm/690-duke/2016/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.098,
+ "ratio": 0.9
+}

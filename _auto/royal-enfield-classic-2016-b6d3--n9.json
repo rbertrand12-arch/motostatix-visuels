@@ -1,0 +1,57 @@
+{
+ "moto_id": "b6d32090-c157-46da-9015-3dbb7886f4e1",
+ "slug": "royal-enfield-classic-2016-b6d3",
+ "file": "royal-enfield-classic-2016-b6d3--n9.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "cd19008ee676918156568549fb35cd18ce83fb32c91a89a44a5e94b623c72bf5",
+ "bytes": 161088,
+ "pixel_points": {
+  "peg": {
+   "x": 650.7,
+   "y": 713.4
+  },
+  "grip": {
+   "x": 957.6,
+   "y": 274.1
+  },
+  "seat": {
+   "x": 593.8,
+   "y": 443.0
+  },
+  "rearAxle": {
+   "x": 335.4,
+   "y": 730.4
+  },
+  "frontAxle": {
+   "x": 1268.1,
+   "y": 735.5
+  },
+  "rearGround": {
+   "x": 335.4,
+   "y": 939.9
+  },
+  "frontGround": {
+   "x": 1268.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 209.5173008695652,
+  "front_R": 209.5173008695652
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "royal-enfield-classic-2016-b6d3-09.png",
+ "n": 9,
+ "label": "Royal Enfield Classic (2016)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/138841/classic-650-right-side-view.jpeg?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/royalenfield-bikes/classic-650/images/classic-right-side-view-644829/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.205,
+ "ratio": 1.0
+}

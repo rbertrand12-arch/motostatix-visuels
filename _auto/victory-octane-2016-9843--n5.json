@@ -1,0 +1,57 @@
+{
+ "moto_id": "984318bc-1d90-4413-a6f4-98ed34f44462",
+ "slug": "victory-octane-2016-9843",
+ "file": "victory-octane-2016-9843--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "79dbdc587f8153197345e35ecc917f92a331cb203a75d6ff53055a35b41b948e",
+ "bytes": 112944,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 742.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 310.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 543.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 749.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 755.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 195.3774165457184,
+  "front_R": 189.79520464441217
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "victory-octane-2016-9843-05.png",
+ "n": 5,
+ "label": "Victory Octane (2016)",
+ "source_url": "https://www.gpone.com/sites/default/files/images/2016/article/gallery/03/omnimoto/victory-octane-2016-2-1617686601.jpg",
+ "source_page": "https://www.gpone.com/it/2016/03/08/moto-news/record-del-mondo-di-burnout-per-la-victory-octane-video.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "44ec219c-4fe3-411d-bdd8-ed164d92851a",
+ "slug": "swm-440-gran-turismo-2016-44ec",
+ "file": "swm-440-gran-turismo-2016-44ec--n1.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "88500cdd32df35adf71ff3f7b417af311559bdcc382d2697e52669a2f0c52cd2",
+ "bytes": 107564,
+ "pixel_points": {
+  "peg": {
+   "x": 639.3,
+   "y": 720.7
+  },
+  "grip": {
+   "x": 910.9,
+   "y": 331.7
+  },
+  "seat": {
+   "x": 588.9,
+   "y": 395.5
+  },
+  "rearAxle": {
+   "x": 360.2,
+   "y": 726.4
+  },
+  "frontAxle": {
+   "x": 1185.9,
+   "y": 749.6
+  },
+  "rearGround": {
+   "x": 360.2,
+   "y": 937.2
+  },
+  "frontGround": {
+   "x": 1185.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 210.88394459798047,
+  "front_R": 195.37777220107014
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "swm-440-gran-turismo-2016-44ec-01.png",
+ "n": 1,
+ "label": "SWM 440 Gran Turismo (2016)",
+ "source_url": "https://www.lerepairedesmotards.com/img/essais/swm/gran-turismo/swm-440-gran-turismo-route-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/essais/motos/swm-440-gran-turismo.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.063,
+ "ratio": 0.93
+}

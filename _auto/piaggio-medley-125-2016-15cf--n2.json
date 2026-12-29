@@ -1,0 +1,57 @@
+{
+ "moto_id": "15cf0faa-e2b8-4317-b70f-8e7cd11c69cc",
+ "slug": "piaggio-medley-125-2016-15cf",
+ "file": "piaggio-medley-125-2016-15cf--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8bde7e83f2e76af79c67ac2396a9c27132c7fbebfa5be88f9ab0d265521a67ae",
+ "bytes": 100100,
+ "pixel_points": {
+  "peg": {
+   "x": 864.5,
+   "y": 727.6
+  },
+  "grip": {
+   "x": 920.4,
+   "y": 298.6
+  },
+  "seat": {
+   "x": 640.6,
+   "y": 402.0
+  },
+  "rearAxle": {
+   "x": 323.5,
+   "y": 770.3
+  },
+  "frontAxle": {
+   "x": 1256.2,
+   "y": 759.5
+  },
+  "rearGround": {
+   "x": 323.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1256.2,
+   "y": 937.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.73566290879208,
+  "front_R": 177.80120085456036
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "piaggio-medley-125-2016-15cf-02.png",
+ "n": 2,
+ "label": "Piaggio Medley 125 (2016)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/65/77/66/5/article-piaggio-medley-2016-564f17b74fbf0.jpeg",
+ "source_page": "https://www.motociclismo.es/novedades/piaggio-medley-2016_180431_102.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.203,
+ "ratio": 0.98
+}

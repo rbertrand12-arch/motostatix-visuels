@@ -1,0 +1,57 @@
+{
+ "moto_id": "0defd254-bb20-4e17-82e1-707e5c838d2f",
+ "slug": "ktm-690-duke-2016-0def",
+ "file": "ktm-690-duke-2016-0def--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb3a8e24c962e7d05b500d4234f762185c527f05567d129936b69dd14c3cc941",
+ "bytes": 125500,
+ "pixel_points": {
+  "peg": {
+   "x": 634.0,
+   "y": 701.6
+  },
+  "grip": {
+   "x": 940.9,
+   "y": 262.3
+  },
+  "seat": {
+   "x": 577.1,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 318.8,
+   "y": 704.6
+  },
+  "frontAxle": {
+   "x": 1251.4,
+   "y": 737.7
+  },
+  "rearGround": {
+   "x": 318.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1251.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8549019607843137,
+  "front_fit": 1.0,
+  "rear_R": 240.4267349333333,
+  "front_R": 207.26442666666665
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-690-duke-2016-0def-06.png",
+ "n": 6,
+ "label": "KTM 690 Duke (2016)",
+ "source_url": "https://media.motorbox.com/image/ktm-690-duke-2016/5/1/0/510914/510914-16x9-lg.jpg",
+ "source_page": "https://www.motorbox.com/moto/magazine-moto/moto-novita/ktm-690-duke-2016",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.819,
+ "ratio": 0.86
+}
