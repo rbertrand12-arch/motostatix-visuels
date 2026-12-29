@@ -1,0 +1,28 @@
+{
+ "id": "9b152232-1305-40a2-bffd-ac2086629b82",
+ "slug": "bmw-r-1200-rt-mu-2010-9b15",
+ "label": "BMW R 1200 RT MU (2010)",
+ "refs": [
+  {
+   "n": 8,
+   "url": "https://lings.com/cdn/shop/files/vehicle65796_1.jpg?v=1776258709",
+   "page": "https://lings.com/products/8605-bmw-r-1200-rt-mu",
+   "ratio": 0.97,
+   "score": 4.145
+  },
+  {
+   "n": 4,
+   "url": "https://motorcycles-for-sale.biz/img/motorcyclephoto/full/motorbike67570.jpg",
+   "page": "https://motorcycles-for-sale.biz/sale.php?id=9250",
+   "ratio": 0.59,
+   "score": 2.985
+  },
+  {
+   "n": 5,
+   "url": "https://motorcycles-for-sale.biz/img/motorcyclephoto/full/motorbike405957.jpg",
+   "page": "https://motorcycles-for-sale.biz/sale.php?id=53272",
+   "ratio": 1.0,
+   "score": 1.401
+  }
+ ]
+}

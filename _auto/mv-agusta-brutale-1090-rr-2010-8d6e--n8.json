@@ -1,0 +1,57 @@
+{
+ "moto_id": "8d6e45e3-3856-4536-bdb3-d8bf10f802ec",
+ "slug": "mv-agusta-brutale-1090-rr-2010-8d6e",
+ "file": "mv-agusta-brutale-1090-rr-2010-8d6e--n8.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3613dab039734df64c84fd6df67008688cd56ce532178b0ce32778587daa0f19",
+ "bytes": 148572,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 673.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 220.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 678.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 707.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 944.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7789115646258503,
+  "front_fit": 0.7624521072796935,
+  "rear_R": 266.0729457924625,
+  "front_R": 236.28866081569433
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-brutale-1090-rr-2010-8d6e-08.png",
+ "n": 8,
+ "label": "MV Agusta Brutale 1090 RR (2010)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/MV-AGUSTA-Brutale-1090-RR-8265_2.jpg",
+ "source_page": "https://www.autoevolution.com/moto/mv-agusta-brutale-1090-rr-2010.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.728,
+ "ratio": 0.89
+}

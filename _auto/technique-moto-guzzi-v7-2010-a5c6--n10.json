@@ -1,0 +1,57 @@
+{
+ "moto_id": "a5c6a118-7a6f-4845-af35-98de99fa04c4",
+ "slug": "technique-moto-guzzi-v7-2010-a5c6",
+ "file": "technique-moto-guzzi-v7-2010-a5c6--n10.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9ff76256ef4249b29bf7c99f3c72388f793ba2ce34325dede648e5c7ed055512",
+ "bytes": 155988,
+ "pixel_points": {
+  "peg": {
+   "x": 655.4,
+   "y": 710.5
+  },
+  "grip": {
+   "x": 962.3,
+   "y": 271.2
+  },
+  "seat": {
+   "x": 598.5,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 340.2,
+   "y": 722.0
+  },
+  "frontAxle": {
+   "x": 1272.9,
+   "y": 738.2
+  },
+  "rearGround": {
+   "x": 340.2,
+   "y": 938.9
+  },
+  "frontGround": {
+   "x": 1272.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9533898305084746,
+  "front_fit": 1.0,
+  "rear_R": 216.95178573913043,
+  "front_R": 206.81385182608693
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "technique-moto-guzzi-v7-2010-a5c6-10.png",
+ "n": 10,
+ "label": "Technique Moto Guzzi V7 (2010)",
+ "source_url": "https://fiche-technique-moto.com/wp-content/uploads/2026/02/Moto-Guzzi V7 RACER 2013.webp",
+ "source_page": "https://fiche-technique-moto.com/moto-guzzi-v7-racer-2013/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.484,
+ "ratio": 0.95
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "22ed4944-ec07-49cd-b9f2-ebc57a4e990a",
+ "slug": "husqvarna-sms-630-2010-22ed",
+ "file": "husqvarna-sms-630-2010-22ed--n6.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ac0a89a56aafa058405764ee9851f9dc88ef34821052eb91229fb481e6776ff2",
+ "bytes": 126808,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 720.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 267.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 352.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 721.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 758.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 223.42745228215765,
+  "front_R": 186.1895435684647
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-sms-630-2010-22ed-06.png",
+ "n": 6,
+ "label": "Husqvarna SMS 630 (2010)",
+ "source_url": "https://moto.zombdrive.com/images/husqvarna-sms-630-2011-1.jpg",
+ "source_page": "https://moto.zombdrive.com/husqvarna/2011-husqvarna-sms-630.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.448,
+ "ratio": 0.83
+}

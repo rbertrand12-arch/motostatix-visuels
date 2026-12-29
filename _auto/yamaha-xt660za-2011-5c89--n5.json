@@ -1,0 +1,57 @@
+{
+ "moto_id": "5c891ca7-cf9d-4238-9b23-8f3d59c867b6",
+ "slug": "yamaha-xt660za-2011-5c89",
+ "file": "yamaha-xt660za-2011-5c89--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b518c59874cb03f6b63fdb1293fe8bbdea91563e0a1a8313bd53dec34b742f2e",
+ "bytes": 156546,
+ "pixel_points": {
+  "peg": {
+   "x": 636.1,
+   "y": 736.8
+  },
+  "grip": {
+   "x": 933.8,
+   "y": 310.7
+  },
+  "seat": {
+   "x": 581.0,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 330.4,
+   "y": 751.0
+  },
+  "frontAxle": {
+   "x": 1235.1,
+   "y": 760.6
+  },
+  "rearGround": {
+   "x": 330.4,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1235.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.14510327802034,
+  "front_R": 184.3657804017467
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt660za-2011-5c89-05.png",
+ "n": 5,
+ "label": "Yamaha XT660ZA (2011)",
+ "source_url": "https://moto.zombdrive.com/images/yamaha-xt-660-x-2011-4.jpg",
+ "source_page": "https://moto.zombdrive.com/yamaha/2011-yamaha-xt-660-x.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.206,
+ "ratio": 0.95
+}

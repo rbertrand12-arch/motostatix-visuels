@@ -1,0 +1,57 @@
+{
+ "moto_id": "a5c6a118-7a6f-4845-af35-98de99fa04c4",
+ "slug": "technique-moto-guzzi-v7-2010-a5c6",
+ "file": "technique-moto-guzzi-v7-2010-a5c6--n2.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3483601f5fb53d01c099216e6d7d1efd58736a240199f3035b4bfe9f42a5ae18",
+ "bytes": 143742,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 711.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 259.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 408.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 733.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 730.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 207.0821633393829,
+  "front_R": 214.06246098003624
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "technique-moto-guzzi-v7-2010-a5c6-02.png",
+ "n": 2,
+ "label": "Technique Moto Guzzi V7 (2010)",
+ "source_url": "https://fiche-technique-moto.com/wp-content/uploads/2026/02/Moto-Guzzi V7 Cafe Classic 2010.webp",
+ "source_page": "https://fiche-technique-moto.com/moto-guzzi-v7-cafe-classic-2010/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.621,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "d4d7dd4e-2ff9-4a2a-87c7-17dc82d391c8",
+ "slug": "triumph-tiger-800-2010-d4d7",
+ "file": "triumph-tiger-800-2010-d4d7--n5.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "33a7e65cd2433d3dccad0019e5e1a39f408e48cfc1fca8081aa11e78d5a3b4b3",
+ "bytes": 141430,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 739.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 286.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 754.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 765.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.24286540600662,
+  "front_R": 179.68637152391543
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-800-2010-d4d7-05.png",
+ "n": 5,
+ "label": "Triumph Tiger 800 (2010)",
+ "source_url": "https://imgcdn.oto.com/large/gallery/exterior/93/1725/triumph-tiger-right-side-viewfull-image-418328.jpg",
+ "source_page": "https://www.oto.com/en/motor-baru/triumph/tiger",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.127,
+ "ratio": 0.95
+}

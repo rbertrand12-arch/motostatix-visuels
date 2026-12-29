@@ -1,0 +1,57 @@
+{
+ "moto_id": "6c1629b3-6675-47cd-890a-8ddcba5518b4",
+ "slug": "honda-cbf1000f-2010-6c16",
+ "file": "honda-cbf1000f-2010-6c16--n5.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0db6f64944cd99dcdc4aeda447276190e6540bc70140350a88757d23be475404",
+ "bytes": 155722,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 738.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 285.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 431.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 749.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 767.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 196.00541538461533,
+  "front_R": 173.81612307692305
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbf1000f-2010-6c16-05.png",
+ "n": 5,
+ "label": "Honda CBF1000F (2010)",
+ "source_url": "http://www.2ri.de/Images/Big/0/Honda_CBF1000F_2010.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Honda/2010/CBF1000F",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.096,
+ "ratio": 0.89
+}

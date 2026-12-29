@@ -1,0 +1,57 @@
+{
+ "moto_id": "8d6e45e3-3856-4536-bdb3-d8bf10f802ec",
+ "slug": "mv-agusta-brutale-1090-rr-2010-8d6e",
+ "file": "mv-agusta-brutale-1090-rr-2010-8d6e--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7d5bebf86dc453016b7bb7e6e6ead542f035a5cd4b122bf1c0079e505ea94f52",
+ "bytes": 120382,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 711.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 258.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 718.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 745.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.2
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 226.2437647058823,
+  "front_R": 197.96329411764702
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "mv-agusta-brutale-1090-rr-2010-8d6e-04.png",
+ "n": 4,
+ "label": "MV Agusta Brutale 1090 RR (2010)",
+ "source_url": "https://cdn.abicart.com/shop/8037/art37/h8982/2638982-origpic-c89a5b-1.jpg",
+ "source_page": "https://www.supermotors.com/butik-kollektion/mv-agusta-1999-2017/mv-agusta-brutale-1090-rr-20102011.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.06,
+ "ratio": 0.88
+}

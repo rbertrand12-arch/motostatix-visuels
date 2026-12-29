@@ -1,0 +1,57 @@
+{
+ "moto_id": "cb79548f-a83e-4807-870b-4174dbcfcb1d",
+ "slug": "mv-agusta-f4-1000-r-2010-cb79",
+ "file": "mv-agusta-f4-1000-r-2010-cb79--n5.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a7646c37289230afc93b2c76bdd15f4347786c8cd5243627a4e5b30d52c35dc2",
+ "bytes": 111422,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 709.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 256.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 375.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 729.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 729.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 212.61687128712867,
+  "front_R": 215.79025742574254
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "mv-agusta-f4-1000-r-2010-cb79-05.png",
+ "n": 5,
+ "label": "MV Agusta F4 1000 R (2010)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/MVAGUSTAF41000R-2842_5.jpg",
+ "source_page": "https://www.autoevolution.com/moto/mv-agusta-f4-1000-r-2009.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.174,
+ "ratio": 0.96
+}

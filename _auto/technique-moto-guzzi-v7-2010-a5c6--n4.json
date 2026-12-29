@@ -1,0 +1,57 @@
+{
+ "moto_id": "a5c6a118-7a6f-4845-af35-98de99fa04c4",
+ "slug": "technique-moto-guzzi-v7-2010-a5c6",
+ "file": "technique-moto-guzzi-v7-2010-a5c6--n4.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d3209865ab30c9200cb364971a00f8504d209ff40374eea8be9ecd014f622c24",
+ "bytes": 121598,
+ "pixel_points": {
+  "peg": {
+   "x": 614.6,
+   "y": 711.8
+  },
+  "grip": {
+   "x": 921.5,
+   "y": 272.5
+  },
+  "seat": {
+   "x": 557.7,
+   "y": 448.0
+  },
+  "rearAxle": {
+   "x": 299.4,
+   "y": 740.5
+  },
+  "frontAxle": {
+   "x": 1232.1,
+   "y": 722.3
+  },
+  "rearGround": {
+   "x": 299.4,
+   "y": 942.4
+  },
+  "frontGround": {
+   "x": 1232.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 201.94257809854264,
+  "front_R": 222.65463739070086
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "technique-moto-guzzi-v7-2010-a5c6-04.png",
+ "n": 4,
+ "label": "Technique Moto Guzzi V7 (2010)",
+ "source_url": "https://www.motorrad-bilder.at/thumbs/1472x828xfarx272a2c00/slideshows/291/021401/Zard_for_Moto_Guzzi_V7_850__1_.jpg",
+ "source_page": "https://www.1000ps.com/de-de/modell/10410/moto-guzzi-v7-special",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.054,
+ "ratio": 0.91
+}
