@@ -1,0 +1,28 @@
+{
+ "id": "b2a88538-1585-4a28-80d7-3b6f2cdd15d0",
+ "slug": "ducati-400-ssj-1992-b2a8",
+ "label": "Ducati 400 SSJ (1992)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.motorcyclespecs.co.za/Gallery/Ducati 400SS Junior.jpg",
+   "page": "https://www.motorcyclespecs.co.za/model/ducati/ducati_400ss_junior.htm",
+   "ratio": 0.71,
+   "score": 3.549
+  },
+  {
+   "n": 8,
+   "url": "https://www.ducatiforum.co.uk/data/photos/l/5/5599-1429977501-d0e734611a08b3a7149d54d6277a3793.jpg",
+   "page": "https://www.ducatiforum.co.uk/gallery/photos/ducati-400-ss-jr.5048/",
+   "ratio": 0.73,
+   "score": 2.427
+  },
+  {
+   "n": 10,
+   "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0306/users/d97eb7c15610c9aab3c4fda9b07c90edabcdb415/i-img1200x799-16546891439pxypf516280.jpg",
+   "page": "https://auctions.yahoo.co.jp/jp/auction/l1053986235",
+   "ratio": 1.0,
+   "score": 2.047
+  }
+ ]
+}

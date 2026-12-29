@@ -1,0 +1,57 @@
+{
+ "moto_id": "cbbb07e2-4b0d-4048-a2f5-9d715e9fd2d2",
+ "slug": "triumph-tiger-900-1993-cbbb",
+ "file": "triumph-tiger-900-1993-cbbb--n7.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c88f1ba216d270675431e5db517d6ff2c34367690cd917f8c3f353944e983436",
+ "bytes": 106760,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 741.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 289.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 427.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 760.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 763.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 184.64278260869563,
+  "front_R": 181.1589565217391
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-tiger-900-1993-cbbb-07.png",
+ "n": 7,
+ "label": "Triumph Tiger 900 (1993)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/175083/tiger-900-right-side-view-2.png?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/triumph-bikes/tiger-900/images/tiger-right-side-view-632929/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.198,
+ "ratio": 0.98
+}

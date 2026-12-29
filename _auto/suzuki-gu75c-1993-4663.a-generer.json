@@ -1,0 +1,28 @@
+{
+ "id": "4663c75c-d880-44c9-8550-e6fb597f9fa6",
+ "slug": "suzuki-gu75c-1993-4663",
+ "label": "Suzuki GU75C (1993)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/53a7cb92-983d-489c-ad42-90ad19d9b07d?rule=$_59.JPG",
+   "page": "https://www.kleinanzeigen.de/s-anzeige/suzuki-gsx-r1100wp-gu75c-150ps-oldtimer-4-1-devil-abm-superbike-/2994397045-305-1595",
+   "ratio": 0.83,
+   "score": 3.206
+  },
+  {
+   "n": 8,
+   "url": "https://i.ytimg.com/vi/JascdebbMws/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgXihHMA8=&rs=AOn4CLAzsK2w55RTp7MYNsXAxrfAxV3mrw",
+   "page": "https://www.youtube.com/watch?v=JascdebbMws",
+   "ratio": 0.97,
+   "score": 1.963
+  },
+  {
+   "n": 1,
+   "url": "https://alphatechnik.de/media/62/cf/49/1771573647/120S049AP_398880.jpg",
+   "page": "https://alphatechnik.de/lsl-superbike-kit-mit-teilegutachten-fuer-suzuki-gsx-r1100w-typ-gu75c-1993-1996-silber-typ-a/lsl-120s049ap",
+   "ratio": 0.97,
+   "score": 1.945
+  }
+ ]
+}

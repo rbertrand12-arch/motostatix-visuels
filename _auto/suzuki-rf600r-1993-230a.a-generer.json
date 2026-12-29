@@ -1,0 +1,28 @@
+{
+ "id": "230a86e0-252a-4c6d-b203-0b3a74f867c9",
+ "slug": "suzuki-rf600r-1993-230a",
+ "label": "Suzuki RF600R (1993)",
+ "refs": [
+  {
+   "n": 3,
+   "url": "https://mcn-images.bauersecure.com/upload/925/images/1440x960/SUZRF600RX1-01.jpg?mode=max&quality=90&scale=down",
+   "page": "https://www.motorcyclenews.com/bike-reviews/suzuki/rf600/1993/",
+   "ratio": 0.83,
+   "score": 3.826
+  },
+  {
+   "n": 6,
+   "url": "https://mcn-images.bauersecure.com/upload/925/images/951x634/SUZRF600RX3-01.jpg?mode=max&quality=90&scale=down",
+   "page": "https://www.motorcyclenews.com/bike-reviews/suzuki/rf600/1993/",
+   "ratio": 0.83,
+   "score": 3.759
+  },
+  {
+   "n": 1,
+   "url": "https://mcn-images.bauersecure.com/wp-images/3444/1440x960/suzrf600rx8-01.jpg?mode=max&quality=90&scale=down",
+   "page": "https://www.motorcyclenews.com/bike-reviews/suzuki/rf600/1993/",
+   "ratio": 0.9,
+   "score": 3.37
+  }
+ ]
+}
