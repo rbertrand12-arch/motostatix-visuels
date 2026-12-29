@@ -1,0 +1,57 @@
+{
+ "moto_id": "ce997c6a-5ca6-4df6-8c21-0b4b5c9a90ad",
+ "slug": "honda-vt-700-c-1990-ce99",
+ "file": "honda-vt-700-c-1990-ce99--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6270f0c8c53af11ceadbef7b68fba38e071448baa858b501a72923f3eff06aed",
+ "bytes": 109910,
+ "pixel_points": {
+  "peg": {
+   "x": 897.8,
+   "y": 835.9
+  },
+  "grip": {
+   "x": 914.3,
+   "y": 464.3
+  },
+  "seat": {
+   "x": 608.8,
+   "y": 637.7
+  },
+  "rearAxle": {
+   "x": 385.8,
+   "y": 848.3
+  },
+  "frontAxle": {
+   "x": 1211.5,
+   "y": 840.0
+  },
+  "rearGround": {
+   "x": 385.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1211.5,
+   "y": 939.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7054545454545454,
+  "front_fit": 1.0,
+  "rear_R": 96.66427565723922,
+  "front_R": 99.65389243014353
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vt-700-c-1990-ce99-01.png",
+ "n": 1,
+ "label": "Honda VT 700 C (1990)",
+ "source_url": "https://moto.zombdrive.com/images1600_/honda-vt700c-7.jpg",
+ "source_page": "https://moto.zombdrive.com/honda/honda-vt700c/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.713,
+ "ratio": 0.97
+}

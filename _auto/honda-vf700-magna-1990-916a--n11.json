@@ -1,0 +1,57 @@
+{
+ "moto_id": "916a7ac7-e083-4cd7-a552-6c06e938c8d3",
+ "slug": "honda-vf700-magna-1990-916a",
+ "file": "honda-vf700-magna-1990-916a--n11.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5f83e5d3ce3437123f7b0e5598e4fa92f5c65634dd2265a27967e06bf57085bc",
+ "bytes": 131814,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 762.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 329.4
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 526.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 778.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 765.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 938.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.98164978292328,
+  "front_R": 172.54770477568738
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-vf700-magna-1990-916a-11.png",
+ "n": 11,
+ "label": "Honda VF700 Magna (1990)",
+ "source_url": "https://www.bike-shoppen.dk/BSGallery/MC/Brugte/1987/Honda/vf700c/top.jpg",
+ "source_page": "https://www.bike-shoppen.dk/Motorcykler/BRUGTE-Custom-Cruiser/Honda-VF-700-C-Super-Magna-Art-0577",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.197,
+ "ratio": 0.97
+}

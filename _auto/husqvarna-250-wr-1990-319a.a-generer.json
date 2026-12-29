@@ -1,0 +1,28 @@
+{
+ "id": "319af50d-b904-4ae2-b97b-7f0d1ccbf057",
+ "slug": "husqvarna-250-wr-1990-319a",
+ "label": "Husqvarna 250 WR (1990)",
+ "refs": [
+  {
+   "n": 5,
+   "url": "https://moto.zombdrive.com/images/husqvarna-250-wrk-1990-4.jpg",
+   "page": "https://moto.zombdrive.com/husqvarna/1990-husqvarna-250-wrk.html",
+   "ratio": 0.71,
+   "score": 3.806
+  },
+  {
+   "n": 12,
+   "url": "https://moto.zombdrive.com/images/husqvarna-250-wrk-1990-13.jpg",
+   "page": "https://moto.zombdrive.com/husqvarna/1990-husqvarna-250-wrk.html",
+   "ratio": 0.76,
+   "score": 3.564
+  },
+  {
+   "n": 8,
+   "url": "https://moto.zombdrive.com/images/husqvarna-250-wrk-1990-3.jpg",
+   "page": "https://moto.zombdrive.com/husqvarna/1990-husqvarna-250-wrk.html",
+   "ratio": 0.97,
+   "score": 3.525
+  }
+ ]
+}

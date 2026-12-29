@@ -1,0 +1,57 @@
+{
+ "moto_id": "6e851c7f-0b08-4931-b85f-c04bb17b7e3d",
+ "slug": "honda-xl-600vk-1990-6e85",
+ "file": "honda-xl-600vk-1990-6e85--n11.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "53e99a20ada465c501b3965a065fe65dfb0975f9b087c3816f34a9a8f85689ae",
+ "bytes": 119108,
+ "pixel_points": {
+  "peg": {
+   "x": 625.1,
+   "y": 812.4
+  },
+  "grip": {
+   "x": 888.6,
+   "y": 435.1
+  },
+  "seat": {
+   "x": 576.2,
+   "y": 560.1
+  },
+  "rearAxle": {
+   "x": 354.4,
+   "y": 826.2
+  },
+  "frontAxle": {
+   "x": 1155.3,
+   "y": 832.2
+  },
+  "rearGround": {
+   "x": 354.4,
+   "y": 935.6
+  },
+  "frontGround": {
+   "x": 1155.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7272727272727273,
+  "front_fit": 0.8181818181818182,
+  "rear_R": 109.42318206189692,
+  "front_R": 112.80740418752261
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-xl-600vk-1990-6e85-11.png",
+ "n": 11,
+ "label": "Honda XL 600VK (1990)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery/Honda XL 600V Transalp 89.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/Honda/honda_xl600v_90.htm",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.694,
+ "ratio": 0.97
+}

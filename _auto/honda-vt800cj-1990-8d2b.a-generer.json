@@ -1,0 +1,28 @@
+{
+ "id": "8d2b8654-e07c-46c8-aacb-41edd1e26282",
+ "slug": "honda-vt800cj-1990-8d2b",
+ "label": "Honda VT800CJ (1990)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://image.ceneostatic.pl/data/products/61252816/i-honda-shadow-vt800-v-twin-1989.jpg",
+   "page": "https://www.ceneo.pl/61252816",
+   "ratio": 1.0,
+   "score": 2.71
+  },
+  {
+   "n": 2,
+   "url": "https://i.ytimg.com/vi/__RCTOP6Kng/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=__RCTOP6Kng",
+   "ratio": 0.97,
+   "score": 1.563
+  },
+  {
+   "n": 5,
+   "url": "https://www.njuskalo.hr/image-w920x690/chopperi/honda-vt800c-798-cm3-slika-219314128.jpg",
+   "page": "https://www.njuskalo.hr/chopperi/honda-vt800c-798-cm3-oglas-43586889",
+   "ratio": 0.97,
+   "score": -0.018
+  }
+ ]
+}
