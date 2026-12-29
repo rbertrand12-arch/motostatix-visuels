@@ -1,0 +1,57 @@
+{
+ "moto_id": "1cb5c74e-d7fb-4f31-8529-3a0a61d9ca66",
+ "slug": "voge-sr4-max-2023-1cb5",
+ "file": "voge-sr4-max-2023-1cb5--n5.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1f3c8f9160495fbf9fe6d1d2d02dbea43609e2c3396d5f65fbb574196ddac3c6",
+ "bytes": 91584,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 728.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 285.9
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 473.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 770.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 763.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 940.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 175.02613824884787,
+  "front_R": 177.24165898617508
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "voge-sr4-max-2023-1cb5-05.png",
+ "n": 5,
+ "label": "Voge SR4 Max (2023)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/11/68/24/24/scooter-sfida-sr4-studio-3.jpeg",
+ "source_page": "https://www.motociclismo.es/fotos-scooter-voge-sr4-max-2023_69615_113.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.181,
+ "ratio": 0.99
+}

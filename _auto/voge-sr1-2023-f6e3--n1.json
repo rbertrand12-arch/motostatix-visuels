@@ -1,0 +1,57 @@
+{
+ "moto_id": "f6e34694-af5b-4fc3-ab68-fa8797ea90b1",
+ "slug": "voge-sr1-2023-f6e3",
+ "file": "voge-sr1-2023-f6e3--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ec5417c7cb7222c79d3e155d524df53bac6ded52a79d212f0fbebe29ce5a3c31",
+ "bytes": 116224,
+ "pixel_points": {
+  "peg": {
+   "x": 874.1,
+   "y": 716.4
+  },
+  "grip": {
+   "x": 926.8,
+   "y": 312.7
+  },
+  "seat": {
+   "x": 663.5,
+   "y": 421.0
+  },
+  "rearAxle": {
+   "x": 365.1,
+   "y": 757.0
+  },
+  "frontAxle": {
+   "x": 1242.7,
+   "y": 745.9
+  },
+  "rearGround": {
+   "x": 365.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1242.7,
+   "y": 939.7
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.79375,
+  "rear_R": 187.97484276724904,
+  "front_R": 193.78849769819487
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "voge-sr1-2023-f6e3-01.png",
+ "n": 1,
+ "label": "Voge SR1 (2023)",
+ "source_url": "https://www.motociclismo.es/uploads/s1/12/53/44/34/voge-sr1-125-2023-estudio-2.jpeg",
+ "source_page": "https://www.motociclismo.es/fotos-prueba-voge-sr1-125-2023-scooter-compacto-mas-completo_70325_113.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.842,
+ "ratio": 0.97
+}

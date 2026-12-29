@@ -1,0 +1,57 @@
+{
+ "moto_id": "e7d6f40f-7e7e-4576-b0c3-f1f9e1e6fbd3",
+ "slug": "yamaha-booster-2023-e7d6",
+ "file": "yamaha-booster-2023-e7d6--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5dce8e9fb8c69899b85c68ba777eea0b90552581c9412f48df9e6e98698c1ced",
+ "bytes": 104946,
+ "pixel_points": {
+  "peg": {
+   "x": 850.5,
+   "y": 677.9
+  },
+  "grip": {
+   "x": 904.7,
+   "y": 261.7
+  },
+  "seat": {
+   "x": 633.3,
+   "y": 388.3
+  },
+  "rearAxle": {
+   "x": 325.7,
+   "y": 702.2
+  },
+  "frontAxle": {
+   "x": 1230.4,
+   "y": 725.9
+  },
+  "rearGround": {
+   "x": 325.7,
+   "y": 937.8
+  },
+  "frontGround": {
+   "x": 1230.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 235.60674209845797,
+  "front_R": 219.0729356354083
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-booster-2023-e7d6-01.png",
+ "n": 1,
+ "label": "Yamaha Booster (2023)",
+ "source_url": "https://bcnmotorbikes.com/wp-content/uploads/2024/02/2023-Yamaha-BOOSTER-EU-Tech_Graphite-Studio-002-03.jpg",
+ "source_page": "https://bcnmotorbikes.com/producto/booster/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.098,
+ "ratio": 0.93
+}
