@@ -1,0 +1,57 @@
+{
+ "moto_id": "a8cf7639-3d9f-4acc-9e26-2f05a62670dc",
+ "slug": "piaggio-beverly-125-ie-2013-a8cf",
+ "file": "piaggio-beverly-125-ie-2013-a8cf--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c448b0c6efe40fc1304d56c5c7a95a654c8365fec162ee20dd379bca67112ffc",
+ "bytes": 103326,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 832.3
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 390.0
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 524.6
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 869.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 872.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 75.4145882352941,
+  "front_R": 72.98185958254268
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "piaggio-beverly-125-ie-2013-a8cf-08.png",
+ "n": 8,
+ "label": "Piaggio Beverly 125 ie (2013)",
+ "source_url": "https://a.mcdn.es/mnet/contents/media/piaggio/beverly/67926.jpg/1200x674cut/",
+ "source_page": "https://motos.coches.net/noticias/piaggio/beverly/125ie/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.992,
+ "ratio": 0.97
+}

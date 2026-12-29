@@ -1,0 +1,57 @@
+{
+ "moto_id": "65f79e57-0bff-46fc-bdf1-06e25520cbd9",
+ "slug": "piaggio-liberty-125-ie-3v-2013-65f7",
+ "file": "piaggio-liberty-125-ie-3v-2013-65f7--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "24acceb78c45ce6b804990e5a70ca921290f5089aa64be38884d92f3407f13c6",
+ "bytes": 96822,
+ "pixel_points": {
+  "peg": {
+   "x": 863.8,
+   "y": 749.8
+  },
+  "grip": {
+   "x": 919.8,
+   "y": 320.8
+  },
+  "seat": {
+   "x": 640.0,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 322.9,
+   "y": 793.4
+  },
+  "frontAxle": {
+   "x": 1255.6,
+   "y": 780.9
+  },
+  "rearGround": {
+   "x": 322.9,
+   "y": 940.8
+  },
+  "frontGround": {
+   "x": 1255.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 147.44986058165546,
+  "front_R": 164.1422976286353
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "piaggio-liberty-125-ie-3v-2013-65f7-02.png",
+ "n": 2,
+ "label": "Piaggio Liberty 125 ie 3V (2013)",
+ "source_url": "https://mediafiles.scooternet.gr/wp-content/uploads/2013/05/014-Piaggio-Liberty-3V.jpg",
+ "source_page": "https://scooternet.gr/news/νεα-μοντελα/αποκλειστικο-piaggio-liberty-125150-3v-ie-2013/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.127,
+ "ratio": 0.91
+}

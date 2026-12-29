@@ -1,0 +1,57 @@
+{
+ "moto_id": "938ee259-a27f-4e21-b5c1-978e63d45763",
+ "slug": "suzuki-hayabusa-2013-938e",
+ "file": "suzuki-hayabusa-2013-938e--n1.webp",
+ "category": "Hypersport",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "71bdc780850a01d6e9abcea4305392688041eb8e7813f10f541604267d306759",
+ "bytes": 102294,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 740.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 287.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 756.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 764.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 188.87314285714282,
+  "front_R": 180.28799999999995
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-hayabusa-2013-938e-01.png",
+ "n": 1,
+ "label": "Suzuki Hayabusa (2013)",
+ "source_url": "https://www.motorrad-bilder.at/slideshows/291/008524/hayabusa_2013_studio_020.jpg",
+ "source_page": "https://www.1000ps.at/motorrad-bilder-detail-suzuki-gsx-r1300-hayabusa-2013-studiofotos-8524",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.18,
+ "ratio": 0.95
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "65f79e57-0bff-46fc-bdf1-06e25520cbd9",
+ "slug": "piaggio-liberty-125-ie-3v-2013-65f7",
+ "file": "piaggio-liberty-125-ie-3v-2013-65f7--n7.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4f1573959faabf1aa2bdaac4bf7a2ba0038560b20bf33cdedbcda963c0b79aae",
+ "bytes": 91538,
+ "pixel_points": {
+  "peg": {
+   "x": 859.8,
+   "y": 744.8
+  },
+  "grip": {
+   "x": 914.1,
+   "y": 328.6
+  },
+  "seat": {
+   "x": 642.7,
+   "y": 405.0
+  },
+  "rearAxle": {
+   "x": 335.1,
+   "y": 786.0
+  },
+  "frontAxle": {
+   "x": 1239.8,
+   "y": 775.9
+  },
+  "rearGround": {
+   "x": 335.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1239.8,
+   "y": 941.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 158.95825589831773,
+  "front_R": 165.72243700037382
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "piaggio-liberty-125-ie-3v-2013-65f7-07.png",
+ "n": 7,
+ "label": "Piaggio Liberty 125 ie 3V (2013)",
+ "source_url": "https://moto125storage.blob.core.windows.net/moto125/images/stories/motos/m565/f002.jpg",
+ "source_page": "https://www.moto125.cc/716-scooter-rueda-alta-piaggio-liberty-3v",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.208,
+ "ratio": 0.96
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "256308be-1cc4-4a02-baea-966a8a8578aa",
+ "slug": "yamaha-d-elight-125-2013-2563",
+ "file": "yamaha-d-elight-125-2013-2563--n5.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "30c822158a1416e4440a3e6d8ff04ec832a2012375328dc1f11c84c130763ca2",
+ "bytes": 90254,
+ "pixel_points": {
+  "peg": {
+   "x": 896.4,
+   "y": 728.1
+  },
+  "grip": {
+   "x": 949.1,
+   "y": 324.5
+  },
+  "seat": {
+   "x": 685.8,
+   "y": 448.0
+  },
+  "rearAxle": {
+   "x": 387.4,
+   "y": 751.9
+  },
+  "frontAxle": {
+   "x": 1265.0,
+   "y": 774.6
+  },
+  "rearGround": {
+   "x": 387.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1265.0,
+   "y": 939.3
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.12174857444657,
+  "front_R": 164.7214914311456
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-d-elight-125-2013-2563-05.png",
+ "n": 5,
+ "label": "Yamaha D'elight 125 (2013)",
+ "source_url": "https://cdn3.netsubasta.com/2022/06/vehicles/77642/img/thumbs/yamaha-delight_9-1024x683.jpg",
+ "source_page": "https://netsubasta.com/vehiculos/yamaha-delight-125-2013-77642",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.419,
+ "ratio": 0.85
+}

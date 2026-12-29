@@ -1,0 +1,57 @@
+{
+ "moto_id": "f880b4f9-8352-4f86-8c5a-fa00f441ef7a",
+ "slug": "triumph-tiger-sport-2013-f880",
+ "file": "triumph-tiger-sport-2013-f880--n9.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4dc3199833c86d16012e5e9e355b352e9fda338054cf8e9ae612d1a4e4f4a857",
+ "bytes": 126102,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 748.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 295.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 415.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 767.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 770.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 177.13962003454228,
+  "front_R": 174.9253747841105
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "triumph-tiger-sport-2013-f880-09.png",
+ "n": 9,
+ "label": "Triumph Tiger Sport (2013)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2013/37-Triumph/7432-Tiger_Sport/2.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-triumph-tiger-sport-2013-vs-triumph-tiger-800-2012-206195",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.21,
+ "ratio": 0.99
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "79a807fd-ace5-4e98-b803-3fb27014cc0a",
+ "slug": "triumph-trophy-se-2013-79a8",
+ "file": "triumph-trophy-se-2013-79a8--n6.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2715cefcb10a3b5806c087378718948dcaecfba413a26f8765f84ffdd8877dcb",
+ "bytes": 118830,
+ "pixel_points": {
+  "peg": {
+   "x": 654.2,
+   "y": 736.1
+  },
+  "grip": {
+   "x": 961.1,
+   "y": 296.8
+  },
+  "seat": {
+   "x": 597.3,
+   "y": 463.0
+  },
+  "rearAxle": {
+   "x": 339.0,
+   "y": 747.1
+  },
+  "frontAxle": {
+   "x": 1271.7,
+   "y": 764.3
+  },
+  "rearGround": {
+   "x": 339.0,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1271.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.8577290770015,
+  "front_R": 180.73542559918405
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "triumph-trophy-se-2013-79a8-06.png",
+ "n": 6,
+ "label": "Triumph Trophy SE (2013)",
+ "source_url": "https://www.moto-data.net/media/triumph/pics/triumph-trophyse-2013[4].jpg",
+ "source_page": "https://www.moto-data.net/triumph/trophy-se-2013",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.139,
+ "ratio": 0.91
+}
