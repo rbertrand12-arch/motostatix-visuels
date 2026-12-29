@@ -1,0 +1,57 @@
+{
+ "moto_id": "75ee53d6-886d-4107-a243-02a6bc71146e",
+ "slug": "kawasaki-vn1700-voyager-2009-75ee",
+ "file": "kawasaki-vn1700-voyager-2009-75ee--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "34a56cad6462d796f9752de9b906a962c25e5cd18c8adc5c521f813df033d379",
+ "bytes": 129634,
+ "pixel_points": {
+  "peg": {
+   "x": 943.2,
+   "y": 721.8
+  },
+  "grip": {
+   "x": 961.8,
+   "y": 302.1
+  },
+  "seat": {
+   "x": 616.7,
+   "y": 536.0
+  },
+  "rearAxle": {
+   "x": 364.9,
+   "y": 740.1
+  },
+  "frontAxle": {
+   "x": 1297.6,
+   "y": 722.1
+  },
+  "rearGround": {
+   "x": 364.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1297.6,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8181818181818182,
+  "front_fit": 0.8910891089108911,
+  "rear_R": 204.85437519379838,
+  "front_R": 221.7247355038759
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn1700-voyager-2009-75ee-04.png",
+ "n": 4,
+ "label": "Kawasaki VN1700 Voyager (2009)",
+ "source_url": "https://moto.zombdrive.com/images1280_/kawasaki-vn1700-voyager-2009-2.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/2009-kawasaki-vn1700-voyager.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.88,
+ "ratio": 0.92
+}

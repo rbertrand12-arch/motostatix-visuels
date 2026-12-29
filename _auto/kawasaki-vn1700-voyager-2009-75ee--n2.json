@@ -1,0 +1,57 @@
+{
+ "moto_id": "75ee53d6-886d-4107-a243-02a6bc71146e",
+ "slug": "kawasaki-vn1700-voyager-2009-75ee",
+ "file": "kawasaki-vn1700-voyager-2009-75ee--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5d59cd6d5232f617c161148cef5332dd6bc68a4963e25d8c65e7797a189d4c7d",
+ "bytes": 135420,
+ "pixel_points": {
+  "peg": {
+   "x": 949.0,
+   "y": 762.5
+  },
+  "grip": {
+   "x": 967.7,
+   "y": 342.8
+  },
+  "seat": {
+   "x": 622.6,
+   "y": 536.0
+  },
+  "rearAxle": {
+   "x": 370.8,
+   "y": 774.9
+  },
+  "frontAxle": {
+   "x": 1303.5,
+   "y": 768.8
+  },
+  "rearGround": {
+   "x": 370.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1303.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 170.13236325732896,
+  "front_R": 176.20851908794785
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn1700-voyager-2009-75ee-02.png",
+ "n": 2,
+ "label": "Kawasaki VN1700 Voyager (2009)",
+ "source_url": "http://www.2ri.de/Images/Big/3/Kawasaki_VN1700_Voyager_ABS_2009_74209.jpg",
+ "source_page": "http://www.2ri.de/Bikes/Kawasaki/2009/VN1700-Voyager-ABS?part=Media",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.224,
+ "ratio": 0.97
+}

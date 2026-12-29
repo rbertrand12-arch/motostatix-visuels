@@ -1,0 +1,28 @@
+{
+ "id": "4279ee51-a126-4df8-b63b-2e8b2fa684fe",
+ "slug": "honda-fjs400a-2009-4279",
+ "label": "Honda FJS400A (2009)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://img.ricardostatic.ch/images/8c13b7e3-6ac0-4330-ae29-6b4c3beb0915/t_1800x1350/honda-fjs400-abs",
+   "page": "https://www.ricardo.ch/de/a/honda-fjs400-abs-1314255640/",
+   "ratio": 0.81,
+   "score": 3.069
+  },
+  {
+   "n": 1,
+   "url": "https://img.ricardostatic.ch/images/06b72c56-85b6-431b-9d3a-3b2b71fdf4e8/t_1800x1350/honda-fjs400a-silverwing",
+   "page": "https://www.ricardo.ch/de/a/honda-fjs400a-silverwing-1323325416/",
+   "ratio": 1.0,
+   "score": 3.053
+  },
+  {
+   "n": 5,
+   "url": "https://sgbikemart.com.sg/media/listing/honda-fjs400a-silverwing-1.jpeg.1000x1000_q85_watermark.jpg",
+   "page": "https://sgbikemart.com.sg/listing/usedbike/gallery/honda-honda-fjs400a-silverwing/24596/",
+   "ratio": 0.4,
+   "score": 2.172
+  }
+ ]
+}

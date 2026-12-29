@@ -1,0 +1,57 @@
+{
+ "moto_id": "a6518cdb-6332-44de-a56d-00e2e6f17e10",
+ "slug": "husqvarna-sm-510r-2009-a651",
+ "file": "husqvarna-sm-510r-2009-a651--n2.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "84b1afc86de3295f9143e36bd2af5815f43bbdfb2fa8a14fddd496290fae2a95",
+ "bytes": 85864,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 690.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 237.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 328.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 707.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 714.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9829351535836177,
+  "front_fit": 0.8636363636363636,
+  "rear_R": 236.16673684210522,
+  "front_R": 230.83966759002766
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-sm-510r-2009-a651-02.png",
+ "n": 2,
+ "label": "Husqvarna SM 510R (2009)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2009/42-HUSQVARNA/2079-SM_510R/gr.jpg?format=webp&quality=80&trim.threshold=80&trim.percentpadding=1&scale=both&width=1900&height=1156&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://www.1000ps.com/en-us/comparison/287107/husqvarna-sm-510r-2009-vs-husqvarna-sm-511-r-2011",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.039,
+ "ratio": 0.98
+}

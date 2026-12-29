@@ -1,0 +1,28 @@
+{
+ "id": "e0679a00-df7a-4976-9145-e188b32ff0e4",
+ "slug": "gilera-rsa-250-2009-e067",
+ "label": "Gilera RSA 250 (2009)",
+ "refs": [
+  {
+   "n": 9,
+   "url": "http://phildystunt.free.fr/wp-content/uploads/p2132662.jpg",
+   "page": "http://phildystunt.free.fr/?p=5770",
+   "ratio": 0.97,
+   "score": 3.483
+  },
+  {
+   "n": 13,
+   "url": "http://phildystunt.free.fr/wp-content/uploads/p2132672.jpg",
+   "page": "http://phildystunt.free.fr/?p=5770",
+   "ratio": 1.0,
+   "score": 3.014
+  },
+  {
+   "n": 5,
+   "url": "https://www.rossi-shop.nl/images/thumbs/0021721_marco-simoncelli-gilera-rsa-250-2008-118.jpeg",
+   "page": "https://www.rossi-shop.nl/marco-simoncelli-gilera-rsa-250-2008-1-18",
+   "ratio": 1.0,
+   "score": 3.008
+  }
+ ]
+}

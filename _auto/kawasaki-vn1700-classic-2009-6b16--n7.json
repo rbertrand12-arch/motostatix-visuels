@@ -1,0 +1,57 @@
+{
+ "moto_id": "6b164b16-08fe-4e27-9060-683f952ba5b2",
+ "slug": "kawasaki-vn1700-classic-2009-6b16",
+ "file": "kawasaki-vn1700-classic-2009-6b16--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb1180133ff58ed958ccaf23d8285a8adba19e8379dd4b798a03b08918f2b74f",
+ "bytes": 117012,
+ "pixel_points": {
+  "peg": {
+   "x": 935.1,
+   "y": 768.2
+  },
+  "grip": {
+   "x": 953.8,
+   "y": 348.5
+  },
+  "seat": {
+   "x": 608.7,
+   "y": 551.0
+  },
+  "rearAxle": {
+   "x": 356.9,
+   "y": 777.5
+  },
+  "frontAxle": {
+   "x": 1289.5,
+   "y": 777.5
+  },
+  "rearGround": {
+   "x": 356.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1289.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.50349583673466,
+  "front_R": 167.50349583673466
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn1700-classic-2009-6b16-07.png",
+ "n": 7,
+ "label": "Kawasaki VN1700 Classic (2009)",
+ "source_url": "http://www.moto-blog.pl/wp-content/uploads/2009/06/kawasaki-vn1700-classic-2009-zdjecia.jpg",
+ "source_page": "https://moto-blog.pl/kawasaki-vn1700-classic/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.276,
+ "ratio": 1.0
+}

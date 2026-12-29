@@ -1,0 +1,57 @@
+{
+ "moto_id": "a6518cdb-6332-44de-a56d-00e2e6f17e10",
+ "slug": "husqvarna-sm-510r-2009-a651",
+ "file": "husqvarna-sm-510r-2009-a651--n3.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b25745c8192473e4c47937c6dca9f1447c787f4f7858c19a2ad5bfb8f6d3ce67",
+ "bytes": 89694,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 729.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 276.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 426.4
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 747.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 751.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 193.92322689075627,
+  "front_R": 193.92322689075627
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-sm-510r-2009-a651-03.png",
+ "n": 3,
+ "label": "Husqvarna SM 510R (2009)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/06/26/11786083/media.jpg?size=720x845&nocrop=1",
+ "source_page": "https://www.motorcycle.com/specs/husqvarna/on-off-road/2009/sm/510r/photos.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.156,
+ "ratio": 1.0
+}

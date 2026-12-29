@@ -1,0 +1,57 @@
+{
+ "moto_id": "7b9d8cff-35bc-45f4-b3af-dddc2b138a3b",
+ "slug": "husqvarna-wr-300-2009-7b9d",
+ "file": "husqvarna-wr-300-2009-7b9d--n1.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a0befb21317f998091c1c7b8d74de4378192e6a813348a7648dc1494585601dc",
+ "bytes": 137372,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 684.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 232.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 312.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 708.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 702.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.8
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6739130434782609,
+  "front_fit": 0.9517543859649122,
+  "rear_R": 235.72236131227214,
+  "front_R": 243.01274362089913
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "husqvarna-wr-300-2009-7b9d-01.png",
+ "n": 1,
+ "label": "Husqvarna WR 300 (2009)",
+ "source_url": "https://bazamoto.ru/img/husqvarna/wr-300/wr-300_2009_2.jpg",
+ "source_page": "https://bazamoto.ru/husqvarna/wr-300_2009",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.712,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "75ee53d6-886d-4107-a243-02a6bc71146e",
+ "slug": "kawasaki-vn1700-voyager-2009-75ee",
+ "file": "kawasaki-vn1700-voyager-2009-75ee--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c664e6f98008cf31508518c59cce9b0174b499bea2a7c1da325a8a340b79de65",
+ "bytes": 153938,
+ "pixel_points": {
+  "peg": {
+   "x": 818.1,
+   "y": 740.6
+  },
+  "grip": {
+   "x": 836.2,
+   "y": 333.5
+  },
+  "seat": {
+   "x": 501.5,
+   "y": 523.5
+  },
+  "rearAxle": {
+   "x": 257.2,
+   "y": 752.2
+  },
+  "frontAxle": {
+   "x": 1161.9,
+   "y": 747.1
+  },
+  "rearGround": {
+   "x": 257.2,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1161.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9958847736625515,
+  "front_fit": 0.5797101449275363,
+  "rear_R": 191.93445412536158,
+  "front_R": 197.87057126325936
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-vn1700-voyager-2009-75ee-07.png",
+ "n": 7,
+ "label": "Kawasaki VN1700 Voyager (2009)",
+ "source_url": "https://www.njuskalo.hr/image-xlsize/chopperi/kawasaki-vn-1700-voyager-abs-puno-opreme-top-stanje-1700-cm3-slika-247210506.jpg",
+ "source_page": "https://www.njuskalo.hr/chopperi/kawasaki-vn-1700-voyager-abs-puno-opreme-top-stanje-1700-cm3-oglas-46828000",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.012,
+ "ratio": 0.97
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "60fa954e-f23b-4786-9f9d-b003bbf1ecd8",
+ "slug": "yamaha-yp250ra-2010-60fa",
+ "file": "yamaha-yp250ra-2010-60fa--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "80e49154a553552b3e8f210e7feae99267b8ddfe1505e101025637adea257176",
+ "bytes": 90898,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 743.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 301.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 448.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 797.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 172.51087058823526,
+  "front_R": 147.0584470588235
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yp250ra-2010-60fa-04.png",
+ "n": 4,
+ "label": "Yamaha YP250RA (2010)",
+ "source_url": "https://img.ricardostatic.ch/images/6b6ad6d6-8aba-4cd7-8e7c-3aa942e35c08/t_1000x750/yamaha-yp-250-r-abs",
+ "source_page": "https://www.ricardo.ch/de/a/yamaha-yp-250-r-abs-1295363518/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.03,
+ "ratio": 0.85
+}

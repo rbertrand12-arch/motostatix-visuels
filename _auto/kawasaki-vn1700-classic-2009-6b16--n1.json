@@ -1,0 +1,57 @@
+{
+ "moto_id": "6b164b16-08fe-4e27-9060-683f952ba5b2",
+ "slug": "kawasaki-vn1700-classic-2009-6b16",
+ "file": "kawasaki-vn1700-classic-2009-6b16--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6a6ea9450915002393a77a61694e86296926cd6a72d9d9f18d17672438259fb5",
+ "bytes": 119966,
+ "pixel_points": {
+  "peg": {
+   "x": 942.0,
+   "y": 773.2
+  },
+  "grip": {
+   "x": 960.7,
+   "y": 353.5
+  },
+  "seat": {
+   "x": 615.6,
+   "y": 531.0
+  },
+  "rearAxle": {
+   "x": 363.8,
+   "y": 784.5
+  },
+  "frontAxle": {
+   "x": 1296.5,
+   "y": 780.6
+  },
+  "rearGround": {
+   "x": 363.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1296.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 160.54498622950814,
+  "front_R": 164.3674859016393
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-vn1700-classic-2009-6b16-01.png",
+ "n": 1,
+ "label": "Kawasaki VN1700 Classic (2009)",
+ "source_url": "https://moto.zombdrive.com/images800_/kawasaki-vn1700-classic-2009-7.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/2009-kawasaki-vn1700-classic.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 0.98
+}
