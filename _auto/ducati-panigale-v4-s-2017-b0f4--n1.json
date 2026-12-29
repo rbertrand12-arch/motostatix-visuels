@@ -1,0 +1,57 @@
+{
+ "moto_id": "b0f42cde-226e-47ed-bfe6-9a0637b01ec2",
+ "slug": "ducati-panigale-v4-s-2017-b0f4",
+ "file": "ducati-panigale-v4-s-2017-b0f4--n1.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "8492ebf98b25d9738bcb613c7e7504e8c4160973eaf1caa7f80fc9c6e0298bac",
+ "bytes": 125460,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 716.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 263.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 406.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 739.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 732.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 944.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7725321888412017,
+  "front_fit": 0.9696969696969697,
+  "rear_R": 205.09411853403134,
+  "front_R": 211.43723560209418
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "ducati-panigale-v4-s-2017-b0f4-01.png",
+ "n": 1,
+ "label": "Ducati Panigale V4 S (2017)",
+ "source_url": "https://content.assets.pressassociation.io/2020/11/19093102/a51709b0-8c58-4d90-b8b8-d5344637a519.jpg",
+ "source_page": "https://www.expressandstar.com/lifestyle/cars/ducati-announces-high-performance-panigale-v4sp-6007014",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.859,
+ "ratio": 0.97
+}
