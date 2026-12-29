@@ -1,0 +1,57 @@
+{
+ "moto_id": "ce341f26-1df5-53e3-8e51-b4a84b065659",
+ "slug": "moto-morini-camel-2027-ce34",
+ "file": "moto-morini-camel-2027-ce34--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e6779d60c7619d1950538e96405c923aa5d504055e313929aa58fa05d68bcd07",
+ "bytes": 106228,
+ "pixel_points": {
+  "peg": {
+   "x": 662.2,
+   "y": 709.6
+  },
+  "grip": {
+   "x": 950.9,
+   "y": 296.2
+  },
+  "seat": {
+   "x": 608.7,
+   "y": 454.0
+  },
+  "rearAxle": {
+   "x": 365.6,
+   "y": 716.1
+  },
+  "frontAxle": {
+   "x": 1243.2,
+   "y": 739.9
+  },
+  "rearGround": {
+   "x": 365.6,
+   "y": 940.2
+  },
+  "frontGround": {
+   "x": 1243.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9466019417475728,
+  "front_fit": 0.9947368421052631,
+  "rear_R": 224.16137744139127,
+  "front_R": 205.08381340382604
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "moto-morini-camel-2027-ce34-01.png",
+ "n": 1,
+ "label": "Moto Morini Camel (2027)",
+ "source_url": "https://acidmoto.ch/site/wp-content/uploads/2026/11/2027-Moto-Morini-Camel-5.jpg",
+ "source_page": "https://acidmoto.ch/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.973,
+ "ratio": 0.91
+}
