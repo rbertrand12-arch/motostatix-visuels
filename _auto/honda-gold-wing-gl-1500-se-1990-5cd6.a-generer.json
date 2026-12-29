@@ -1,0 +1,28 @@
+{
+ "id": "5cd6e309-c4f4-4733-9520-fd715c7079fb",
+ "slug": "honda-gold-wing-gl-1500-se-1990-5cd6",
+ "label": "Honda Gold Wing GL 1500 SE (1990)",
+ "refs": [
+  {
+   "n": 8,
+   "url": "https://cdn-fastly.motorcycle.com/media/2023/03/07/9610792/audio-cruise-reverse-riding-lights-rack-rear-speakers-hwy-boards-drivers.jpg?size=1200x628",
+   "page": "https://www.motorcycle.com/classifieds/honda/1990-honda-goldwing-1500-MC16187019F18/detail.html",
+   "ratio": 0.38,
+   "score": 2.108
+  },
+  {
+   "n": 6,
+   "url": "https://www.lucianomoto.com/Images/Veicoli/30343_1.jpg",
+   "page": "https://www.lucianomoto.com/moto/usato/epoca/honda/gold-wing-gl-1500-se/oro/30343",
+   "ratio": 0.97,
+   "score": 2.089
+  },
+  {
+   "n": 2,
+   "url": "https://bazamoto.ru/img/honda/gl-1500-se-goldwing/gl-1500-se-goldwing_1993_1.jpg",
+   "page": "https://bazamoto.ru/honda/gl-1500-se-goldwing_1993",
+   "ratio": 0.97,
+   "score": 2.046
+  }
+ ]
+}

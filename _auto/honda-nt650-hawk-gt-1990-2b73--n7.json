@@ -1,0 +1,57 @@
+{
+ "moto_id": "2b73c3a2-9e32-4ca0-af60-5981ef583009",
+ "slug": "honda-nt650-hawk-gt-1990-2b73",
+ "file": "honda-nt650-hawk-gt-1990-2b73--n7.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6899be70b7b8bc1f8d002ba690f46d34b30d59e98db6c76c35c1ecab9857149e",
+ "bytes": 103916,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 723.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 270.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 738.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 748.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.38446376811592,
+  "front_R": 196.95230144927532
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nt650-hawk-gt-1990-2b73-07.png",
+ "n": 7,
+ "label": "Honda NT650 Hawk GT (1990)",
+ "source_url": "https://moto.zombdrive.com/images800_/honda-nt650-hawk-gt-1990-2.jpg",
+ "source_page": "https://moto.zombdrive.com/honda/1990-honda-nt650-hawk-gt.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.215,
+ "ratio": 0.96
+}

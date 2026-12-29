@@ -1,0 +1,57 @@
+{
+ "moto_id": "d6e8c7e8-2f54-4425-bb36-63fd5cc7901f",
+ "slug": "honda-ntv-650-1990-d6e8",
+ "file": "honda-ntv-650-1990-d6e8--n4.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d3dec72474a2cf50334733293785f8d4efe4e67e4081fe288e1f7c1fdd08bed6",
+ "bytes": 128794,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 717.3
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 264.4
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 426.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 735.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 739.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 943.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 209.78967272727272,
+  "front_R": 203.7088126482213
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-ntv-650-1990-d6e8-04.png",
+ "n": 4,
+ "label": "Honda NTV 650 (1990)",
+ "source_url": "https://bazamoto.ru/img/honda/ntv-650/ntv-650_1990_1.jpg",
+ "source_page": "https://bazamoto.ru/honda/ntv-650_1990",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.221,
+ "ratio": 0.97
+}

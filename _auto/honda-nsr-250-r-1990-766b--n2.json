@@ -1,0 +1,57 @@
+{
+ "moto_id": "766b17a8-a7b8-4b94-9a3f-3c5bd10de505",
+ "slug": "honda-nsr-250-r-1990-766b",
+ "file": "honda-nsr-250-r-1990-766b--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a30317170cc10095d05da7bb2ca02595e8de001abce4935234899796825dc140",
+ "bytes": 129382,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 713.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 260.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 469.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 726.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 740.5
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9170506912442397,
+  "rear_R": 214.82222126745432,
+  "front_R": 204.49422986036518
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nsr-250-r-1990-766b-02.png",
+ "n": 2,
+ "label": "Honda NSR 250 R (1990)",
+ "source_url": "https://raresportbikesforsale.com/wp-content/uploads/2015/11/1990-Honda-NSR250R-MC21-R-Side-1600x800.jpg",
+ "source_page": "https://raresportbikesforsale.com/have-prices-peaked-very-clean-1990-honda-nsr-250-mc21-for-sale/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.033,
+ "ratio": 0.95
+}

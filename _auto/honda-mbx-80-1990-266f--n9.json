@@ -1,0 +1,57 @@
+{
+ "moto_id": "266f2b3b-e061-4d1c-b537-954c9f9c0ccc",
+ "slug": "honda-mbx-80-1990-266f",
+ "file": "honda-mbx-80-1990-266f--n9.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a4644eff59dc742d8fffcafb7705c389b706f9f895809c5e848eb6dc7c1055df",
+ "bytes": 125340,
+ "pixel_points": {
+  "peg": {
+   "x": 661.6,
+   "y": 706.3
+  },
+  "grip": {
+   "x": 968.5,
+   "y": 267.0
+  },
+  "seat": {
+   "x": 604.7,
+   "y": 376.0
+  },
+  "rearAxle": {
+   "x": 346.4,
+   "y": 723.6
+  },
+  "frontAxle": {
+   "x": 1279.1,
+   "y": 728.1
+  },
+  "rearGround": {
+   "x": 346.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1279.1,
+   "y": 940.5
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 221.41907043902435,
+  "front_R": 212.3196565853658
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-mbx-80-1990-266f-09.png",
+ "n": 9,
+ "label": "Honda MBX 80 (1990)",
+ "source_url": "https://m-shop.nl/wp-content/uploads/IMG_6955-scaled-1.jpg",
+ "source_page": "https://m-shop.nl/product/honda-mbx80-rainbow-hc04-110cc-malossi/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.197,
+ "ratio": 0.96
+}
