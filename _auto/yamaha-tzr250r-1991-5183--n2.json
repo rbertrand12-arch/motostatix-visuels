@@ -1,0 +1,57 @@
+{
+ "moto_id": "51836252-afc4-42f5-bc1e-88aa3d396dff",
+ "slug": "yamaha-tzr250r-1991-5183",
+ "file": "yamaha-tzr250r-1991-5183--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a11c9b17d4afbc2d0cb45ac4b5ada44caa1db4bd2d523bdee00a0c54f46a455d",
+ "bytes": 113664,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 710.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 257.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 737.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 218.71276560332868,
+  "front_R": 208.04385020804438
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-tzr250r-1991-5183-02.png",
+ "n": 2,
+ "label": "Yamaha TZR250R (1991)",
+ "source_url": "https://arenamotosikal.com/wp-content/uploads/2020/06/1991-Yamaha-TZR250R-12.jpg",
+ "source_page": "https://arenamotosikal.com/2020/06/yamaha-tzr250r-model-tahun-1991/1991-yamaha-tzr250r-12/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.183,
+ "ratio": 0.96
+}

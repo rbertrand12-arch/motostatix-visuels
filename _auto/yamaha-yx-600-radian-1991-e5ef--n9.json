@@ -1,0 +1,57 @@
+{
+ "moto_id": "e5efb0f1-4f18-4350-921f-339b9211bb02",
+ "slug": "yamaha-yx-600-radian-1991-e5ef",
+ "file": "yamaha-yx-600-radian-1991-e5ef--n9.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "fb9f681f70576124c9b2c047305608c92dfae3018b13910d12ef4b3d06868ad5",
+ "bytes": 137788,
+ "pixel_points": {
+  "peg": {
+   "x": 678.1,
+   "y": 708.0
+  },
+  "grip": {
+   "x": 984.9,
+   "y": 268.7
+  },
+  "seat": {
+   "x": 621.2,
+   "y": 378.0
+  },
+  "rearAxle": {
+   "x": 362.8,
+   "y": 707.2
+  },
+  "frontAxle": {
+   "x": 1295.5,
+   "y": 747.9
+  },
+  "rearGround": {
+   "x": 362.8,
+   "y": 941.6
+  },
+  "frontGround": {
+   "x": 1295.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 234.44664655737702,
+  "front_R": 197.07109420765025
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yx-600-radian-1991-e5ef-09.png",
+ "n": 9,
+ "label": "Yamaha YX 600 Radian (1991)",
+ "source_url": "https://www.moto-data.net/media/yamaha/pics/yamaha-yx-600-radian-1986-1990[1].jpg",
+ "source_page": "https://www.moto-data.net/yamaha/yx-600-radian-1986-1990",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.019,
+ "ratio": 0.84
+}

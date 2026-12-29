@@ -1,0 +1,57 @@
+{
+ "moto_id": "c2a407e4-311e-43cc-bf54-2a14eed0c23c",
+ "slug": "yamaha-xt-600-e-od-xt-600-k-1991-c2a4",
+ "file": "yamaha-xt-600-e-od-xt-600-k-1991-c2a4--n2.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5f4eabb8ae43c12b7941f2fb57ec186d7b3301a32d1108832591d4cffb8b8f60",
+ "bytes": 122116,
+ "pixel_points": {
+  "peg": {
+   "x": 644.2,
+   "y": 715.3
+  },
+  "grip": {
+   "x": 941.8,
+   "y": 289.2
+  },
+  "seat": {
+   "x": 589.0,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 338.4,
+   "y": 742.6
+  },
+  "frontAxle": {
+   "x": 1243.1,
+   "y": 726.1
+  },
+  "rearGround": {
+   "x": 338.4,
+   "y": 936.7
+  },
+  "frontGround": {
+   "x": 1243.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 194.1613399671232,
+  "front_R": 218.94789400547936
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xt-600-e-od-xt-600-k-1991-c2a4-02.png",
+ "n": 2,
+ "label": "Yamaha XT 600 E OD.XT 600 K (1991)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/3558/1440x960/02xt600e02-01.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/yamaha/xt600/1990/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.056,
+ "ratio": 0.91
+}

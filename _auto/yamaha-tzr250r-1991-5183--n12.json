@@ -1,0 +1,57 @@
+{
+ "moto_id": "51836252-afc4-42f5-bc1e-88aa3d396dff",
+ "slug": "yamaha-tzr250r-1991-5183",
+ "file": "yamaha-tzr250r-1991-5183--n12.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9453ca1464d665fb8264de72ba99edd0322980e44ffb49a153d7051c9bd07d61",
+ "bytes": 143000,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 711.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 258.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 420.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.6
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 737.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 214.60195908245504,
+  "front_R": 207.4485604463732
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tzr250r-1991-5183-12.png",
+ "n": 12,
+ "label": "Yamaha TZR250R (1991)",
+ "source_url": "https://images.classic.com/vehicles/928cd3a00cf72f97e017e24ac471e67ca5ce66b6?ar=16:10&fit=crop&h=800&w=1280",
+ "source_page": "https://www.classic.com/veh/1991-yamaha-tzr250r-3xv-249cc-3xv002320-WkJwMgn/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.191,
+ "ratio": 0.97
+}

@@ -1,0 +1,28 @@
+{
+ "id": "f4826255-f027-4117-8150-c5c8d556775f",
+ "slug": "bmw-k-100-rt-1990-f482",
+ "label": "BMW K 100 RT (1990)",
+ "refs": [
+  {
+   "n": 7,
+   "url": "https://moto.zombdrive.com/images/bmw-k100rt-5.jpg",
+   "page": "https://moto.zombdrive.com/bmw/bmw-k100rt/",
+   "ratio": 0.97,
+   "score": 2.467
+  },
+  {
+   "n": 9,
+   "url": "https://moto.zombdrive.com/images1600_/bmw-k100rt-2.jpg",
+   "page": "https://moto.zombdrive.com/bmw/bmw-k100rt/",
+   "ratio": 1.0,
+   "score": 2.433
+  },
+  {
+   "n": 3,
+   "url": "https://assets.carandclassic.com/uploads/cars/bmw/C1366499/1989-bmw-k-100-rt-60fe7f2350d0d.jpg?fit=fillmax&h=1200&ixlib=php-4.1.0&q=85&w=1200&s=7ec2138149c4b337b9728df0e1497aea",
+   "page": "https://www.carandclassic.com/car/C1366499",
+   "ratio": 0.43,
+   "score": 2.195
+  }
+ ]
+}

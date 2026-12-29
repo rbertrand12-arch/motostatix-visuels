@@ -1,0 +1,57 @@
+{
+ "moto_id": "fcbd44fa-0f52-433c-b92c-8da5cee8e0d4",
+ "slug": "yamaha-tdm850-1991-fcbd",
+ "file": "yamaha-tdm850-1991-fcbd--n1.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "74789056cd741957a8d5a3154c896a3fa8255ced27063ad920f734cda3a29eef",
+ "bytes": 143844,
+ "pixel_points": {
+  "peg": {
+   "x": 655.9,
+   "y": 737.7
+  },
+  "grip": {
+   "x": 927.5,
+   "y": 348.8
+  },
+  "seat": {
+   "x": 605.5,
+   "y": 490.5
+  },
+  "rearAxle": {
+   "x": 376.8,
+   "y": 739.1
+  },
+  "frontAxle": {
+   "x": 1202.5,
+   "y": 771.0
+  },
+  "rearGround": {
+   "x": 376.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1202.5,
+   "y": 941.9
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.967032967032967,
+  "rear_R": 205.91114217842266,
+  "front_R": 170.9062480080908
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-tdm850-1991-fcbd-01.png",
+ "n": 1,
+ "label": "Yamaha TDM850 (1991)",
+ "source_url": "https://i0.wp.com/www.bike-urious.com/wp-content/uploads/Yamaha-TDM850-Right-Side-1.jpg?w=1328&ssl=1",
+ "source_page": "https://www.bike-urious.com/1992-yamaha-tdm850-3/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.945,
+ "ratio": 0.83
+}

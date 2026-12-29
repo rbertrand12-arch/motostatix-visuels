@@ -1,0 +1,57 @@
+{
+ "moto_id": "cb1d3550-3f07-41ae-890f-17bf2125285e",
+ "slug": "bmw-k-100-1990-cb1d",
+ "file": "bmw-k-100-1990-cb1d--n13.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "13c7f1e301db7db9df33e0af4cb524cf73f256150f010cf18f9c24dd5256dedc",
+ "bytes": 94654,
+ "pixel_points": {
+  "peg": {
+   "x": 660.1,
+   "y": 760.3
+  },
+  "grip": {
+   "x": 966.9,
+   "y": 321.0
+  },
+  "seat": {
+   "x": 603.2,
+   "y": 443.0
+  },
+  "rearAxle": {
+   "x": 344.8,
+   "y": 778.0
+  },
+  "frontAxle": {
+   "x": 1277.5,
+   "y": 781.8
+  },
+  "rearGround": {
+   "x": 344.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1277.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 166.99229493387585,
+  "front_R": 163.1970155035605
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-k-100-1990-cb1d-13.png",
+ "n": 13,
+ "label": "BMW K 100 (1990)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/BMW-K-100-RS-10796_1.jpg",
+ "source_page": "https://www.autoevolution.com/moto/bmw-k-100-rs-1990.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.243,
+ "ratio": 0.98
+}

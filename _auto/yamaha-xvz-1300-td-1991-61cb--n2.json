@@ -1,0 +1,57 @@
+{
+ "moto_id": "61cbb6a9-04e9-4626-8038-30e219a7dc7d",
+ "slug": "yamaha-xvz-1300-td-1991-61cb",
+ "file": "yamaha-xvz-1300-td-1991-61cb--n2.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "38a0db32b3d3fd398da11d547aabaeed867541b7fc17e13355b5813aa978be03",
+ "bytes": 127102,
+ "pixel_points": {
+  "peg": {
+   "x": 688.5,
+   "y": 687.1
+  },
+  "grip": {
+   "x": 995.3,
+   "y": 247.8
+  },
+  "seat": {
+   "x": 631.6,
+   "y": 393.3
+  },
+  "rearAxle": {
+   "x": 373.2,
+   "y": 707.1
+  },
+  "frontAxle": {
+   "x": 1305.9,
+   "y": 706.2
+  },
+  "rearGround": {
+   "x": 373.2,
+   "y": 938.7
+  },
+  "frontGround": {
+   "x": 1305.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9834710743801653,
+  "front_fit": 0.5859872611464968,
+  "rear_R": 231.5934338600451,
+  "front_R": 238.75611738148984
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xvz-1300-td-1991-61cb-02.png",
+ "n": 2,
+ "label": "Yamaha XVZ 1300 TD (1991)",
+ "source_url": "https://www.motorcyclespecs.co.za/Gallery  A/yamaha-xvz-1300-td-venture-86-02.jpg",
+ "source_page": "https://www.motorcyclespecs.co.za/model/yamaha/yamaha_xvz1300td_86.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.943,
+ "ratio": 0.97
+}
