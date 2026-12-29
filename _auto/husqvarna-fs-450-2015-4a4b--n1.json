@@ -1,0 +1,57 @@
+{
+ "moto_id": "4a4b72c0-020f-49fe-bfeb-548cdbcd8848",
+ "slug": "husqvarna-fs-450-2015-4a4b",
+ "file": "husqvarna-fs-450-2015-4a4b--n1.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6c674150db3b59c2996769a1070a1dda5152eec602c889578f62d5a2e4d50fb3",
+ "bytes": 93270,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 743.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 290.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 364.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 765.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 761.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 179.5864902723735,
+  "front_R": 183.3278754863813
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-fs-450-2015-4a4b-01.png",
+ "n": 1,
+ "label": "Husqvarna FS 450 (2015)",
+ "source_url": "https://www.lerepairedesmotards.com/img/actu/2015/nouveaute/supermotard-husqvarna-fs-450-profil_hd.jpg",
+ "source_page": "https://www.lerepairedesmotards.com/actualites/2015/actu_150918-supermotard-husqvarna-fs-450.php",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.211,
+ "ratio": 0.98
+}

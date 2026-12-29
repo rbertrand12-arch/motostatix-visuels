@@ -1,0 +1,57 @@
+{
+ "moto_id": "29d7de83-f680-4cd7-a91e-c4904c9f2d2b",
+ "slug": "harley-davidson-road-glide-special-2015-29d7",
+ "file": "harley-davidson-road-glide-special-2015-29d7--n3.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "868fa271c418629232fe8fb542a231b882251c04945c5b364a1bb41093db434d",
+ "bytes": 114386,
+ "pixel_points": {
+  "peg": {
+   "x": 931.7,
+   "y": 771.2
+  },
+  "grip": {
+   "x": 950.4,
+   "y": 351.5
+  },
+  "seat": {
+   "x": 605.3,
+   "y": 536.0
+  },
+  "rearAxle": {
+   "x": 353.5,
+   "y": 780.5
+  },
+  "frontAxle": {
+   "x": 1286.2,
+   "y": 780.5
+  },
+  "rearGround": {
+   "x": 353.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1286.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 164.4955767195767,
+  "front_R": 164.4955767195767
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "harley-davidson-road-glide-special-2015-29d7-03.png",
+ "n": 3,
+ "label": "Harley-Davidson Road Glide Special (2015)",
+ "source_url": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/145693/road-glide-special-right-side-view-2.jpeg?isig=0&q=80&wm=3",
+ "source_page": "https://www.bikewale.com/harleydavidson-bikes/road-glide/images/road-glide-special-right-side-view-649593/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.242,
+ "ratio": 1.0
+}

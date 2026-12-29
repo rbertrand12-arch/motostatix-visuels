@@ -1,0 +1,57 @@
+{
+ "moto_id": "5409384a-b3df-4f7b-ba9e-3a44de396e8a",
+ "slug": "ducati-1299-panigale-s-2015-5409",
+ "file": "ducati-1299-panigale-s-2015-5409--n5.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5a8d3a7e89deccc37b3562943368c76ac8385ac0bcdc3bb3b6a1e00271b196c1",
+ "bytes": 159896,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 709.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 256.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 397.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 715.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 744.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.972972972972973,
+  "front_fit": 1.0,
+  "rear_R": 229.21464242424238,
+  "front_R": 198.13469090909086
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-1299-panigale-s-2015-5409-05.png",
+ "n": 5,
+ "label": "Ducati 1299 Panigale S (2015)",
+ "source_url": "https://www.motorrad-bilder.at/slideshows/291/011759/ducati_1299_panigale_2015_1.jpg",
+ "source_page": "https://www.1000ps.at/motorrad-bildergalerie-ducati-1299-panigale-s-2015-das-ultimative-superbike-11759",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.003,
+ "ratio": 0.86
+}

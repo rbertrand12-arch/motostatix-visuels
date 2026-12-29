@@ -1,0 +1,57 @@
+{
+ "moto_id": "4a4b72c0-020f-49fe-bfeb-548cdbcd8848",
+ "slug": "husqvarna-fs-450-2015-4a4b",
+ "file": "husqvarna-fs-450-2015-4a4b--n2.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d995aa12f46ea79b89481968292f8869abc21ace8331dc764c922fdf37e8b70d",
+ "bytes": 116646,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 738.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 285.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 359.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 755.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 761.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 187.53048022079113,
+  "front_R": 183.99216927322902
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-fs-450-2015-4a4b-02.png",
+ "n": 2,
+ "label": "Husqvarna FS 450 (2015)",
+ "source_url": "https://img2.stcrm.it/images/317297/HOR_STD/1000x/fs450-90grad.png",
+ "source_page": "https://www.moto.it/listino/husqvarna/fs-450/fs-450-2015/e8xyYf",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.66,
+ "ratio": 0.98
+}

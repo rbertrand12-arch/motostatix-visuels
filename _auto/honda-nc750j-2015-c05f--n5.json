@@ -1,0 +1,57 @@
+{
+ "moto_id": "c05f5feb-5f6d-4fa7-8bac-fe4c74931631",
+ "slug": "honda-nc750j-2015-c05f",
+ "file": "honda-nc750j-2015-c05f--n5.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "634e8e317292fbaa064f323b90f12c4efefaecb52b1f46da128b06461f1079d3",
+ "bytes": 140126,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 722.4
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 289.7
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 428.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 723.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 740.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 219.94950231839255,
+  "front_R": 204.09728593508498
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-nc750j-2015-c05f-05.png",
+ "n": 5,
+ "label": "Honda NC750J (2015)",
+ "source_url": "https://www.totalmotorcycle.com/motorcycles/2015/2015-Honda-NC750XA2.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2015/2015-Honda-NC750XA",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.142,
+ "ratio": 0.93
+}

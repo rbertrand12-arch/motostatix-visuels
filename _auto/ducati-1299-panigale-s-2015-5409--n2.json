@@ -1,0 +1,57 @@
+{
+ "moto_id": "5409384a-b3df-4f7b-ba9e-3a44de396e8a",
+ "slug": "ducati-1299-panigale-s-2015-5409",
+ "file": "ducati-1299-panigale-s-2015-5409--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "05bce2dec811b933110e7a942ebbeee88ab4178056677df02eac4a5f1b462721",
+ "bytes": 163474,
+ "pixel_points": {
+  "peg": {
+   "x": 642.0,
+   "y": 807.6
+  },
+  "grip": {
+   "x": 948.9,
+   "y": 368.3
+  },
+  "seat": {
+   "x": 585.1,
+   "y": 513.8
+  },
+  "rearAxle": {
+   "x": 326.8,
+   "y": 825.3
+  },
+  "frontAxle": {
+   "x": 1259.4,
+   "y": 829.1
+  },
+  "rearGround": {
+   "x": 326.8,
+   "y": 941.1
+  },
+  "frontGround": {
+   "x": 1259.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5757575757575758,
+  "front_fit": 0.6212121212121212,
+  "rear_R": 115.86210186335403,
+  "front_R": 115.86210186335403
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-1299-panigale-s-2015-5409-02.png",
+ "n": 2,
+ "label": "Ducati 1299 Panigale S (2015)",
+ "source_url": "http://kradblatt.de/wp-content/uploads/2015/03/images_Archiv_Fahrberichte_Ducati_Ducati-1299-Panigale_Ducati-1299-Panigale-rechts.jpg",
+ "source_page": "https://kradblatt.de/ducati-1299-panigale-s-modell-2015/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.608,
+ "ratio": 1.0
+}

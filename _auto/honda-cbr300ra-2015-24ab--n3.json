@@ -1,0 +1,57 @@
+{
+ "moto_id": "24abf91f-4488-4682-8e07-ee72e5d3f8e4",
+ "slug": "honda-cbr300ra-2015-24ab",
+ "file": "honda-cbr300ra-2015-24ab--n3.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "71de1df92f308c9222c0dc49aa2e8541fb32ac386177c9514fa5ea10ae60388e",
+ "bytes": 120846,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 746.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 293.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 391.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 762.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 771.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.3
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.83701694915254,
+  "front_R": 173.83701694915254
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr300ra-2015-24ab-03.png",
+ "n": 3,
+ "label": "Honda CBR300RA (2015)",
+ "source_url": "https://i.ytimg.com/vi/JsAGLyu9_tA/maxresdefault.jpg",
+ "source_page": "https://www.youtube.com/watch?v=JsAGLyu9_tA",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.097,
+ "ratio": 1.0
+}

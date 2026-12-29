@@ -1,0 +1,57 @@
+{
+ "moto_id": "c05f5feb-5f6d-4fa7-8bac-fe4c74931631",
+ "slug": "honda-nc750j-2015-c05f",
+ "file": "honda-nc750j-2015-c05f--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7a34ef66e3b1ce6e6d7a4965987be03f122728fac551cfcf1db4ac4e2e67dbe6",
+ "bytes": 136102,
+ "pixel_points": {
+  "peg": {
+   "x": 899.1,
+   "y": 748.6
+  },
+  "grip": {
+   "x": 917.7,
+   "y": 328.9
+  },
+  "seat": {
+   "x": 572.6,
+   "y": 524.7
+  },
+  "rearAxle": {
+   "x": 320.8,
+   "y": 755.2
+  },
+  "frontAxle": {
+   "x": 1253.5,
+   "y": 760.7
+  },
+  "rearGround": {
+   "x": 320.8,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1253.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 189.8233888062622,
+  "front_R": 184.34771412915848
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-nc750j-2015-c05f-02.png",
+ "n": 2,
+ "label": "Honda NC750J (2015)",
+ "source_url": "http://4.bp.blogspot.com/-hhSUaiMn6GI/VNPFZVp5jAI/AAAAAAAAXm4/cE4csouhsWE/s1600/JornalDoMotociclista.com_2015_Honda-NC-750X-lateral-11c.png",
+ "source_page": "http://www.jornaldomotociclista.com.br/2015/02/honda-nc750x-2015-finalmente-no-brasil_6.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.232,
+ "ratio": 0.97
+}

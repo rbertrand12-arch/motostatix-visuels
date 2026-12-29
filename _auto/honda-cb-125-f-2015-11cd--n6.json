@@ -1,0 +1,57 @@
+{
+ "moto_id": "11cdbe4e-190b-4728-94fc-a05db52c5f0f",
+ "slug": "honda-cb-125-f-2015-11cd",
+ "file": "honda-cb-125-f-2015-11cd--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "48a346f77383cafe8dbafbfd7fb66d8d3679b7465224a1ada3023a32f1fd5bea",
+ "bytes": 115004,
+ "pixel_points": {
+  "peg": {
+   "x": 669.0,
+   "y": 725.4
+  },
+  "grip": {
+   "x": 957.7,
+   "y": 312.1
+  },
+  "seat": {
+   "x": 615.5,
+   "y": 425.0
+  },
+  "rearAxle": {
+   "x": 372.4,
+   "y": 745.7
+  },
+  "frontAxle": {
+   "x": 1249.9,
+   "y": 742.0
+  },
+  "rearGround": {
+   "x": 372.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1249.9,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 199.33676329555672,
+  "front_R": 201.76769943330743
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-cb-125-f-2015-11cd-06.png",
+ "n": 6,
+ "label": "Honda CB 125 F (2015)",
+ "source_url": "https://www.motorrad-bilder.at/slideshows/291/012193/honda-cbf125f-2015-51.jpg",
+ "source_page": "https://www.1000ps.de/motorrad-bilder-detail-honda-cb125f-12193",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.217,
+ "ratio": 0.99
+}

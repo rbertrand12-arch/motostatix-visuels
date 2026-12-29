@@ -1,0 +1,57 @@
+{
+ "moto_id": "c164f4cf-4bcd-451c-95cc-c9a749ed4ba1",
+ "slug": "honda-nss125ad-2015-c164",
+ "file": "honda-nss125ad-2015-c164--n7.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "83469389056da2ae0826f9e9a9f41985b6a14b871245b4c6d589b8af4f6f48e0",
+ "bytes": 80590,
+ "pixel_points": {
+  "peg": {
+   "x": 860.6,
+   "y": 751.0
+  },
+  "grip": {
+   "x": 913.3,
+   "y": 347.3
+  },
+  "seat": {
+   "x": 650.0,
+   "y": 491.0
+  },
+  "rearAxle": {
+   "x": 351.6,
+   "y": 795.1
+  },
+  "frontAxle": {
+   "x": 1229.2,
+   "y": 777.1
+  },
+  "rearGround": {
+   "x": 351.6,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1229.2,
+   "y": 943.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 149.9280427241894,
+  "front_R": 166.22456910725347
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nss125ad-2015-c164-07.png",
+ "n": 7,
+ "label": "Honda NSS125AD (2015)",
+ "source_url": "https://www.carmonamotos.com/axos/imagenes/nss125ad-honda-forza-125-abs-1.jpg",
+ "source_page": "https://www.carmonamotos.com/tienda/honda-forza-125-abs/131047",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.097,
+ "ratio": 0.9
+}
