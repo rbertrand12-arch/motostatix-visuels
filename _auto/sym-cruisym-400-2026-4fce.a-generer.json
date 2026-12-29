@@ -1,0 +1,28 @@
+{
+ "id": "4fcec4fa-6029-4214-afaf-3ea631566709",
+ "slug": "sym-cruisym-400-2026-4fce",
+ "label": "SYM Cruisym 400 (2026)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://assets.newatlas.com/dims4/default/4fec2d9/2147483647/strip/true/crop/1920x1280+0+0/resize/1920x1280!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F14%2Fe1%2F4c64ad5e43b499cf01756a0982c3%2Fsym-cruisym-400-2026-7.jpeg",
+   "page": "https://newatlas.com/motorcycles/sym-cruisym-400/",
+   "ratio": 1.0,
+   "score": 3.933
+  },
+  {
+   "n": 8,
+   "url": "https://assets.newatlas.com/dims4/default/7e2ea5e/2147483647/strip/true/crop/1920x1280+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F14%2Fe1%2F4c64ad5e43b499cf01756a0982c3%2Fsym-cruisym-400-2026-7.jpeg",
+   "page": "https://newatlas.com/motorcycles/sym-cruisym-400/",
+   "ratio": 0.93,
+   "score": 3.918
+  },
+  {
+   "n": 6,
+   "url": "https://assets.newatlas.com/dims4/default/55d3d51/2147483647/strip/true/crop/1920x1284+0+0/resize/1920x1284!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2F57%2F609d4f09407085fd9ed9b82fc31b%2Fsym-cruisym-400-2026-2.jpeg",
+   "page": "https://newatlas.com/motorcycles/sym-cruisym-400/",
+   "ratio": 1.0,
+   "score": 2.048
+  }
+ ]
+}

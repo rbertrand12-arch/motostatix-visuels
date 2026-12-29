@@ -1,0 +1,57 @@
+{
+ "moto_id": "c9365514-b2cb-47b1-9b65-405527e9b13f",
+ "slug": "tvs-rtx-300-2026-c936",
+ "file": "tvs-rtx-300-2026-c936--n10.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bb617b92b24337543e183721498604c8f598ebe21e2d47517f4317e0d7fc9164",
+ "bytes": 121108,
+ "pixel_points": {
+  "peg": {
+   "x": 644.0,
+   "y": 764.5
+  },
+  "grip": {
+   "x": 915.6,
+   "y": 375.6
+  },
+  "seat": {
+   "x": 593.6,
+   "y": 504.4
+  },
+  "rearAxle": {
+   "x": 364.9,
+   "y": 779.4
+  },
+  "frontAxle": {
+   "x": 1190.6,
+   "y": 784.2
+  },
+  "rearGround": {
+   "x": 364.9,
+   "y": 935.3
+  },
+  "frontGround": {
+   "x": 1190.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 155.88506055654986,
+  "front_R": 160.75646869894203
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "tvs-rtx-300-2026-c936-10.png",
+ "n": 10,
+ "label": "TVS RTX 300 (2026)",
+ "source_url": "https://asset.autocarindia.com/static/image-galleries/images/20261204_103341_5e99f446.jpg?w=728&q=75&fm=auto",
+ "source_page": "https://www.autocarindia.com/auto-images/tvs-apache-rtx-300-colours-image-gallery-439393",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.092,
+ "ratio": 0.97
+}

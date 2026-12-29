@@ -1,0 +1,57 @@
+{
+ "moto_id": "c9365514-b2cb-47b1-9b65-405527e9b13f",
+ "slug": "tvs-rtx-300-2026-c936",
+ "file": "tvs-rtx-300-2026-c936--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "73e055395396c37e842830b22d640d6e332dae065868a3af937831dfb16355a3",
+ "bytes": 125282,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 736.5
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 283.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 397.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 738.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 774.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 204.22003539823007,
+  "front_R": 170.1833628318584
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "tvs-rtx-300-2026-c936-03.png",
+ "n": 3,
+ "label": "TVS RTX 300 (2026)",
+ "source_url": "https://asset.autocarindia.com/static/bike-images/bmw-bikes/m-1000-rr/bmw-bikes-m-1000-rr-right-side-view.jpg?w=728&q=75&fm=auto",
+ "source_page": "https://www.autocarindia.com/auto-images/tvs-apache-rtx-300-colours-image-gallery-439393",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.94,
+ "ratio": 0.79
+}
