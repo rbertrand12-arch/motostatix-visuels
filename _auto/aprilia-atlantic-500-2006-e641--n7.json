@@ -1,0 +1,57 @@
+{
+ "moto_id": "e6414d96-56de-4f3a-975b-30b6ad54e163",
+ "slug": "aprilia-atlantic-500-2006-e641",
+ "file": "aprilia-atlantic-500-2006-e641--n7.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "41edcb44a81967c21ec362ffa1bceff15337801b5162c3dc515441323efb4f01",
+ "bytes": 60846,
+ "pixel_points": {
+  "peg": {
+   "x": 880.8,
+   "y": 753.7
+  },
+  "grip": {
+   "x": 936.7,
+   "y": 324.7
+  },
+  "seat": {
+   "x": 656.9,
+   "y": 475.0
+  },
+  "rearAxle": {
+   "x": 339.8,
+   "y": 802.0
+  },
+  "frontAxle": {
+   "x": 1272.5,
+   "y": 780.0
+  },
+  "rearGround": {
+   "x": 339.8,
+   "y": 939.5
+  },
+  "frontGround": {
+   "x": 1272.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 137.46351068533528,
+  "front_R": 164.9562128224023
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "aprilia-atlantic-500-2006-e641-07.png",
+ "n": 7,
+ "label": "Aprilia Atlantic 500 (2006)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2006/9-APRILIA/1266-Atlantic_500/gr.jpg?format=webp&quality=80&trim.threshold=80&trim.percentpadding=1&scale=both&width=1168&height=664&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://www.1000ps.com/en-us/comparison/91769/aprilia-atlantic-500-2006-vs-aprilia-atlantic-500-sprint-2009",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.965,
+ "ratio": 0.83
+}

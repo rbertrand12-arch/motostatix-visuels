@@ -1,0 +1,57 @@
+{
+ "moto_id": "e6414d96-56de-4f3a-975b-30b6ad54e163",
+ "slug": "aprilia-atlantic-500-2006-e641",
+ "file": "aprilia-atlantic-500-2006-e641--n1.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2675972494c3cefd2345e198b4aa8907efa83c209ba5ba1493132ddcf3bd3fb4",
+ "bytes": 88774,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 748.9
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 306.6
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 461.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 786.4
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 788.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.5
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 153.11663317535542,
+  "front_R": 156.76226729857817
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "aprilia-atlantic-500-2006-e641-01.png",
+ "n": 1,
+ "label": "Aprilia Atlantic 500 (2006)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/2864/951x634/110058apriliaatlantic500.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/aprilia/atlantic-500/2002/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.141,
+ "ratio": 0.93
+}

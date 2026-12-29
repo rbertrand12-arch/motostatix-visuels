@@ -1,0 +1,28 @@
+{
+ "id": "fe4f87b7-b202-4e2f-bc9b-806b120043c0",
+ "slug": "suzuki-uh-200-2007-fe4f",
+ "label": "Suzuki UH 200 (2007)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://www.njuskalo.hr/image-xlsize/skuteri-preko-50/suzuki-uh-200-burgman-200-cm3-slika-79597718.jpg",
+   "page": "https://www.njuskalo.hr/skuteri-preko-50/suzuki-uh-200-burgman-200-cm3-oglas-21758217",
+   "ratio": 0.76,
+   "score": 3.1
+  },
+  {
+   "n": 3,
+   "url": "https://i.ytimg.com/vi/W_QbMNgjw7Y/maxresdefault.jpg",
+   "page": "https://www.youtube.com/watch?v=W_QbMNgjw7Y",
+   "ratio": 0.97,
+   "score": 2.021
+  },
+  {
+   "n": 1,
+   "url": "https://mediafiles.scooternet.gr/wp-content/uploads/2011/03/Suzuki-Burgman-200-1024x768.jpg",
+   "page": "https://scooternet.gr/μεταχειρισμενα/δημοφιλη-μεταχειρισμενα/suzuki-δημοφιλη-μεταχειρισμενα/suzuki-uh-200g-burgman-top-case/",
+   "ratio": 0.7,
+   "score": 1.488
+  }
+ ]
+}

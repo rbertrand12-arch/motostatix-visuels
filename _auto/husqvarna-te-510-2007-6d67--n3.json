@@ -1,0 +1,57 @@
+{
+ "moto_id": "6d677d4f-52f7-4af5-9066-a98ff7ce7894",
+ "slug": "husqvarna-te-510-2007-6d67",
+ "file": "husqvarna-te-510-2007-6d67--n3.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "34464afc3529fa8ae3d07703d23c177389be8d4ff4e332654d71160b600da4d7",
+ "bytes": 141716,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 694.7
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 241.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 314.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 728.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 701.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8666666666666667,
+  "front_fit": 0.9407114624505929,
+  "rear_R": 215.79025742574254,
+  "front_R": 243.29293729372932
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "husqvarna-te-510-2007-6d67-03.png",
+ "n": 3,
+ "label": "Husqvarna TE 510 (2007)",
+ "source_url": "https://www.moto-data.net/media/husqvarna/pics/husqvarna-te-510-2006-2007[1].jpg",
+ "source_page": "https://www.moto-data.net/husqvarna/te-510-2006-2007",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.874,
+ "ratio": 0.89
+}
