@@ -1,0 +1,57 @@
+{
+ "moto_id": "3084fd79-2adc-44e5-810b-6bdf122e7296",
+ "slug": "honda-nss300a-2013-3084",
+ "file": "honda-nss300a-2013-3084--n13.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6442fe0f5c06428b3a7ce8706f3f8bfb72f3ebf49d38a404c176266b4754e48d",
+ "bytes": 87374,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 829.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 386.8
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 552.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 866.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 868.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 78.69997623762374,
+  "front_R": 76.16126732673266
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nss300a-2013-3084-13.png",
+ "n": 13,
+ "label": "Honda NSS300A (2013)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/03/07/9776698/comes-with-genuine-honda-trunk-upgraded-abs-model-cash.jpg?size=1200x628",
+ "source_page": "https://www.motorcycle.com/classifieds/honda/used-2015-honda-forza-abs-nss300a--MC15271017A40/detail.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.96,
+ "ratio": 0.97
+}

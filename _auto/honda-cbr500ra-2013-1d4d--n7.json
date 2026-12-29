@@ -1,0 +1,57 @@
+{
+ "moto_id": "1d4de65e-1879-49b7-b85b-949d640d7060",
+ "slug": "honda-cbr500ra-2013-1d4d",
+ "file": "honda-cbr500ra-2013-1d4d--n7.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "366d864e3675379e79077d37e6b88083709a2ccf9ab4b639474f315e5c4fb9e2",
+ "bytes": 129164,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 423.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 742.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 727.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 202.9253889570552,
+  "front_R": 217.0829742331288
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-cbr500ra-2013-1d4d-07.png",
+ "n": 7,
+ "label": "Honda CBR500RA (2013)",
+ "source_url": "https://bikesales.pxcrush.net/bikesales/cars/dealer/duqoz07hwo7zt8x2ch7riql4v.jpg?pxc_method=gravityfill&pxc_bgtype=self&pxc_size=900,600",
+ "source_page": "https://www.bikesales.com.au/bikes/details/2013-honda-cbr500ra-abs/OAG-AD-25617291/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.099,
+ "ratio": 0.93
+}

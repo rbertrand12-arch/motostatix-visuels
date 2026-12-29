@@ -1,0 +1,57 @@
+{
+ "moto_id": "65dc657d-24d4-461b-b776-86c98e6f4108",
+ "slug": "honda-sh150ad-2013-65dc",
+ "file": "honda-sh150ad-2013-65dc--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d240560d82959b9d578d4c16a79573aab74a2e4890673c70030aeea155e00efe",
+ "bytes": 97606,
+ "pixel_points": {
+  "peg": {
+   "x": 879.1,
+   "y": 711.3
+  },
+  "grip": {
+   "x": 933.4,
+   "y": 295.2
+  },
+  "seat": {
+   "x": 661.9,
+   "y": 399.0
+  },
+  "rearAxle": {
+   "x": 354.3,
+   "y": 731.5
+  },
+  "frontAxle": {
+   "x": 1259.1,
+   "y": 763.5
+  },
+  "rearGround": {
+   "x": 354.3,
+   "y": 941.4
+  },
+  "frontGround": {
+   "x": 1259.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 209.9423564271386,
+  "front_R": 181.47559623362827
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-sh150ad-2013-65dc-02.png",
+ "n": 2,
+ "label": "Honda SH150AD (2013)",
+ "source_url": "https://i.ytimg.com/vi/43oeNkA46-o/maxresdefault.jpg",
+ "source_page": "https://www.youtube.com/watch?v=43oeNkA46-o",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.014,
+ "ratio": 0.86
+}

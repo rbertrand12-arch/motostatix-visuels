@@ -1,0 +1,57 @@
+{
+ "moto_id": "3526fdc0-1f58-4aba-90d6-ed170a0bb784",
+ "slug": "honda-crf250m-2013-3526",
+ "file": "honda-crf250m-2013-3526--n4.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "e4baecb293f7cdbd50eb7331051d02b9613495b1bd508d4c9e8baffb5e1e7aba",
+ "bytes": 139230,
+ "pixel_points": {
+  "peg": {
+   "x": 647.1,
+   "y": 721.3
+  },
+  "grip": {
+   "x": 944.8,
+   "y": 295.2
+  },
+  "seat": {
+   "x": 592.0,
+   "y": 405.0
+  },
+  "rearAxle": {
+   "x": 341.4,
+   "y": 749.2
+  },
+  "frontAxle": {
+   "x": 1246.1,
+   "y": 731.4
+  },
+  "rearGround": {
+   "x": 341.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1246.1,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9527896995708155,
+  "rear_R": 195.7731432078688,
+  "front_R": 209.61568868721307
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-crf250m-2013-3526-04.png",
+ "n": 4,
+ "label": "Honda CRF250M (2013)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/HONDA-CRF250M-5493_1.jpg",
+ "source_page": "https://www.autoevolution.com/moto/honda-crf250m-2013.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.069,
+ "ratio": 0.93
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "3526fdc0-1f58-4aba-90d6-ed170a0bb784",
+ "slug": "honda-crf250m-2013-3526",
+ "file": "honda-crf250m-2013-3526--n9.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ff6c94ea41a63cea2132319f8dd02afc3dcf4fada8976a25bd164eb20f64f230",
+ "bytes": 77158,
+ "pixel_points": {
+  "peg": {
+   "x": 660.1,
+   "y": 730.0
+  },
+  "grip": {
+   "x": 948.9,
+   "y": 316.6
+  },
+  "seat": {
+   "x": 606.6,
+   "y": 409.0
+  },
+  "rearAxle": {
+   "x": 363.5,
+   "y": 732.0
+  },
+  "frontAxle": {
+   "x": 1241.1,
+   "y": 764.8
+  },
+  "rearGround": {
+   "x": 363.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1241.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8695652173913043,
+  "front_fit": 1.0,
+  "rear_R": 212.99198682779925,
+  "front_R": 180.22398885429166
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "honda-crf250m-2013-3526-09.png",
+ "n": 9,
+ "label": "Honda CRF250M (2013)",
+ "source_url": "https://www.datocms-assets.com/119921/1714899048-honda-crf250m-ym13-0320450.jpg?auto=format&w=740",
+ "source_page": "https://www.bennetts.co.uk/bikesocial/reviews/bikes/honda/first-ride-honda-crf250m",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.991,
+ "ratio": 0.94
+}

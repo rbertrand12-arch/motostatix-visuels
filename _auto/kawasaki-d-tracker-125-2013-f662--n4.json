@@ -1,0 +1,57 @@
+{
+ "moto_id": "f6620a02-6234-4440-afba-edcfc22f9ab1",
+ "slug": "kawasaki-d-tracker-125-2013-f662",
+ "file": "kawasaki-d-tracker-125-2013-f662--n4.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "0b563cd7d2e6acf7ec63f99eb19cff5d6a18e9afc3133d3be9b4ad6e97c4e5c8",
+ "bytes": 138478,
+ "pixel_points": {
+  "peg": {
+   "x": 678.9,
+   "y": 757.5
+  },
+  "grip": {
+   "x": 959.0,
+   "y": 356.5
+  },
+  "seat": {
+   "x": 627.0,
+   "y": 489.3
+  },
+  "rearAxle": {
+   "x": 391.2,
+   "y": 766.4
+  },
+  "frontAxle": {
+   "x": 1242.4,
+   "y": 784.3
+  },
+  "rearGround": {
+   "x": 391.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1242.4,
+   "y": 943.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.5820085362573,
+  "front_R": 159.53326095905652
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-d-tracker-125-2013-f662-04.png",
+ "n": 4,
+ "label": "Kawasaki D-Tracker 125 (2013)",
+ "source_url": "https://moto.zombdrive.com/images/kawasaki-dtracker125-2013-3.jpg",
+ "source_page": "https://moto.zombdrive.com/kawasaki/2013-kawasaki-d-tracker125.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.087,
+ "ratio": 0.89
+}

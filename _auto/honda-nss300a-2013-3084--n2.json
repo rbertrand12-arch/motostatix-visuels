@@ -1,0 +1,57 @@
+{
+ "moto_id": "3084fd79-2adc-44e5-810b-6bdf122e7296",
+ "slug": "honda-nss300a-2013-3084",
+ "file": "honda-nss300a-2013-3084--n2.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f4fdd9e77990f90acffce02d8cfb535b3a663f2174ea2f5da0210d4ad2893c71",
+ "bytes": 75602,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 835.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 392.7
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 549.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 872.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 874.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 72.65719926873857,
+  "front_R": 70.31341864716634
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-nss300a-2013-3084-02.png",
+ "n": 2,
+ "label": "Honda NSS300A (2013)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/03/07/10106995/convenient-practical-fun-meet-the-new-honda-forza-hondas-new.jpg?size=1200x628",
+ "source_page": "https://www.motorcycle.com/classifieds/honda/2014-honda-forza-abs-nss300a--MC13140011B89/detail.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.985,
+ "ratio": 0.97
+}

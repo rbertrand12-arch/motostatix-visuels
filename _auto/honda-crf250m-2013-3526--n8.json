@@ -1,0 +1,57 @@
+{
+ "moto_id": "3526fdc0-1f58-4aba-90d6-ed170a0bb784",
+ "slug": "honda-crf250m-2013-3526",
+ "file": "honda-crf250m-2013-3526--n8.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "5ec9bdb8ee7dbd631ca94e02b8f4e7b124aed4d71748c26b7f43ba7935217fcb",
+ "bytes": 109774,
+ "pixel_points": {
+  "peg": {
+   "x": 646.0,
+   "y": 760.6
+  },
+  "grip": {
+   "x": 943.6,
+   "y": 334.5
+  },
+  "seat": {
+   "x": 590.8,
+   "y": 407.0
+  },
+  "rearAxle": {
+   "x": 340.2,
+   "y": 779.6
+  },
+  "frontAxle": {
+   "x": 1244.9,
+   "y": 779.6
+  },
+  "rearGround": {
+   "x": 340.2,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1244.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 165.36661663421887,
+  "front_R": 165.36661663421887
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-crf250m-2013-3526-08.png",
+ "n": 8,
+ "label": "Honda CRF250M (2013)",
+ "source_url": "https://global.honda/content/site/global-jp/news-new/pc/2013/2130412-crf250m/_jcr_content/par_news-body/newscolumn/par_news-col-1/newsimage_1573301818.img.jpg/1715845592881.jpg",
+ "source_page": "https://global.honda/jp/news/2013/2130412-crf250m.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.23,
+ "ratio": 1.0
+}

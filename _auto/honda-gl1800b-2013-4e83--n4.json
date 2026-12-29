@@ -1,0 +1,57 @@
+{
+ "moto_id": "4e8333a3-9e33-4520-914b-15d97be432b2",
+ "slug": "honda-gl1800b-2013-4e83",
+ "file": "honda-gl1800b-2013-4e83--n4.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "be5f6b62766e086402df57c8a0e18c12309a7b583db17a6491d1ac917a5a2e34",
+ "bytes": 115836,
+ "pixel_points": {
+  "peg": {
+   "x": 700.0,
+   "y": 753.7
+  },
+  "grip": {
+   "x": 1006.8,
+   "y": 314.4
+  },
+  "seat": {
+   "x": 643.1,
+   "y": 519.0
+  },
+  "rearAxle": {
+   "x": 384.7,
+   "y": 781.3
+  },
+  "frontAxle": {
+   "x": 1317.4,
+   "y": 765.3
+  },
+  "rearGround": {
+   "x": 384.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1317.4,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 163.6823401605136,
+  "front_R": 175.65909675762435
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "honda-gl1800b-2013-4e83-04.png",
+ "n": 4,
+ "label": "Honda GL1800B (2013)",
+ "source_url": "https://www.totalmotorcycle.com/motorcycles/2013models/2013-Honda-GoldWingGL1800b.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2013models/2013-Honda-GoldWingGL1800-AudioComfortNaviXM",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.146,
+ "ratio": 0.93
+}
