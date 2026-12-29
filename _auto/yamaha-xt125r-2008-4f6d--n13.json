@@ -1,0 +1,57 @@
+{
+ "moto_id": "4f6d1fa2-0278-4777-a989-ec5eb8d3c707",
+ "slug": "yamaha-xt125r-2008-4f6d",
+ "file": "yamaha-xt125r-2008-4f6d--n13.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9b60801f2787ee388e676cf9e203fd719185d3eaa3c9fb0b7804ebb77881b002",
+ "bytes": 91314,
+ "pixel_points": {
+  "peg": {
+   "x": 643.9,
+   "y": 704.2
+  },
+  "grip": {
+   "x": 932.7,
+   "y": 290.8
+  },
+  "seat": {
+   "x": 590.4,
+   "y": 381.0
+  },
+  "rearAxle": {
+   "x": 347.3,
+   "y": 729.6
+  },
+  "frontAxle": {
+   "x": 1224.9,
+   "y": 715.5
+  },
+  "rearGround": {
+   "x": 347.3,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1224.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 213.35367487882564,
+  "front_R": 229.4558390206238
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt125r-2008-4f6d-13.png",
+ "n": 13,
+ "label": "Yamaha XT125R (2008)",
+ "source_url": "https://a.mcdn.es/mnet_ft/YAMAHA/XT/2007/5296MG.jpg/712x535cut/",
+ "source_page": "https://motos.coches.net/fichas_tecnicas/yamaha/xt_125_r/1543/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.17,
+ "ratio": 0.93
+}

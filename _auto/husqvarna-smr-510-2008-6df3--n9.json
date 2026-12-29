@@ -1,0 +1,57 @@
+{
+ "moto_id": "6df3e4ce-e12d-491d-861a-c3ce06dee387",
+ "slug": "husqvarna-smr-510-2008-6df3",
+ "file": "husqvarna-smr-510-2008-6df3--n9.webp",
+ "category": "Supermotard",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "33f459ccb0fc787aca5df87dbb9ece3830c6edb720e43bbe47d188afc657e510",
+ "bytes": 155244,
+ "pixel_points": {
+  "peg": {
+   "x": 639.2,
+   "y": 733.6
+  },
+  "grip": {
+   "x": 919.3,
+   "y": 332.7
+  },
+  "seat": {
+   "x": 587.3,
+   "y": 465.4
+  },
+  "rearAxle": {
+   "x": 351.5,
+   "y": 768.7
+  },
+  "frontAxle": {
+   "x": 1202.8,
+   "y": 734.3
+  },
+  "rearGround": {
+   "x": 351.5,
+   "y": 941.7
+  },
+  "frontGround": {
+   "x": 1202.8,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.02095315643118,
+  "front_R": 210.73064807514052
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "husqvarna-smr-510-2008-6df3-09.png",
+ "n": 9,
+ "label": "Husqvarna SMR 510 (2008)",
+ "source_url": "https://moto.zombdrive.com/images/husqvarna-smr-510-2006-11.jpg",
+ "source_page": "https://moto.zombdrive.com/husqvarna/2006-husqvarna-smr-510.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.973,
+ "ratio": 0.82
+}

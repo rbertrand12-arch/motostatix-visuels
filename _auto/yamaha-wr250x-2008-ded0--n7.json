@@ -1,0 +1,57 @@
+{
+ "moto_id": "ded02f71-e4d1-491f-9433-3a96687b6058",
+ "slug": "yamaha-wr250x-2008-ded0",
+ "file": "yamaha-wr250x-2008-ded0--n7.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "97a9fd60d5bcd8a8f2a63a2b9f94ff8e29dc09a74ab181c6c2090bbf2430700d",
+ "bytes": 92384,
+ "pixel_points": {
+  "peg": {
+   "x": 653.4,
+   "y": 743.4
+  },
+  "grip": {
+   "x": 942.1,
+   "y": 330.0
+  },
+  "seat": {
+   "x": 599.9,
+   "y": 466.9
+  },
+  "rearAxle": {
+   "x": 356.8,
+   "y": 757.6
+  },
+  "frontAxle": {
+   "x": 1234.4,
+   "y": 765.9
+  },
+  "rearGround": {
+   "x": 356.8,
+   "y": 940.8
+  },
+  "frontGround": {
+   "x": 1234.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.2170325600569,
+  "front_R": 179.05300909278287
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-wr250x-2008-ded0-07.png",
+ "n": 7,
+ "label": "Yamaha WR250X (2008)",
+ "source_url": "https://cache1.pakwheels.com/system/bike_model_pictures/3170/original/Right_View.png?1741852967",
+ "source_page": "https://www.pakwheels.com/bikes/yamaha/wr250x/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.168,
+ "ratio": 0.98
+}

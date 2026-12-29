@@ -1,0 +1,57 @@
+{
+ "moto_id": "0acc9e04-6ef9-4f7d-945d-bee196b8b1a4",
+ "slug": "vespa-gts-super-125ie-2008-0acc",
+ "file": "vespa-gts-super-125ie-2008-0acc--n4.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "eef86ac78af5128eb2fcb8ed94692a79644e6b32890512b3263a5bb06bd99f58",
+ "bytes": 95702,
+ "pixel_points": {
+  "peg": {
+   "x": 865.5,
+   "y": 770.4
+  },
+  "grip": {
+   "x": 919.7,
+   "y": 354.3
+  },
+  "seat": {
+   "x": 648.3,
+   "y": 412.0
+  },
+  "rearAxle": {
+   "x": 340.7,
+   "y": 806.6
+  },
+  "frontAxle": {
+   "x": 1245.4,
+   "y": 806.6
+  },
+  "rearGround": {
+   "x": 340.7,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1245.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 138.38764396175907,
+  "front_R": 138.38764396175907
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "vespa-gts-super-125ie-2008-0acc-04.png",
+ "n": 4,
+ "label": "Vespa GTS Super 125ie (2008)",
+ "source_url": "https://moto125storage.blob.core.windows.net/strapi/assets/f006_e2477eac2c.jpg",
+ "source_page": "https://www.moto125.cc/moto/646",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.237,
+ "ratio": 0.97
+}

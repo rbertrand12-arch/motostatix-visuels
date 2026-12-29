@@ -1,0 +1,57 @@
+{
+ "moto_id": "b40d5834-43aa-4b81-a28a-2739bb88a1bb",
+ "slug": "ktm-1190-rc8-2008-b40d",
+ "file": "ktm-1190-rc8-2008-b40d--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "aee7ffd0464817de391f3ae30405f816c946b1e943db7dc2795ad83f65c3e276",
+ "bytes": 88616,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 746.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 293.8
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 412.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 766.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 766.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 178.1592588555858,
+  "front_R": 178.1592588555858
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-1190-rc8-2008-b40d-04.png",
+ "n": 4,
+ "label": "KTM 1190 RC8 (2008)",
+ "source_url": "https://cache3.pakwheels.com/system/bike_model_pictures/3125/original/Right_View.png?1741769085",
+ "source_page": "https://www.pakwheels.com/bikes/ktm/1190-rc8/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.193,
+ "ratio": 1.0
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "4f6d1fa2-0278-4777-a989-ec5eb8d3c707",
+ "slug": "yamaha-xt125r-2008-4f6d",
+ "file": "yamaha-xt125r-2008-4f6d--n3.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "237e068fc176c0466566c56c0d6e8809a6a7fcefcc12a9f0ac3db26aebd7e1d9",
+ "bytes": 109084,
+ "pixel_points": {
+  "peg": {
+   "x": 655.4,
+   "y": 731.6
+  },
+  "grip": {
+   "x": 935.4,
+   "y": 330.7
+  },
+  "seat": {
+   "x": 603.4,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 367.6,
+   "y": 752.3
+  },
+  "frontAxle": {
+   "x": 1218.9,
+   "y": 746.7
+  },
+  "rearGround": {
+   "x": 367.6,
+   "y": 935.6
+  },
+  "frontGround": {
+   "x": 1218.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 183.34419543055745,
+  "front_R": 198.3110685269295
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xt125r-2008-4f6d-03.png",
+ "n": 3,
+ "label": "Yamaha XT125R (2008)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/3515/1026x684/2005xt125rstudio0101.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/yamaha/xt125r/2005/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.092,
+ "ratio": 0.92
+}

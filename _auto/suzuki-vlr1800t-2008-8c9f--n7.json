@@ -1,0 +1,57 @@
+{
+ "moto_id": "8c9f7694-90c7-431f-8961-9c33c3572a81",
+ "slug": "suzuki-vlr1800t-2008-8c9f",
+ "file": "suzuki-vlr1800t-2008-8c9f--n7.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "6ea7e211197a4a58336b975f78411b5c4e5374a5a44377722f6bb2713484bf1f",
+ "bytes": 125094,
+ "pixel_points": {
+  "peg": {
+   "x": 956.2,
+   "y": 758.1
+  },
+  "grip": {
+   "x": 974.8,
+   "y": 338.4
+  },
+  "seat": {
+   "x": 629.7,
+   "y": 575.0
+  },
+  "rearAxle": {
+   "x": 377.9,
+   "y": 773.3
+  },
+  "frontAxle": {
+   "x": 1310.6,
+   "y": 761.6
+  },
+  "rearGround": {
+   "x": 377.9,
+   "y": 943.3
+  },
+  "frontGround": {
+   "x": 1310.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9380530973451328,
+  "front_fit": 1.0,
+  "rear_R": 170.03462348525466,
+  "front_R": 183.37067238605894
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-vlr1800t-2008-8c9f-07.png",
+ "n": 7,
+ "label": "Suzuki VLR1800T (2008)",
+ "source_url": "https://bikesales.pxcrush.net/bikesales/bikes/private/doem0d7kyb245wo7i1fhpux5w.jpg?pxc_method=gravityfill&pxc_bgtype=self&pxc_size=900,600",
+ "source_page": "https://www.bikesales.com.au/bikes/details/2010-suzuki-boulevard-c109rt-vlr1800t/SSE-AD-20043446/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.476,
+ "ratio": 0.93
+}

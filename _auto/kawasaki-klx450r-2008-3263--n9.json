@@ -1,0 +1,57 @@
+{
+ "moto_id": "326344c9-f7ef-4e6e-8479-b7ddb6759541",
+ "slug": "kawasaki-klx450r-2008-3263",
+ "file": "kawasaki-klx450r-2008-3263--n9.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4063e520a65b98c8cfe6e8e8140cabe05c6c9a2ab8dfb8d3d30eab0a03e4970d",
+ "bytes": 110054,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 714.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 261.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 334.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 731.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 737.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9912280701754386,
+  "front_fit": 1.0,
+  "rear_R": 211.1927011615628,
+  "front_R": 207.13130306230198
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "kawasaki-klx450r-2008-3263-09.png",
+ "n": 9,
+ "label": "Kawasaki KLX450R (2008)",
+ "source_url": "https://motobanda.pl/uploads/motors/299/15KLX450A401LIMDLS2CGC-9999x600-resize.jpg",
+ "source_page": "https://motobanda.pl/kawasaki-klx-450r-2008",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.117,
+ "ratio": 0.92
+}

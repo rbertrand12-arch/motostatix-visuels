@@ -1,0 +1,57 @@
+{
+ "moto_id": "326344c9-f7ef-4e6e-8479-b7ddb6759541",
+ "slug": "kawasaki-klx450r-2008-3263",
+ "file": "kawasaki-klx450r-2008-3263--n4.webp",
+ "category": "Enduro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c92410cd782c5e2754ee1e3cdea87fd37bad41d25bfa5975a353fe2b9ec13a60",
+ "bytes": 116566,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 697.2
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 244.3
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 336.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 722.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 711.9
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 941.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7922077922077922,
+  "front_fit": 0.9947089947089947,
+  "rear_R": 222.19205850415509,
+  "front_R": 229.06397783933514
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "kawasaki-klx450r-2008-3263-04.png",
+ "n": 4,
+ "label": "Kawasaki KLX450R (2008)",
+ "source_url": "https://www.totalmotorcycle.com/photos/2008models/2008-Kawasaki-KLX450Rd.jpg",
+ "source_page": "https://www.totalmotorcycle.com/photos/2008models/2008models-Kawasaki-KLX450R",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.866,
+ "ratio": 0.97
+}

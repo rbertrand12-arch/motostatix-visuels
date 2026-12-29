@@ -1,0 +1,57 @@
+{
+ "moto_id": "b40d5834-43aa-4b81-a28a-2739bb88a1bb",
+ "slug": "ktm-1190-rc8-2008-b40d",
+ "file": "ktm-1190-rc8-2008-b40d--n9.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "3fd18306774aee56d665e7533ec4a973d939e4817ffcf098f46765508a229d18",
+ "bytes": 147828,
+ "pixel_points": {
+  "peg": {
+   "x": 648.9,
+   "y": 720.3
+  },
+  "grip": {
+   "x": 928.9,
+   "y": 319.4
+  },
+  "seat": {
+   "x": 596.9,
+   "y": 457.0
+  },
+  "rearAxle": {
+   "x": 361.2,
+   "y": 733.4
+  },
+  "frontAxle": {
+   "x": 1212.4,
+   "y": 742.9
+  },
+  "rearGround": {
+   "x": 361.2,
+   "y": 938.2
+  },
+  "frontGround": {
+   "x": 1212.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9212121212121213,
+  "front_fit": 0.8950617283950617,
+  "rear_R": 204.7893121145533,
+  "front_R": 202.0587879530259
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ktm-1190-rc8-2008-b40d-09.png",
+ "n": 9,
+ "label": "KTM 1190 RC8 (2008)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/news/low-mile-2008-ktm-1190-rc8-jogs-on-zr-rated-pirelli-footgear-with-2021-date-codes-189110_1.jpg",
+ "source_page": "https://www.autoevolution.com/news/low-mile-2008-ktm-1190-rc8-jogs-on-zr-rated-pirelli-footgear-with-2021-date-codes-189110.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.04,
+ "ratio": 0.99
+}

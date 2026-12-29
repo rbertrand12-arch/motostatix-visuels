@@ -1,0 +1,57 @@
+{
+ "moto_id": "0524b09c-8eae-458a-82e1-593524618d8d",
+ "slug": "suzuki-gsx-r750-2008-0524",
+ "file": "suzuki-gsx-r750-2008-0524--n9.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "f860238b4acd681a63df7a3ee349cafd95b3f7963e0c29e1cfb2ad0ec9ed1db2",
+ "bytes": 119558,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 686.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 233.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 388.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 720.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 693.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 944.1
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.8181818181818182,
+  "rear_R": 223.93851528384278,
+  "front_R": 251.9308296943231
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "suzuki-gsx-r750-2008-0524-09.png",
+ "n": 9,
+ "label": "Suzuki GSX-R750 (2008)",
+ "source_url": "https://www.totalmotorcycle.com/photos/2008models/2008models-Suzuki-GSX-R7501.jpg",
+ "source_page": "https://www.totalmotorcycle.com/photos/2008models/2008models-Suzuki-GSX-R750",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.839,
+ "ratio": 0.89
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "0acc9e04-6ef9-4f7d-945d-bee196b8b1a4",
+ "slug": "vespa-gts-super-125ie-2008-0acc",
+ "file": "vespa-gts-super-125ie-2008-0acc--n10.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ae8f584c70b4fdfc47e9957e0849d1e761e0f41caff144aa66e095b9afc1c3a1",
+ "bytes": 82492,
+ "pixel_points": {
+  "peg": {
+   "x": 867.8,
+   "y": 744.9
+  },
+  "grip": {
+   "x": 922.0,
+   "y": 328.8
+  },
+  "seat": {
+   "x": 650.6,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 343.0,
+   "y": 779.8
+  },
+  "frontAxle": {
+   "x": 1247.7,
+   "y": 782.4
+  },
+  "rearGround": {
+   "x": 343.0,
+   "y": 942.3
+  },
+  "frontGround": {
+   "x": 1247.7,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 162.56493839999996,
+  "front_R": 162.56493839999996
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "vespa-gts-super-125ie-2008-0acc-10.png",
+ "n": 10,
+ "label": "Vespa GTS Super 125ie (2008)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2015/39-Vespa/4033-GTS_125_IE_SUPER/gr.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-vespa-gts-125-2007-vs-vespa-gts-125-ie-super-2015-72467",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.253,
+ "ratio": 1.0
+}
