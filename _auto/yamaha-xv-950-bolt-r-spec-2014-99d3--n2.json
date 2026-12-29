@@ -1,0 +1,57 @@
+{
+ "moto_id": "99d3f17d-6cd9-4842-b5e0-a65044356700",
+ "slug": "yamaha-xv-950-bolt-r-spec-2014-99d3",
+ "file": "yamaha-xv-950-bolt-r-spec-2014-99d3--n2.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "274c2922952bb80f3874161b6b94375755ff96df95d516557067e86940383afa",
+ "bytes": 120416,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 745.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 312.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 522.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 769.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 740.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 936.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 167.52714337568054,
+  "front_R": 204.7553974591651
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-xv-950-bolt-r-spec-2014-99d3-02.png",
+ "n": 2,
+ "label": "Yamaha XV 950 Bolt R-Spec (2014)",
+ "source_url": "https://www.baymoto.kz/upload/iblock/391/m94kgu2j2wfqbzfevd3hfvtaggb2dydn/2eeaafa17353ba1d3072e9fd7bf3.jpg",
+ "source_page": "https://www.baymoto.kz/production/mototsikly/yamaha-xv-950-bolt-r-spec-abs-152/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.956,
+ "ratio": 0.82
+}

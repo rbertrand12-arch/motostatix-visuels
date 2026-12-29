@@ -1,0 +1,28 @@
+{
+ "id": "beb10f4a-4ee7-45af-88bf-610ce849046b",
+ "slug": "yamaha-mw125-2014-beb1",
+ "label": "Yamaha MW125 (2014)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "http://www.ibike.com.hk/01_bike_report/14/yamaha/tricity/4/s2_2.jpg",
+   "page": "http://www.ibike.com.hk/01_bike_report/14/yamaha/tricity/4/3.htm",
+   "ratio": 0.98,
+   "score": 4.1
+  },
+  {
+   "n": 2,
+   "url": "http://www.ibike.com.hk/01_bike_report/14/yamaha/tricity/4/s2_1.jpg",
+   "page": "http://www.ibike.com.hk/01_bike_report/14/yamaha/tricity/4/s2_1.html",
+   "ratio": 0.98,
+   "score": 4.02
+  },
+  {
+   "n": 13,
+   "url": "https://bikesales.pxcrush.net/bikesales/bikes/private/5aw4ecmpvfhxjw8h1qop36m4k.jpg?pxc_format=jpeg&pxc_method=crop&pxc_size=1200,630",
+   "page": "https://www.bikesales.com.au/bikes/details/2014-yamaha-tricity-mw125-my15/SSE-AD-18543692/",
+   "ratio": 1.0,
+   "score": 1.929
+  }
+ ]
+}

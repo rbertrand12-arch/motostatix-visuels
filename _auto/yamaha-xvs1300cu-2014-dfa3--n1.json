@@ -1,0 +1,57 @@
+{
+ "moto_id": "dfa3cd19-7ec7-42f8-a1ce-871366bd5895",
+ "slug": "yamaha-xvs1300cu-2014-dfa3",
+ "file": "yamaha-xvs1300cu-2014-dfa3--n1.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "794253157ce071d45778233eb8faa8496504e8b2eeb2e01d7b984b0ee03d01cc",
+ "bytes": 115502,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 754.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 321.8
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 570.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 768.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 760.2
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 174.3515886332882,
+  "front_R": 184.7606387009472
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xvs1300cu-2014-dfa3-01.png",
+ "n": 1,
+ "label": "Yamaha XVS1300CU (2014)",
+ "source_url": "https://img3.stcrm.it/images/314738/HOR_STD/1000x/2014-yamaha-xvs1300-custom-eu-liquid-copper-studio-006.jpg",
+ "source_page": "https://www.moto.it/listino/yamaha/xvs-1300-cu/xvs-1300-custom-2014-16/gUOalC",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.579,
+ "ratio": 0.93
+}

@@ -1,0 +1,28 @@
+{
+ "id": "b3421def-c8cb-411b-9eb4-65337a4ac992",
+ "slug": "yamaha-vmax-1700-2014-b342",
+ "label": "Yamaha VMax 1700 (2014)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.motorcarclassics.com/galleria_images/1476/1476_p7_l.jpg",
+   "page": "https://www.motorcarclassics.com/2017-yamaha-vmax-1700-c-1476.htm",
+   "ratio": 0.86,
+   "score": 3.813
+  },
+  {
+   "n": 12,
+   "url": "https://www.motorcarclassics.com/galleria_images/1476/1476_p17_l.jpg",
+   "page": "https://www.motorcarclassics.com/2017-yamaha-vmax-1700-c-1476.htm",
+   "ratio": 0.97,
+   "score": 2.706
+  },
+  {
+   "n": 6,
+   "url": "https://www.motorcarclassics.com/galleria_images/1476/1476_main_l.jpg",
+   "page": "https://www.motorcarclassics.com/2017-yamaha-vmax-1700-c-1476.htm",
+   "ratio": 0.97,
+   "score": 2.287
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "c7429af6-d64d-4c62-a813-fbe570732f5e",
+ "slug": "vespa-gts-300ie-2014-c742",
+ "file": "vespa-gts-300ie-2014-c742--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "9c2bc7607c4d62ca4594480cfceaac105086fe92c6fbabc4291aa74b75b22e13",
+ "bytes": 83490,
+ "pixel_points": {
+  "peg": {
+   "x": 863.6,
+   "y": 746.3
+  },
+  "grip": {
+   "x": 916.2,
+   "y": 342.6
+  },
+  "seat": {
+   "x": 653.0,
+   "y": 438.0
+  },
+  "rearAxle": {
+   "x": 354.6,
+   "y": 769.6
+  },
+  "frontAxle": {
+   "x": 1232.2,
+   "y": 793.2
+  },
+  "rearGround": {
+   "x": 354.6,
+   "y": 943.0
+  },
+  "frontGround": {
+   "x": 1232.2,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9792746113989638,
+  "front_fit": 1.0,
+  "rear_R": 173.4440858485435,
+  "front_R": 151.76357511747554
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "vespa-gts-300ie-2014-c742-09.png",
+ "n": 9,
+ "label": "Vespa GTS 300ie (2014)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2014/39-Vespa/3759-GTS_300_IE_SUPER/13.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-tgb-bellavita-300-2014-vs-vespa-gts-300-i-e-super-2014-252828",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.002,
+ "ratio": 0.88
+}

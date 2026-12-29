@@ -1,0 +1,57 @@
+{
+ "moto_id": "2c83cf9b-db37-4a1a-a876-33a92b3e4a7b",
+ "slug": "vespa-s-125-3v-2014-2c83",
+ "file": "vespa-s-125-3v-2014-2c83--n12.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4e33d213612dc8db5b75544756066acbeba36c60ce8b38c2a8ae8ffc456e9c7c",
+ "bytes": 82754,
+ "pixel_points": {
+  "peg": {
+   "x": 858.9,
+   "y": 756.3
+  },
+  "grip": {
+   "x": 911.5,
+   "y": 352.6
+  },
+  "seat": {
+   "x": 648.2,
+   "y": 429.0
+  },
+  "rearAxle": {
+   "x": 349.9,
+   "y": 794.6
+  },
+  "frontAxle": {
+   "x": 1227.4,
+   "y": 788.1
+  },
+  "rearGround": {
+   "x": 349.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1227.4,
+   "y": 940.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 150.36066336111682,
+  "front_R": 152.21696784705654
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "vespa-s-125-3v-2014-2c83-12.png",
+ "n": 12,
+ "label": "Vespa S 125 3V (2014)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2014/39-Vespa/7808-Sprint_125/2.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-vespa-px-150-2014-vs-vespa-sprint-125-i-e-3v-2014-236079",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.197,
+ "ratio": 0.99
+}

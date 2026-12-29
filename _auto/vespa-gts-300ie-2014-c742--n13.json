@@ -1,0 +1,57 @@
+{
+ "moto_id": "c7429af6-d64d-4c62-a813-fbe570732f5e",
+ "slug": "vespa-gts-300ie-2014-c742",
+ "file": "vespa-gts-300ie-2014-c742--n13.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b9f883d50b06f4ac0f51bf5581d657cee1141bf094cf67e87850e0849a48182f",
+ "bytes": 94388,
+ "pixel_points": {
+  "peg": {
+   "x": 917.9,
+   "y": 820.6
+  },
+  "grip": {
+   "x": 973.9,
+   "y": 391.6
+  },
+  "seat": {
+   "x": 694.1,
+   "y": 522.2
+  },
+  "rearAxle": {
+   "x": 376.9,
+   "y": 856.5
+  },
+  "frontAxle": {
+   "x": 1309.6,
+   "y": 859.4
+  },
+  "rearGround": {
+   "x": 376.9,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1309.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.5652173913043478,
+  "front_fit": 0.5757575757575758,
+  "rear_R": 88.48779654169853,
+  "front_R": 85.63335149196631
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "vespa-gts-300ie-2014-c742-13.png",
+ "n": 13,
+ "label": "Vespa GTS 300ie (2014)",
+ "source_url": "https://cdn-fastly.motorcycle.com/media/2023/03/07/9688882/only-26-miles-abs-braking-system-automatic-transmission-factory-warranty.jpg?size=1200x628",
+ "source_page": "https://www.motorcycle.com/classifieds/vespa/2014-vespa-gts-300ie-super-MC160810191CC/detail.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 2.947,
+ "ratio": 0.97
+}

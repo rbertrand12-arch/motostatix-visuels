@@ -1,0 +1,57 @@
+{
+ "moto_id": "2a2053d8-2bba-4b3f-ac0b-c182cfec18e0",
+ "slug": "yamaha-xv-950-r-et-racer-2014-2a20",
+ "file": "yamaha-xv-950-r-et-racer-2014-2a20--n4.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "2e152fdcd47211d05247c9375529e8d3bc63aae73d758aedeb60f4fd414945fd",
+ "bytes": 93706,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 842.2
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 409.5
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 690.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 850.9
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 852.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.759493670886076,
+  "front_fit": 0.98,
+  "rear_R": 89.46665899280573,
+  "front_R": 92.2336690647482
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xv-950-r-et-racer-2014-2a20-04.png",
+ "n": 4,
+ "label": "Yamaha XV 950 R et Racer (2014)",
+ "source_url": "https://www.motoplanete.com/yamaha/galerie/XV-950-racer/15.jpg",
+ "source_page": "https://www.motoplanete.com/yamaha/5423/XV-950-Racer-2015/contact.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 2.227,
+ "ratio": 0.97
+}

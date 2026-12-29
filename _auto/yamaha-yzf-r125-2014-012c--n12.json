@@ -1,0 +1,57 @@
+{
+ "moto_id": "012c9575-424d-4c6f-acfa-b8a79b51c55d",
+ "slug": "yamaha-yzf-r125-2014-012c",
+ "file": "yamaha-yzf-r125-2014-012c--n12.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "7b6328c394056ae955ec87f0924699b74f32edf9573b5de023f6d0daa7d855aa",
+ "bytes": 130348,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 717.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 264.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 352.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 736.3
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 738.1
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 939.8
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 208.65157323688965,
+  "front_R": 201.69652079565998
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r125-2014-012c-12.png",
+ "n": 12,
+ "label": "Yamaha YZF-R125 (2014)",
+ "source_url": "https://bikeadvice.in/wp-content/uploads/2014/02/2014-Yamaha-YZF-R125-pics-race-blue.jpg",
+ "source_page": "https://bikeadvice.in/2014-yamaha-yzf-r125-unveiled-features-pic-gallery/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.157,
+ "ratio": 0.97
+}

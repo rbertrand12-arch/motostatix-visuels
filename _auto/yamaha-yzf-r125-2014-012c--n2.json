@@ -1,0 +1,57 @@
+{
+ "moto_id": "012c9575-424d-4c6f-acfa-b8a79b51c55d",
+ "slug": "yamaha-yzf-r125-2014-012c",
+ "file": "yamaha-yzf-r125-2014-012c--n2.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4e81a8f884f6f62ffa96e60136de3c5a869e2ffd8ea1bb487ba0817597530780",
+ "bytes": 129990,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 733.0
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 280.1
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 351.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 754.7
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 751.6
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 190.3119936153232,
+  "front_R": 193.3815418994413
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r125-2014-012c-02.png",
+ "n": 2,
+ "label": "Yamaha YZF-R125 (2014)",
+ "source_url": "https://img2.stcrm.it/images/314027/HOR_STD/1000x/2015-yamaha-yzf-r125-eu-racing-red-studio-002.jpg",
+ "source_page": "https://www.moto.it/listino/yamaha/yzf-r125/yzf-r125-2014-16/Rr8fsO",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.246,
+ "ratio": 0.98
+}

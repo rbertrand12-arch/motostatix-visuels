@@ -1,0 +1,57 @@
+{
+ "moto_id": "c713795f-9e3a-4133-8627-0e7441e1f07d",
+ "slug": "bmw-f800-gs-adventure-2013-c713",
+ "file": "bmw-f800-gs-adventure-2013-c713--n10.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "35e9dbb3f944d74ed5a6f720977a8f1b05c7e0373b0644e7c6e68108a6251046",
+ "bytes": 138782,
+ "pixel_points": {
+  "peg": {
+   "x": 635.6,
+   "y": 709.5
+  },
+  "grip": {
+   "x": 942.5,
+   "y": 270.2
+  },
+  "seat": {
+   "x": 578.7,
+   "y": 434.0
+  },
+  "rearAxle": {
+   "x": 320.4,
+   "y": 749.7
+  },
+  "frontAxle": {
+   "x": 1253.1,
+   "y": 708.5
+  },
+  "rearGround": {
+   "x": 320.4,
+   "y": 941.8
+  },
+  "frontGround": {
+   "x": 1253.1,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 192.13306784380305,
+  "front_R": 236.4714681154499
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-f800-gs-adventure-2013-c713-10.png",
+ "n": 10,
+ "label": "BMW F800 GS Adventure (2013)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/news/gallery/2013-bmw-f-800-gs-adventure-in-88-pictures-photo-gallery_49.jpg",
+ "source_page": "http://www.autoevolution.com/news/2013-bmw-f-800-gs-adventure-in-88-pictures-photo-gallery-58885.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.945,
+ "ratio": 0.81
+}

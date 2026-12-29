@@ -1,0 +1,57 @@
+{
+ "moto_id": "c7429af6-d64d-4c62-a813-fbe570732f5e",
+ "slug": "vespa-gts-300ie-2014-c742",
+ "file": "vespa-gts-300ie-2014-c742--n8.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "c14272b447a7c8daa14b26cb965d3e4fd35220d2a5be6507843f1531832e0bc7",
+ "bytes": 92568,
+ "pixel_points": {
+  "peg": {
+   "x": 864.9,
+   "y": 743.1
+  },
+  "grip": {
+   "x": 919.2,
+   "y": 326.9
+  },
+  "seat": {
+   "x": 647.8,
+   "y": 415.0
+  },
+  "rearAxle": {
+   "x": 340.2,
+   "y": 781.5
+  },
+  "frontAxle": {
+   "x": 1244.9,
+   "y": 777.1
+  },
+  "rearGround": {
+   "x": 340.2,
+   "y": 942.3
+  },
+  "frontGround": {
+   "x": 1244.9,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9952153110047847,
+  "rear_R": 160.87648116932093,
+  "front_R": 167.94797484709326
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "vespa-gts-300ie-2014-c742-08.png",
+ "n": 8,
+ "label": "Vespa GTS 300ie (2014)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2014/39-Vespa/3759-GTS_300_IE_SUPER/5.jpg",
+ "source_page": "https://www.1000ps.at/motorradvergleich-vespa-gts-300-i-e-super-2014-vs-honda-sh300i-2015-113328",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.182,
+ "ratio": 0.96
+}

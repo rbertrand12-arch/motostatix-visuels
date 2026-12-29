@@ -1,0 +1,57 @@
+{
+ "moto_id": "012c9575-424d-4c6f-acfa-b8a79b51c55d",
+ "slug": "yamaha-yzf-r125-2014-012c",
+ "file": "yamaha-yzf-r125-2014-012c--n5.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1d3b8a9f7ca49158ab9a3173b0eb8342df614e4a679ba48316efaca11d1a60c1",
+ "bytes": 122130,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 716.8
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 263.9
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 353.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 733.0
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 206.66649546406137,
+  "front_R": 203.98251500348914
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "yamaha-yzf-r125-2014-012c-05.png",
+ "n": 5,
+ "label": "Yamaha YZF-R125 (2014)",
+ "source_url": "https://beedspeed.com/cdn/shop/files/RYA95CEO_CEO_SIDE-1200x800_1200x.jpg?v=1761220168",
+ "source_page": "https://beedspeed.com/products/yamaha-yzf-r1-1998-2001-scorpion-exhaust-factory-round-slip-on-polished-stainless",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.206,
+ "ratio": 0.99
+}

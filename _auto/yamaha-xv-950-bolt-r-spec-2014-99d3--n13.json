@@ -1,0 +1,57 @@
+{
+ "moto_id": "99d3f17d-6cd9-4842-b5e0-a65044356700",
+ "slug": "yamaha-xv-950-bolt-r-spec-2014-99d3",
+ "file": "yamaha-xv-950-bolt-r-spec-2014-99d3--n13.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d0a790a77073b17946d3ba2c8ffb0f04477c21e0430472eeb63dad9439292219",
+ "bytes": 99188,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 755.1
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 322.4
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 522.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 771.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 758.3
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 942.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 173.89480851063828,
+  "front_R": 184.123914893617
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "yamaha-xv-950-bolt-r-spec-2014-99d3-13.png",
+ "n": 13,
+ "label": "Yamaha XV 950 Bolt R-Spec (2014)",
+ "source_url": "https://fastbikebits.com/cdn/shop/products/BR1049-03_ce32a8ae-f33b-47ff-b861-218d755fb444.jpg?v=1648130672",
+ "source_page": "https://fastbikebits.com/products/yamaha-xv-950-bolt-r-spec-swingarm-fitting-kit-by-longride-br1049",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.068,
+ "ratio": 0.92
+}

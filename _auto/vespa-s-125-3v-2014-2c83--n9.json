@@ -1,0 +1,57 @@
+{
+ "moto_id": "2c83cf9b-db37-4a1a-a876-33a92b3e4a7b",
+ "slug": "vespa-s-125-3v-2014-2c83",
+ "file": "vespa-s-125-3v-2014-2c83--n9.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "41b3869160a1227b5f8a4b478fb4399a5d0828f8d65b32b2c208ff70bf3fc327",
+ "bytes": 76582,
+ "pixel_points": {
+  "peg": {
+   "x": 859.1,
+   "y": 761.1
+  },
+  "grip": {
+   "x": 911.8,
+   "y": 357.4
+  },
+  "seat": {
+   "x": 648.5,
+   "y": 411.0
+  },
+  "rearAxle": {
+   "x": 350.1,
+   "y": 807.8
+  },
+  "frontAxle": {
+   "x": 1227.7,
+   "y": 784.6
+  },
+  "rearGround": {
+   "x": 350.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1227.7,
+   "y": 938.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 137.15631469656157,
+  "front_R": 153.42909779615363
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "vespa-s-125-3v-2014-2c83-09.png",
+ "n": 9,
+ "label": "Vespa S 125 3V (2014)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2014/39-Vespa/7430-S_125_i.e._3V/2.jpg?format=webp&quality=80&scale=both&width=1984&height=1116&bgcolor=rgba_39_42_44_0&mode=pad",
+ "source_page": "https://www.1000ps.com/de-de/modell/7430/vespa-s-125-i-e-3v",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.989,
+ "ratio": 0.89
+}

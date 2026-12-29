@@ -1,0 +1,57 @@
+{
+ "moto_id": "3522c195-d89d-475b-9e8b-3c7a11eda4aa",
+ "slug": "vespa-primavera-125-3v-2014-3522",
+ "file": "vespa-primavera-125-3v-2014-3522--n3.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1ca24bb84a42e4fe4d9544e16eaf3e0ab2675657c36bc7450bbbe6f385e38cb7",
+ "bytes": 88230,
+ "pixel_points": {
+  "peg": {
+   "x": 864.8,
+   "y": 753.3
+  },
+  "grip": {
+   "x": 919.1,
+   "y": 337.1
+  },
+  "seat": {
+   "x": 647.7,
+   "y": 421.0
+  },
+  "rearAxle": {
+   "x": 340.1,
+   "y": 789.9
+  },
+  "frontAxle": {
+   "x": 1244.8,
+   "y": 789.0
+  },
+  "rearGround": {
+   "x": 340.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1244.8,
+   "y": 942.1
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 155.06531931869304,
+  "front_R": 153.12700282720937
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "vespa-primavera-125-3v-2014-3522-03.png",
+ "n": 3,
+ "label": "Vespa Primavera 125 3V (2014)",
+ "source_url": "https://images5.1000ps.net/images_bikekat/2014/39-Vespa/7614-Primavera_125_3V/2.jpg",
+ "source_page": "https://www.1000ps.de/motorradvergleich-vespa-primavera-125-i-e-3v-2014-vs-vespa-gts-125-2022-398029",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.204,
+ "ratio": 0.99
+}
