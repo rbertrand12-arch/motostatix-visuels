@@ -1,0 +1,28 @@
+{
+ "id": "926adb13-073a-4a2a-808c-0563c2b194d7",
+ "slug": "honda-gl-1200-gold-wing-1990-926a",
+ "label": "Honda GL 1200 Gold Wing (1990)",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://img.ricardostatic.ch/images/90a134cb-f5c6-44a4-96b8-cfe071ca7ca9/t_1000x750/honda-gl-1200-gold-wing",
+   "page": "https://www.ricardo.ch/de/a/honda-gl-1200-gold-wing-1256525738/",
+   "ratio": 0.88,
+   "score": 3.94
+  },
+  {
+   "n": 3,
+   "url": "https://ireland.apollo.olxcdn.com/v1/files/vfbkssc0qvu63-PL/image;s=4096x1842",
+   "page": "https://www.olx.pl/d/oferta/honda-gl-1200-gold-wing-piekny-oryginal-kodo-motocykle-raty-transport-CID5-ID1aDj0g.html",
+   "ratio": 0.96,
+   "score": 3.476
+  },
+  {
+   "n": 10,
+   "url": "https://bringatrailer.com/wp-content/uploads/2022/09/1984_honda_gl1200-gold-wing_jam05412-63321.jpg?w=1987",
+   "page": "https://bringatrailer.com/listing/1984-honda-gl1200-gold-wing/",
+   "ratio": 0.97,
+   "score": 2.073
+  }
+ ]
+}
