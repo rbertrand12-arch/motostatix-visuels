@@ -1,0 +1,57 @@
+{
+ "moto_id": "d4a52c3b-17f2-4903-a1ef-95d00b0d57b8",
+ "slug": "moto-morini-corsaro-2025-d4a5",
+ "file": "moto-morini-corsaro-2025-d4a5--n6.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "b74da4db23d37966d175f9a14ee6fc32fbbd6daf8d921a2065d39861ec59e12c",
+ "bytes": 99554,
+ "pixel_points": {
+  "peg": {
+   "x": 671.5,
+   "y": 766.8
+  },
+  "grip": {
+   "x": 960.3,
+   "y": 353.4
+  },
+  "seat": {
+   "x": 618.0,
+   "y": 464.0
+  },
+  "rearAxle": {
+   "x": 374.9,
+   "y": 779.2
+  },
+  "frontAxle": {
+   "x": 1252.5,
+   "y": 791.2
+  },
+  "rearGround": {
+   "x": 374.9,
+   "y": 943.3
+  },
+  "frontGround": {
+   "x": 1252.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 164.0633355207166,
+  "front_R": 153.80937705067183
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "moto-morini-corsaro-2025-d4a5-06.png",
+ "n": 6,
+ "label": "Moto Morini Corsaro (2025)",
+ "source_url": "https://moto-station.com/wp-content/uploads/2025/01/26/MOTO-MORINI_Corsaro-GT_2025-1024x683.jpeg",
+ "source_page": "https://moto-station.com/guide-achat/moto-morini-corsaro-gt-2025-9563",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.149,
+ "ratio": 0.96
+}

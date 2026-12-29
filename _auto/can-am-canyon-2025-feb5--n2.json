@@ -1,0 +1,57 @@
+{
+ "moto_id": "feb53354-279b-4f99-acf7-1168db4b7fbb",
+ "slug": "can-am-canyon-2025-feb5",
+ "file": "can-am-canyon-2025-feb5--n2.webp",
+ "category": "3-roues",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "a5d5c9cf0d856fcb0f270c38fbbb7ec45c9ea2b5e4dfdb4695041d83899b6dba",
+ "bytes": 83454,
+ "pixel_points": {
+  "peg": {
+   "x": 833.6,
+   "y": 809.9
+  },
+  "grip": {
+   "x": 883.1,
+   "y": 430.1
+  },
+  "seat": {
+   "x": 635.4,
+   "y": 545.7
+  },
+  "rearAxle": {
+   "x": 354.7,
+   "y": 844.0
+  },
+  "frontAxle": {
+   "x": 1180.4,
+   "y": 841.9
+  },
+  "rearGround": {
+   "x": 354.7,
+   "y": 944.0
+  },
+  "frontGround": {
+   "x": 1180.4,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.6796875,
+  "front_fit": 0.8245614035087719,
+  "rear_R": 99.99638325578236,
+  "front_R": 103.08905490286841
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "can-am-canyon-2025-feb5-02.png",
+ "n": 2,
+ "label": "Can-Am Canyon (2025)",
+ "source_url": "https://www.hbility.eu/wp-content/uploads/2024/12/Can-Am_2025__canyon-redrock__ONRD-SPY-MY25-Canyon-Redrock-Loft-Green-Satin-000J3SB00-Studio-FRONT-EU-scaled.jpg",
+ "source_page": "https://www.hbility.eu/product/canyon-redrock-2025/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 1.449,
+ "ratio": 0.97
+}

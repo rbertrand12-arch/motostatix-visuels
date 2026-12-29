@@ -1,0 +1,57 @@
+{
+ "moto_id": "24743aaf-aed6-40fe-8ad8-205e9ea90268",
+ "slug": "morbidelli-t1002vx-2025-2474",
+ "file": "morbidelli-t1002vx-2025-2474--n7.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bf0807867224d3d151689d08a04efc928684d38d1e65a6adff979e9fe7133888",
+ "bytes": 122134,
+ "pixel_points": {
+  "peg": {
+   "x": 641.8,
+   "y": 721.4
+  },
+  "grip": {
+   "x": 948.6,
+   "y": 282.1
+  },
+  "seat": {
+   "x": 584.9,
+   "y": 442.0
+  },
+  "rearAxle": {
+   "x": 326.5,
+   "y": 734.9
+  },
+  "frontAxle": {
+   "x": 1259.2,
+   "y": 747.2
+  },
+  "rearGround": {
+   "x": 326.5,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1259.2,
+   "y": 941.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8398058252427184,
+  "front_fit": 1.0,
+  "rear_R": 210.12067700419408,
+  "front_R": 194.47339254643495
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "morbidelli-t1002vx-2025-2474-07.png",
+ "n": 7,
+ "label": "Morbidelli T1002VX (2025)",
+ "source_url": "https://directomotor.com/wp-content/uploads/2025/02/aaa-morbidelli.png",
+ "source_page": "https://directomotor.com/morbidelli-t1002vx-2025/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.882,
+ "ratio": 0.93
+}

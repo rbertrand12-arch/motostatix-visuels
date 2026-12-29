@@ -1,0 +1,57 @@
+{
+ "moto_id": "d4a52c3b-17f2-4903-a1ef-95d00b0d57b8",
+ "slug": "moto-morini-corsaro-2025-d4a5",
+ "file": "moto-morini-corsaro-2025-d4a5--n11.webp",
+ "category": "Roadster",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "1694d95dba5521fcdce6509a48ef29d578d55cfb6056596bc2a8cc81cdff502e",
+ "bytes": 119198,
+ "pixel_points": {
+  "peg": {
+   "x": 659.6,
+   "y": 656.1
+  },
+  "grip": {
+   "x": 957.3,
+   "y": 230.0
+  },
+  "seat": {
+   "x": 604.4,
+   "y": 396.0
+  },
+  "rearAxle": {
+   "x": 353.8,
+   "y": 687.0
+  },
+  "frontAxle": {
+   "x": 1258.5,
+   "y": 663.2
+  },
+  "rearGround": {
+   "x": 353.8,
+   "y": 938.2
+  },
+  "frontGround": {
+   "x": 1258.5,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9876543209876543,
+  "front_fit": 1.0,
+  "rear_R": 251.21381785215752,
+  "front_R": 281.7668497530956
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "moto-morini-corsaro-2025-d4a5-11.png",
+ "n": 11,
+ "label": "Moto Morini Corsaro (2025)",
+ "source_url": "https://i0.wp.com/www.bike-urious.com/wp-content/uploads/Moto-Morini-Corsaro-Right-Side.jpg?ssl=1",
+ "source_page": "https://www.bike-urious.com/1966-moto-morini-corsaro-125/moto-morini-corsaro-right-side/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.058,
+ "ratio": 0.89
+}

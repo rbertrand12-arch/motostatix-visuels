@@ -1,0 +1,57 @@
+{
+ "moto_id": "d08997b2-6664-492f-9fd7-6fa35b285294",
+ "slug": "moto-morini-corsaro-sport-2025-d089",
+ "file": "moto-morini-corsaro-sport-2025-d089--n8.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "4bbc04b37fd667effb6599178bf51245e5babfb0357dbd8efed9fc9af1a4a0bc",
+ "bytes": 132830,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 722.4
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 269.5
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 413.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 732.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 753.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 937.2
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.0238704453441,
+  "front_R": 192.0476761133603
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "moto-morini-corsaro-sport-2025-d089-08.png",
+ "n": 8,
+ "label": "Moto Morini Corsaro Sport (2025)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/395092/1440x960/moto-morini-corsaro-sport-7.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/news/new-bikes/2025/december/moto-morini-corsaro-sport-750/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.083,
+ "ratio": 0.94
+}

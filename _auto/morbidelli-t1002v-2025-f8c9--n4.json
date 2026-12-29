@@ -1,0 +1,57 @@
+{
+ "moto_id": "f8c97ac5-c359-43ea-9704-315cff950a54",
+ "slug": "morbidelli-t1002v-2025-f8c9",
+ "file": "morbidelli-t1002v-2025-f8c9--n4.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "d3f2125b803a7d4ff5d01bcc2b6a176c829c95b9e4a861a0064250fdd1f8e9c4",
+ "bytes": 115026,
+ "pixel_points": {
+  "peg": {
+   "x": 644.9,
+   "y": 727.1
+  },
+  "grip": {
+   "x": 951.7,
+   "y": 287.8
+  },
+  "seat": {
+   "x": 588.0,
+   "y": 434.0
+  },
+  "rearAxle": {
+   "x": 329.6,
+   "y": 749.5
+  },
+  "frontAxle": {
+   "x": 1262.3,
+   "y": 743.9
+  },
+  "rearGround": {
+   "x": 329.6,
+   "y": 941.6
+  },
+  "frontGround": {
+   "x": 1262.3,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9946524064171123,
+  "front_fit": 1.0,
+  "rear_R": 192.07424155057535,
+  "front_R": 201.1130293882495
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "morbidelli-t1002v-2025-f8c9-04.png",
+ "n": 4,
+ "label": "Morbidelli T1002V (2025)",
+ "source_url": "https://www.theuth.co/wp-content/uploads/2024/10/1729294604_237_Morbidelli-T1002VX-2025-Technical-Data-Sheet-Photos-and-Price.jpg",
+ "source_page": "https://directomotor.com/morbidelli-t1002vx-2025/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.131,
+ "ratio": 0.96
+}

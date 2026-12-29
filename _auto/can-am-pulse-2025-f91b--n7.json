@@ -1,0 +1,57 @@
+{
+ "moto_id": "f91b66b5-005a-4dec-9f32-92c6a32b58af",
+ "slug": "can-am-pulse-2025-f91b",
+ "file": "can-am-pulse-2025-f91b--n7.webp",
+ "category": "3-roues",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "080a3b7d54478133b88dfaa3bd19476bb26e8f55910c1cbec8746ca9088df907",
+ "bytes": 118660,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 698.5
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 256.2
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 394.5
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 731.1
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.8
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 936.6
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 213.8603092962641,
+  "front_R": 193.81090529973935
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "can-am-pulse-2025-f91b-07.png",
+ "n": 7,
+ "label": "Can-Am Pulse (2025)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/287010/951x634/2025_can-am_pulse_013.jpg?mode=max&quality=90&scale=down",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/can-am/pulse/2025/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.063,
+ "ratio": 0.91
+}

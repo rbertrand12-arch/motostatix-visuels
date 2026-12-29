@@ -1,0 +1,57 @@
+{
+ "moto_id": "93a061bd-28b7-44c8-8f66-2afed4a1da8e",
+ "slug": "italjet-dragster-700-twin-2025-93a0",
+ "file": "italjet-dragster-700-twin-2025-93a0--n13.webp",
+ "category": "Scooter",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "33116430a046831ff8fcfb824d45b988a3110f0cdf4bddc08cd16cbd424246b4",
+ "bytes": 114114,
+ "pixel_points": {
+  "peg": {
+   "x": 880.1,
+   "y": 739.8
+  },
+  "grip": {
+   "x": 934.4,
+   "y": 323.6
+  },
+  "seat": {
+   "x": 663.0,
+   "y": 450.3
+  },
+  "rearAxle": {
+   "x": 355.4,
+   "y": 780.3
+  },
+  "frontAxle": {
+   "x": 1260.1,
+   "y": 771.6
+  },
+  "rearGround": {
+   "x": 355.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1260.1,
+   "y": 941.4
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.7575757575757576,
+  "front_fit": 1.0,
+  "rear_R": 164.65346686313768,
+  "front_R": 169.7458421269461
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "italjet-dragster-700-twin-2025-93a0-13.png",
+ "n": 13,
+ "label": "Italjet Dragster 700 Twin (2025)",
+ "source_url": "https://mcn-images.bauersecure.com/wp-images/384974/900x0/engine_image_1_dragster_700_twin.jpg",
+ "source_page": "https://www.motorcyclenews.com/bike-reviews/italjet/dragster-700-twin/2025/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.809,
+ "ratio": 0.97
+}

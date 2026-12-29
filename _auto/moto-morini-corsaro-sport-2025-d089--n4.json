@@ -1,0 +1,57 @@
+{
+ "moto_id": "d08997b2-6664-492f-9fd7-6fa35b285294",
+ "slug": "moto-morini-corsaro-sport-2025-d089",
+ "file": "moto-morini-corsaro-sport-2025-d089--n4.webp",
+ "category": "Sportive",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "501b536e8ee4f739b54bf39554a30a5171582a7afcfcf97910f6c1993d81f90e",
+ "bytes": 134882,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 719.9
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 267.0
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 417.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 729.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 942.7
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9705882352941176,
+  "front_fit": 1.0,
+  "rear_R": 212.91154285714282,
+  "front_R": 194.5965714285714
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "moto-morini-corsaro-sport-2025-d089-04.png",
+ "n": 4,
+ "label": "Moto Morini Corsaro Sport (2025)",
+ "source_url": "https://www.bikecenter.it/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-08-at-20.48.59.jpeg",
+ "source_page": "https://www.bikecenter.it/prodotto/moto-morini-x-cape-700cc-gold-2/",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.039,
+ "ratio": 0.9
+}

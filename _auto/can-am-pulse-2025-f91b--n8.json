@@ -1,0 +1,57 @@
+{
+ "moto_id": "f91b66b5-005a-4dec-9f32-92c6a32b58af",
+ "slug": "can-am-pulse-2025-f91b",
+ "file": "can-am-pulse-2025-f91b--n8.webp",
+ "category": "3-roues",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "08d0d0726614af17e7d4510b9ebdfdbbb4c0b0d3c9ed2ba8da5b695c41d5bd5e",
+ "bytes": 116052,
+ "pixel_points": {
+  "peg": {
+   "x": 858.7,
+   "y": 695.6
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 253.3
+  },
+  "seat": {
+   "x": 628.0,
+   "y": 403.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 725.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 742.7
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 944.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 219.54733192389003,
+  "front_R": 201.25172093023252
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "can-am-pulse-2025-f91b-08.png",
+ "n": 8,
+ "label": "Can-Am Pulse (2025)",
+ "source_url": "https://cdn-0.totalmotorcycle.com/wp-content/uploads/2024/08/2025-Can-Am-Pulse-73d.jpg",
+ "source_page": "https://www.totalmotorcycle.com/motorcycles/2025/2025-canam-pulse-73",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.121,
+ "ratio": 0.92
+}

@@ -1,0 +1,57 @@
+{
+ "moto_id": "c91ba2bd-e1f2-4b26-bb56-5ce8a668b45b",
+ "slug": "fantic-stealth-125-2025-c91b",
+ "file": "fantic-stealth-125-2025-c91b--n2.webp",
+ "category": "Néo-rétro",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "ff0b1a3aefca410c23732b35cca8d2fd32756d4712efd7a3b29f2ae926985047",
+ "bytes": 127174,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 722.6
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 269.7
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 377.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 735.5
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 750.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 941.4
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 205.84996056338025,
+  "front_R": 195.015752112676
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "fantic-stealth-125-2025-c91b-02.png",
+ "n": 2,
+ "label": "Fantic Stealth 125 (2025)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/fantic-stealth-125-2025-16326_6.jpg",
+ "source_page": "https://www.autoevolution.com/moto/fantic-stealth-125-2025.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.123,
+ "ratio": 0.93
+}

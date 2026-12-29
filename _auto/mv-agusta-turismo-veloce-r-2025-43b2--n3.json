@@ -1,0 +1,57 @@
+{
+ "moto_id": "43b2aa3d-f73f-4bed-9fc5-8c9502dd6ecf",
+ "slug": "mv-agusta-turismo-veloce-r-2025-43b2",
+ "file": "mv-agusta-turismo-veloce-r-2025-43b2--n3.webp",
+ "category": "Trail routier",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "486770ce8a510d5ac8c796f59eee79505224a7d5e9f6615e917d702df38443ca",
+ "bytes": 116258,
+ "pixel_points": {
+  "peg": {
+   "x": 629.0,
+   "y": 734.4
+  },
+  "grip": {
+   "x": 917.8,
+   "y": 321.1
+  },
+  "seat": {
+   "x": 575.5,
+   "y": 433.0
+  },
+  "rearAxle": {
+   "x": 332.4,
+   "y": 747.7
+  },
+  "frontAxle": {
+   "x": 1210.0,
+   "y": 758.0
+  },
+  "rearGround": {
+   "x": 332.4,
+   "y": 945.0
+  },
+  "frontGround": {
+   "x": 1210.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 1.0,
+  "rear_R": 197.29264765271816,
+  "front_R": 187.04367894348604
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "mv-agusta-turismo-veloce-r-2025-43b2-03.png",
+ "n": 3,
+ "label": "MV Agusta Turismo Veloce R (2025)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/mv-agusta-turismo-veloce-r-2023-16253_24.jpg",
+ "source_page": "https://www.autoevolution.com/moto/mv-agusta-turismo-veloce-r-2023.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 4.105,
+ "ratio": 0.95
+}
