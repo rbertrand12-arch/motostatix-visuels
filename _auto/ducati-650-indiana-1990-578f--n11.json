@@ -1,0 +1,57 @@
+{
+ "moto_id": "578f391c-cada-4c73-b8c5-36af801191dc",
+ "slug": "ducati-650-indiana-1990-578f",
+ "file": "ducati-650-indiana-1990-578f--n11.webp",
+ "category": "Custom",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "bd1d0941ec1563511e2b226f51bcb67fd49c43d24402998e214ecc647ac862af",
+ "bytes": 142292,
+ "pixel_points": {
+  "peg": {
+   "x": 897.2,
+   "y": 721.8
+  },
+  "grip": {
+   "x": 916.4,
+   "y": 289.1
+  },
+  "seat": {
+   "x": 560.7,
+   "y": 448.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 721.8
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 741.0
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 939.9
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.9621848739495799,
+  "front_fit": 1.0,
+  "rear_R": 218.1636302521008,
+  "front_R": 204.02339495798316
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "ducati-650-indiana-1990-578f-11.png",
+ "n": 11,
+ "label": "Ducati 650 Indiana (1990)",
+ "source_url": "https://moto.zombdrive.com/images1600_/ducati-650-indiana-1987-5.jpg",
+ "source_page": "https://moto.zombdrive.com/ducati/1987-ducati-650-indiana.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 4.069,
+ "ratio": 0.94
+}

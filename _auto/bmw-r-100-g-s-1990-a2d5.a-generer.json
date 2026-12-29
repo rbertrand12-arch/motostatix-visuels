@@ -1,0 +1,28 @@
+{
+ "id": "a2d59d9e-b9fd-423d-91f0-f8e8676595df",
+ "slug": "bmw-r-100-g-s-1990-a2d5",
+ "label": "BMW R 100 G/S (1990)",
+ "refs": [
+  {
+   "n": 4,
+   "url": "https://www.bike-urious.com/wp-content/uploads/BMW-R100GS-Rally-Replica-Right-Side.jpg",
+   "page": "https://www.bike-urious.com/rally-replica-1989-bmw-r100gs/bmw-r100gs-rally-replica-right-side/",
+   "ratio": 0.79,
+   "score": 3.566
+  },
+  {
+   "n": 10,
+   "url": "https://moto.zombdrive.com/images/bmw-r100gs-1990-1.jpg",
+   "page": "https://moto.zombdrive.com/bmw/1990-bmw-r100gs.html",
+   "ratio": 0.97,
+   "score": 2.529
+  },
+  {
+   "n": 1,
+   "url": "https://i0.wp.com/www.bike-urious.com/wp-content/uploads/BMW-R100GS-Paris-Dakar-Right-Side-1.jpg?w=980&ssl=1",
+   "page": "https://www.bike-urious.com/1990-bmw-r100gs-paris-dakar/",
+   "ratio": 1.0,
+   "score": 2.204
+  }
+ ]
+}

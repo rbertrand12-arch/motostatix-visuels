@@ -1,0 +1,57 @@
+{
+ "moto_id": "f4b4ecb7-13d5-45e5-9a2d-a6a3a54df85f",
+ "slug": "bmw-r65-gs-1990-f4b4",
+ "file": "bmw-r65-gs-1990-f4b4--n10.webp",
+ "category": "Trail",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "24909f033dce633ad1cc382ce02bf018cb9a95ee3105ddafcc5a38e2f0e30ff0",
+ "bytes": 127400,
+ "pixel_points": {
+  "peg": {
+   "x": 674.1,
+   "y": 740.4
+  },
+  "grip": {
+   "x": 971.8,
+   "y": 314.2
+  },
+  "seat": {
+   "x": 618.9,
+   "y": 395.0
+  },
+  "rearAxle": {
+   "x": 368.3,
+   "y": 768.3
+  },
+  "frontAxle": {
+   "x": 1273.0,
+   "y": 750.4
+  },
+  "rearGround": {
+   "x": 368.3,
+   "y": 936.9
+  },
+  "frontGround": {
+   "x": 1273.0,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 1.0,
+  "front_fit": 0.9318181818181818,
+  "rear_R": 168.61964001720426,
+  "front_R": 194.56112309677417
+ },
+ "warnings": [],
+ "flipped": true,
+ "source_file": "bmw-r65-gs-1990-f4b4-10.png",
+ "n": 10,
+ "label": "BMW R65 GS (1990)",
+ "source_url": "https://moto.zombdrive.com/images1024_/bmw-r65-gs-1991-11.jpg",
+ "source_page": "https://moto.zombdrive.com/bmw/1991-bmw-r65-g-s.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": true,
+ "score": 3.61,
+ "ratio": 0.68
+}

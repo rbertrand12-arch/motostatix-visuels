@@ -1,0 +1,57 @@
+{
+ "moto_id": "afb6ae3f-2a32-4492-a075-e97966e1d735",
+ "slug": "bmw-r-80-rt-1990-afb6",
+ "file": "bmw-r-80-rt-1990-afb6--n7.webp",
+ "category": "Touring",
+ "image_width_px": 1536,
+ "image_height_px": 1024,
+ "image_sha256": "950b4fbb044a0a7154acfeb79c0f99624f0c52348433b8f7e1bd2c93137f0140",
+ "bytes": 153526,
+ "pixel_points": {
+  "peg": {
+   "x": 626.1,
+   "y": 654.1
+  },
+  "grip": {
+   "x": 942.4,
+   "y": 201.2
+  },
+  "seat": {
+   "x": 567.4,
+   "y": 404.0
+  },
+  "rearAxle": {
+   "x": 301.1,
+   "y": 676.2
+  },
+  "frontAxle": {
+   "x": 1262.6,
+   "y": 672.4
+  },
+  "rearGround": {
+   "x": 301.1,
+   "y": 940.6
+  },
+  "frontGround": {
+   "x": 1262.6,
+   "y": 945.0
+  }
+ },
+ "diagnostic": {
+  "rear_fit": 0.8080808080808081,
+  "front_fit": 0.7897196261682243,
+  "rear_R": 264.44076394194036,
+  "front_R": 272.6193442700416
+ },
+ "warnings": [],
+ "flipped": false,
+ "source_file": "bmw-r-80-rt-1990-afb6-07.png",
+ "n": 7,
+ "label": "BMW R 80 RT (1990)",
+ "source_url": "https://s1.cdn.autoevolution.com/images/news/gallery/bmw-r-80-rt-parne-valce-is-a-caffeinated-airhead-customized-in-all-the-right-ways_9.jpg",
+ "source_page": "https://www.autoevolution.com/news/bmw-r-80-rt-parne-valce-is-a-caffeinated-airhead-customized-in-all-the-right-ways-236214.html",
+ "rights": "site_tiers_a_verifier",
+ "mirrored": false,
+ "score": 3.829,
+ "ratio": 0.97
+}

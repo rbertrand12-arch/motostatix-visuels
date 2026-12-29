@@ -1,0 +1,28 @@
+{
+ "id": "f8f012cb-45a2-444c-829e-fca2bc436022",
+ "slug": "bmw-k75rt-1990-f8f0",
+ "label": "BMW K75RT (1990)",
+ "refs": [
+  {
+   "n": 2,
+   "url": "https://s1.cdn.autoevolution.com/images/moto_gallery/BMW-K-75-RT-1654_2.jpg",
+   "page": "https://www.autoevolution.com/moto/bmw-k-75-rt-1989.html",
+   "ratio": 0.57,
+   "score": 2.469
+  },
+  {
+   "n": 7,
+   "url": "https://www.motorcyclespecs.co.za/Gallery/BMW K75RT 90.jpg",
+   "page": "https://www.autoweek.nl/forum/threads/motorrijders-topic-2-voor-elk-wiel-%C3%A9%C3%A9n.69/page-10",
+   "ratio": 0.57,
+   "score": 2.469
+  },
+  {
+   "n": 4,
+   "url": "http://p1m.mbike.com/001/003/368/IMAG0414.jpg",
+   "page": "https://www.mbike.com/album-1003368/photo-4007632-original",
+   "ratio": 0.97,
+   "score": 2.419
+  }
+ ]
+}
